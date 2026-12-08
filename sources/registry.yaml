@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.3'
+version: '0.4'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -747,9 +747,9 @@ sources:
   limitations: דורש תיקוף וכיול למטלות עיצוב
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: definition_benefits_and_example_index; linked_rubrics_not_reviewed
   priority: P0
 - id: R035
   parent_source: null
@@ -1289,6 +1289,138 @@ sources:
   limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
   access: public_abstract
   license: link_only; reuse_not_authorized
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_only
+  priority: P0
+- id: R067
+  parent_source: null
+  title: "Formative vs Summative Assessment"
+  author: "CMU Eberly Center"
+  url: https://www.cmu.edu/teaching/assessment/basics/formative-summative.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-07
+  scope: "מטרות הערכה מעצבת ומסכמת"
+  limitations: "הנחיות מוסדיות, לא אומדן השפעה"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R068
+  parent_source: null
+  title: "The Power of Feedback Revisited"
+  author: "Wisniewski, Zierer & Hattie (2020)"
+  url: https://doi.org/10.3389/fpsyg.2019.03087
+  evidence_type: peer_reviewed_meta_analysis
+  knowledge_ids:
+  - LS-08
+  scope: "הבדלים בין סוגי משוב, תוצאות והטרוגניות"
+  limitations: "מחקרים חינוכיים, לא ישירות UX; השוואות מודרטורים אינן סיבתיות"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R069
+  parent_source: null
+  title: "Effects of Rubrics on Academic Performance, Self-Regulated Learning, and Self-Efficacy"
+  author: "Panadero, Jonsson, Pinedo & Fernández-Castilla (2023)"
+  url: https://doi.org/10.1007/s10648-023-09823-4
+  evidence_type: peer_reviewed_meta_analysis
+  knowledge_ids:
+  - LS-07
+  - LS-08
+  - LS-09
+  scope: "השפעת מחוונים על ביצועים, ויסות עצמי ומסוגלות"
+  limitations: "שונות גדולה ומעט מחקרים על ויסות עצמי ומסוגלות; אין הכללה ישירה לעיצוב"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R070
+  parent_source: null
+  title: "Focus on Formative Feedback"
+  author: "Shute (2008)"
+  url: https://doi.org/10.3102/0034654307313795
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-08
+  scope: "משוב ממוקד, עיתוי ורמזים"
+  limitations: "סקירה נרטיבית ותיקה; אין כלל זמן אוניברסלי"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R071
+  parent_source: null
+  title: "A Critical Review of Research on Student Self-Assessment"
+  author: "Andrade (2019)"
+  url: https://doi.org/10.3389/feduc.2019.00087
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-08
+  - LS-09
+  scope: "הערכה עצמית לצורך תיקון ולא רק ציון"
+  limitations: "מחקרים הטרוגניים; אינה מוכיחה דיוק של ציון עצמי"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R072
+  parent_source: null
+  title: "Designing for authentic assessment: a scoping review"
+  author: "Zhan, Boud & Du (2025)"
+  url: https://doi.org/10.1007/s10734-025-01588-9
+  evidence_type: peer_reviewed_scoping_review
+  knowledge_ids:
+  - LS-07
+  scope: "ממדי אותנטיות, אתגר, קריטריונים ומשוב"
+  limitations: "מיפוי עיצובים, לא הערכת אפקטיביות; ללא הערכת איכות שיטות"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R073
+  parent_source: null
+  title: "Assessing 21st Century Skills: Measurement Considerations"
+  author: "National Research Council (2011)"
+  url: https://www.ncbi.nlm.nih.gov/books/NBK84220/
+  evidence_type: institutional_workshop_summary
+  knowledge_ids:
+  - LS-07
+  scope: "תוקף, מהימנות והוגנות בהערכה"
+  limitations: "סיכום סדנה על מדידה; לא תקן ולא אימות של מחוון מקומי"
+  access: public_html_sections_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_text_review_pending
+  priority: P0
+- id: R074
+  parent_source: null
+  title: "The use of scoring rubrics: Reliability, validity and educational consequences"
+  author: "Jonsson & Svingby (2007)"
+  url: https://doi.org/10.1016/j.edurev.2007.05.002
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-07
+  - LS-08
+  scope: "מחוונים, עקביות ותוקף"
+  limitations: "תקציר בלבד; לא בסיס יחיד לטענה"
+  access: public_abstract
+  license: link_only; reuse_not_cleared
   review_status: screened
   review_date: '2026-12-08'
   review_depth: abstract_only
@@ -1867,12 +1999,22 @@ coverage:
   source_ids:
   - R033
   - R034
+  - R067
+  - R069
+  - R072
+  - R073
+  - R074
   status: initial_match_not_full_coverage
 - knowledge_id: LS-08
   title: מחוונים ומשוב
   source_ids:
   - R031
   - R034
+  - R068
+  - R069
+  - R070
+  - R071
+  - R074
   status: initial_match_not_full_coverage
 - knowledge_id: LS-09
   title: למידה עצמאית
@@ -1881,6 +2023,8 @@ coverage:
   - R035
   - R036
   - R058
+  - R069
+  - R071
   status: initial_match_not_full_coverage
 - knowledge_id: LS-10
   title: עיצוב חוויית למידה

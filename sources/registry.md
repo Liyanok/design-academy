@@ -490,3 +490,14 @@ UNESCO · policy_guidance · LS-12, X-03
 - R064 — [Transfer of Training: A Meta-Analytic Review](https://doi.org/10.1177/0149206309352880) — העברת הכשרה לעבודה; קשרים עם סביבת עבודה ומוטיבציה; תקציר בלבד
 - R065 — [Similarity matters: A meta-analysis of interleaved learning and its moderators](https://pubmed.ncbi.nlm.nih.gov/31556629/) — שילוב בעיות והבדלים בין סוגי חומר; תקציר בלבד
 - R066 — [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://doi.org/10.1037/0033-2909.132.3.354) — מטא-אנליזה ממוקדת בזיכרון מילולי; תקציר בלבד
+
+## v0.4 — RB-LS-02 (2026-12-08)
+74 רשומות R במאגר; נוספו R067–074. R034 נסקר בסעיפים. הנתונים הקודמים היסטוריים. YAML קנוני; אין אישור גורף לידע.
+- R067 — [Formative vs Summative Assessment](https://www.cmu.edu/teaching/assessment/basics/formative-summative.html) — מטרות הערכה מעצבת ומסכמת (section_reviewed)
+- R068 — [The Power of Feedback Revisited](https://doi.org/10.3389/fpsyg.2019.03087) — הבדלים בין סוגי משוב, תוצאות והטרוגניות (section_reviewed)
+- R069 — [Effects of Rubrics on Academic Performance, Self-Regulated Learning, and Self-Efficacy](https://doi.org/10.1007/s10648-023-09823-4) — השפעת מחוונים על ביצועים, ויסות עצמי ומסוגלות (section_reviewed)
+- R070 — [Focus on Formative Feedback](https://doi.org/10.3102/0034654307313795) — משוב ממוקד, עיתוי ורמזים (section_reviewed)
+- R071 — [A Critical Review of Research on Student Self-Assessment](https://doi.org/10.3389/feduc.2019.00087) — הערכה עצמית לצורך תיקון ולא רק ציון (section_reviewed)
+- R072 — [Designing for authentic assessment: a scoping review](https://doi.org/10.1007/s10734-025-01588-9) — ממדי אותנטיות, אתגר, קריטריונים ומשוב (section_reviewed)
+- R073 — [Assessing 21st Century Skills: Measurement Considerations](https://www.ncbi.nlm.nih.gov/books/NBK84220/) — תוקף, מהימנות והוגנות בהערכה (section_reviewed)
+- R074 — [The use of scoring rubrics: Reliability, validity and educational consequences](https://doi.org/10.1016/j.edurev.2007.05.002) — מחוונים, עקביות ותוקף (screened)
