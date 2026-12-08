@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.1'
+version: '0.2'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -696,9 +696,9 @@ sources:
   limitations: סינתזה פדגוגית; לא הוכחה לכל יישום בהכשרת מעצבים
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: complete_public_summary_page
   priority: P0
 - id: R032
   parent_source: S21
@@ -713,9 +713,9 @@ sources:
   limitations: יעד מדיד אינו בהכרח יעד איכותי; נדרשת התאמה לתפקיד
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: complete_public_guidance_page
   priority: P0
 - id: R033
   parent_source: S21
@@ -730,9 +730,9 @@ sources:
   limitations: אינו מחוון להערכת עיצוב בפני עצמו
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: complete_public_guidance_page
   priority: P0
 - id: R034
   parent_source: S21
@@ -765,9 +765,9 @@ sources:
   limitations: לא כל אסטרטגיה יעילה באותה מידה בכל הקשר; לבחון העברה לעיצוב
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: spacing_interleaving_retrieval_sections
   priority: P0
 - id: R036
   parent_source: null
@@ -782,9 +782,9 @@ sources:
   limitations: תוצאות משתנות לפי חומר ומשימת הערכה; אין להסיק לו״ז קבוע
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: results_moderators_discussion
   priority: P0
 - id: R037
   parent_source: S22
@@ -802,7 +802,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  review_depth: official_recommendations_page_only
   priority: P0
 - id: R038
   parent_source: S23
@@ -1112,6 +1112,105 @@ sources:
   review_status: screened
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R056
+  parent_source: null
+  title: "Cognitive Architecture and Instructional Design: 20 Years Later"
+  author: "Sweller, van Merriënboer & Paas (2019)"
+  url: https://doi.org/10.1007/s10648-019-09465-5
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-04
+  - LS-05
+  scope: "ידע קודם, דוגמאות פתורות והפחתת תמיכה"
+  limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
+  access: open_access
+  license: not_checked
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: relevant_sections_only
+  priority: P0
+- id: R057
+  parent_source: null
+  title: "Cognitive-Load Theory: Methods to Manage Working Memory Load in the Learning of Complex Tasks"
+  author: "Paas & van Merriënboer (2020)"
+  url: https://doi.org/10.1177/0963721420922183
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-04
+  - LS-05
+  scope: "עומס מיותר במשימות מורכבות"
+  limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
+  access: open_access
+  license: not_checked
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: relevant_sections_only
+  priority: P0
+- id: R058
+  parent_source: null
+  title: "Improving Students’ Learning With Effective Learning Techniques"
+  author: "Dunlosky et al. (2013)"
+  url: https://doi.org/10.1177/1529100612453266
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-06
+  - LS-09
+  scope: "תקציר ומסגרת הערכה; סקירה ארוכה לא נקראה במלואה"
+  limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
+  access: public_abstract_or_text_observed
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_index_only
+  priority: P0
+- id: R059
+  parent_source: null
+  title: "Test-Enhanced Learning"
+  author: "Roediger & Karpicke (2006)"
+  url: https://doi.org/10.1111/j.1467-9280.2006.01693.x
+  evidence_type: primary_experiment
+  knowledge_ids:
+  - LS-06
+  scope: "תקציר ניסויים בלבד; זיכרון טקסט"
+  limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
+  access: public_abstract_or_text_observed
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_index_only
+  priority: P0
+- id: R060
+  parent_source: null
+  title: "Spacing Effects in Learning"
+  author: "Cepeda et al. (2008)"
+  url: https://doi.org/10.1111/j.1467-9280.2008.02209.x
+  evidence_type: primary_experiment
+  knowledge_ids:
+  - LS-06
+  scope: "תקציר בלבד; מרווחים ושימור עובדות"
+  limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
+  access: public_abstract_or_text_observed
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_index_only
+  priority: P0
+- id: R061
+  parent_source: null
+  title: "Transfer of test-enhanced learning"
+  author: "Pan & Rickard (2018)"
+  url: https://pubmed.ncbi.nlm.nih.gov/29733621/
+  evidence_type: peer_reviewed_meta_analysis
+  knowledge_ids:
+  - LS-06
+  scope: "תוצאת אינדקס בלבד; העברה ותנאים מגבילים"
+  limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
+  access: public_abstract_or_text_observed
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_index_only
   priority: P0
 external_workflow_candidates:
 - id: E01
@@ -1654,6 +1753,8 @@ coverage:
   source_ids:
   - R031
   - R037
+  - R056
+  - R057
   status: initial_match_not_full_coverage
 - knowledge_id: LS-05
   title: הנגשת ידע למתחילים
@@ -1661,6 +1762,8 @@ coverage:
   - R031
   - R035
   - R037
+  - R056
+  - R057
   status: initial_match_not_full_coverage
 - knowledge_id: LS-06
   title: תרגול וזיכרון
@@ -1668,6 +1771,10 @@ coverage:
   - R035
   - R036
   - R037
+  - R058
+  - R059
+  - R060
+  - R061
   status: initial_match_not_full_coverage
 - knowledge_id: LS-07
   title: הערכה
@@ -1687,6 +1794,7 @@ coverage:
   - R031
   - R035
   - R036
+  - R058
   status: initial_match_not_full_coverage
 - knowledge_id: LS-10
   title: עיצוב חוויית למידה

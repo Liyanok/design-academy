@@ -1,6 +1,6 @@
 # Design Academy — Source Registry
 
-**DA-005 | v0.1 | 2026-12-08 | Approved inventory (not claim verification)**
+**DA-005 | v0.2 | 2026-12-08 | Approved inventory (not claim verification)**
 
 גרסה ראשונה: 55 פריטי מקור בסקירה ראשונית, 25 נקודות כניסה מהמפה, 9 מועמדים לתהליכי עבודה. יש חפיפה בין הקבוצות; אין לסכום אותם כמקורות ייחודיים.
 
@@ -471,3 +471,14 @@ UNESCO · policy_guidance · LS-12, X-03
 ## תיעוד
 
 נתיב מוצע: `sources/registry.yaml`. מקור האמת העתידי הוא הריפו לאחר חיבור. לא נכתבו Skills, לא הותקנו כלים ולא הועלה לריפו.
+
+
+## RB-LS-01 — עדכון
+61 רשומות מקור (55 במלאי המקורי + 6). הכיסוי הראשוני לעיל היסטורי; registry.yaml הוא המקור העדכני. עומק הסקירה אינו אישור גורף.
+- R056 — [Cognitive Architecture and Instructional Design: 20 Years Later](https://doi.org/10.1007/s10648-019-09465-5) — section_reviewed
+- R057 — [Cognitive-Load Theory: Methods to Manage Working Memory Load in the Learning of Complex Tasks](https://doi.org/10.1177/0963721420922183) — section_reviewed
+- R058 — [Improving Students’ Learning With Effective Learning Techniques](https://doi.org/10.1177/1529100612453266) — screened
+- R059 — [Test-Enhanced Learning](https://doi.org/10.1111/j.1467-9280.2006.01693.x) — screened
+- R060 — [Spacing Effects in Learning](https://doi.org/10.1111/j.1467-9280.2008.02209.x) — screened
+- R061 — [Transfer of test-enhanced learning](https://pubmed.ncbi.nlm.nih.gov/29733621/) — screened
+סטטוסים: R031 full_text_reviewed; R032 full_text_reviewed; R033 full_text_reviewed; R035 section_reviewed; R036 section_reviewed; R037 screened. ראו [סקירות](reviews/RB-LS-01.md).
