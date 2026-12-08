@@ -49,3 +49,6 @@ Current registry: 91 R records (including eight independently added by workstrea
 
 ## Workstream 01 — RB-LS-04 (2026-12-08)
 Registry 100 R records, 13 external candidates; 55 claim records across four learning-science batches; 12/12 learning-science clusters have draft KB entries. RB-LS-01–03 closed at limited planning scope; RB-LS-04 in_review. Coverage does not mean full validation. Next: cross-domain KM-08 QA, fill pilot-critical evidence gaps, inspect pedagogical Skill candidates. No approved or installed Skills. [Batch](docs/research/RB-LS-04.md). Other workstreams unchanged.
+
+## Product research (07) — follow-up
+[Expanded desk benchmark and research protocol](docs/product-research.md) recorded; aligned to D13–D15 and CUR-01. Eight products compared at documented feature level, not live interaction testing. Mentor/learner interviews and pilot observations pending. No approved MVP or implementation.
