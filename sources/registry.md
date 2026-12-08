@@ -531,3 +531,15 @@ UNESCO · policy_guidance · LS-12, X-03
 - R090 — [Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation](https://doi.org/10.1016/j.cedpsych.2021.101976)
 - R091 — [Learning Styles: Concepts and Evidence](https://pubmed.ncbi.nlm.nih.gov/26162104/)
 - E10–E13: [מועמדים פדגוגיים](external-reviews/RB-LS-03-candidates.md).
+
+## v0.7 — RB-LS-04 (2026-12-08)
+100 R records. תשעה מקורות חדשים, R038/R054 נבדקו מחדש בהיקף מוגבל; YAML קנוני. אין אישור מחייב.
+- R092 — [Unraveling Challenges with the Implementation of Universal Design for Learning](https://doi.org/10.1007/s10648-024-09860-7) — screened; קושי בתפעול ובהגדרה של UDL; תקציר מו״ל בלבד
+- R093 — [Multimedia learning principles in different learning environments: a systematic review](https://doi.org/10.1186/s40561-022-00200-2) — section_reviewed; הבדלים בין עקרונות מולטימדיה ותוצאות; רוב מחקרי מעבדה/סטודנטים
+- R094 — [Improving instructional video design: A systematic review](https://doi.org/10.14742/ajet.7296) — screened; תקציר והמלצות מו״ל; 113 מאמרים; לא בדיקת שיטה מלאה
+- R095 — [Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis](https://doi.org/10.3102/00346543211052329) — screened; תמיכה בעקרונות מולטימדיה; דף מלא חסום
+- R096 — [Evaluate Training: Measuring Effectiveness](https://www.cdc.gov/training-development/php/about/evaluate-training-measuring-effectiveness.html) — section_reviewed; הערכת למידה והעברה לפני, אחרי ובמעקב; הנחיה ולא ניסוי סיבתי
+- R097 — [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://doi.org/10.1073/pnas.2422633122) — section_reviewed; תרגול נתמך מול מבחן ללא AI; בית ספר יחיד במתמטיקה
+- R098 — [AI tutoring outperforms in-class active learning](https://doi.org/10.1038/s41598-025-97652-6) — section_reviewed; מבחני למידה לאחר שיעור פיזיקה; לא שימור ארוך או UX
+- R099 — [Generative AI in computing education: A systematic review and a framework for responsible integration](https://doi.org/10.1016/j.caeai.2026.100677) — screened; השלמת משימה מול הבנה בתכנות; תוצאות חיפוש בלבד; לא ראיה יחידה
+- R100 — [Can large language models reproduce higher education grade bands?](https://doi.org/10.1080/02602938.2026.2734796) — screened; כיול והטיות בציוני כתיבה; תוצאות חיפוש בלבד; לא בדיקת UI

@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.6'
+version: '0.7'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -845,9 +845,9 @@ sources:
   limitations: לא הוכחה שכל בחירה משפרת למידה; לא תיאוריית סגנונות למידה
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: UDL_3_0_guideline_index_and_evidence_overview
   priority: P1
 - id: R039
   parent_source: S17
@@ -1128,7 +1128,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  review_depth: UNESCO_publication_overview_only; full_guidance_pending
   priority: P2
 - id: R055
   parent_source: null
@@ -1800,6 +1800,152 @@ sources:
   review_date: '2026-12-08'
   review_depth: search_excerpt_only
   priority: P0
+- id: R092
+  parent_source: null
+  title: "Unraveling Challenges with the Implementation of Universal Design for Learning"
+  author: "Zhang et al. (2024)"
+  url: https://doi.org/10.1007/s10648-024-09860-7
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-10
+  scope: "קושי בתפעול ובהגדרה של UDL; תקציר מו״ל בלבד"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: abstract_public; subscription_full_text
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_search_excerpt_only
+  priority: P0
+- id: R093
+  parent_source: null
+  title: "Multimedia learning principles in different learning environments: a systematic review"
+  author: "Mutlu-Bayraktar et al. (2022) — author metadata to verify"
+  url: https://doi.org/10.1186/s40561-022-00200-2
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-04
+  - LS-10
+  scope: "הבדלים בין עקרונות מולטימדיה ותוצאות; רוב מחקרי מעבדה/סטודנטים"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: public_html_sections
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_review_pending
+  priority: P0
+- id: R094
+  parent_source: null
+  title: "Improving instructional video design: A systematic review"
+  author: "Fyfield, Henderson & Phillips (2022)"
+  url: https://doi.org/10.14742/ajet.7296
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-10
+  scope: "תקציר והמלצות מו״ל; 113 מאמרים; לא בדיקת שיטה מלאה"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: abstract_and_practice_implications
+  license: "CC BY-NC-ND 4.0; link_only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_search_excerpt_only
+  priority: P0
+- id: R095
+  parent_source: null
+  title: "Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis"
+  author: "Noetel et al. (2022)"
+  url: https://doi.org/10.3102/00346543211052329
+  evidence_type: peer_reviewed_umbrella_review
+  knowledge_ids:
+  - LS-10
+  scope: "תמיכה בעקרונות מולטימדיה; דף מלא חסום"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: search_excerpt_only
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_search_excerpt_only
+  priority: P0
+- id: R096
+  parent_source: null
+  title: "Evaluate Training: Measuring Effectiveness"
+  author: "CDC (2024)"
+  url: https://www.cdc.gov/training-development/php/about/evaluate-training-measuring-effectiveness.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-11
+  scope: "הערכת למידה והעברה לפני, אחרי ובמעקב; הנחיה ולא ניסוי סיבתי"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: public_html_sections
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_review_pending
+  priority: P0
+- id: R097
+  parent_source: null
+  title: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
+  author: "Bastani et al. (2025)"
+  url: https://doi.org/10.1073/pnas.2422633122
+  evidence_type: primary_cluster_randomized_trial
+  knowledge_ids:
+  - LS-12
+  scope: "תרגול נתמך מול מבחן ללא AI; בית ספר יחיד במתמטיקה"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: public_html_sections
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_review_pending
+  priority: P0
+- id: R098
+  parent_source: null
+  title: "AI tutoring outperforms in-class active learning"
+  author: "Kestin et al. (2025)"
+  url: https://doi.org/10.1038/s41598-025-97652-6
+  evidence_type: primary_crossover_trial
+  knowledge_ids:
+  - LS-12
+  scope: "מבחני למידה לאחר שיעור פיזיקה; לא שימור ארוך או UX"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: public_html_sections
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections; full_review_pending
+  priority: P0
+- id: R099
+  parent_source: null
+  title: "Generative AI in computing education: A systematic review and a framework for responsible integration"
+  author: "Computers and Education: Artificial Intelligence (2026) — author metadata to verify"
+  url: https://doi.org/10.1016/j.caeai.2026.100677
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-12
+  scope: "השלמת משימה מול הבנה בתכנות; תוצאות חיפוש בלבד; לא ראיה יחידה"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: search_excerpt_only
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_search_excerpt_only
+  priority: P0
+- id: R100
+  parent_source: null
+  title: "Can large language models reproduce higher education grade bands?"
+  author: "Assessment & Evaluation in Higher Education (2026) — author metadata to verify"
+  url: https://doi.org/10.1080/02602938.2026.2734796
+  evidence_type: primary_empirical_study
+  knowledge_ids:
+  - LS-08
+  - LS-12
+  scope: "כיול והטיות בציוני כתיבה; תוצאות חיפוש בלבד; לא בדיקת UI"
+  limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
+  access: search_excerpt_only
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_search_excerpt_only
+  priority: P0
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -2402,6 +2548,7 @@ coverage:
   - R057
   - R085
   - R086
+  - R093
   status: initial_match_not_full_coverage
 - knowledge_id: LS-05
   title: הנגשת ידע למתחילים
@@ -2449,6 +2596,7 @@ coverage:
   - R070
   - R071
   - R074
+  - R100
   status: initial_match_not_full_coverage
 - knowledge_id: LS-09
   title: למידה עצמאית
@@ -2470,16 +2618,25 @@ coverage:
   - R038
   - R089
   - R091
+  - R092
+  - R093
+  - R094
+  - R095
   status: initial_match_not_full_coverage
 - knowledge_id: LS-11
   title: שיפור הכשרה
   source_ids:
   - R064
+  - R096
   status: initial_match_not_full_coverage
 - knowledge_id: LS-12
   title: שימוש ב-AI בהוראה
   source_ids:
   - R054
+  - R097
+  - R098
+  - R099
+  - R100
   status: initial_match_not_full_coverage
 - knowledge_id: X-01
   title: אתיקה, פרטיות, אבטחה ו-dark patterns

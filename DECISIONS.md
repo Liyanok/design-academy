@@ -41,3 +41,6 @@ Owner approved methodology and continuation. [Implementation note](sources/sourc
 
 ## Workstream 01 — scope note (2026-12-08)
 Continuation after RB-LS-02 authorizes focused RB-LS-03; not claim approval. Proposed learner diagnostics, competency mapping and guided SRL remain in review; prior decisions unchanged.
+
+## Workstream 01 — scope note RB-LS-04 (2026-12-08)
+Continuation authorized after RB-LS-03; no blanket approval. Proposed LXD, training evaluation and AI support boundaries remain in review; D14 and prior decisions unchanged. No decision to integrate AI into website or collect analytics.

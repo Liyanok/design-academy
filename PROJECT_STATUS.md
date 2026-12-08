@@ -46,3 +46,6 @@ Initial [product discovery draft](docs/product-discovery.md) recorded: audience,
 
 ## Workstream 01 — RB-LS-03 update (2026-12-08)
 Current registry: 91 R records (including eight independently added by workstream 03), 13 external candidates; 41 claim records in three learning-science batches, 9/12 clusters with draft KB entries. RB-LS-01/02 closed for limited planning only; RB-LS-03 in_review. No approved or installed Skills. [Batch](docs/research/RB-LS-03.md). Other workstream decisions unchanged.
+
+## Workstream 01 — RB-LS-04 (2026-12-08)
+Registry 100 R records, 13 external candidates; 55 claim records across four learning-science batches; 12/12 learning-science clusters have draft KB entries. RB-LS-01–03 closed at limited planning scope; RB-LS-04 in_review. Coverage does not mean full validation. Next: cross-domain KM-08 QA, fill pilot-critical evidence gaps, inspect pedagogical Skill candidates. No approved or installed Skills. [Batch](docs/research/RB-LS-04.md). Other workstreams unchanged.
