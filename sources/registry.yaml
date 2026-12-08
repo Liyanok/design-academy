@@ -1819,7 +1819,7 @@ sources:
 - id: R093
   parent_source: null
   title: "Multimedia learning principles in different learning environments: a systematic review"
-  author: "Mutlu-Bayraktar et al. (2022) — author metadata to verify"
+  author: "Çeken & Taşkın (2022)"
   url: https://doi.org/10.1186/s40561-022-00200-2
   evidence_type: peer_reviewed_systematic_review
   knowledge_ids:
@@ -1916,7 +1916,7 @@ sources:
 - id: R099
   parent_source: null
   title: "Generative AI in computing education: A systematic review and a framework for responsible integration"
-  author: "Computers and Education: Artificial Intelligence (2026) — author metadata to verify"
+  author: "Kumar, Wongsirichot & Nanthaamornphong (2026; citation metadata observed)"
   url: https://doi.org/10.1016/j.caeai.2026.100677
   evidence_type: peer_reviewed_systematic_review
   knowledge_ids:
