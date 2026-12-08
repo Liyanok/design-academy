@@ -45,3 +45,5 @@ Continuation after RB-LS-02 authorizes focused RB-LS-03; not claim approval. Pro
 
 ## Workstream 01 — scope note RB-LS-04 (2026-12-08)
 Continuation authorized after RB-LS-03; no blanket approval. Proposed LXD, training evaluation and AI support boundaries remain in review; D14 and prior decisions unchanged. No decision to integrate AI into website or collect analytics.
+
+- Workstream 07 follow-up proposals (not approved): [product research and benchmark](docs/product-research.md), including progress semantics, recommended path/reference access, mentor workflow and deferral candidates. Align with existing D13–D15; no new decision ID or architecture approval.
