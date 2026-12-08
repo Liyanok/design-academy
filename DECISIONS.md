@@ -1,0 +1,31 @@
+# Decision log
+
+Updated: 2026-12-08. Approved decisions are separate from proposals.
+
+| ID | Status | Decision | Rationale |
+|---|---|---|---|
+| D01 | Approved | Dedicated UX/UI learning portal | Reusable training product |
+| D02 | Approved | Beginner audience; product thinking and complex systems | Teach transferable professional skills |
+| D03 | Approved | Public/general or fictional material only; Hebrew and RTL with English terms | Accessibility, privacy and usability |
+| D04 | Approved | GitHub as central source of truth; public repository | Versioned documentation and future public site |
+| D05 | Approved | Prefer free tools; no new paid dependency without approval | Sustainable cost |
+| D06 | Approved, refined by D08 | Learning needs and initial content guide design and development | Avoid designing around unvalidated assumptions |
+| D07 | Approved | Topic-based workstreams, early research on Skills and knowledge | Continuity and clear ownership |
+| D08 | Approved | Iterative parallel workstreams; one complete pilot unit, then improve | Early learning and feedback; not waterfall |
+| D09 | Approved | Maintain PROJECT_JOURNAL.md for case study, evidence and lessons | Preserve process and rationale |
+| D10 | Approved at architecture level | Seven Skills, eight knowledge domains and nine architecture enhancements; see docs/knowledge-architecture.md | Separate instructions, evidence and professional knowledge |
+| D11 | Approved | Public-safe documentation may be synchronized to GitHub | Repository intentionally public |
+
+| D12 | Approved (DA-004/005/006) | Knowledge map, initial source inventory, research standards and templates | Incremental claim-level review, beginning with Learning Science; source inventory approval is not claim validation |
+
+D01–D12 are management-level summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
+
+## Proposed / open
+- Six-week baseline, daily hours and grading weights are not final.
+- GitHub Pages/static site and local browser progress with import/export are candidates; hosting and technical stack remain open.
+- Interactive exercises, quizzes, glossary, search and progress tracking need MVP prioritization.
+- Visual identity, component library, lesson templates and evaluation rubric remain open.
+- Skill implementations and verified source catalog need separate review; architecture approval does not approve their contents.
+- Publication timing, pilot topic, success thresholds and licensing of original project assets remain open.
+
+Historical rationale: [PROJECT_JOURNAL.md](PROJECT_JOURNAL.md). Do not publish nonpublic information.
