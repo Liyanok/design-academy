@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.12'
+version: '0.13'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -1024,9 +1024,9 @@ sources:
   limitations: מאמר מושגי, לא ניסוי מבוקר
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: "author essay lines 59–77; definition and limits of signals"
   priority: P1
 - id: R049
   parent_source: S04
@@ -2153,7 +2153,7 @@ sources:
   license: "publisher/third-party rights pending; link only"
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: abstract_or_indexed_excerpt
+  review_depth: "indexed abstract and grouping excerpts; direct full text blocked"
   priority: P1
   language: en
   level: advanced
@@ -3431,6 +3431,254 @@ sources:
   published: "unknown"
   approval_status: in_review
   review_due: '2027-03-08'
+- id: R163
+  parent_source: null
+  title: "The design disciplines"
+  author: "International Council of Design"
+  url: https://www.theicod.org/en/professional-design/what-is-a-designer/design-disciplines
+  evidence_type: professional_framework
+  knowledge_ids:
+  - HF-01
+  scope: "תיאורי דיסציפלינות והחפיפה ביניהן; לא הגדרה אחידה של תפקיד Product Designer"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R164
+  parent_source: null
+  title: "Human Centered Design (HCD)"
+  author: "NIST"
+  url: https://www.nist.gov/itl/iad/human-centered-technologies/human-factors-human-centered-design
+  evidence_type: practice_guide
+  knowledge_ids:
+  - HF-02
+  - PD-02
+  scope: "תיאור עקרונות ופעילויות; מפנה ל-ISO 9241-210:2010, לא אימות תקן 2019"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R165
+  parent_source: null
+  title: "Usability Testing"
+  author: "NIST"
+  url: https://www.nist.gov/programs-projects/usability-testing
+  evidence_type: practice_guide
+  knowledge_ids:
+  - HF-07
+  - UR-09
+  scope: "אפקטיביות, יעילות ושביעות רצון; דוגמאות מדידה, לא אימות תקן מלא"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R166
+  parent_source: null
+  title: "Reading 20: Heuristic Evaluation"
+  author: "MIT 6.813/831 (2016)"
+  url: https://web.mit.edu/6.813/www/sp16/classes/20-heuristic-evaluation/
+  evidence_type: academic_teaching_material
+  knowledge_ids:
+  - HF-07
+  - UR-10
+  scope: "הערכה היוריסטית מול בדיקת משתמשים; חומר הוראה ותיק; לא סקירה שיטתית"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R167
+  parent_source: null
+  title: "Heuristic Evaluation"
+  author: "Usability Body of Knowledge"
+  url: https://www.usabilitybok.org/heuristic-evaluation/
+  evidence_type: professional_synthesis
+  knowledge_ids:
+  - HF-07
+  - UR-10
+  scope: "מגבלות, התרעות שווא, שונות בין מעריכים ומערכות מורכבות; מקורות ראשוניים ותיקים לא נבדקו"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R168
+  parent_source: null
+  title: "The Double Diamond"
+  author: "Design Council"
+  url: https://www.designcouncil.org.uk/resources/the-double-diamond/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - HF-02
+  - PD-01
+  - PD-02
+  scope: "ארבעת שלבי התהליך וחזרה לאחור; מסגרת לא לינארית ולא הוכחת יעילות"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "Double Diamond diagram CC BY 4.0 per page; other material not cleared; link_only"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R169
+  parent_source: null
+  title: "The Magical Mystery Four: How is Working Memory Capacity Limited, and Why?"
+  author: "Cowan (2010)"
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - HF-04
+  scope: "Capacity estimates depend on conditions; no UI item limit"
+  limitations: "Capacity estimates depend on conditions; no UI item limit; no direct validation of Design Academy training"
+  access: indexed_public_excerpt; full_text_blocked
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: "indexed abstract and excerpts; full text blocked"
+  priority: P0
+  language: en
+  approval_status: in_review
+- id: R170
+  parent_source: null
+  title: "Design as Communication"
+  author: "Don Norman"
+  url: https://jnd.org/design-as-communication/
+  evidence_type: primary_author_essay
+  knowledge_ids:
+  - HF-05
+  - HF-06
+  scope: "Conceptual guidance, not experiment"
+  limitations: "Conceptual guidance, not experiment; no direct validation of Design Academy training"
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: "lines 98–101, conceptual model and system image"
+  priority: P0
+  language: en
+  approval_status: in_review
+- id: R171
+  parent_source: null
+  title: "Affordances and Design"
+  author: "Don Norman (2008 web publication)"
+  url: https://jnd.org/affordances-and-design/
+  evidence_type: primary_author_essay
+  knowledge_ids:
+  - HF-05
+  - HF-06
+  scope: "Terminology and conventions, not experimental validation"
+  limitations: "Terminology and conventions, not experimental validation; no direct validation of Design Academy training"
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: "lines 58–85, affordances and conventions"
+  priority: P0
+  language: en
+  approval_status: in_review
+- id: R172
+  parent_source: null
+  title: "Help Users Understand What Things are and How to Use Them"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG2/supplemental/objectives/o1-understandable/
+  evidence_type: supplemental_accessibility_guidance
+  knowledge_ids:
+  - HF-04
+  - HF-05
+  - HF-06
+  - AX-07
+  scope: "Supplemental, not normative WCAG"
+  limitations: "Supplemental, not normative WCAG; no direct validation of Design Academy training"
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: full_text_reviewed
+  review_date: '2026-12-08'
+  review_depth: "main objective description and pattern index only"
+  priority: P0
+  language: en
+  approval_status: in_review
+- id: R173
+  parent_source: null
+  title: "Ensure Processes Do Not Rely on Memory"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG2/supplemental/objectives/o6-memory/
+  evidence_type: supplemental_accessibility_guidance
+  knowledge_ids:
+  - HF-04
+  - AX-07
+  scope: "Supplemental; numeric illustration not used as empirical rule"
+  limitations: "Supplemental; numeric illustration not used as empirical rule; no direct validation of Design Academy training"
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: full_text_reviewed
+  review_date: '2026-12-08'
+  review_depth: "main objective description and pattern index only"
+  priority: P0
+  language: en
+  approval_status: in_review
+- id: R174
+  parent_source: null
+  title: "Understanding SC 4.1.3: Status Messages"
+  author: "W3C WAI WCAG 2.2"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html
+  evidence_type: standard_explanatory_guidance
+  knowledge_ids:
+  - HF-06
+  - AX-05
+  - PD-09
+  scope: "Informative explanation; scope limited to defined status messages"
+  limitations: "Informative explanation; scope limited to defined status messages; no direct validation of Design Academy training"
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: "lines 20–63, criterion, intent and examples"
+  priority: P0
+  language: en
+  approval_status: in_review
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -3559,6 +3807,7 @@ coverage:
   - R076
   - R081
   - R082
+  - R163
   status: initial_match_not_full_coverage
 - knowledge_id: HF-02
   title: עיצוב ממוקד אדם
@@ -3570,6 +3819,8 @@ coverage:
   - R078
   - R081
   - R134
+  - R164
+  - R168
   status: initial_match_not_full_coverage
 - knowledge_id: HF-03
   title: תפיסה חזותית
@@ -3582,16 +3833,26 @@ coverage:
   title: זיכרון ולמידת ממשק
   source_ids:
   - R004
+  - R169
+  - R172
+  - R173
   status: initial_match_not_full_coverage
 - knowledge_id: HF-05
   title: מודלים מנטליים
   source_ids:
   - R005
+  - R170
+  - R171
+  - R172
   status: initial_match_not_full_coverage
 - knowledge_id: HF-06
   title: עקרונות אינטראקציה אנושית
   source_ids:
   - R048
+  - R170
+  - R171
+  - R172
+  - R174
   status: initial_match_not_full_coverage
 - knowledge_id: HF-07
   title: שימושיות והיוריסטיקות
@@ -3600,6 +3861,9 @@ coverage:
   - R077
   - R079
   - R080
+  - R165
+  - R166
+  - R167
   status: initial_match_not_full_coverage
 - knowledge_id: HF-08
   title: קבלת החלטות
@@ -3688,6 +3952,7 @@ coverage:
   - R107
   - R146
   - R154
+  - R165
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -3695,6 +3960,8 @@ coverage:
   - R011
   - R079
   - R080
+  - R166
+  - R167
   status: initial_match_not_full_coverage
 - knowledge_id: UR-11
   title: ניסויים ומדידה מתקדמת
@@ -3715,6 +3982,7 @@ coverage:
   - R136
   - R137
   - R140
+  - R168
   status: initial_match_not_full_coverage
 - knowledge_id: PD-02
   title: תהליך עיצוב
@@ -3726,6 +3994,8 @@ coverage:
   - R135
   - R136
   - R147
+  - R164
+  - R168
   status: initial_match_not_full_coverage
 - knowledge_id: PD-03
   title: דרישות ואילוצים
@@ -3772,6 +4042,7 @@ coverage:
   source_ids:
   - R004
   - R030
+  - R174
   status: initial_match_not_full_coverage
 - knowledge_id: PD-10
   title: תעדוף ו-MVP
@@ -4030,6 +4301,7 @@ coverage:
   - R150
   - R151
   - R152
+  - R174
   status: initial_match_not_full_coverage
 - knowledge_id: AX-06
   title: תוכן ומדיה
@@ -4043,6 +4315,8 @@ coverage:
   source_ids:
   - R022
   - R157
+  - R172
+  - R173
   status: initial_match_not_full_coverage
 - knowledge_id: AX-08
   title: RTL וטקסט דו-כיווני

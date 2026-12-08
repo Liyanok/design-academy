@@ -73,3 +73,6 @@ No new approved methodology or license decision. Recommend limited planning only
 - Workstream 03 RB-AX-01 (2026-12-08): source intake under existing accessibility/RTL goal and DA-006. No new approved decision; WCAG 2.2 AA remains project target, not legal or conformance certification. [Review](sources/reviews/RB-AX-01.md).
 
 - Workstream 07 proposal: [Requirements v0.2](docs/requirements.md) — detailed FR/NFR, acceptance criteria, status semantics and edge cases; WCAG 2.2 AA proposed as target, not verified compliance. No new approved decision ID or priority, technical stack, storage or MVP. Assessment thresholds pending 04/06.
+
+## Workstream 01 — RB-HF-02 scope note
+Continuation within approved map; no new curriculum, UX score, site requirement or external adoption. Knowledge remains in_review; planning only.

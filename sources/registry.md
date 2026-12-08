@@ -622,3 +622,12 @@ UNESCO · policy_guidance · LS-12, X-03
 - R160 — [Right to left — Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/right-to-left) — היפוך ממשק ואייקונים לפי משמעות; הנחיות Apple, לא תקן אוניברסלי; גוף הדף לא נגיש בבדיקה.
 - R161 — [ת״י 5568 חלק 1 — נגישות אתרי אינטרנט (ספטמבר 2023)](https://www.gov.il/BlobFolder/legalinfo/israeli_accessibility_standards_pdf/he/sitedocs_si-5568-1-september-2023.pdf) — אסמכתה ישראלית, הקשר ל-WCAG 2.0 והתוספות הלאומיות; מהדורת 2023 בלבד; לא בדיקת כל הסעיפים, תיקונים או תחולה משפטית; לא קביעה שזו המהדורה האחרונה.
 - R162 — [נגישות אינטרנט — מידע ממשלתי](https://www.gov.il/he/Departments/Topics/internet_accessibility) — אינדקס עברי להנחיות, שאלות נפוצות ותקנים; אינדקס בלבד, לא אסמכתה מספקת לחובת אתר מסוים; נדרשת בדיקת הדין והתיקונים.
+
+## v0.13 — RB-HF-01/02
+174 R records at commit; 12 added or reconciled from draft and current research. Draft IDs remapped {"R148":"R163","R149":"R164","R150":"R165","R151":"R166","R152":"R167","R153":"R168"}. No blanket validation.
+- R169 — [The Magical Mystery Four: How is Working Memory Capacity Limited, and Why?](https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/) — screened
+- R170 — [Design as Communication](https://jnd.org/design-as-communication/) — section_reviewed
+- R171 — [Affordances and Design](https://jnd.org/affordances-and-design/) — section_reviewed
+- R172 — [Help Users Understand What Things are and How to Use Them](https://www.w3.org/WAI/WCAG2/supplemental/objectives/o1-understandable/) — full_text_reviewed
+- R173 — [Ensure Processes Do Not Rely on Memory](https://www.w3.org/WAI/WCAG2/supplemental/objectives/o6-memory/) — full_text_reviewed
+- R174 — [Understanding SC 4.1.3: Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) — section_reviewed
