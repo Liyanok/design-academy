@@ -18,25 +18,25 @@ Discovery and professional foundation; parallel curriculum, source research, lea
 - [DA-006](docs/decisions/DA-006-standards-and-research.md) approves incremental research batches and templates, beginning with Learning Science & Instructional Design. No deep review or installed Skills yet.
 
 ## Curriculum progress (workstream 02)
-- [Curriculum v0.3](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): nine modules, 36 units, 108 lesson headings, measurable outcomes, prerequisites, practice/evidence, CF levels and knowledge anchors; 300 hours (75 instruction, 164 practice, 61 assessment/feedback). Draft 12-week schedule, milestone gates, proposed pilot M01-U02 and mentor estimate. Reverse engineering is one exercise with transfer. Structural counts and sums checked; duration, assessments, source claims, mentor/participant availability and pilot remain unvalidated. No lessons or site design yet.
+- [Curriculum v1.0](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): owner approved v0.3; v1.0 preserves 9 modules, 36 units, 108 topic headings and 300-hour target (75 instruction, 164 practice, 61 feedback/assessment), adds review clarifications on whole tasks, retrieval, cross-cutting accessibility and realistic CF levels. [Pilot handoff CUR-01](docs/handoffs/CUR-01-pilot.md), M01-U02 selected for planning (5-hour estimate). Implementation, source claims, time, rubrics and availability still unvalidated. No lessons or site design produced.
 
 ## Learning methodology (workstream 04)
 - [Methodology v0.2](docs/learning-methodology.md): stage 1 framework approved; stage 2 implementation proposal (LP-01–15, aligned CF levels and four axes, Visual QA, Graphic to Product, focused and integrated practice, pilot illustration). No final lesson templates or assessments.
-- Research batches RB-LS-01/02 remain in_review; framework approval does not promote evidence status. Timing, thresholds, mentor capacity, pilot and implementation remain open.
+- Research batches RB-LS-01/02 remain in_review; framework approval does not promote evidence status. Timing, thresholds, mentor capacity and implementation remain open; pilot M01-U02 selected in D15.
 
 ## Next steps
 1. Reconcile any additional artifacts from active workstreams; begin research batches using approved standards and coordinate source registry changes.
-2. Define learning outcomes, syllabus structure and duration; research sources and pedagogical methodology in parallel.
-3. Select pilot unit, agree measurable objectives and lesson/assessment templates.
+2. Curriculum planning baseline approved; validate pilot sources and pedagogical implementation in parallel.
+3. Coordinate selected pilot M01-U02 with workstreams 01/03/04/05/06; agree lesson/assessment templates and readiness.
 4. Produce one complete pilot unit; make it available even before the site is complete.
 5. Define product MVP requirements and information architecture; then design, implement and test.
 6. Collect pilot feedback and revise knowledge, content and product.
 
 ## Open
-Learning hours, mentorship capacity, target independence, pilot topic, verified sources, assessment criteria, MVP progress features, stack and hosting.
+Actual learning hours, mentorship capacity, target independence, pilot readiness, verified sources, assessment criteria, MVP progress features, stack and hosting.
 
 ## Boundaries
-No website deployment, finalized syllabus, validated skill implementation or learning outcome measurement yet. Do not treat public documentation as approved course content.
+No website deployment, empirically validated curriculum, validated skill implementation or learning outcome measurement yet. Do not treat public documentation as approved course content.
 
 ## Source intake (workstream 03, 2026-12-08)
 - [RB-HF-01](sources/reviews/RB-HF-01.md): five existing entries reviewed at varying depth; eight new screened candidates, including two Hebrew course listings. 82 R IDs, registry v0.5. Not claim-level KB validation. ISO link metadata only; no purchase or AI ingestion. Methodology reconciled with DA-006. Full-text, rights and independent evidence gaps remain.
