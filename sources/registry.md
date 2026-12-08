@@ -543,3 +543,20 @@ UNESCO · policy_guidance · LS-12, X-03
 - R098 — [AI tutoring outperforms in-class active learning](https://doi.org/10.1038/s41598-025-97652-6) — section_reviewed; מבחני למידה לאחר שיעור פיזיקה; לא שימור ארוך או UX
 - R099 — [Generative AI in computing education: A systematic review and a framework for responsible integration](https://doi.org/10.1016/j.caeai.2026.100677) — screened; השלמת משימה מול הבנה בתכנות; תוצאות חיפוש בלבד; לא ראיה יחידה
 - R100 — [Can large language models reproduce higher education grade bands?](https://doi.org/10.1080/02602938.2026.2734796) — screened; כיול והטיות בציוני כתיבה; תוצאות חיפוש בלבד; לא בדיקת UI
+
+## v0.8 — RB-UI-01 (2026-12-08)
+113 רשומות R; 13 חדשות, 4 קיימות נסקרו בהיקף מוגבל. YAML קנוני; screened/in_review, לא אישור טענות. [סקירה](reviews/RB-UI-01.md); [העברה לפיילוט](../docs/handoffs/SRC-01-pilot.md).
+- R101 — [Typography — Style strategies](https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies) — טיפוגרפיה תפעולית מול שיווקית ועריכתית; דפוס מערכת, לא הוכחת עליונות או התאמה לעברית.
+- R102 — [Spacing — Overview](https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview) — סולמות ריווח, טוקנים וצפיפות; ערכים ספציפיים למערכת.
+- R103 — [Spacing](https://design-system.service.gov.uk/styles/spacing/) — סולמות קבועים ורספונסיביים; שירותים בריטיים; לא ראיה לסולם מיטבי.
+- R104 — [Color — Overview](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview) — צבע לפי תפקיד וטוקנים; דפוס מערכת, לא תקן נגישות.
+- R105 — [Icons — Guidelines](https://www.carbondesignsystem.com/building-blocks/foundations/icons/guidelines) — גודל, יישור, צבע, שטח לחיצה; הדף מזכיר v10; 44px ו-4.5:1 אינם דרישות WCAG אוניברסליות לאייקונים.
+- R106 — [Icon Usability: When and How to Evaluate Digital Icons](https://www.nngroup.com/articles/how-to-test-digital-icons/) — זיהוי צורה מול הבנת משמעות; דוגמאות מחקריות, לא אומדן אפקט או כלל שכל אייקון מחייב תווית.
+- R107 — [Testing Visual Design: A Comprehensive Guide](https://www.nngroup.com/articles/testing-visual-design/) — הערכה חזותית לעומת ביצוע משימה; מדריך שיטות, לא הוכחה שמבחן העדפה משקף שימושיות.
+- R108 — [Hebrew Layout Requirements](https://www.w3.org/International/hlreq/) — כתב עברי, הדגשה וניקוד; טיוטה לקראת Working Group Note, לא תקן או מחקר גודל גופן.
+- R109 — [A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure-ground organization](https://pubmed.ncbi.nlm.nih.gov/22845751/) — בסיס מחקרי לקיבוץ תפיסתי ודמות-רקע; לא נקרא טקסט מלא; אין להסיק כלל מספרי או העברה ישירה לממשק.
+- R110 — [The influence of clutter on real-world scene search: evidence from search efficiency and eye movements](https://pubmed.ncbi.nlm.nih.gov/19271902/) — עומס חזותי וחיפוש בסצנות; תקציר בלבד; סצנות אינן מסכי תוכנה; אין להסיק שכל מידע צריך להסתיר.
+- R111 — [Understanding SC 1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) — ניגודיות טקסט והגדרת טקסט גדול; הסבר לא נורמטיבי; לא אימות תאימות.
+- R112 — [Understanding SC 1.4.11 Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) — ניגודיות רכיבים וגרפיקה; הסבר לא נורמטיבי; חריגים ותחולה טעונים בדיקה.
+- R113 — [Understanding SC 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) — עמידות תוכן לשינוי מרווחי טקסט; לא סולם ברירת מחדל; לבדוק חריגי כתב.
+- עומק קריאה עודכן: R015, R053, R022, R082. UI-02 קיבל מיפוי ראשוני.

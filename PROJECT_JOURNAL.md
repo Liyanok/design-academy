@@ -221,3 +221,8 @@ Compared fixed multimedia formats vs purpose-driven accessible options, satisfac
 
 ## 2026-12-08 — Workstream 07: expanded benchmark and research plan
 Reviewed public product documentation for eight products, distinguishing documented behavior from proposed implications. Uxcel and Designlab prioritized for direct comparison, Campus IL for Hebrew context. Two deep links unavailable; Mobbin search returned quiz-authoring flows instead of learner journeys and was excluded. No logged-in tests or user interviews. Reconciled D13–D15 and CUR-01; drafted mentor/learner questions, pilot measures and progress options in [product research](docs/product-research.md). No new approval, implementation or paid dependencies. Next: validate mentor workflow, learner needs and pilot evidence.
+
+
+## 2026-12-08 — Workstream 03: visual craft and pilot sources
+- Preserved 100 prior source IDs, including concurrent learning-science updates; refreshed head and allocated R101–R113. Reviewed R015/R053/R022/R082 at limited depth; selected Carbon vs GOV.UK to teach transfer, plus Hebrew draft, WCAG and research abstracts. Campus IL direct open failed. [RB-UI-01](sources/reviews/RB-UI-01.md), [SRC-01](docs/handoffs/SRC-01-pilot.md).
+- 113 unique R IDs and new coverage references checked structurally. Full YAML parser and independent review not run. No copied assets, purchases, lessons or claim-level approval. Next: enterprise patterns, Hebrew typography and remaining pilot evidence with 01.

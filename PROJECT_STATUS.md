@@ -52,3 +52,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Product research (07) — follow-up
 [Expanded desk benchmark and research protocol](docs/product-research.md) recorded; aligned to D13–D15 and CUR-01. Eight products compared at documented feature level, not live interaction testing. Mentor/learner interviews and pilot observations pending. No approved MVP or implementation.
+
+## Workstream 03 — RB-UI-01 (2026-12-08)
+- Registry v0.8: 113 R records at this commit; 13 new screened, 4 existing reviewed at limited depth. [Source review](sources/reviews/RB-UI-01.md), [pilot source handoff](docs/handoffs/SRC-01-pilot.md). Initial UI-02 mapping; Hebrew, cross-system and visual accessibility references; rights, full-text and course gaps remain. No claim approval or pilot release.

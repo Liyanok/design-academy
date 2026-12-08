@@ -1,0 +1,10 @@
+# SRC-01 — Source handoff for M01-U02 (Graphic to Product)
+2026-12-08 | Workstream 03 | limited planning / in_review
+לפי [CUR-01](CUR-01-pilot.md), יחידה ללא ידע Figma; לא שיעור ולא שינוי סילבוס.
+| תוצאה | מקורות | היקף ומגבלה |
+|---|---|---|
+| משתמש, מטרה והקשר | R045 [GOV.UK](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) | Why / What; נפתח מחדש, מדריך שירות בריטי. |
+| בעיה בלי פתרון מובלע | R045; R012 [Design Council](https://www.designcouncil.org.uk/resources/framework-for-innovation) | Discover/Define; מודל, לא דרך יחידה. |
+| ממשק מול תוצר סטטי | R003 [UX definition](https://www.nngroup.com/articles/definition-user-experience/); R101 [Carbon typography](https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies) | R003 לפי RB-HF-01; productive/expressive/blending; דוגמה ולא חוק. |
+| זיהוי שלוש בעיות והסבר השפעה | R004 [Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/); R106 [Icon usability](https://www.nngroup.com/articles/how-to-test-digital-icons/) | סעיפים נבחרים, לא הוכחת בעיה בפועל; R079/R080 תקציר בלבד. |
+קריאה מוצעת R045, R012, R101; אחרים לפי צורך. אין להוסיף חובה מעבר ל-5 שעות. קישורים ציבוריים; אין להעתיק/לתרגם NN/g; R012 CC BY 4.0 לעבודה מסומנת, זכויות Carbon/GOV.UK לפי נכס. דוגמאות מקוריות בלבד. R082 לא מוכן לקורס חובה. 01 אחראית לאימות HF-02/HF-07/PD-01; 05/06 לתוצרי הפיילוט. מוכנות מלאה טרם הושגה.

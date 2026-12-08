@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.7'
+version: '0.8'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -433,7 +433,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: selected_sections; hierarchy examples; not_full_text
   priority: P1
 - id: R016
   parent_source: S04
@@ -564,7 +564,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: selected_WCAG_2_2_REC_2024_12_12_sections_1_4_1_1_4_3_and_1_4_12_heading; not_full_standard
   priority: P0
 - id: R023
   parent_source: S15
@@ -1111,7 +1111,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: page_opened; headings on sizing, stroke, corners, visual correction; body review pending
   priority: P1
 - id: R054
   parent_source: null
@@ -1642,7 +1642,7 @@ sources:
   license: "reuse_not_cleared"
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: search_excerpt_only
+  review_depth: indexed_public_course_listing; direct_open_failed; full_course_not_reviewed
   priority: P1
   language: he
   level: beginner_candidate
@@ -1946,6 +1946,322 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_search_excerpt_only
   priority: P0
+- id: R101
+  parent_source: null
+  title: "Typography — Style strategies"
+  author: "IBM Carbon"
+  url: https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-02
+  - UI-01
+  scope: "טיפוגרפיה תפעולית מול שיווקית ועריכתית"
+  limitations: "דפוס מערכת, לא הוכחת עליונות או התאמה לעברית"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "Apache-2.0 website repository; asset and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R102
+  parent_source: null
+  title: "Spacing — Overview"
+  author: "IBM Carbon"
+  url: https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-04
+  - UI-12
+  scope: "סולמות ריווח, טוקנים וצפיפות"
+  limitations: "ערכים ספציפיים למערכת"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "Apache-2.0 website repository; asset and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "updated 2026-09-30"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R103
+  parent_source: null
+  title: "Spacing"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/styles/spacing/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-04
+  - UI-06
+  scope: "סולמות קבועים ורספונסיביים"
+  limitations: "שירותים בריטיים; לא ראיה לסולם מיטבי"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "OGL v3.0 except otherwise stated; asset and AI reuse not assessed"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R104
+  parent_source: null
+  title: "Color — Overview"
+  author: "IBM Carbon"
+  url: https://www.carbondesignsystem.com/building-blocks/foundations/color/overview
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-03
+  - UI-09
+  scope: "צבע לפי תפקיד וטוקנים"
+  limitations: "דפוס מערכת, לא תקן נגישות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "Apache-2.0 website repository; asset and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R105
+  parent_source: null
+  title: "Icons — Guidelines"
+  author: "IBM Carbon"
+  url: https://www.carbondesignsystem.com/building-blocks/foundations/icons/guidelines
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-05
+  - UI-12
+  scope: "גודל, יישור, צבע, שטח לחיצה"
+  limitations: "הדף מזכיר v10; 44px ו-4.5:1 אינם דרישות WCAG אוניברסליות לאייקונים"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "Apache-2.0 website repository; asset and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R106
+  parent_source: null
+  title: "Icon Usability: When and How to Evaluate Digital Icons"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/how-to-test-digital-icons/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UI-05
+  - UI-12
+  scope: "זיהוי צורה מול הבנת משמעות"
+  limitations: "דוגמאות מחקריות, לא אומדן אפקט או כלל שכל אייקון מחייב תווית"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "NN/g copyright; translation requires written permission; AI corpus reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024 (indexed metadata)"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R107
+  parent_source: null
+  title: "Testing Visual Design: A Comprehensive Guide"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/testing-visual-design/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UI-12
+  - UR-09
+  scope: "הערכה חזותית לעומת ביצוע משימה"
+  limitations: "מדריך שיטות, לא הוכחה שמבחן העדפה משקף שימושיות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "NN/g copyright; translation requires written permission; AI corpus reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: optional_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024 (indexed metadata)"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R108
+  parent_source: null
+  title: "Hebrew Layout Requirements"
+  author: "W3C Hebrew Layout Task Force"
+  url: https://www.w3.org/International/hlreq/
+  evidence_type: draft_technical_guidance
+  knowledge_ids:
+  - UI-02
+  - AX-08
+  scope: "כתב עברי, הדגשה וניקוד"
+  limitations: "טיוטה לקראת Working Group Note, לא תקן או מחקר גודל גופן"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "W3C document-specific rights pending; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living draft"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R109
+  parent_source: null
+  title: "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure-ground organization"
+  author: "Wagemans et al. (2012)"
+  url: https://pubmed.ncbi.nlm.nih.gov/22845751/
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - HF-03
+  - UI-01
+  scope: "בסיס מחקרי לקיבוץ תפיסתי ודמות-רקע"
+  limitations: "לא נקרא טקסט מלא; אין להסיק כלל מספרי או העברה ישירה לממשק"
+  access: public_abstract; full_text_not_reviewed
+  license: "publisher/third-party rights pending; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_indexed_excerpt
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2012"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R110
+  parent_source: null
+  title: "The influence of clutter on real-world scene search: evidence from search efficiency and eye movements"
+  author: "Henderson et al. (2009)"
+  url: https://pubmed.ncbi.nlm.nih.gov/19271902/
+  evidence_type: peer_reviewed_empirical
+  knowledge_ids:
+  - HF-03
+  - UI-01
+  - UI-04
+  scope: "עומס חזותי וחיפוש בסצנות"
+  limitations: "תקציר בלבד; סצנות אינן מסכי תוכנה; אין להסיק שכל מידע צריך להסתיר"
+  access: public_abstract; full_text_not_reviewed
+  license: "publisher/third-party rights pending; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_indexed_excerpt
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2009"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R111
+  parent_source: null
+  title: "Understanding SC 1.4.3 Contrast (Minimum)"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
+  evidence_type: informative_standard_guidance
+  knowledge_ids:
+  - UI-03
+  - UI-02
+  - AX-03
+  scope: "ניגודיות טקסט והגדרת טקסט גדול"
+  limitations: "הסבר לא נורמטיבי; לא אימות תאימות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "W3C document-specific rights pending; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living document"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R112
+  parent_source: null
+  title: "Understanding SC 1.4.11 Non-text Contrast"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
+  evidence_type: informative_standard_guidance
+  knowledge_ids:
+  - UI-03
+  - UI-05
+  - AX-03
+  scope: "ניגודיות רכיבים וגרפיקה"
+  limitations: "הסבר לא נורמטיבי; חריגים ותחולה טעונים בדיקה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "W3C document-specific rights pending; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living document"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R113
+  parent_source: null
+  title: "Understanding SC 1.4.12 Text Spacing"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
+  evidence_type: informative_standard_guidance
+  knowledge_ids:
+  - UI-02
+  - UI-04
+  - AX-03
+  scope: "עמידות תוכן לשינוי מרווחי טקסט"
+  limitations: "לא סולם ברירת מחדל; לבדוק חריגי כתב"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "W3C document-specific rights pending; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living document"
+  approval_status: in_review
+  review_due: '2027-03-08'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -2089,6 +2405,8 @@ coverage:
   title: תפיסה חזותית
   source_ids:
   - R015
+  - R109
+  - R110
   status: initial_match_not_full_coverage
 - knowledge_id: HF-04
   title: זיכרון ולמידת ממשק
@@ -2184,6 +2502,7 @@ coverage:
   - R001
   - R010
   - R080
+  - R107
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -2276,32 +2595,50 @@ coverage:
   source_ids:
   - R015
   - R082
+  - R101
+  - R109
+  - R110
   status: initial_match_not_full_coverage
 - knowledge_id: UI-02
   title: טיפוגרפיה
-  source_ids: []
-  status: gap
+  source_ids:
+  - R101
+  - R108
+  - R111
+  - R113
+  status: initial_match_not_full_coverage
 - knowledge_id: UI-03
   title: צבע
   source_ids:
   - R015
+  - R104
+  - R111
+  - R112
   status: initial_match_not_full_coverage
 - knowledge_id: UI-04
   title: Layout וריווח
   source_ids:
   - R015
   - R039
+  - R102
+  - R103
+  - R110
+  - R113
   status: initial_match_not_full_coverage
 - knowledge_id: UI-05
   title: איקונוגרפיה ודימויים
   source_ids:
   - R053
+  - R105
+  - R106
+  - R112
   status: initial_match_not_full_coverage
 - knowledge_id: UI-06
   title: רספונסיביות
   source_ids:
   - R025
   - R039
+  - R103
   status: initial_match_not_full_coverage
 - knowledge_id: UI-07
   title: רכיבי ממשק
@@ -2319,6 +2656,7 @@ coverage:
   title: יסודות Design System
   source_ids:
   - R052
+  - R104
   status: initial_match_not_full_coverage
 - knowledge_id: UI-10
   title: בנייה ותחזוקת רכיבים
@@ -2334,6 +2672,10 @@ coverage:
   title: ביקורת UI ואיכות
   source_ids:
   - R011
+  - R102
+  - R105
+  - R106
+  - R107
   status: initial_match_not_full_coverage
 - knowledge_id: UI-13
   title: Design Systems מתקדמים
@@ -2417,6 +2759,9 @@ coverage:
   title: נגישות חזותית
   source_ids:
   - R022
+  - R111
+  - R112
+  - R113
   status: initial_match_not_full_coverage
 - knowledge_id: AX-04
   title: קלט וניווט
@@ -2445,6 +2790,7 @@ coverage:
   source_ids:
   - R025
   - R026
+  - R108
   status: initial_match_not_full_coverage
 - knowledge_id: AX-09
   title: לוקליזציה
