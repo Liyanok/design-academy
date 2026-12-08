@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.10'
+version: '0.11'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -2698,6 +2698,377 @@ sources:
   published: "v1.145"
   approval_status: in_review
   review_due: '2027-03-08'
+- id: R133
+  parent_source: null
+  title: "How the discovery phase works"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-01
+  - PD-02
+  - PD-03
+  - PD-13
+  scope: "הגדרת בעיה, הקשר, אילוצים והחלטה אם להתקדם"
+  limitations: "הקשר שירות ציבורי בריטי; לא תהליך חובה או הוכחת אפקט"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_pilot
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R134
+  parent_source: null
+  title: "Learning about users and their needs"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs
+  evidence_type: practice_guide
+  knowledge_ids:
+  - HF-02
+  - PD-01
+  - PD-03
+  - UR-01
+  scope: "עקיבות בין צורך משתמש ל-user story"
+  limitations: "סיווג צורכי שירות; לא מחקר אמפירי או תבנית אוניברסלית"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R135
+  parent_source: null
+  title: "Problem Statements in UX Discovery"
+  author: "Maria Rosala / NN/g"
+  url: https://www.nngroup.com/articles/problem-statements/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - PD-01
+  - PD-02
+  scope: "ניסוח ומיקוד הבעיה ללא קיבעון לפתרון"
+  limitations: "מסגרת מקצועית, לא הוכחה שהבעיה אכן קיימת"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "NN/g copyright; no translation or AI corpus reuse clearance; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_pilot
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2021-08-22; reviewed 2026-09-02"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R136
+  parent_source: null
+  title: "Everyone Can Do Continuous Discovery—Even You! Here’s How"
+  author: "Product Talk / Teresa Torres"
+  url: https://www.producttalk.org/getting-started-with-discovery/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - PD-01
+  - PD-02
+  - PD-06
+  - PD-10
+  scope: "הזדמנויות, יעדים, פתרונות ובדיקת הנחות"
+  limitations: "מתודולוגיית גוף מסחרי; לא ניסוי השוואתי; אין לחייב קורס או תדירות קבועה"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "rights not fully verified; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R137
+  parent_source: null
+  title: "Opportunity Solution Tree"
+  author: "Product Talk"
+  url: https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - PD-01
+  - PD-06
+  - PD-10
+  scope: "ארבע רמות במיפוי הזדמנויות ופתרונות"
+  limitations: "אותה שיטה כמו המקור הקודם, לא ראיה עצמאית"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "rights not fully verified; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R138
+  parent_source: null
+  title: "Plan user research for your service"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-01
+  - UR-03
+  scope: "שאלות מחקר, קבוצות משתמשים, מספר משתתפים והכלה"
+  limitations: "הנחיות תפעוליות; טווחי משתתפים אינם חישוב מדגם או הוכחת רוויה"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2016-03-14; updated 2026-10-15"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R139
+  parent_source: null
+  title: "Contextual research and observation"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/user-research/contextual-research-and-observation
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-04
+  - CX-01
+  scope: "תצפית בסביבת שימוש והשפעת שאלות על התנהגות"
+  limitations: "קריאה מוגבלת; לא ראיה סיבתית או מדריך מקיף לאתנוגרפיה"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R140
+  parent_source: null
+  title: "Analyse a research session"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/user-research/analyse-a-research-session
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-06
+  - UR-07
+  - PD-01
+  scope: "קיבוץ תצפיות, פרשנות והחלטות"
+  limitations: "סינתזה צוותית יישומית; לא זהה ל-reflexive thematic analysis או אימות אובייקטיבי"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2016-05-24"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R141
+  parent_source: null
+  title: "Writing Survey Questions"
+  author: "Pew Research Center"
+  url: https://www.pewresearch.org/writing-survey-questions/
+  evidence_type: institutional_methodology
+  knowledge_ids:
+  - UR-05
+  - UR-11
+  scope: "ניסוח שאלון, סדר, בדיקה מקדימה והשוואה לאורך זמן"
+  limitations: "מחקר דעת קהל; לא מדריך גודל מדגם, ולא הוכחה לתקפות סקר UX מסוים"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "Pew terms permit reuse subject to notices and nonendorsement; translation disclaimer required; AI corpus use not assessed"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R142
+  parent_source: null
+  title: "Sample Size in Qualitative Interview Studies: Guided by Information Power"
+  author: "Malterud, Siersma & Guassora (2016)"
+  url: https://pubmed.ncbi.nlm.nih.gov/26613970/
+  evidence_type: peer_reviewed_methodological
+  knowledge_ids:
+  - UR-03
+  - UR-04
+  scope: "בחירת מדגם איכותני לפי מטרת המחקר ואיכות המידע"
+  limitations: "תקציר בלבד; מסגרת מתודולוגית ולא נוסחת מדגם או מחקר שימושיות"
+  access: public_abstract_or_indexed_abstract; full_text_not_reviewed
+  license: "rights not fully verified; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_indexed_abstract
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2016"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R143
+  parent_source: null
+  title: "Sample sizes for saturation in qualitative research: A systematic review of empirical tests"
+  author: "Hennink & Kaiser (2022)"
+  url: https://www.sciencedirect.com/science/article/pii/S0277953621008558
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - UR-03
+  - UR-04
+  scope: "רוויה במחקר איכותני והקשר המדגם"
+  limitations: "תקציר מאונדקס בלבד; אוכלוסיות הומוגניות ושאלות ממוקדות; אין כלל מספרי ל-UX"
+  access: public_abstract_or_indexed_abstract; full_text_not_reviewed
+  license: "rights not fully verified; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_or_indexed_abstract
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2022-01"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R144
+  parent_source: null
+  title: "Tree Testing: Evaluate Menu Labels and Categories"
+  author: "Page Laubheimer / NN/g"
+  url: https://www.nngroup.com/articles/tree-testing/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-08
+  - PD-04
+  scope: "בדיקת היררכיית ניווט ללא תלות בעיצוב חזותי"
+  limitations: "בודק מבנה ותוויות, לא ממשק שלם; אין חובה לכלי מסחרי"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "NN/g copyright; no translation or AI corpus reuse clearance; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2023-08-06; reviewed 2026-08-19"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R145
+  parent_source: null
+  title: "Service Blueprints: Definition"
+  author: "NN/g"
+  url: https://www.nngroup.com/articles/service-blueprints-definition/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - PD-13
+  - UR-07
+  scope: "פעולות משתמש, frontstage, backstage ותהליכי תמיכה"
+  limitations: "מפת שירות תלויה בהקשר וראיות; לא מחקר השוואתי"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "NN/g copyright; no translation or AI corpus reuse clearance; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R146
+  parent_source: null
+  title: "Making prototypes"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/design/making-prototypes
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-07
+  - PD-06
+  - UR-09
+  scope: "בחירת נאמנות אב טיפוס לפי שאלת הבדיקה"
+  limitations: "העדפת code prototype בהקשר GOV.UK; לא דרישה לקוד או מחקר סיבתי"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2016-10-18"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R147
+  parent_source: null
+  title: "How the alpha phase works"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-02
+  - PD-06
+  - PD-07
+  - PD-10
+  scope: "בדיקת הנחות מסוכנות וחלופות לפני מימוש"
+  limitations: "תהליך שירות ציבורי; לא חובה לאמץ שלבים או משכי זמן"
+  access: public_web; no_purchase_for_reviewed_sections
+  license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -2836,6 +3207,7 @@ coverage:
   - R075
   - R078
   - R081
+  - R134
   status: initial_match_not_full_coverage
 - knowledge_id: HF-03
   title: תפיסה חזותית
@@ -2889,6 +3261,8 @@ coverage:
   - R007
   - R045
   - R049
+  - R134
+  - R138
   status: initial_match_not_full_coverage
 - knowledge_id: UR-02
   title: מחקר משני
@@ -2902,6 +3276,9 @@ coverage:
   - R007
   - R009
   - R041
+  - R138
+  - R142
+  - R143
   status: initial_match_not_full_coverage
 - knowledge_id: UR-04
   title: מחקר איכותני
@@ -2909,28 +3286,36 @@ coverage:
   - R006
   - R008
   - R042
+  - R139
+  - R142
+  - R143
   status: initial_match_not_full_coverage
 - knowledge_id: UR-05
   title: מחקר כמותי
   source_ids:
   - R006
   - R043
+  - R141
   status: initial_match_not_full_coverage
 - knowledge_id: UR-06
   title: סינתזה
   source_ids:
   - R042
+  - R140
   status: initial_match_not_full_coverage
 - knowledge_id: UR-07
   title: מודלים מבוססי מחקר
   source_ids:
   - R013
+  - R140
+  - R145
   status: initial_match_not_full_coverage
 - knowledge_id: UR-08
   title: בדיקות ארכיטקטורת מידע
   source_ids:
   - R006
   - R040
+  - R144
   status: initial_match_not_full_coverage
 - knowledge_id: UR-09
   title: בדיקות שימושיות
@@ -2939,6 +3324,7 @@ coverage:
   - R010
   - R080
   - R107
+  - R146
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -2952,6 +3338,7 @@ coverage:
   source_ids:
   - R006
   - R043
+  - R141
   status: initial_match_not_full_coverage
 - knowledge_id: PD-01
   title: הגדרת בעיה וערך
@@ -2959,6 +3346,12 @@ coverage:
   - R012
   - R014
   - R045
+  - R133
+  - R134
+  - R135
+  - R136
+  - R137
+  - R140
   status: initial_match_not_full_coverage
 - knowledge_id: PD-02
   title: תהליך עיצוב
@@ -2966,16 +3359,23 @@ coverage:
   - R012
   - R075
   - R081
+  - R133
+  - R135
+  - R136
+  - R147
   status: initial_match_not_full_coverage
 - knowledge_id: PD-03
   title: דרישות ואילוצים
   source_ids:
   - R050
+  - R133
+  - R134
   status: initial_match_not_full_coverage
 - knowledge_id: PD-04
   title: ארכיטקטורת מידע
   source_ids:
   - R040
+  - R144
   status: initial_match_not_full_coverage
 - knowledge_id: PD-05
   title: תהליכי משתמש
@@ -2986,11 +3386,17 @@ coverage:
   title: רעיונאות וחלופות
   source_ids:
   - R012
+  - R136
+  - R137
+  - R146
+  - R147
   status: initial_match_not_full_coverage
 - knowledge_id: PD-07
   title: Wireframes ופרוטוטייפ
   source_ids:
   - R010
+  - R146
+  - R147
   status: initial_match_not_full_coverage
 - knowledge_id: PD-08
   title: דפוסי אינטראקציה
@@ -3008,6 +3414,9 @@ coverage:
   title: תעדוף ו-MVP
   source_ids:
   - R051
+  - R136
+  - R137
+  - R147
   status: initial_match_not_full_coverage
 - knowledge_id: PD-11
   title: מדדי מוצר ואיטרציה
@@ -3025,6 +3434,8 @@ coverage:
   title: חשיבה מערכתית ושירותים
   source_ids:
   - R013
+  - R133
+  - R145
   status: initial_match_not_full_coverage
 - knowledge_id: UI-01
   title: קומפוזיציה והיררכיה
@@ -3125,6 +3536,7 @@ coverage:
   - R017
   - R117
   - R132
+  - R139
   status: initial_match_not_full_coverage
 - knowledge_id: CX-02
   title: מודל נתונים למעצבים

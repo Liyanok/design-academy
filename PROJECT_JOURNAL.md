@@ -244,3 +244,8 @@ Reviewed twelve draft entries and checked 55 explicit claim IDs, 42 review IDs a
 
 ## 2026-12-08 — Workstream 07: research responsibility correction
 Owner clarified that pedagogical questions belong to evidence-based methodology, not preference interviews. Updated [product research](docs/product-research.md) with approved D14/D16/D17 mapping, generalized context, and proposed lightweight feedback/progress approach. Mentor availability and daily schedule are contextual planning inputs; adequacy and actual workload remain untested. No change to curriculum, methodology or approved product scope.
+
+
+## 2026-12-08 — Workstream 03: product thinking and user research
+- Read current 24 PD/UR clusters; no empty cluster at intake. Added R133–R147, preserving 132 prior records. Compared problem framing and continuous discovery, survey methodology and qualitative research sampling. Distinguish small iterative UX rounds from interview saturation; Product Talk sources dependent. Campus IL and Braun/Clarke pages inaccessible directly; Hennink/Kaiser abstract indexed, not full review. No numeric sampling prescription.
+- [RB-PD-UR-01](sources/reviews/RB-PD-UR-01.md), registry v0.11, pilot handoff supplement. Verified unique IDs and new cross-links structurally; parser and independent appraisal not run. All sources screened/in_review; no lesson, no copied assets or paid tool. Next: accessibility/RTL and content design gaps, empirical research and rights follow-up.

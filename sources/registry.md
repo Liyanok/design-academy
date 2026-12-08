@@ -586,3 +586,21 @@ UNESCO · policy_guidance · LS-12, X-03
 - R131 — [Designing for Long Waits and Interruptions](https://www.nngroup.com/articles/designing-for-waits-and-interruptions/) — המתנה, הפרעות, חזרה למשימה והיסטוריה; מדריך, לא ראיה כמותית; אי אפשר להציג ETA מדויק ללא נתונים.
 - R132 — [Best Practices for Designing SAP Fiori Apps (v1.145)](https://www.sap.com/design-system/fiori-design-web/v1-145/discover/sap-products/sap-s4hana-only/best-practices-for-designing-sap-fiori-apps) — מבנה עמודי רשימה ופרטי אובייקט, דפוסים כלליים; S/4HANA-specific; לא דפוס חובה לכל מערכת; גרסה מצוינת לא נטען שהיא האחרונה.
 - עומק קריאה עודכן: R016/R017/R018.
+
+## v0.11 — RB-PD-UR-01 (2026-12-08)
+147 R records; 15 new screened candidates. [Review](reviews/RB-PD-UR-01.md); [pilot handoff](../docs/handoffs/SRC-01-pilot.md). No claim approval.
+- R133 — [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) — הגדרת בעיה, הקשר, אילוצים והחלטה אם להתקדם; הקשר שירות ציבורי בריטי; לא תהליך חובה או הוכחת אפקט.
+- R134 — [Learning about users and their needs](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs) — עקיבות בין צורך משתמש ל-user story; סיווג צורכי שירות; לא מחקר אמפירי או תבנית אוניברסלית.
+- R135 — [Problem Statements in UX Discovery](https://www.nngroup.com/articles/problem-statements/) — ניסוח ומיקוד הבעיה ללא קיבעון לפתרון; מסגרת מקצועית, לא הוכחה שהבעיה אכן קיימת.
+- R136 — [Everyone Can Do Continuous Discovery—Even You! Here’s How](https://www.producttalk.org/getting-started-with-discovery/) — הזדמנויות, יעדים, פתרונות ובדיקת הנחות; מתודולוגיית גוף מסחרי; לא ניסוי השוואתי; אין לחייב קורס או תדירות קבועה.
+- R137 — [Opportunity Solution Tree](https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/) — ארבע רמות במיפוי הזדמנויות ופתרונות; אותה שיטה כמו המקור הקודם, לא ראיה עצמאית.
+- R138 — [Plan user research for your service](https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service) — שאלות מחקר, קבוצות משתמשים, מספר משתתפים והכלה; הנחיות תפעוליות; טווחי משתתפים אינם חישוב מדגם או הוכחת רוויה.
+- R139 — [Contextual research and observation](https://www.gov.uk/service-manual/user-research/contextual-research-and-observation) — תצפית בסביבת שימוש והשפעת שאלות על התנהגות; קריאה מוגבלת; לא ראיה סיבתית או מדריך מקיף לאתנוגרפיה.
+- R140 — [Analyse a research session](https://www.gov.uk/service-manual/user-research/analyse-a-research-session) — קיבוץ תצפיות, פרשנות והחלטות; סינתזה צוותית יישומית; לא זהה ל-reflexive thematic analysis או אימות אובייקטיבי.
+- R141 — [Writing Survey Questions](https://www.pewresearch.org/writing-survey-questions/) — ניסוח שאלון, סדר, בדיקה מקדימה והשוואה לאורך זמן; מחקר דעת קהל; לא מדריך גודל מדגם, ולא הוכחה לתקפות סקר UX מסוים.
+- R142 — [Sample Size in Qualitative Interview Studies: Guided by Information Power](https://pubmed.ncbi.nlm.nih.gov/26613970/) — בחירת מדגם איכותני לפי מטרת המחקר ואיכות המידע; תקציר בלבד; מסגרת מתודולוגית ולא נוסחת מדגם או מחקר שימושיות.
+- R143 — [Sample sizes for saturation in qualitative research: A systematic review of empirical tests](https://www.sciencedirect.com/science/article/pii/S0277953621008558) — רוויה במחקר איכותני והקשר המדגם; תקציר מאונדקס בלבד; אוכלוסיות הומוגניות ושאלות ממוקדות; אין כלל מספרי ל-UX.
+- R144 — [Tree Testing: Evaluate Menu Labels and Categories](https://www.nngroup.com/articles/tree-testing/) — בדיקת היררכיית ניווט ללא תלות בעיצוב חזותי; בודק מבנה ותוויות, לא ממשק שלם; אין חובה לכלי מסחרי.
+- R145 — [Service Blueprints: Definition](https://www.nngroup.com/articles/service-blueprints-definition/) — פעולות משתמש, frontstage, backstage ותהליכי תמיכה; מפת שירות תלויה בהקשר וראיות; לא מחקר השוואתי.
+- R146 — [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes) — בחירת נאמנות אב טיפוס לפי שאלת הבדיקה; העדפת code prototype בהקשר GOV.UK; לא דרישה לקוד או מחקר סיבתי.
+- R147 — [How the alpha phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works) — בדיקת הנחות מסוכנות וחלופות לפני מימוש; תהליך שירות ציבורי; לא חובה לאמץ שלבים או משכי זמן.

@@ -8,3 +8,8 @@
 | ממשק מול תוצר סטטי | R003 [UX definition](https://www.nngroup.com/articles/definition-user-experience/); R101 [Carbon typography](https://www.carbondesignsystem.com/building-blocks/foundations/typography/style-strategies) | R003 לפי RB-HF-01; productive/expressive/blending; דוגמה ולא חוק. |
 | זיהוי שלוש בעיות והסבר השפעה | R004 [Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/); R106 [Icon usability](https://www.nngroup.com/articles/how-to-test-digital-icons/) | סעיפים נבחרים, לא הוכחת בעיה בפועל; R079/R080 תקציר בלבד. |
 קריאה מוצעת R045, R012, R101; אחרים לפי צורך. אין להוסיף חובה מעבר ל-5 שעות. קישורים ציבוריים; אין להעתיק/לתרגם NN/g; R012 CC BY 4.0 לעבודה מסומנת, זכויות Carbon/GOV.UK לפי נכס. דוגמאות מקוריות בלבד. R082 לא מוכן לקורס חובה. 01 אחראית לאימות HF-02/HF-07/PD-01; 05/06 לתוצרי הפיילוט. מוכנות מלאה טרם הושגה.
+
+
+## Source supplement — RB-PD-UR-01 (2026-12-08)
+- R133 [Discovery](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works), R135 [Problem Statements](https://www.nngroup.com/articles/problem-statements/) — candidate references for identifying user/context, separating problem from feature request; reviewed sections, professional guidance. R134 connects user need to a user story; not necessary to teach the full template in the pilot.
+- R136/R137 and R147 are enrichment for later discovery/assumption testing; no additional required learner reading or time. Maintain original examples and link references only. Claims HF-02/HF-07/PD-01 still require 01 appraisal; pilot not release-ready by source intake alone.

@@ -63,3 +63,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 - Registry v0.10: 132 R records at this commit, 16 new screened and three existing section reviews. [RB-CX-01](sources/reviews/RB-CX-01.md): 12/12 CX clusters have initial candidate mapping; four prior gaps now mapped. No claim-level approval, full coverage, or purchase. Empirical, Hebrew/RTL and rights gaps remain.
 
 - Workstream 07: discovery follow-up aligns product needs to D14/D16/D17; contextual mentor inputs captured as generalized planning constraints. Pilot will test mentor effort, effective learning time and progress workflow. No product MVP approval.
+
+## Workstream 03 — RB-PD-UR-01 (2026-12-08)
+- Registry v0.11: 147 R records at this commit; 15 new screened candidates. [Review](sources/reviews/RB-PD-UR-01.md) covers discovery, problem framing, qualitative synthesis, surveys, sampling, IA, blueprints and prototypes; [pilot handoff](docs/handoffs/SRC-01-pilot.md) supplemented. Academic abstracts, inaccessible Hebrew course and rights gaps remain. No new decisions, purchase, claims or lesson approval.
