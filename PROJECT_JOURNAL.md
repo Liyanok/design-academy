@@ -195,3 +195,9 @@ Created [product discovery draft](docs/product-discovery.md) after reviewing exi
 
 ## 2026-12-08 — Workstream 01 RB-LS-03
 Compared prior knowledge vs observed performance, tool mastery vs professional competence, unsupported independence vs guided SRL. Proposed diagnostics, KSB mapping and scaffolded SRL. Added 9 sources, 12 CL, 3 draft KB, 4 Skill candidates. Publisher access and review gaps recorded. Parallel workstreams changed main and independently allocated R075–082; preserved those IDs and reassigned unpublished RB-LS-03 records to R083–091, with references updated. No private learner data, final syllabus/site changes or new paid dependency. [Research](docs/research/RB-LS-03.md).
+
+
+## 2026-12-08 — Workstream 04: approved framework and implementation proposal
+- Owner approved ten stage-1 principles. Chose 4C/ID as organizing model, complementary evidence-informed teaching methods rather than a single technique; approval concerns planning, not research validation. Stage 2 LP-01–15 rules proposed; no final templates or assessments.
+- Checked curriculum v0.3 and existing RB-LS-01/02. Retained four axes and CF1–4, separated scaffolding from competency; reconciled recurring analysis with at least one full reverse-engineering exercise (no requirement for repeated full projects). 300 hours and 5–15 minute practice remain estimates, not measured evidence.
+- Updated docs/learning-methodology.md v0.2; public-safe general content only. Source review remains in_review and claim validation is owned by 01/03. No learner data, site, new paid tool or syllabus changes. Next: module/unit/lesson architecture, practice, assessment, adaptation, templates and pilot QA. No pilot outcome yet.
