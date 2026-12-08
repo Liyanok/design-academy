@@ -18,17 +18,18 @@ Updated: 2026-12-08. Approved decisions are separate from proposals.
 | D12 | Approved (DA-004/005/006) | Knowledge map, initial source inventory, research standards and templates | Incremental claim-level review, beginning with Learning Science; source inventory approval is not claim validation |
 | D13 | Approved in curriculum conversation | Training duration 2–3 months; no prior Figma assumed; visual craft and graphic-to-interface transition are core; transferable design-system skills and multiple libraries; at least one reverse-engineering exercise, not a mandated curriculum axis | Learner needs and project owner clarification; see [curriculum](docs/curriculum.md) |
 | D14 | Approved | Learning framework (workstream 04): 4C/ID, guided practice, visual craft, critique and reverse engineering, retrieval, flexible mastery, mentor/AI boundaries and pilot iteration | [Methodology](docs/learning-methodology.md) stage 1 approved; stage 2 rules proposed; not claim-level evidence approval |
+| D15 | Approved baseline (workstream 02) | Curriculum v0.3 approved by owner; v1.0 planning baseline with 9 modules, 36 units, 108 topic headings, 300-hour target, 12-week default and pilot M01-U02 | [Curriculum detail](docs/curriculum-detail.md); [pilot handoff](docs/handoffs/CUR-01-pilot.md). QA clarifications and proposed thresholds are not measured or independently approved. |
 
 Management-level decision IDs are summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
 
 ## Proposed / open
-- Curriculum v0.3 (36 units / 108 lesson headings, 300 hours, pilot M01-U02, 12-week baseline, competency gates and mentor estimate) is a professional draft; see [detailed curriculum](docs/curriculum-detail.md). No final approval or measured outcomes yet.
-- Six-week baseline superseded by approved 2–3 month duration; 300 hours, weekly schedule, module allocations and grading weights remain proposals.
+- Curriculum planning baseline approved (D15); actual workload, mentor estimate, scoring thresholds, library choice and evidence validation remain open. No measured outcomes yet.
+- Six-week baseline superseded by approved 2–3 month duration; 300 hours and weekly schedule are approved planning targets; actual durations and grading weights remain unvalidated.
 - GitHub Pages/static site and local browser progress with import/export are candidates; hosting and technical stack remain open.
 - Interactive exercises, quizzes, glossary, search and progress tracking need MVP prioritization.
 - Visual identity, component library, lesson templates and evaluation rubric remain open.
 - Skill implementations and verified source catalog need separate review; architecture approval does not approve their contents.
-- Publication timing, pilot topic, success thresholds and licensing of original project assets remain open.
+- Publication timing, pilot success thresholds and licensing of original project assets remain open.
 
 Historical rationale: [PROJECT_JOURNAL.md](PROJECT_JOURNAL.md). Do not publish nonpublic information.
 
