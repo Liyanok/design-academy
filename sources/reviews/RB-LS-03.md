@@ -2,7 +2,7 @@
 2026-12-08 | in_review | targeted standard/extended. סינתזה מקורית וקישורים; לא סקירה שיטתית.
 | מקור | עומק ומיקום | ממצא ומגבלה |
 |---|---|---|
-| REV-R091-01 [CMU performance](https://www.cmu.edu/teaching/assessment/priorknowledge/performancebased.html) | דף מלא; body/license | משימת אבחון לפי מיומנויות נדרשות, לא ציון. הנחיה מוסדית, לא ניסוי; CC BY-NC-SA 4.0. |
+| REV-R083-01 [CMU performance](https://www.cmu.edu/teaching/assessment/priorknowledge/performancebased.html) | דף מלא; body/license | משימת אבחון לפי מיומנויות נדרשות, לא ציון. הנחיה מוסדית, לא ניסוי; CC BY-NC-SA 4.0. |
 | REV-R084-01 [CMU self-assessment](https://www.cmu.edu/teaching/assessment/priorknowledge/selfassessments.html) | opening, Writing Appropriate Questions | דיווח עצמי נוח אך דיוק מוגבל; שאלות קונקרטיות. אותו מוסד כ-R083. |
 | REV-R085-01 [Simonsmeier et al.](https://doi.org/10.1080/00461520.2021.1939700) | תוצאות חיפוש בלבד, דף חסום | 8776 effect sizes לפי קטע מו״ל; הבחנת הישג משיפור לפי R086. לא נבדקה שיטה, אין אומדן עצמאי. |
 | REV-R086-01 [Brod 2021](https://www.nature.com/articles/s41539-021-00103-w) | opening; complex relation | ידע קודם קשור להישג, לא בהכרח לתוספת ידע; הפעלה, רלוונטיות והתאמה עשויות להשפיע. פרשנות מחקרית, תלויה ב-R085; לא ניסוי. |
