@@ -15,14 +15,13 @@ Updated: 2026-12-08. Approved decisions are separate from proposals.
 | D09 | Approved | Maintain PROJECT_JOURNAL.md for case study, evidence and lessons | Preserve process and rationale |
 | D10 | Approved at architecture level | Seven Skills, eight knowledge domains and nine architecture enhancements; see docs/knowledge-architecture.md | Separate instructions, evidence and professional knowledge |
 | D11 | Approved | Public-safe documentation may be synchronized to GitHub | Repository intentionally public |
-
 | D12 | Approved (DA-004/005/006) | Knowledge map, initial source inventory, research standards and templates | Incremental claim-level review, beginning with Learning Science; source inventory approval is not claim validation |
-
-D01–D12 are management-level summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
-
 | D13 | Approved in curriculum conversation | Training duration 2–3 months; no prior Figma assumed; visual craft and graphic-to-interface transition are core; transferable design-system skills and multiple libraries; at least one reverse-engineering exercise, not a mandated curriculum axis | Learner needs and project owner clarification; see [curriculum](docs/curriculum.md) |
 
+D01–D13 are management-level summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
+
 ## Proposed / open
+- Curriculum v0.3 (36 units / 108 lesson headings, 300 hours, pilot M01-U02, 12-week baseline, competency gates and mentor estimate) is a professional draft; see [detailed curriculum](docs/curriculum-detail.md). No final approval or measured outcomes yet.
 - Six-week baseline superseded by approved 2–3 month duration; 300 hours, weekly schedule, module allocations and grading weights remain proposals.
 - GitHub Pages/static site and local browser progress with import/export are candidates; hosting and technical stack remain open.
 - Interactive exercises, quizzes, glossary, search and progress tracking need MVP prioritization.
