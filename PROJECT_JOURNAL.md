@@ -211,3 +211,10 @@ Compared prior knowledge vs observed performance, tool mastery vs professional c
 
 ## 2026-12-08 — Workstream 01 RB-LS-04
 Compared fixed multimedia formats vs purpose-driven accessible options, satisfaction vs demonstrated outcomes, answer generation vs guided AI tutoring. Evidence includes two randomized educational studies in different contexts, not a test of UX training. Proposed distinct learning/practice/review/assessment AI modes, pre/post/transfer pilot evaluation, accessibility safeguards; no final product decisions. Nine new sources, 14 claims, 3 draft KB; full KM-08 outline covered, evidence gaps remain. No personal learner records, content copying, paid dependency or deployment. [Batch](docs/research/RB-LS-04.md).
+
+
+## 2026-12-08 — Workstream 04: learning architecture v0.3
+- Owner approved stage 2 model and implementation rules. Reconciled curriculum D15 and CUR-01 pilot handoff (M01-U02 selected, CF3, 5-hour estimate); previous candidate wording superseded. Preserved all 108 topic IDs, no fixed page count or competing curriculum.
+- Proposed stage 3: logical hierarchy program/module/unit/lesson/activity, four lesson types, required and conditional content, core/support/enrichment, time bands, outcome-to-evidence links and independent completion/feedback/competency states. Alternatives: rigid lesson template vs. flexible shared structure; separate mandatory exams vs. integrated performance evidence; selected latter approaches to reduce redundancy. No technology or MVP decision.
+- Pilot allocation checked: 120 learning + 120 practice + 60 assessment/feedback/revision = 300 minutes; delayed retrieval scheduled within later unit budget. No actual learner timing or outcomes, no validated assessment anchors. RB-LS-01/02/03 limited planning only, no promotion of claims. No private learner data, lessons, exams, site changes or paid dependencies.
+- Next: stage 3 owner review, practice methodology, assessment/feedback, independent learning, templates and pilot QA; coordinate with workstreams 01/03/05/06/07.
