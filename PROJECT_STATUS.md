@@ -20,6 +20,10 @@ Discovery and professional foundation; parallel curriculum, source research, lea
 ## Curriculum progress (workstream 02)
 - [Curriculum v0.3](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): nine modules, 36 units, 108 lesson headings, measurable outcomes, prerequisites, practice/evidence, CF levels and knowledge anchors; 300 hours (75 instruction, 164 practice, 61 assessment/feedback). Draft 12-week schedule, milestone gates, proposed pilot M01-U02 and mentor estimate. Reverse engineering is one exercise with transfer. Structural counts and sums checked; duration, assessments, source claims, mentor/participant availability and pilot remain unvalidated. No lessons or site design yet.
 
+## Learning methodology (workstream 04)
+- [Methodology v0.2](docs/learning-methodology.md): stage 1 framework approved; stage 2 implementation proposal (LP-01–15, aligned CF levels and four axes, Visual QA, Graphic to Product, focused and integrated practice, pilot illustration). No final lesson templates or assessments.
+- Research batches RB-LS-01/02 remain in_review; framework approval does not promote evidence status. Timing, thresholds, mentor capacity, pilot and implementation remain open.
+
 ## Next steps
 1. Reconcile any additional artifacts from active workstreams; begin research batches using approved standards and coordinate source registry changes.
 2. Define learning outcomes, syllabus structure and duration; research sources and pedagogical methodology in parallel.
