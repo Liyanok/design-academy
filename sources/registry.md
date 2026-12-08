@@ -560,3 +560,9 @@ UNESCO · policy_guidance · LS-12, X-03
 - R112 — [Understanding SC 1.4.11 Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) — ניגודיות רכיבים וגרפיקה; הסבר לא נורמטיבי; חריגים ותחולה טעונים בדיקה.
 - R113 — [Understanding SC 1.4.12 Text Spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) — עמידות תוכן לשינוי מרווחי טקסט; לא סולם ברירת מחדל; לבדוק חריגי כתב.
 - עומק קריאה עודכן: R015, R053, R022, R082. UI-02 קיבל מיפוי ראשוני.
+
+## v0.9 — KM-08 cross-review (2026-12-08)
+116 R records; 3 sources added for 4C/ID. E10–E13 reviewed at selected-file level; no adoption. See [audit](../docs/research/KM-08-cross-review.md).
+- R114 — [About 4C/ID](https://sites.google.com/view/4cid/about-4cid) — section_reviewed; הגדרת ארבעה רכיבים; עמוד מידע, לא מחקר יעילות
+- R115 — [Implementing the four-component instructional design model in professional development programs: a systematic review with a focus on teachers](https://doi.org/10.3389/feduc.2025.1631375) — section_reviewed; 55 פריטים; אומדן לפני/אחרי ב-12 מחקרים בלבד, שונות גבוהה וללא בידוד סיבתיות
+- R116 — [The Four-Component Instructional Design (4C/ID) Model in Higher Education: A Systematic Literature Review](https://doi.org/10.53761/dcf7nr70) — screened; תקציר בלבד; 14 מחקרים, רובם מעין ניסויים; לא נבדק PDF

@@ -55,3 +55,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-UI-01 (2026-12-08)
 - Registry v0.8: 113 R records at this commit; 13 new screened, 4 existing reviewed at limited depth. [Source review](sources/reviews/RB-UI-01.md), [pilot source handoff](docs/handoffs/SRC-01-pilot.md). Initial UI-02 mapping; Hebrew, cross-system and visual accessibility references; rights, full-text and course gaps remain. No claim approval or pilot release.
+
+## Workstream 01 — KM-08 cross-review (2026-12-08)
+116 R records; 59 CL across LS batches and supplement, 13 KB documents covering 12 clusters, 13 external candidates. Structural audit of prior snapshot and targeted 4C/ID supplement completed; all KB in_review, mandatory release blocked pending evidence/rights/QA. No installed Skills. See [index](knowledge/learning-science/README.md) and [audit](docs/research/KM-08-cross-review.md). Prior workstream decisions preserved.

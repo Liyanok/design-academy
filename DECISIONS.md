@@ -50,3 +50,6 @@ Continuation authorized after RB-LS-03; no blanket approval. Proposed LXD, train
 
 
 - Workstream 03 RB-UI-01 (2026-12-08): implementation of D13/D15/DA-006, cross-system comparison and source handoff for pilot. No new approved decision or curriculum change. [Review](sources/reviews/RB-UI-01.md).
+
+## Workstream 01 — KM-08 review proposal (2026-12-08)
+No new approved methodology or license decision. Recommend limited planning only; keep knowledge in_review, no external Skill adoption. Continue pilot-critical professional evidence before Skill release. D14/D15 unchanged.

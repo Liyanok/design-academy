@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.8'
+version: '0.9'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -2262,6 +2262,59 @@ sources:
   published: "living document"
   approval_status: in_review
   review_due: '2027-03-08'
+- id: R114
+  parent_source: null
+  title: "About 4C/ID"
+  author: "4C/ID project / van Merriënboer"
+  url: https://sites.google.com/view/4cid/about-4cid
+  evidence_type: professional_framework
+  knowledge_ids:
+  - LS-03
+  - LS-05
+  scope: מודל 4C/ID והכשרת מיומנויות מורכבות
+  limitations: "הגדרת ארבעה רכיבים; עמוד מידע, לא מחקר יעילות"
+  access: public_html
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R115
+  parent_source: null
+  title: "Implementing the four-component instructional design model in professional development programs: a systematic review with a focus on teachers"
+  author: "Neck, Leuders & Reinhold (2025)"
+  url: https://doi.org/10.3389/feduc.2025.1631375
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-03
+  - LS-05
+  - LS-11
+  scope: מודל 4C/ID והכשרת מיומנויות מורכבות
+  limitations: "55 פריטים; אומדן לפני/אחרי ב-12 מחקרים בלבד, שונות גבוהה וללא בידוד סיבתיות"
+  access: public_html
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R116
+  parent_source: null
+  title: "The Four-Component Instructional Design (4C/ID) Model in Higher Education: A Systematic Literature Review"
+  author: "Qi, Ji, Zhang & Jamalsafri (2026)"
+  url: https://doi.org/10.53761/dcf7nr70
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-03
+  - LS-05
+  - LS-11
+  scope: מודל 4C/ID והכשרת מיומנויות מורכבות
+  limitations: "תקציר בלבד; 14 מחקרים, רובם מעין ניסויים; לא נבדק PDF"
+  access: public_html
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: publisher_abstract_only
+  priority: P0
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -2349,8 +2402,8 @@ external_workflow_candidates:
   title: "GarethManning learning-target-authoring-guide"
   url: https://github.com/GarethManning/education-agent-skills/blob/main/skills/original-frameworks/learning-target-authoring-guide/SKILL.md
   scope: "frontmatter וקטעי קובץ; שיטה מקורית emerging; מטרות ורמות"
-  review_status: candidate; no_adoption
-  license: not_checked
+  review_status: inspiration_only; selected_skill_and_license_reviewed; no_adoption
+  license: "CC BY-SA 4.0"
   access: public_entry_point; dependencies_unchecked
   limitations: not_claim_evidence; full_file_license_security_and_evals_pending
 - id: E11
@@ -2358,8 +2411,8 @@ external_workflow_candidates:
   title: "joelrkohlman/instructional-design"
   url: https://github.com/joelrkohlman/instructional-design
   scope: "ADDIE/SAM; תוצאת חיפוש בלבד; raw חסום"
-  review_status: candidate; no_adoption
-  license: not_checked
+  review_status: inspiration_only; selected_sections_and_license_reviewed; no_adoption
+  license: "MIT"
   access: public_entry_point; dependencies_unchecked
   limitations: not_claim_evidence; full_file_license_security_and_evals_pending
 - id: E12
@@ -2367,8 +2420,8 @@ external_workflow_candidates:
   title: "scibly-dev/skills"
   url: https://github.com/scibly-dev/skills
   scope: "L&D; תוצאת חיפוש בלבד; raw חסום"
-  review_status: candidate; no_adoption
-  license: not_checked
+  review_status: adapt_candidate; selected_skills_and_license_reviewed; no_adoption
+  license: "MIT"
   access: public_entry_point; dependencies_unchecked
   limitations: not_claim_evidence; full_file_license_security_and_evals_pending
 - id: E13
@@ -2376,8 +2429,8 @@ external_workflow_candidates:
   title: "learning-commons-org/agent-skills"
   url: https://github.com/learning-commons-org/agent-skills
   scope: "K-12; תיאור README; התאמה מוגבלת ותלות אפשרית ב-MCP"
-  review_status: candidate; no_adoption
-  license: not_checked
+  review_status: defer; repository_readme_and_license_metadata_reviewed; no_adoption
+  license: "Apache-2.0; individual NOTICE and data terms pending"
   access: public_entry_point; dependencies_unchecked
   limitations: not_claim_evidence; full_file_license_security_and_evals_pending
 coverage:
@@ -2884,6 +2937,9 @@ coverage:
   - R032
   - R033
   - R046
+  - R114
+  - R115
+  - R116
   status: initial_match_not_full_coverage
 - knowledge_id: LS-04
   title: למידה וקוגניציה
@@ -2905,6 +2961,9 @@ coverage:
   - R056
   - R057
   - R063
+  - R114
+  - R115
+  - R116
   status: initial_match_not_full_coverage
 - knowledge_id: LS-06
   title: תרגול וזיכרון
@@ -2974,6 +3033,8 @@ coverage:
   source_ids:
   - R064
   - R096
+  - R115
+  - R116
   status: initial_match_not_full_coverage
 - knowledge_id: LS-12
   title: שימוש ב-AI בהוראה
