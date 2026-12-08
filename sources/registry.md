@@ -566,3 +566,23 @@ UNESCO · policy_guidance · LS-12, X-03
 - R114 — [About 4C/ID](https://sites.google.com/view/4cid/about-4cid) — section_reviewed; הגדרת ארבעה רכיבים; עמוד מידע, לא מחקר יעילות
 - R115 — [Implementing the four-component instructional design model in professional development programs: a systematic review with a focus on teachers](https://doi.org/10.3389/feduc.2025.1631375) — section_reviewed; 55 פריטים; אומדן לפני/אחרי ב-12 מחקרים בלבד, שונות גבוהה וללא בידוד סיבתיות
 - R116 — [The Four-Component Instructional Design (4C/ID) Model in Higher Education: A Systematic Literature Review](https://doi.org/10.53761/dcf7nr70) — screened; תקציר בלבד; 14 מחקרים, רובם מעין ניסויים; לא נבדק PDF
+
+## v0.10 — RB-CX-01 (2026-12-08)
+132 רשומות R; 16 מועמדים חדשים, 3 קיימים נבדקו בסעיפים. YAML קנוני; screened/in_review. כל 12 אשכולות CX ממופים ראשונית, לא כיסוי מלא או אישור טענות. [סקירה](reviews/RB-CX-01.md).
+- R117 — [UX Strategies for Complex-Application Design](https://www.nngroup.com/articles/strategies-complex-application-design/) — התאמת שיטות UX להקשרים מורכבים; מדריך מקצועי, לא מחקר השוואתי ולא אימות שכל השיטות יעילות.
+- R118 — [Table — Design guidelines](https://www.patternfly.org/components/table/design-guidelines/) — טבלאות צפופות, סוגי טבלאות; בחירת צפיפות תלויה במשימות, לא הוכחת יעילות.
+- R119 — [Filters — Design guidelines](https://www.patternfly.org/patterns/filters/design-guidelines/) — סינון תכונות, תוויות, לוגיקה וטריגרים; OR בין ערכי שדה בדוגמה אינו כלל לכל סינון; יש להגדיר AND/OR.
+- R120 — [Bulk selection](https://www.patternfly.org/patterns/bulk-selection/) — בחירה בעמוד נוכחי לעומת כלל העמודים, מנייה; היקף הבחירה חייב להיות מפורש; התמדה אחרי פעולה היא בחירת PatternFly.
+- R121 — [Draft Handling (v1.139)](https://www.sap.com/design-system/fiori-design-web/v1-139/foundations/best-practices/global-patterns/object-handling/draft-handling) — טיוטות, שמירה, נעילות, מחיקה חלקית; גרסה מסוימת, לא טענה שהיא האחרונה; נעילה ומחיקה הן החלטות מימוש.
+- R122 — [What is an Entity Relationship Diagram?](https://www.ibm.com/think/topics/entity-relationship-diagram) — ישויות, מאפיינים, קשרים וקרדינליות; מדריך ספק טכנולוגי; לא כל מודל מוצר הוא סכמת מסד נתונים.
+- R123 — [Role-based access control (RBAC) — Glossary](https://csrc.nist.gov/glossary/term/role_based_access_control) — הגדרות תפקיד והרשאה; מילון המפנה לתקנים; אינו מדריך UI או הוכחת אבטחה.
+- R124 — [Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) — הפרדת UI מאכיפת הרשאה, בדיקת הרשאה והקשר; מדריך אבטחה, לא הכרעה האם להסתיר או להשבית כפתור; נדרש מומחה אבטחה.
+- R125 — [Complete multiple tasks](https://design-system.service.gov.uk/patterns/complete-multiple-tasks/) — רשימת משימות, סטטוס ושגיאות; שירותים ציבוריים; לא כל תהליך מתאים לרשימת משימות.
+- R126 — [Error summary](https://design-system.service.gov.uk/components/error-summary/) — סיכום שגיאות וקישור לשדות; דפוס GOV.UK; התאמה לטופס מרובה שלבים דורשת בדיקה.
+- R127 — [States and transitions in Stately’s editor](https://stately.ai/docs/editor-states-and-transitions) — מצבים, אירועים, מעברים, מצבים התחלתיים וסופיים; תיעוד כלי מסוים; אפשר ללמוד ללא חשבון או שימוש בכלי; לא פורמליזציה מלאה.
+- R128 — [Manage concurrency in Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/concurrency-manage) — התנגשות עדכונים, גרסאות ונעילה; דוגמת Azure Blob בלבד; אינה קובעת UX לפתרון קונפליקט.
+- R129 — [Choosing a chart type](https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type) — סוג תרשים לפי קשר בנתונים, השוואה וקווי בסיס; הנחיות לתקשורת סטטיסטית, לא כל דאשבורד תפעולי.
+- R130 — [Crowdsourcing Graphical Perception: Using Mechanical Turk to Assess Visualization Design](https://idl.uw.edu/papers/crowdsourcing-graphical-perception) — מחקר על תפיסה גרפית ושחזור ניסויים; תקציר בלבד; אין הסקת גודל אפקט או סדר עדיפות מוחלט; PDF linked not reviewed.
+- R131 — [Designing for Long Waits and Interruptions](https://www.nngroup.com/articles/designing-for-waits-and-interruptions/) — המתנה, הפרעות, חזרה למשימה והיסטוריה; מדריך, לא ראיה כמותית; אי אפשר להציג ETA מדויק ללא נתונים.
+- R132 — [Best Practices for Designing SAP Fiori Apps (v1.145)](https://www.sap.com/design-system/fiori-design-web/v1-145/discover/sap-products/sap-s4hana-only/best-practices-for-designing-sap-fiori-apps) — מבנה עמודי רשימה ופרטי אובייקט, דפוסים כלליים; S/4HANA-specific; לא דפוס חובה לכל מערכת; גרסה מצוינת לא נטען שהיא האחרונה.
+- עומק קריאה עודכן: R016/R017/R018.

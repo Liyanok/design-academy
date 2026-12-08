@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.9'
+version: '0.10'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -452,7 +452,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: selected_sections; plateau and expert use, conclusion; not_full_text
   priority: P1
 - id: R017
   parent_source: S04
@@ -470,7 +470,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: selected_sections; five-layer framework and conclusion; not_full_text
   priority: P1
 - id: R018
   parent_source: S13
@@ -488,7 +488,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: selected_sections; table density and placement, sorting and batch actions; not_full_text
   priority: P1
 - id: R019
   parent_source: S09
@@ -2315,6 +2315,389 @@ sources:
   review_date: '2026-12-08'
   review_depth: publisher_abstract_only
   priority: P0
+- id: R117
+  parent_source: null
+  title: "UX Strategies for Complex-Application Design"
+  author: "Kate Kaplan / NN/g"
+  url: https://www.nngroup.com/articles/strategies-complex-application-design/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CX-01
+  - CX-10
+  - CX-12
+  scope: "התאמת שיטות UX להקשרים מורכבים"
+  limitations: "מדריך מקצועי, לא מחקר השוואתי ולא אימות שכל השיטות יעילות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "NN/g copyright; translation and AI reuse not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-07-25"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R118
+  parent_source: null
+  title: "Table — Design guidelines"
+  author: "PatternFly"
+  url: https://www.patternfly.org/components/table/design-guidelines/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-03
+  - CX-06
+  - CX-10
+  scope: "טבלאות צפופות, סוגי טבלאות"
+  limitations: "בחירת צפיפות תלויה במשימות, לא הוכחת יעילות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "MIT license in patternfly-org repository; third-party assets and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R119
+  parent_source: null
+  title: "Filters — Design guidelines"
+  author: "PatternFly"
+  url: https://www.patternfly.org/patterns/filters/design-guidelines/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-04
+  scope: "סינון תכונות, תוויות, לוגיקה וטריגרים"
+  limitations: "OR בין ערכי שדה בדוגמה אינו כלל לכל סינון; יש להגדיר AND/OR"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "MIT license in patternfly-org repository; third-party assets and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R120
+  parent_source: null
+  title: "Bulk selection"
+  author: "PatternFly"
+  url: https://www.patternfly.org/patterns/bulk-selection/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-06
+  - CX-03
+  scope: "בחירה בעמוד נוכחי לעומת כלל העמודים, מנייה"
+  limitations: "היקף הבחירה חייב להיות מפורש; התמדה אחרי פעולה היא בחירת PatternFly"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "MIT license in patternfly-org repository; third-party assets and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R121
+  parent_source: null
+  title: "Draft Handling (v1.139)"
+  author: "SAP Fiori Design Web"
+  url: https://www.sap.com/design-system/fiori-design-web/v1-139/foundations/best-practices/global-patterns/object-handling/draft-handling
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-05
+  - CX-06
+  - CX-09
+  - CX-11
+  scope: "טיוטות, שמירה, נעילות, מחיקה חלקית"
+  limitations: "גרסה מסוימת, לא טענה שהיא האחרונה; נעילה ומחיקה הן החלטות מימוש"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "v1.139"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R122
+  parent_source: null
+  title: "What is an Entity Relationship Diagram?"
+  author: "IBM Think"
+  url: https://www.ibm.com/think/topics/entity-relationship-diagram
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CX-02
+  scope: "ישויות, מאפיינים, קשרים וקרדינליות"
+  limitations: "מדריך ספק טכנולוגי; לא כל מודל מוצר הוא סכמת מסד נתונים"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R123
+  parent_source: null
+  title: "Role-based access control (RBAC) — Glossary"
+  author: "NIST CSRC"
+  url: https://csrc.nist.gov/glossary/term/role_based_access_control
+  evidence_type: institutional_glossary
+  knowledge_ids:
+  - CX-07
+  scope: "הגדרות תפקיד והרשאה"
+  limitations: "מילון המפנה לתקנים; אינו מדריך UI או הוכחת אבטחה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R124
+  parent_source: null
+  title: "Authorization Cheat Sheet"
+  author: "OWASP"
+  url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+  evidence_type: security_practice_guide
+  knowledge_ids:
+  - CX-07
+  scope: "הפרדת UI מאכיפת הרשאה, בדיקת הרשאה והקשר"
+  limitations: "מדריך אבטחה, לא הכרעה האם להסתיר או להשבית כפתור; נדרש מומחה אבטחה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "CC BY-SA 4.0 per OWASP project page; attribution/share-alike apply to adaptations; AI corpus not assessed"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living document"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R125
+  parent_source: null
+  title: "Complete multiple tasks"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/patterns/complete-multiple-tasks/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-05
+  - CX-09
+  scope: "רשימת משימות, סטטוס ושגיאות"
+  limitations: "שירותים ציבוריים; לא כל תהליך מתאים לרשימת משימות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "OGL v3.0 general notice; specific asset exclusions and AI reuse not checked"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R126
+  parent_source: null
+  title: "Error summary"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/components/error-summary/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-05
+  scope: "סיכום שגיאות וקישור לשדות"
+  limitations: "דפוס GOV.UK; התאמה לטופס מרובה שלבים דורשת בדיקה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "OGL v3.0 general notice; specific asset exclusions and AI reuse not checked"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R127
+  parent_source: null
+  title: "States and transitions in Stately’s editor"
+  author: "Stately"
+  url: https://stately.ai/docs/editor-states-and-transitions
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - CX-09
+  scope: "מצבים, אירועים, מעברים, מצבים התחלתיים וסופיים"
+  limitations: "תיעוד כלי מסוים; אפשר ללמוד ללא חשבון או שימוש בכלי; לא פורמליזציה מלאה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: optional_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living document"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R128
+  parent_source: null
+  title: "Manage concurrency in Blob Storage"
+  author: "Microsoft Learn"
+  url: https://learn.microsoft.com/en-us/azure/storage/blobs/concurrency-manage
+  evidence_type: technical_documentation
+  knowledge_ids:
+  - CX-11
+  scope: "התנגשות עדכונים, גרסאות ונעילה"
+  limitations: "דוגמת Azure Blob בלבד; אינה קובעת UX לפתרון קונפליקט"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R129
+  parent_source: null
+  title: "Choosing a chart type"
+  author: "Office for National Statistics"
+  url: https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CX-08
+  scope: "סוג תרשים לפי קשר בנתונים, השוואה וקווי בסיס"
+  limitations: "הנחיות לתקשורת סטטיסטית, לא כל דאשבורד תפעולי"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "OGL v3.0 general notice; specific asset exclusions and AI reuse not checked"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R130
+  parent_source: null
+  title: "Crowdsourcing Graphical Perception: Using Mechanical Turk to Assess Visualization Design"
+  author: "Heer & Bostock"
+  url: https://idl.uw.edu/papers/crowdsourcing-graphical-perception
+  evidence_type: peer_reviewed_empirical
+  knowledge_ids:
+  - CX-08
+  scope: "מחקר על תפיסה גרפית ושחזור ניסויים"
+  limitations: "תקציר בלבד; אין הסקת גודל אפקט או סדר עדיפות מוחלט; PDF linked not reviewed"
+  access: public_abstract; full_text_not_reviewed
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_only
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2010"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R131
+  parent_source: null
+  title: "Designing for Long Waits and Interruptions"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/designing-for-waits-and-interruptions/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CX-12
+  - CX-11
+  - CX-10
+  scope: "המתנה, הפרעות, חזרה למשימה והיסטוריה"
+  limitations: "מדריך, לא ראיה כמותית; אי אפשר להציג ETA מדויק ללא נתונים"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "NN/g copyright; translation and AI reuse not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2021 (indexed metadata)"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R132
+  parent_source: null
+  title: "Best Practices for Designing SAP Fiori Apps (v1.145)"
+  author: "SAP Fiori Design Web"
+  url: https://www.sap.com/design-system/fiori-design-web/v1-145/discover/sap-products/sap-s4hana-only/best-practices-for-designing-sap-fiori-apps
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-01
+  - CX-02
+  - CX-03
+  - CX-05
+  - CX-09
+  scope: "מבנה עמודי רשימה ופרטי אובייקט, דפוסים כלליים"
+  limitations: "S/4HANA-specific; לא דפוס חובה לכל מערכת; גרסה מצוינת לא נטען שהיא האחרונה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "rights not fully checked; link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "v1.145"
+  approval_status: in_review
+  review_due: '2027-03-08'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -2740,62 +3123,93 @@ coverage:
   source_ids:
   - R016
   - R017
+  - R117
+  - R132
   status: initial_match_not_full_coverage
 - knowledge_id: CX-02
   title: מודל נתונים למעצבים
-  source_ids: []
-  status: gap
+  source_ids:
+  - R122
+  - R132
+  status: initial_match_not_full_coverage
 - knowledge_id: CX-03
   title: טבלאות עתירות מידע
   source_ids:
   - R018
   - R020
+  - R118
+  - R120
+  - R132
   status: initial_match_not_full_coverage
 - knowledge_id: CX-04
   title: חיפוש וסינון
   source_ids:
   - R020
+  - R119
   status: initial_match_not_full_coverage
 - knowledge_id: CX-05
   title: טפסים ותהליכים מורכבים
   source_ids:
   - R021
   - R044
+  - R121
+  - R125
+  - R126
+  - R132
   status: initial_match_not_full_coverage
 - knowledge_id: CX-06
   title: פעולות על רשומות
   source_ids:
   - R018
   - R020
+  - R118
+  - R120
+  - R121
   status: initial_match_not_full_coverage
 - knowledge_id: CX-07
   title: תפקידים והרשאות
-  source_ids: []
-  status: gap
+  source_ids:
+  - R123
+  - R124
+  status: initial_match_not_full_coverage
 - knowledge_id: CX-08
   title: Dashboards וויזואליזציה
   source_ids:
   - R014
   - R019
+  - R129
+  - R130
   status: initial_match_not_full_coverage
 - knowledge_id: CX-09
   title: Workflows ותהליכי סטטוס
-  source_ids: []
-  status: gap
+  source_ids:
+  - R121
+  - R125
+  - R127
+  - R132
+  status: initial_match_not_full_coverage
 - knowledge_id: CX-10
   title: התאמה למשתמשים מנוסים
   source_ids:
   - R016
+  - R117
+  - R118
+  - R131
   status: initial_match_not_full_coverage
 - knowledge_id: CX-11
   title: זמן אמת ועבודה משותפת
-  source_ids: []
-  status: gap
+  source_ids:
+  - R121
+  - R128
+  - R131
+  status: initial_match_not_full_coverage
 - knowledge_id: CX-12
   title: תכנון תפעולי מתקדם
   source_ids:
   - R016
   - R017
+  - R117
+  - R131
   status: initial_match_not_full_coverage
 - knowledge_id: AX-01
   title: יסודות הכלה

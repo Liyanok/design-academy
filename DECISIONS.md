@@ -53,3 +53,6 @@ Continuation authorized after RB-LS-03; no blanket approval. Proposed LXD, train
 
 ## Workstream 01 — KM-08 review proposal (2026-12-08)
 No new approved methodology or license decision. Recommend limited planning only; keep knowledge in_review, no external Skill adoption. Continue pilot-critical professional evidence before Skill release. D14/D15 unchanged.
+
+
+- Workstream 03 RB-CX-01 (2026-12-08): source discovery under D02/D13/DA-006, no new approved decision. [Review](sources/reviews/RB-CX-01.md) distinguishes implementation patterns and empirical/technical sources; all candidates in_review.

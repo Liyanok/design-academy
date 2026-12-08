@@ -229,3 +229,8 @@ Reviewed public product documentation for eight products, distinguishing documen
 
 ## 2026-12-08 — KM-08 cross-review
 Reviewed twelve draft entries and checked 55 explicit claim IDs, 42 review IDs and 113 source IDs in prior snapshot; no duplicates or missing explicit R references. Found a 4C/ID documentation gap vs approved methodology; supplemented with primary framework and review, avoiding causal overstatement. Checked four pedagogical candidates' selected files/license metadata; Scibly potential adaptation, Manning/Kohlman inspiration only, Learning Commons deferred. No copying, installation or new paid tools. YAML parser not run; open evidence/rights/pilot gaps retained. [Audit](docs/research/KM-08-cross-review.md).
+
+
+## 2026-12-08 — Workstream 03: Enterprise UX source discovery
+- Read current knowledge map/registry; addressed CX-02/07/09/11 initial gaps, strengthened tables, bulk selection, filters, chart selection, expert workflows and interruptions. R117–R132 added, preserved 116 prior IDs. Compared PatternFly/Carbon/SAP and separated data model, business states, authorization and concurrency from UI appearance. NIST/OWASP and Azure technical references are mentor/AI candidates, not mandatory coding content. ONS chart guidance and UW study abstract distinguished. Cleveland/McGill publisher access failed; no results claimed.
+- [RB-CX-01](sources/reviews/RB-CX-01.md) records sections, access, rights, limits. 132 unique IDs and all 12 CX coverage entries checked structurally; no full parser, independent review, claims or lessons. No paid dependency. Next: targeted full-text and Hebrew sources, product discovery/research and remaining pilot gaps with 01.
