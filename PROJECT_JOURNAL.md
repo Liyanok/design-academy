@@ -167,3 +167,11 @@
 ## 7. סנכרון התשתית
 
 גרסה 0.3 משקפת את ההחלטות המאוחרות בתשתית הניהול. רשומות קודמות מתארות את המצב בעת כתיבתן, ולא את המצב הנוכחי. ראו DECISIONS.md ו-PROJECT_STATUS.md למצב העדכני.
+
+
+## 2026-12-08 — Workstream 02: curriculum scope and sequencing
+- Approved requirements: 2–3 months, Figma from zero, explicit transition from graphic design to UI, visual craft as a core competency, multiple design systems and transferable principles, at least one reverse-engineering exercise. Do not automatically elevate user suggestions into curriculum pillars.
+- Alternatives: tool-first and UX-first blocks vs. parallel progressively integrated skills; chose latter as draft. Four standalone reverse-engineering projects vs. one targeted exercise plus transfer task; recommended latter to limit repetition and fixation.
+- Evidence: CMU learning principles, cognitive-load and guidance-fading literature, design-fixation meta-analysis and official Figma beginner curriculum (links in docs/curriculum.md). Evidence supports general instructional principles, not the precise hours or a measured effect in this UI course.
+- Draft output: docs/curriculum.md v0.2; 15 competency domains, CF levels distinguished from knowledge-map levels, dependencies and 9 modules totaling 300 hours. Duration range is approved; 300 hours and module structure are estimates, not approved or validated. No lessons or website design produced.
+- Next: measurable unit objectives, prioritization and detailed workload; coordinate with workstreams 01/03/04 for claim review and teaching/assessment design. Pilot candidate remains open.
