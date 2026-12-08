@@ -1,0 +1,1737 @@
+project: Design Academy
+decision_id: DA-005
+version: '0.1'
+date: '2026-12-08'
+status: approved_inventory
+knowledge_map: DA-004 v0.1 approved
+note: screened = מקור אותר ונבדקה התאמה ראשונית על סמך דף או תוצאת חיפוש; לא אימות ברמת הטענה. אין אישור הפצה של
+  מקור.
+priorities:
+  P0: נדרש לבניית סילבוס ותשתית
+  P1: לסקירה לפני שימוש בנושא
+  P2: משלים
+source_indexes:
+- id: S01
+  title: ACM HCI CS2023
+  url: https://csed.acm.org/hci-cs-core/
+  prior_map_status: נסקר
+  role: discovery_index; not claim evidence
+- id: S02
+  title: Skills England UX professional
+  url: https://occupational-maps.skillsengland.education.gov.uk/maps/occupation/OCC0470
+  prior_map_status: נסקר; מסגרת בוגרים, לא סילבוס למתחילים
+  role: discovery_index; not claim evidence
+- id: S03
+  title: UXPA Usability Body of Knowledge
+  url: https://www.usabilitybok.org/methods/
+  prior_map_status: נסקר; רישיון CC BY-SA 3.0 לתוכן המאגר, נדרש טיפול אם מעתיקים
+  role: discovery_index; not claim evidence
+- id: S04
+  title: Nielsen Norman Group
+  url: https://www.nngroup.com/articles/
+  prior_map_status: מועמד לאימות לפי מאמר
+  role: discovery_index; not claim evidence
+- id: S05
+  title: GOV.UK User Research
+  url: https://www.gov.uk/service-manual/user-research
+  prior_map_status: נסקר ברמת אינדקס
+  role: discovery_index; not claim evidence
+- id: S06
+  title: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S07
+  title: Design Council
+  url: https://www.designcouncil.org.uk/resources/framework-for-innovation
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S08
+  title: Ant Design
+  url: https://ant.design/docs/spec/overview/
+  prior_map_status: נסקר
+  role: discovery_index; not claim evidence
+- id: S09
+  title: IBM Carbon
+  url: https://carbondesignsystem.com/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S10
+  title: Material Design
+  url: https://m3.material.io/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S11
+  title: Apple HIG
+  url: https://developer.apple.com/design/human-interface-guidelines/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S12
+  title: GOV.UK Design System
+  url: https://design-system.service.gov.uk/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S13
+  title: Carbon Data Table
+  url: https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines
+  prior_map_status: אותר ברמת תיעוד רכיב
+  role: discovery_index; not claim evidence
+- id: S14
+  title: WCAG 2.2
+  url: https://www.w3.org/TR/WCAG22/
+  prior_map_status: נסקר ברמת תקן; דרישות פרטניות בהמשך
+  role: discovery_index; not claim evidence
+- id: S15
+  title: WAI ARIA APG
+  url: https://www.w3.org/WAI/ARIA/apg/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S16
+  title: W3C Internationalization
+  url: https://www.w3.org/International/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S17
+  title: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma
+  prior_map_status: אותר מדריך Auto Layout; נושאים נוספים בהמשך
+  role: discovery_index; not claim evidence
+- id: S18
+  title: Owl-Listener Designer Skills
+  url: https://github.com/Owl-Listener/designer-skills/blob/main/INDEX.md
+  prior_map_status: נסקר ברמת אינדקס; אינו ראיה עצמאית
+  role: discovery_index; not claim evidence
+- id: S19
+  title: Senior PD Workshop
+  url: https://danielboaron23.github.io/senior-pd-workshop-kit/guide.html
+  prior_map_status: מועמד לתהליך עבודה מהסקירה הקודמת
+  role: discovery_index; not claim evidence
+- id: S20
+  title: CMU Learning Principles
+  url: https://www.cmu.edu/teaching/principles/learning.html
+  prior_map_status: נסקר ברמת מסגרת
+  role: discovery_index; not claim evidence
+- id: S21
+  title: CMU Course Design
+  url: https://www.cmu.edu/teaching/designteach/design/
+  prior_map_status: אותר
+  role: discovery_index; not claim evidence
+- id: S22
+  title: IES WWC practice guide
+  url: https://ies.ed.gov/ncee/wwc/PracticeGuide/1
+  prior_map_status: אותר; יש לבחון התאמה להכשרת מבוגרים
+  role: discovery_index; not claim evidence
+- id: S23
+  title: CAST UDL
+  url: https://udlguidelines.cast.org/
+  prior_map_status: מועמד
+  role: discovery_index; not claim evidence
+- id: S24
+  title: else Four Pillars
+  url: https://github.com/hanigirl/else-4-pillars-inspiration
+  prior_map_status: מועמד לשיטה, לא ראיה מדעית
+  role: discovery_index; not claim evidence
+- id: S25
+  title: Wondelai Skills
+  url: https://github.com/wondelai/skills
+  prior_map_status: מועמד לבחינת פרשנות ספרותית
+  role: discovery_index; not claim evidence
+sources:
+- id: R001
+  parent_source: S01
+  title: HCI CS Core
+  author: ACM/IEEE-CS/AAAI CS2023
+  url: https://csed.acm.org/hci-cs-core/
+  evidence_type: academic_framework
+  knowledge_ids:
+  - HF-01
+  - HF-02
+  - UR-01
+  - UR-09
+  - X-01
+  - X-03
+  - LS-02
+  scope: מיפוי יסודות HCI ואחריות מקצועית
+  limitations: מסגרת למדעי המחשב, לא תוכנית UX למתחיל
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R002
+  parent_source: S02
+  title: Digital user experience (UX) professional
+  author: Skills England
+  url: https://occupational-maps.skillsengland.education.gov.uk/maps/occupation/OCC0470
+  evidence_type: competency_framework
+  knowledge_ids:
+  - LS-02
+  - HF-01
+  - PD-12
+  - X-02
+  scope: מיפוי מיומנויות ותפקידים
+  limitations: מסגרת בריטית מקצועית, לא רף חובה למתחיל בישראל
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R003
+  parent_source: S04
+  title: The Definition of User Experience (UX)
+  author: Nielsen Norman Group
+  url: https://www.nngroup.com/articles/definition-user-experience/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-01
+  scope: הגדרת UX והיקפו
+  limitations: הגדרה מקצועית, לא מחקר השוואתי
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R004
+  parent_source: S04
+  title: 10 Usability Heuristics for User Interface Design
+  author: Jakob Nielsen / NN/g
+  url: https://www.nngroup.com/articles/ten-usability-heuristics/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-07
+  - HF-04
+  - HF-09
+  - PD-09
+  scope: כללי ביקורת שימושיות
+  limitations: היוריסטיקות אינן תקן או בדיקת משתמשים; לבדוק הרשאות לשימוש באיורים
+  access: public_web; no_new_purchase_identified
+  license: attribution_requested_on_page; other_rights_unchecked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R005
+  parent_source: S04
+  title: Mental Models and User Experience Design
+  author: NN/g
+  url: https://www.nngroup.com/articles/mental-models/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-05
+  scope: ציפיות ומודלים מנטליים
+  limitations: דוגמאות אינן ממצאים על קהל היעד שלנו
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R006
+  parent_source: S04
+  title: When to Use Which User-Experience Research Methods
+  author: NN/g
+  url: https://www.nngroup.com/articles/which-ux-research-methods/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-01
+  - UR-04
+  - UR-05
+  - UR-08
+  - UR-11
+  scope: בחירת שיטה לפי שאלה וסוג נתונים
+  limitations: לא פרוטוקול מלא או הנחיה לקביעת גודל מדגם
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R007
+  parent_source: S05
+  title: Plan a round of user research
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/user-research/plan-round-of-user-research
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-01
+  - UR-03
+  scope: תכנון מחקר, הנחות, גיוס והסכמה
+  limitations: המלצות שירות ציבורי בריטי; להתאים למשימה
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R008
+  parent_source: S05
+  title: Using in-depth interviews
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/user-research/using-in-depth-interviews
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-04
+  scope: הכנת ריאיון וביצועו
+  limitations: לא תחליף להכשרה במחקר איכותני
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R009
+  parent_source: S05
+  title: Getting informed consent for user research
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-03
+  - X-01
+  scope: הסכמה מדעת והסבר למשתתף
+  limitations: לא קביעה משפטית לישראל
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R010
+  parent_source: S05
+  title: Using moderated usability testing
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-09
+  - PD-07
+  scope: בדיקות משימות ואבות טיפוס
+  limitations: אינו מצדיק מדגם קבוע או תוקף כמותי
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R011
+  parent_source: S04
+  title: 'Heuristic Evaluations: How to Conduct'
+  author: NN/g
+  url: https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-10
+  - UI-12
+  scope: הערכת מומחים ותיעוד בעיות
+  limitations: דורש ידע והקשר; אינו מחקר משתמשים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R012
+  parent_source: S07
+  title: Framework for Innovation
+  author: Design Council
+  url: https://www.designcouncil.org.uk/resources/framework-for-innovation
+  evidence_type: professional_framework
+  knowledge_ids:
+  - HF-02
+  - PD-01
+  - PD-02
+  - PD-06
+  scope: Double Diamond וחקירת חלופות
+  limitations: לא תהליך לינארי או מרשם לכל משימה
+  access: public_web; no_new_purchase_identified
+  license: CC BY 4.0 stated for framework
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R013
+  parent_source: S04
+  title: User Journeys vs. User Flows
+  author: NN/g
+  url: https://www.nngroup.com/articles/user-journeys-vs-user-flows/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-07
+  - PD-05
+  - PD-13
+  scope: הבחנה בין מסע משתמש לזרימה
+  limitations: מפות צריכות להתבסס על ראיות ולא על דמיון
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R014
+  parent_source: S06
+  title: How to set performance metrics for your service
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-01
+  - PD-11
+  - CX-08
+  scope: בחירת מדדי הצלחה והצלבה עם מחקר
+  limitations: מדדי שירות ציבורי אינם מדדי מוצר אוניברסליים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R015
+  parent_source: S04
+  title: 5 Principles of Visual Design in UX
+  author: NN/g
+  url: https://www.nngroup.com/articles/principles-visual-design/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-03
+  - UI-01
+  - UI-03
+  - UI-04
+  scope: עקרונות עיצוב חזותי
+  limitations: אינו מקור מספק לכל פסיכולוגיית התפיסה או תורת הצבע
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R016
+  parent_source: S04
+  title: 8 Design Guidelines for Complex Applications
+  author: NN/g
+  url: https://www.nngroup.com/articles/complex-application-design/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CX-01
+  - CX-10
+  - CX-12
+  - PD-08
+  scope: דפוסים למערכות מורכבות ומשתמשים מומחים
+  limitations: התאמה לסביבת העבודה דורשת מחקר
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R017
+  parent_source: S04
+  title: 'Application Complexity: A 5-Layer Framework'
+  author: NN/g
+  url: https://www.nngroup.com/articles/complex-application-design-framework/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - CX-01
+  - CX-12
+  - HF-10
+  scope: מורכבות משימה, סביבה וארגון
+  limitations: מסגרת ניתוח, לא מדד אובייקטיבי מוחלט
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R018
+  parent_source: S13
+  title: Data table – Guidelines
+  author: IBM Carbon Design System
+  url: https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-03
+  - CX-06
+  - UI-07
+  scope: דפוסי טבלאות ופעולות
+  limitations: תלוי מערכת וגרסה; אינו הוכחת שימושיות
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R019
+  parent_source: S09
+  title: Data visualization – Overview
+  author: IBM Carbon Design System
+  url: https://www.carbondesignsystem.com/building-blocks/data-visualization/overview
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-08
+  scope: נקודת כניסה להצגת נתונים
+  limitations: נדרשים מחקרים והנחיות תרשימים ספציפיים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R020
+  parent_source: S08
+  title: Table
+  author: Ant Design
+  url: https://ant.design/components/table/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-03
+  - CX-04
+  - CX-06
+  - UI-07
+  scope: יכולות טבלה, מיון, סינון ובחירה
+  limitations: תיעוד מימוש, לא דרישה לעיצוב
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R021
+  parent_source: S08
+  title: Form
+  author: Ant Design
+  url: https://ant.design/components/form/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-05
+  - CW-03
+  - UI-08
+  scope: טפסים, ולידציה, תלות ושדות דינמיים
+  limitations: תלוי גרסת רכיב; לא מחקר על משתמשים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R022
+  parent_source: S14
+  title: Web Content Accessibility Guidelines (WCAG) 2.2
+  author: W3C
+  url: https://www.w3.org/TR/2024/REC-WCAG22-20241212/
+  evidence_type: standard
+  knowledge_ids:
+  - AX-01
+  - AX-02
+  - AX-03
+  - AX-04
+  - AX-05
+  - AX-06
+  - AX-07
+  - AX-11
+  scope: קריטריונים נורמטיביים לנגישות Web, מהדורת 2024-12-12
+  limitations: יש לבדוק כל קריטריון ותחולתו; לא חוות דעת משפטית או הצהרת תאימות
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R023
+  parent_source: S15
+  title: ARIA Authoring Practices Guide
+  author: W3C WAI
+  url: https://www.w3.org/WAI/ARIA/apg/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-04
+  - AX-05
+  - AX-11
+  - UI-08
+  scope: התנהגות רכיבים וסמנטיקה נגישה
+  limitations: מדריך לא נורמטיבי; דורש בדיקות בפועל
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R024
+  parent_source: S14
+  title: Evaluating Web Accessibility Overview
+  author: W3C WAI
+  url: https://www.w3.org/WAI/test-evaluate/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - AX-10
+  scope: שיטות וכלים לבדיקת נגישות
+  limitations: בדיקה אוטומטית אינה מוכיחה תאימות
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R025
+  parent_source: S16
+  title: Structural markup and right-to-left text in HTML
+  author: W3C Internationalization
+  url: https://www.w3.org/International/questions/qa-html-dir
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-08
+  - UI-06
+  scope: כיוון מסמך ותכונות לוגיות
+  limitations: לא מספק לבדו הכרעות mirroring של אייקונים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R026
+  parent_source: S16
+  title: Inline markup and bidirectional text in HTML
+  author: W3C Internationalization
+  url: https://www.w3.org/International/articles/inline-bidi-markup/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-08
+  - CW-07
+  scope: טקסט דו-כיווני משולב
+  limitations: נדרש לבדוק תרחישי עברית אמיתיים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R027
+  parent_source: null
+  title: המדריך לאפיון השפה הממשלתית
+  author: מערך הדיגיטל הלאומי
+  url: https://harhayeda.gov.il/guides-digital-transformation/language-characterization-guide/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-01
+  - CW-06
+  - CW-07
+  scope: כתיבה דיגיטלית בהירה בעברית
+  limitations: נסקר דף הנחיתה בלבד; מדריך מלא דורש סקירה ורישיון
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  priority: P1
+- id: R028
+  parent_source: null
+  title: איך לכתוב שירות דיגיטלי ציבורי
+  author: Campus IL / מערך הדיגיטל
+  url: https://campus.gov.il/course/digitalil-gov-digitalil-microcopyforgovil-he/
+  evidence_type: course_reference
+  knowledge_ids:
+  - CW-01
+  - CW-03
+  - CW-04
+  - CW-07
+  scope: חומר למידה משלים בעברית
+  limitations: נסקרה תוכנית הקורס, לא תוכנו המלא; תנאי הרשמה והפצה לבדיקה
+  access: public_course_listing; enrollment_terms_unchecked
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  priority: P2
+- id: R029
+  parent_source: S06
+  title: Use clear language
+  author: GOV.UK
+  url: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/clear-language/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-01
+  - CW-02
+  - CW-06
+  scope: כתיבה פשוטה ובהירה
+  limitations: התאמה לעברית ולמוצרים שאינם שירות ציבורי
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R030
+  parent_source: S12
+  title: Error message
+  author: GOV.UK Design System
+  url: https://design-system.service.gov.uk/components/error-message/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-03
+  - CW-04
+  - PD-09
+  scope: הודעות שגיאה על קלט משתמש
+  limitations: לא מיועד לכל שגיאת מערכת; דפוס תלוי הקשר
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R031
+  parent_source: S20
+  title: Learning Principles
+  author: CMU Eberly Center
+  url: https://www.cmu.edu/teaching/principles/learning.html
+  evidence_type: research_synthesis
+  knowledge_ids:
+  - LS-01
+  - LS-04
+  - LS-05
+  - LS-08
+  - LS-09
+  scope: ידע קודם, ארגון ידע, תרגול, משוב ומוטיבציה
+  limitations: סינתזה פדגוגית; לא הוכחה לכל יישום בהכשרת מעצבים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R032
+  parent_source: S21
+  title: Learning Objectives
+  author: CMU Eberly Center
+  url: https://www.cmu.edu/teaching/designteach/syllabus/newcourse/learningobjectives.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-02
+  - LS-03
+  scope: ניסוח מטרות מדידות
+  limitations: יעד מדיד אינו בהכרח יעד איכותי; נדרשת התאמה לתפקיד
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R033
+  parent_source: S21
+  title: Align Assessments, Objectives, Instructional Strategies
+  author: CMU Eberly Center
+  url: https://www.cmu.edu/teaching/assessment/basics/alignment.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-03
+  - LS-07
+  scope: התאמת הוראה והערכה למטרות
+  limitations: אינו מחוון להערכת עיצוב בפני עצמו
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R034
+  parent_source: S21
+  title: Creating and Using Rubrics
+  author: CMU Eberly Center
+  url: https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-07
+  - LS-08
+  scope: מחוונים וקריטריונים למשוב
+  limitations: דורש תיקוף וכיול למטלות עיצוב
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R035
+  parent_source: null
+  title: Teaching the science of learning
+  author: Weinstein, Madan & Sumeracki (2018)
+  url: https://doi.org/10.1186/s41235-017-0087-y
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-05
+  - LS-06
+  - LS-09
+  scope: אסטרטגיות למידה מבוססות מחקר
+  limitations: לא כל אסטרטגיה יעילה באותה מידה בכל הקשר; לבחון העברה לעיצוב
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R036
+  parent_source: null
+  title: A Meta-Analysis of Ten Learning Techniques
+  author: Donoghue & Hattie (2021)
+  url: https://doi.org/10.3389/feduc.2021.581216
+  evidence_type: peer_reviewed_meta_analysis
+  knowledge_ids:
+  - LS-06
+  - LS-09
+  scope: השוואת אסטרטגיות למידה ותרגול
+  limitations: תוצאות משתנות לפי חומר ומשימת הערכה; אין להסיק לו״ז קבוע
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R037
+  parent_source: S22
+  title: Organizing Instruction and Study to Improve Student Learning
+  author: Institute of Education Sciences / WWC
+  url: https://ies.ed.gov/ncee/WWC/PracticeGuide/1
+  evidence_type: evidence_based_guide
+  knowledge_ids:
+  - LS-04
+  - LS-05
+  - LS-06
+  scope: המלצות לארגון הוראה ולמידה
+  limitations: נסקר דף המדריך בלבד, לא PDF; לבדוק תחולה להכשרת מבוגרים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  priority: P0
+- id: R038
+  parent_source: S23
+  title: Universal Design for Learning Guidelines
+  author: CAST
+  url: https://udlguidelines.cast.org/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - LS-10
+  - AX-01
+  scope: הפחתת חסמים ודרכי ייצוג ומעורבות
+  limitations: לא הוכחה שכל בחירה משפרת למידה; לא תיאוריית סגנונות למידה
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R039
+  parent_source: S17
+  title: Guide to auto layout in Figma
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-04
+  - UI-06
+  - UI-11
+  scope: עבודה עם Auto Layout
+  limitations: יכולות תלויות גרסה; לא תחליף לידע בעיצוב
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R040
+  parent_source: S04
+  title: 'Card Sorting: Uncover Users’ Mental Models'
+  author: NN/g
+  url: https://www.nngroup.com/articles/card-sorting-definition/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-08
+  - PD-04
+  scope: ארגון מידע באמצעות מיון כרטיסים
+  limitations: לא מחליף בדיקת ניווט או מחקר על משימות
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R041
+  parent_source: S05
+  title: Managing user research data and participant privacy
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/user-research/managing-user-research-data-participant-privacy
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-03
+  - X-01
+  scope: פרטיות וטיפול בנתוני מחקר
+  limitations: הקשר משפטי בריטי, לא ייעוץ מקומי
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R042
+  parent_source: S04
+  title: 'Qualitative User-Research Methods: An Overview'
+  author: NN/g
+  url: https://www.nngroup.com/articles/qual-research-methods/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-04
+  - UR-06
+  scope: שיטות איכותניות ועיבוד שיטתי
+  limitations: היקף סקירה, לא הדרכה מלאה לניתוח תמות
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R043
+  parent_source: S04
+  title: 'Quantitative User-Research Methodologies: An Overview'
+  author: NN/g
+  url: https://www.nngroup.com/articles/quantitative-user-research-methods/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-05
+  - UR-11
+  scope: בחירת שיטה כמותית
+  limitations: נדרשת הרחבה בסטטיסטיקה ותוקף
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R044
+  parent_source: S12
+  title: Patterns
+  author: GOV.UK Design System
+  url: https://design-system.service.gov.uk/patterns/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - PD-08
+  - CW-03
+  - CX-05
+  scope: דפוסי משימות וטפסים
+  limitations: נסקר אינדקס; כל דפוס ייבדק בנפרד
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  priority: P1
+- id: R045
+  parent_source: S06
+  title: Understand users and their needs
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs
+  evidence_type: practice_guide
+  knowledge_ids:
+  - HF-02
+  - PD-01
+  - UR-01
+  scope: הבנת צרכים והקשר שימוש
+  limitations: תקן שירות בריטי, לא חובה מקומית
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R046
+  parent_source: S21
+  title: Design Your Course
+  author: CMU Eberly Center
+  url: https://www.cmu.edu/teaching/designteach/design/index.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-01
+  - LS-02
+  - LS-03
+  scope: תכנון הקורס כמכלול
+  limitations: מדריך כניסה; נדרש לפתח מפה ייעודית
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R047
+  parent_source: S06
+  title: Using performance data to improve your service
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/measuring-success/using-data-to-improve-your-service-an-introduction
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-11
+  scope: שיפור באמצעות נתוני ביצוע ומחקר
+  limitations: העברה ללמידה היא אנלוגיה בלבד; LS-11 דורש מקור פדגוגי נוסף
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R048
+  parent_source: null
+  title: Signifiers, not affordances
+  author: Don Norman
+  url: https://jnd.org/signifiers-not-affordances/
+  evidence_type: primary_author_essay
+  knowledge_ids:
+  - HF-06
+  scope: הבחנה בין affordance ל-signifier
+  limitations: מאמר מושגי, לא ניסוי מבוקר
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R049
+  parent_source: S04
+  title: UX Research Cheat Sheet
+  author: NN/g
+  url: https://www.nngroup.com/articles/ux-research-cheat-sheet/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-02
+  - UR-01
+  scope: מיפוי מחקר מתחרים ופעילויות מחקר
+  limitations: אינדקס ולא פרוטוקול מחקר השוואתי
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+- id: R050
+  parent_source: S06
+  title: Writing user stories
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/agile-delivery/writing-user-stories
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-03
+  - PD-12
+  - X-02
+  scope: הגדרת צורכי משתמש בסיפורי משתמש
+  limitations: תוצר agile אינו תחליף למחקר
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R051
+  parent_source: S06
+  title: Deciding on priorities
+  author: GOV.UK Service Manual
+  url: https://www.gov.uk/service-manual/agile-delivery/deciding-on-priorities
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-10
+  scope: תעדוף עבודה ושיפור מתמשך
+  limitations: שיטות תעדוף תלויות בהקשר ובנתונים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R052
+  parent_source: S04
+  title: Design Systems 101
+  author: NN/g
+  url: https://www.nngroup.com/articles/design-systems-101/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-13
+  scope: מבנה מערכת עיצוב וניהולה
+  limitations: לא מפרט מערכת או ראיה ליעילות של רכיב מסוים
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R053
+  parent_source: S08
+  title: Icons
+  author: Ant Design
+  url: https://ant.design/docs/spec/icon/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-05
+  scope: עקרונות אייקונים במערכת Ant
+  limitations: שפה ויזואלית מסוימת, לא כלל אוניברסלי
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P1
+- id: R054
+  parent_source: null
+  title: Guidance for generative AI in education and research
+  author: UNESCO
+  url: https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research?hub=800
+  evidence_type: policy_guidance
+  knowledge_ids:
+  - LS-12
+  - X-03
+  scope: הנחיות לשימוש אחראי ב-AI בהוראה
+  limitations: נסקר דף פרסום בלבד; נדרשת קריאה מלאה לפני יישום
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  priority: P2
+- id: R055
+  parent_source: null
+  title: Evaluating Sources
+  author: University of South Carolina Upstate Library
+  url: https://uscupstate.libguides.com/c.php?g=667010&p=10073172
+  evidence_type: practice_guide
+  knowledge_ids:
+  - X-05
+  - UR-02
+  - X-06
+  scope: בדיקת מקור, קריאה רוחבית ומעקב למקור מקורי
+  limitations: שיטת סינון אינה ערובה לאמת; נדרשת סקירה מקצועית נוספת
+  access: public_web; no_new_purchase_identified
+  license: not_checked
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  priority: P0
+external_workflow_candidates:
+- id: E01
+  parent_source: S18
+  title: Owl-Listener Designer Skills
+  url: https://github.com/Owl-Listener/designer-skills/blob/main/INDEX.md
+  scope: מיפוי ותהליכי עבודה
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E02
+  parent_source: S25
+  title: Wondelai Skills
+  url: https://github.com/wondelai/skills
+  scope: פרשנות ספרותית לבחינה
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E03
+  parent_source: S19
+  title: Senior PD Workshop Guide
+  url: https://danielboaron23.github.io/senior-pd-workshop-kit/guide.html
+  scope: Triage, רכיבים, Evals
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E04
+  parent_source: S24
+  title: else Four Pillars
+  url: https://github.com/hanigirl/else-4-pillars-inspiration
+  scope: מחקר השראות
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E05
+  parent_source: null
+  title: Torq Research Agents
+  url: https://hanigirl.github.io/torq-deck/torq2/
+  scope: הפרדת שלבי מחקר
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E06
+  parent_source: null
+  title: Claude Skills Workshop
+  url: https://danielboaron23.github.io/senior-pd-workshop-kit/course/workshop-skills.html
+  scope: מבנה Skill
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E07
+  parent_source: null
+  title: Claude Skills for Designers
+  url: https://claude-skills-designers.vercel.app/
+  scope: גילוי Skills
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E08
+  parent_source: null
+  title: Designers Build Summary
+  url: https://danielboaron23.github.io/designers-build-summary/
+  scope: הכשרה עתידית ב-AI
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E09
+  parent_source: null
+  title: Design AI UI Resources
+  url: https://designai-ui-resources.vercel.app/
+  scope: ספריית משאבים
+  review_status: candidate; prior conversation initial screening only
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+coverage:
+- knowledge_id: HF-01
+  title: יסודות המקצוע
+  source_ids:
+  - R001
+  - R002
+  - R003
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-02
+  title: עיצוב ממוקד אדם
+  source_ids:
+  - R001
+  - R012
+  - R045
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-03
+  title: תפיסה חזותית
+  source_ids:
+  - R015
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-04
+  title: זיכרון ולמידת ממשק
+  source_ids:
+  - R004
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-05
+  title: מודלים מנטליים
+  source_ids:
+  - R005
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-06
+  title: עקרונות אינטראקציה אנושית
+  source_ids:
+  - R048
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-07
+  title: שימושיות והיוריסטיקות
+  source_ids:
+  - R004
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-08
+  title: קבלת החלטות
+  source_ids: []
+  status: gap
+- knowledge_id: HF-09
+  title: שגיאות אנוש
+  source_ids:
+  - R004
+  status: initial_match_not_full_coverage
+- knowledge_id: HF-10
+  title: גורמי אנוש מתקדמים
+  source_ids:
+  - R017
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-01
+  title: תכנון מחקר
+  source_ids:
+  - R001
+  - R006
+  - R007
+  - R045
+  - R049
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-02
+  title: מחקר משני
+  source_ids:
+  - R049
+  - R055
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-03
+  title: גיוס ואתיקה
+  source_ids:
+  - R007
+  - R009
+  - R041
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-04
+  title: מחקר איכותני
+  source_ids:
+  - R006
+  - R008
+  - R042
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-05
+  title: מחקר כמותי
+  source_ids:
+  - R006
+  - R043
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-06
+  title: סינתזה
+  source_ids:
+  - R042
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-07
+  title: מודלים מבוססי מחקר
+  source_ids:
+  - R013
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-08
+  title: בדיקות ארכיטקטורת מידע
+  source_ids:
+  - R006
+  - R040
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-09
+  title: בדיקות שימושיות
+  source_ids:
+  - R001
+  - R010
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-10
+  title: ביקורת מומחים
+  source_ids:
+  - R011
+  status: initial_match_not_full_coverage
+- knowledge_id: UR-11
+  title: ניסויים ומדידה מתקדמת
+  source_ids:
+  - R006
+  - R043
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-01
+  title: הגדרת בעיה וערך
+  source_ids:
+  - R012
+  - R014
+  - R045
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-02
+  title: תהליך עיצוב
+  source_ids:
+  - R012
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-03
+  title: דרישות ואילוצים
+  source_ids:
+  - R050
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-04
+  title: ארכיטקטורת מידע
+  source_ids:
+  - R040
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-05
+  title: תהליכי משתמש
+  source_ids:
+  - R013
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-06
+  title: רעיונאות וחלופות
+  source_ids:
+  - R012
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-07
+  title: Wireframes ופרוטוטייפ
+  source_ids:
+  - R010
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-08
+  title: דפוסי אינטראקציה
+  source_ids:
+  - R016
+  - R044
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-09
+  title: מצבי מערכת
+  source_ids:
+  - R004
+  - R030
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-10
+  title: תעדוף ו-MVP
+  source_ids:
+  - R051
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-11
+  title: מדדי מוצר ואיטרציה
+  source_ids:
+  - R014
+  - R047
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-12
+  title: שיתוף פעולה ומסירה
+  source_ids:
+  - R002
+  - R050
+  status: initial_match_not_full_coverage
+- knowledge_id: PD-13
+  title: חשיבה מערכתית ושירותים
+  source_ids:
+  - R013
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-01
+  title: קומפוזיציה והיררכיה
+  source_ids:
+  - R015
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-02
+  title: טיפוגרפיה
+  source_ids: []
+  status: gap
+- knowledge_id: UI-03
+  title: צבע
+  source_ids:
+  - R015
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-04
+  title: Layout וריווח
+  source_ids:
+  - R015
+  - R039
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-05
+  title: איקונוגרפיה ודימויים
+  source_ids:
+  - R053
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-06
+  title: רספונסיביות
+  source_ids:
+  - R025
+  - R039
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-07
+  title: רכיבי ממשק
+  source_ids:
+  - R018
+  - R020
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-08
+  title: מצבי רכיבים ואינטראקציות
+  source_ids:
+  - R021
+  - R023
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-09
+  title: יסודות Design System
+  source_ids:
+  - R052
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-10
+  title: בנייה ותחזוקת רכיבים
+  source_ids:
+  - R052
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-11
+  title: Figma ככלי עבודה
+  source_ids:
+  - R039
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-12
+  title: ביקורת UI ואיכות
+  source_ids:
+  - R011
+  status: initial_match_not_full_coverage
+- knowledge_id: UI-13
+  title: Design Systems מתקדמים
+  source_ids:
+  - R052
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-01
+  title: הבנת סביבת עבודה
+  source_ids:
+  - R016
+  - R017
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-02
+  title: מודל נתונים למעצבים
+  source_ids: []
+  status: gap
+- knowledge_id: CX-03
+  title: טבלאות עתירות מידע
+  source_ids:
+  - R018
+  - R020
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-04
+  title: חיפוש וסינון
+  source_ids:
+  - R020
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-05
+  title: טפסים ותהליכים מורכבים
+  source_ids:
+  - R021
+  - R044
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-06
+  title: פעולות על רשומות
+  source_ids:
+  - R018
+  - R020
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-07
+  title: תפקידים והרשאות
+  source_ids: []
+  status: gap
+- knowledge_id: CX-08
+  title: Dashboards וויזואליזציה
+  source_ids:
+  - R014
+  - R019
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-09
+  title: Workflows ותהליכי סטטוס
+  source_ids: []
+  status: gap
+- knowledge_id: CX-10
+  title: התאמה למשתמשים מנוסים
+  source_ids:
+  - R016
+  status: initial_match_not_full_coverage
+- knowledge_id: CX-11
+  title: זמן אמת ועבודה משותפת
+  source_ids: []
+  status: gap
+- knowledge_id: CX-12
+  title: תכנון תפעולי מתקדם
+  source_ids:
+  - R016
+  - R017
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-01
+  title: יסודות הכלה
+  source_ids:
+  - R022
+  - R038
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-02
+  title: WCAG
+  source_ids:
+  - R022
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-03
+  title: נגישות חזותית
+  source_ids:
+  - R022
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-04
+  title: קלט וניווט
+  source_ids:
+  - R022
+  - R023
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-05
+  title: סמנטיקה וטכנולוגיות מסייעות
+  source_ids:
+  - R022
+  - R023
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-06
+  title: תוכן ומדיה
+  source_ids:
+  - R022
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-07
+  title: נגישות קוגניטיבית
+  source_ids:
+  - R022
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-08
+  title: RTL וטקסט דו-כיווני
+  source_ids:
+  - R025
+  - R026
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-09
+  title: לוקליזציה
+  source_ids: []
+  status: gap
+- knowledge_id: AX-10
+  title: בדיקות נגישות
+  source_ids:
+  - R024
+  status: initial_match_not_full_coverage
+- knowledge_id: AX-11
+  title: נגישות מתקדמת
+  source_ids:
+  - R022
+  - R023
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-01
+  title: יסודות כתיבה
+  source_ids:
+  - R027
+  - R028
+  - R029
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-02
+  title: מינוח ושמות
+  source_ids:
+  - R029
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-03
+  title: טפסים והנחיות
+  source_ids:
+  - R021
+  - R028
+  - R030
+  - R044
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-04
+  title: משוב ומצבי מערכת
+  source_ids:
+  - R028
+  - R030
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-05
+  title: פעולות רגישות
+  source_ids: []
+  status: gap
+- knowledge_id: CW-06
+  title: Voice & Tone
+  source_ids:
+  - R027
+  - R029
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-07
+  title: כתיבה בעברית
+  source_ids:
+  - R026
+  - R027
+  - R028
+  status: initial_match_not_full_coverage
+- knowledge_id: CW-08
+  title: ארכיטקטורת תוכן
+  source_ids: []
+  status: gap
+- knowledge_id: CW-09
+  title: הערכת תוכן
+  source_ids: []
+  status: gap
+- knowledge_id: LS-01
+  title: ניתוח לומדים
+  source_ids:
+  - R031
+  - R046
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-02
+  title: מיפוי מיומנויות
+  source_ids:
+  - R001
+  - R002
+  - R032
+  - R046
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-03
+  title: תכנון הוראה
+  source_ids:
+  - R032
+  - R033
+  - R046
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-04
+  title: למידה וקוגניציה
+  source_ids:
+  - R031
+  - R037
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-05
+  title: הנגשת ידע למתחילים
+  source_ids:
+  - R031
+  - R035
+  - R037
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-06
+  title: תרגול וזיכרון
+  source_ids:
+  - R035
+  - R036
+  - R037
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-07
+  title: הערכה
+  source_ids:
+  - R033
+  - R034
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-08
+  title: מחוונים ומשוב
+  source_ids:
+  - R031
+  - R034
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-09
+  title: למידה עצמאית
+  source_ids:
+  - R031
+  - R035
+  - R036
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-10
+  title: עיצוב חוויית למידה
+  source_ids:
+  - R038
+  status: initial_match_not_full_coverage
+- knowledge_id: LS-11
+  title: שיפור הכשרה
+  source_ids: []
+  status: gap
+- knowledge_id: LS-12
+  title: שימוש ב-AI בהוראה
+  source_ids:
+  - R054
+  status: initial_match_not_full_coverage
+- knowledge_id: X-01
+  title: אתיקה, פרטיות, אבטחה ו-dark patterns
+  source_ids:
+  - R001
+  - R009
+  - R041
+  status: initial_match_not_full_coverage
+- knowledge_id: X-02
+  title: עבודה מקצועית, ביקורת ותקשורת
+  source_ids:
+  - R002
+  - R050
+  status: initial_match_not_full_coverage
+- knowledge_id: X-03
+  title: AI literacy למעצבים ועיצוב מוצרי AI
+  source_ids:
+  - R001
+  - R054
+  status: initial_match_not_full_coverage
+- knowledge_id: X-04
+  title: אוריינות טכנולוגית למעצבים
+  source_ids: []
+  status: gap
+- knowledge_id: X-05
+  title: ניהול ידע ומקורות
+  source_ids:
+  - R055
+  status: initial_match_not_full_coverage
+- knowledge_id: X-06
+  title: חשיבה ביקורתית ותיעוד החלטות
+  source_ids:
+  - R055
+  status: initial_match_not_full_coverage

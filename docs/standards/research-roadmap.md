@@ -1,0 +1,6 @@
+# Deep Research Roadmap
+DA-006 | v0.1 | Approved
+## First batch RB-LS-01
+Cluster scope: LS-03 (instructional objectives/alignment), LS-04 (learning and cognition), LS-05 (beginner instruction), LS-06 (practice and retention); confirm scope against actual map descriptions. Candidates: R031, R032, R033, R035, R036, R037, R046. R038 for accessibility/inclusion; R034 for later assessment batch. Questions: What makes a measurable learning objective? What evidence supports alignment, practice and feedback? What evidence transfers to adult novice designers in self-directed settings? How do we avoid overclaiming? Locate additional primary studies and reviews as needed. Output: source reviews, evidence records, KB synthesis, gap register, handoff for conversation 02. Status: not_started.
+## Following batches
+LS assessment/rubrics/feedback; LS learner profile, competency mapping and course improvement; HF foundations; UR methods and evaluation; PD; UI; CX; AX; CW. Accessibility and ethics reviewed in all batches; exact scope and sources recorded per batch. No fixed deadline or quota; finish each batch when defined questions are answered to appropriate evidence standard or gaps are documented and approved for limited use.

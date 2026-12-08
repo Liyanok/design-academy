@@ -1,0 +1,473 @@
+# Design Academy — Source Registry
+
+**DA-005 | v0.1 | 2026-12-08 | Approved inventory (not claim verification)**
+
+גרסה ראשונה: 55 פריטי מקור בסקירה ראשונית, 25 נקודות כניסה מהמפה, 9 מועמדים לתהליכי עבודה. יש חפיפה בין הקבוצות; אין לסכום אותם כמקורות ייחודיים.
+
+## כללי שימוש
+
+- Screened = נבדקה התאמה ראשונית מתוך דף ציבורי או תוצאת חיפוש. אין עדיין אימות ברמת טענה, בדיקת מלוא הטקסט או אישור לשימוש חוזר.
+- P0: נדרש בשלב התשתית; P1: לפני פיתוח הנושא; P2: משלים.
+- ידע מקצועי, מסגרות מיומנות, תיעוד רכיבים והשראה אינם תחליפים זה לזה.
+- ברירת מחדל: הפניה וסיכום מקורי, ללא העתקת טקסטים, איורים או קוד לפני בדיקת רישיון.
+- Figma ו-Mobbin: מנויים קיימים לפיתוח ההכשרה; לא דרישה לרכישה ללומד.
+
+## מקורות לפי עדיפות
+
+### P0
+
+#### R001 — [HCI CS Core](https://csed.acm.org/hci-cs-core/)
+ACM/IEEE-CS/AAAI CS2023 · academic_framework · HF-01, HF-02, UR-01, UR-09, X-01, X-03, LS-02
+- תחולה: מיפוי יסודות HCI ואחריות מקצועית
+- מגבלה: מסגרת למדעי המחשב, לא תוכנית UX למתחיל
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R002 — [Digital user experience (UX) professional](https://occupational-maps.skillsengland.education.gov.uk/maps/occupation/OCC0470)
+Skills England · competency_framework · LS-02, HF-01, PD-12, X-02
+- תחולה: מיפוי מיומנויות ותפקידים
+- מגבלה: מסגרת בריטית מקצועית, לא רף חובה למתחיל בישראל
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R003 — [The Definition of User Experience (UX)](https://www.nngroup.com/articles/definition-user-experience/)
+Nielsen Norman Group · professional_guidance · HF-01
+- תחולה: הגדרת UX והיקפו
+- מגבלה: הגדרה מקצועית, לא מחקר השוואתי
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R004 — [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/)
+Jakob Nielsen / NN/g · professional_guidance · HF-07, HF-04, HF-09, PD-09
+- תחולה: כללי ביקורת שימושיות
+- מגבלה: היוריסטיקות אינן תקן או בדיקת משתמשים; לבדוק הרשאות לשימוש באיורים
+- גישה: public_web; no_new_purchase_identified | רישיון: attribution_requested_on_page; other_rights_unchecked | מצב: screened
+
+#### R006 — [When to Use Which User-Experience Research Methods](https://www.nngroup.com/articles/which-ux-research-methods/)
+NN/g · professional_guidance · UR-01, UR-04, UR-05, UR-08, UR-11
+- תחולה: בחירת שיטה לפי שאלה וסוג נתונים
+- מגבלה: לא פרוטוקול מלא או הנחיה לקביעת גודל מדגם
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R007 — [Plan a round of user research](https://www.gov.uk/service-manual/user-research/plan-round-of-user-research)
+GOV.UK Service Manual · practice_guide · UR-01, UR-03
+- תחולה: תכנון מחקר, הנחות, גיוס והסכמה
+- מגבלה: המלצות שירות ציבורי בריטי; להתאים למשימה
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R012 — [Framework for Innovation](https://www.designcouncil.org.uk/resources/framework-for-innovation)
+Design Council · professional_framework · HF-02, PD-01, PD-02, PD-06
+- תחולה: Double Diamond וחקירת חלופות
+- מגבלה: לא תהליך לינארי או מרשם לכל משימה
+- גישה: public_web; no_new_purchase_identified | רישיון: CC BY 4.0 stated for framework | מצב: screened
+
+#### R022 — [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/)
+W3C · standard · AX-01, AX-02, AX-03, AX-04, AX-05, AX-06, AX-07, AX-11
+- תחולה: קריטריונים נורמטיביים לנגישות Web, מהדורת 2024-12-12
+- מגבלה: יש לבדוק כל קריטריון ותחולתו; לא חוות דעת משפטית או הצהרת תאימות
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R031 — [Learning Principles](https://www.cmu.edu/teaching/principles/learning.html)
+CMU Eberly Center · research_synthesis · LS-01, LS-04, LS-05, LS-08, LS-09
+- תחולה: ידע קודם, ארגון ידע, תרגול, משוב ומוטיבציה
+- מגבלה: סינתזה פדגוגית; לא הוכחה לכל יישום בהכשרת מעצבים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R032 — [Learning Objectives](https://www.cmu.edu/teaching/designteach/syllabus/newcourse/learningobjectives.html)
+CMU Eberly Center · practice_guide · LS-02, LS-03
+- תחולה: ניסוח מטרות מדידות
+- מגבלה: יעד מדיד אינו בהכרח יעד איכותי; נדרשת התאמה לתפקיד
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R033 — [Align Assessments, Objectives, Instructional Strategies](https://www.cmu.edu/teaching/assessment/basics/alignment.html)
+CMU Eberly Center · practice_guide · LS-03, LS-07
+- תחולה: התאמת הוראה והערכה למטרות
+- מגבלה: אינו מחוון להערכת עיצוב בפני עצמו
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R034 — [Creating and Using Rubrics](https://www.cmu.edu/teaching/assessment/assesslearning/rubrics.html)
+CMU Eberly Center · practice_guide · LS-07, LS-08
+- תחולה: מחוונים וקריטריונים למשוב
+- מגבלה: דורש תיקוף וכיול למטלות עיצוב
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R035 — [Teaching the science of learning](https://doi.org/10.1186/s41235-017-0087-y)
+Weinstein, Madan & Sumeracki (2018) · peer_reviewed_review · LS-05, LS-06, LS-09
+- תחולה: אסטרטגיות למידה מבוססות מחקר
+- מגבלה: לא כל אסטרטגיה יעילה באותה מידה בכל הקשר; לבחון העברה לעיצוב
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R036 — [A Meta-Analysis of Ten Learning Techniques](https://doi.org/10.3389/feduc.2021.581216)
+Donoghue & Hattie (2021) · peer_reviewed_meta_analysis · LS-06, LS-09
+- תחולה: השוואת אסטרטגיות למידה ותרגול
+- מגבלה: תוצאות משתנות לפי חומר ומשימת הערכה; אין להסיק לו״ז קבוע
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R037 — [Organizing Instruction and Study to Improve Student Learning](https://ies.ed.gov/ncee/WWC/PracticeGuide/1)
+Institute of Education Sciences / WWC · evidence_based_guide · LS-04, LS-05, LS-06
+- תחולה: המלצות לארגון הוראה ולמידה
+- מגבלה: נסקר דף המדריך בלבד, לא PDF; לבדוק תחולה להכשרת מבוגרים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R045 — [Understand users and their needs](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs)
+GOV.UK Service Manual · practice_guide · HF-02, PD-01, UR-01
+- תחולה: הבנת צרכים והקשר שימוש
+- מגבלה: תקן שירות בריטי, לא חובה מקומית
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R046 — [Design Your Course](https://www.cmu.edu/teaching/designteach/design/index.html)
+CMU Eberly Center · practice_guide · LS-01, LS-02, LS-03
+- תחולה: תכנון הקורס כמכלול
+- מגבלה: מדריך כניסה; נדרש לפתח מפה ייעודית
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R049 — [UX Research Cheat Sheet](https://www.nngroup.com/articles/ux-research-cheat-sheet/)
+NN/g · professional_guidance · UR-02, UR-01
+- תחולה: מיפוי מחקר מתחרים ופעילויות מחקר
+- מגבלה: אינדקס ולא פרוטוקול מחקר השוואתי
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R055 — [Evaluating Sources](https://uscupstate.libguides.com/c.php?g=667010&p=10073172)
+University of South Carolina Upstate Library · practice_guide · X-05, UR-02, X-06
+- תחולה: בדיקת מקור, קריאה רוחבית ומעקב למקור מקורי
+- מגבלה: שיטת סינון אינה ערובה לאמת; נדרשת סקירה מקצועית נוספת
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+### P1
+
+#### R005 — [Mental Models and User Experience Design](https://www.nngroup.com/articles/mental-models/)
+NN/g · professional_guidance · HF-05
+- תחולה: ציפיות ומודלים מנטליים
+- מגבלה: דוגמאות אינן ממצאים על קהל היעד שלנו
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R008 — [Using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
+GOV.UK Service Manual · practice_guide · UR-04
+- תחולה: הכנת ריאיון וביצועו
+- מגבלה: לא תחליף להכשרה במחקר איכותני
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R009 — [Getting informed consent for user research](https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research)
+GOV.UK Service Manual · practice_guide · UR-03, X-01
+- תחולה: הסכמה מדעת והסבר למשתתף
+- מגבלה: לא קביעה משפטית לישראל
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R010 — [Using moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
+GOV.UK Service Manual · practice_guide · UR-09, PD-07
+- תחולה: בדיקות משימות ואבות טיפוס
+- מגבלה: אינו מצדיק מדגם קבוע או תוקף כמותי
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R011 — [Heuristic Evaluations: How to Conduct](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/)
+NN/g · professional_guidance · UR-10, UI-12
+- תחולה: הערכת מומחים ותיעוד בעיות
+- מגבלה: דורש ידע והקשר; אינו מחקר משתמשים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R013 — [User Journeys vs. User Flows](https://www.nngroup.com/articles/user-journeys-vs-user-flows/)
+NN/g · professional_guidance · UR-07, PD-05, PD-13
+- תחולה: הבחנה בין מסע משתמש לזרימה
+- מגבלה: מפות צריכות להתבסס על ראיות ולא על דמיון
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R014 — [How to set performance metrics for your service](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service)
+GOV.UK Service Manual · practice_guide · PD-01, PD-11, CX-08
+- תחולה: בחירת מדדי הצלחה והצלבה עם מחקר
+- מגבלה: מדדי שירות ציבורי אינם מדדי מוצר אוניברסליים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R015 — [5 Principles of Visual Design in UX](https://www.nngroup.com/articles/principles-visual-design/)
+NN/g · professional_guidance · HF-03, UI-01, UI-03, UI-04
+- תחולה: עקרונות עיצוב חזותי
+- מגבלה: אינו מקור מספק לכל פסיכולוגיית התפיסה או תורת הצבע
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R016 — [8 Design Guidelines for Complex Applications](https://www.nngroup.com/articles/complex-application-design/)
+NN/g · professional_guidance · CX-01, CX-10, CX-12, PD-08
+- תחולה: דפוסים למערכות מורכבות ומשתמשים מומחים
+- מגבלה: התאמה לסביבת העבודה דורשת מחקר
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R017 — [Application Complexity: A 5-Layer Framework](https://www.nngroup.com/articles/complex-application-design-framework/)
+NN/g · professional_framework · CX-01, CX-12, HF-10
+- תחולה: מורכבות משימה, סביבה וארגון
+- מגבלה: מסגרת ניתוח, לא מדד אובייקטיבי מוחלט
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R018 — [Data table – Guidelines](https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines)
+IBM Carbon Design System · design_system_documentation · CX-03, CX-06, UI-07
+- תחולה: דפוסי טבלאות ופעולות
+- מגבלה: תלוי מערכת וגרסה; אינו הוכחת שימושיות
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R019 — [Data visualization – Overview](https://www.carbondesignsystem.com/building-blocks/data-visualization/overview)
+IBM Carbon Design System · design_system_documentation · CX-08
+- תחולה: נקודת כניסה להצגת נתונים
+- מגבלה: נדרשים מחקרים והנחיות תרשימים ספציפיים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R020 — [Table](https://ant.design/components/table/)
+Ant Design · design_system_documentation · CX-03, CX-04, CX-06, UI-07
+- תחולה: יכולות טבלה, מיון, סינון ובחירה
+- מגבלה: תיעוד מימוש, לא דרישה לעיצוב
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R021 — [Form](https://ant.design/components/form/)
+Ant Design · design_system_documentation · CX-05, CW-03, UI-08
+- תחולה: טפסים, ולידציה, תלות ושדות דינמיים
+- מגבלה: תלוי גרסת רכיב; לא מחקר על משתמשים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R023 — [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/)
+W3C WAI · implementation_guide · AX-04, AX-05, AX-11, UI-08
+- תחולה: התנהגות רכיבים וסמנטיקה נגישה
+- מגבלה: מדריך לא נורמטיבי; דורש בדיקות בפועל
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R024 — [Evaluating Web Accessibility Overview](https://www.w3.org/WAI/test-evaluate/)
+W3C WAI · practice_guide · AX-10
+- תחולה: שיטות וכלים לבדיקת נגישות
+- מגבלה: בדיקה אוטומטית אינה מוכיחה תאימות
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R025 — [Structural markup and right-to-left text in HTML](https://www.w3.org/International/questions/qa-html-dir)
+W3C Internationalization · implementation_guide · AX-08, UI-06
+- תחולה: כיוון מסמך ותכונות לוגיות
+- מגבלה: לא מספק לבדו הכרעות mirroring של אייקונים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R026 — [Inline markup and bidirectional text in HTML](https://www.w3.org/International/articles/inline-bidi-markup/)
+W3C Internationalization · implementation_guide · AX-08, CW-07
+- תחולה: טקסט דו-כיווני משולב
+- מגבלה: נדרש לבדוק תרחישי עברית אמיתיים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R027 — [המדריך לאפיון השפה הממשלתית](https://harhayeda.gov.il/guides-digital-transformation/language-characterization-guide/)
+מערך הדיגיטל הלאומי · practice_guide · CW-01, CW-06, CW-07
+- תחולה: כתיבה דיגיטלית בהירה בעברית
+- מגבלה: נסקר דף הנחיתה בלבד; מדריך מלא דורש סקירה ורישיון
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R029 — [Use clear language](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/tone-of-voice/clear-language/)
+GOV.UK · practice_guide · CW-01, CW-02, CW-06
+- תחולה: כתיבה פשוטה ובהירה
+- מגבלה: התאמה לעברית ולמוצרים שאינם שירות ציבורי
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R030 — [Error message](https://design-system.service.gov.uk/components/error-message/)
+GOV.UK Design System · design_system_documentation · CW-03, CW-04, PD-09
+- תחולה: הודעות שגיאה על קלט משתמש
+- מגבלה: לא מיועד לכל שגיאת מערכת; דפוס תלוי הקשר
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R038 — [Universal Design for Learning Guidelines](https://udlguidelines.cast.org/)
+CAST · professional_framework · LS-10, AX-01
+- תחולה: הפחתת חסמים ודרכי ייצוג ומעורבות
+- מגבלה: לא הוכחה שכל בחירה משפרת למידה; לא תיאוריית סגנונות למידה
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R039 — [Guide to auto layout in Figma](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma)
+Figma Learn · tool_documentation · UI-04, UI-06, UI-11
+- תחולה: עבודה עם Auto Layout
+- מגבלה: יכולות תלויות גרסה; לא תחליף לידע בעיצוב
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R040 — [Card Sorting: Uncover Users’ Mental Models](https://www.nngroup.com/articles/card-sorting-definition/)
+NN/g · professional_guidance · UR-08, PD-04
+- תחולה: ארגון מידע באמצעות מיון כרטיסים
+- מגבלה: לא מחליף בדיקת ניווט או מחקר על משימות
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R041 — [Managing user research data and participant privacy](https://www.gov.uk/service-manual/user-research/managing-user-research-data-participant-privacy)
+GOV.UK Service Manual · practice_guide · UR-03, X-01
+- תחולה: פרטיות וטיפול בנתוני מחקר
+- מגבלה: הקשר משפטי בריטי, לא ייעוץ מקומי
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R042 — [Qualitative User-Research Methods: An Overview](https://www.nngroup.com/articles/qual-research-methods/)
+NN/g · professional_guidance · UR-04, UR-06
+- תחולה: שיטות איכותניות ועיבוד שיטתי
+- מגבלה: היקף סקירה, לא הדרכה מלאה לניתוח תמות
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R043 — [Quantitative User-Research Methodologies: An Overview](https://www.nngroup.com/articles/quantitative-user-research-methods/)
+NN/g · professional_guidance · UR-05, UR-11
+- תחולה: בחירת שיטה כמותית
+- מגבלה: נדרשת הרחבה בסטטיסטיקה ותוקף
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R044 — [Patterns](https://design-system.service.gov.uk/patterns/)
+GOV.UK Design System · design_system_documentation · PD-08, CW-03, CX-05
+- תחולה: דפוסי משימות וטפסים
+- מגבלה: נסקר אינדקס; כל דפוס ייבדק בנפרד
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R047 — [Using performance data to improve your service](https://www.gov.uk/service-manual/measuring-success/using-data-to-improve-your-service-an-introduction)
+GOV.UK Service Manual · practice_guide · PD-11
+- תחולה: שיפור באמצעות נתוני ביצוע ומחקר
+- מגבלה: העברה ללמידה היא אנלוגיה בלבד; LS-11 דורש מקור פדגוגי נוסף
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R048 — [Signifiers, not affordances](https://jnd.org/signifiers-not-affordances/)
+Don Norman · primary_author_essay · HF-06
+- תחולה: הבחנה בין affordance ל-signifier
+- מגבלה: מאמר מושגי, לא ניסוי מבוקר
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R050 — [Writing user stories](https://www.gov.uk/service-manual/agile-delivery/writing-user-stories)
+GOV.UK Service Manual · practice_guide · PD-03, PD-12, X-02
+- תחולה: הגדרת צורכי משתמש בסיפורי משתמש
+- מגבלה: תוצר agile אינו תחליף למחקר
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R051 — [Deciding on priorities](https://www.gov.uk/service-manual/agile-delivery/deciding-on-priorities)
+GOV.UK Service Manual · practice_guide · PD-10
+- תחולה: תעדוף עבודה ושיפור מתמשך
+- מגבלה: שיטות תעדוף תלויות בהקשר ובנתונים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R052 — [Design Systems 101](https://www.nngroup.com/articles/design-systems-101/)
+NN/g · professional_guidance · UI-09, UI-10, UI-13
+- תחולה: מבנה מערכת עיצוב וניהולה
+- מגבלה: לא מפרט מערכת או ראיה ליעילות של רכיב מסוים
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+#### R053 — [Icons](https://ant.design/docs/spec/icon/)
+Ant Design · design_system_documentation · UI-05
+- תחולה: עקרונות אייקונים במערכת Ant
+- מגבלה: שפה ויזואלית מסוימת, לא כלל אוניברסלי
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+### P2
+
+#### R028 — [איך לכתוב שירות דיגיטלי ציבורי](https://campus.gov.il/course/digitalil-gov-digitalil-microcopyforgovil-he/)
+Campus IL / מערך הדיגיטל · course_reference · CW-01, CW-03, CW-04, CW-07
+- תחולה: חומר למידה משלים בעברית
+- מגבלה: נסקרה תוכנית הקורס, לא תוכנו המלא; תנאי הרשמה והפצה לבדיקה
+- גישה: public_course_listing; enrollment_terms_unchecked | רישיון: not_checked | מצב: screened
+
+#### R054 — [Guidance for generative AI in education and research](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research?hub=800)
+UNESCO · policy_guidance · LS-12, X-03
+- תחולה: הנחיות לשימוש אחראי ב-AI בהוראה
+- מגבלה: נסקר דף פרסום בלבד; נדרשת קריאה מלאה לפני יישום
+- גישה: public_web; no_new_purchase_identified | רישיון: not_checked | מצב: screened
+
+## מועמדים לתהליכי עבודה (לא ראיה עצמאית)
+
+| מזהה | מקור | שימוש |
+|---|---|---|
+| E01 | [Owl-Listener Designer Skills](https://github.com/Owl-Listener/designer-skills/blob/main/INDEX.md) | מיפוי ותהליכי עבודה |
+| E02 | [Wondelai Skills](https://github.com/wondelai/skills) | פרשנות ספרותית לבחינה |
+| E03 | [Senior PD Workshop Guide](https://danielboaron23.github.io/senior-pd-workshop-kit/guide.html) | Triage, רכיבים, Evals |
+| E04 | [else Four Pillars](https://github.com/hanigirl/else-4-pillars-inspiration) | מחקר השראות |
+| E05 | [Torq Research Agents](https://hanigirl.github.io/torq-deck/torq2/) | הפרדת שלבי מחקר |
+| E06 | [Claude Skills Workshop](https://danielboaron23.github.io/senior-pd-workshop-kit/course/workshop-skills.html) | מבנה Skill |
+| E07 | [Claude Skills for Designers](https://claude-skills-designers.vercel.app/) | גילוי Skills |
+| E08 | [Designers Build Summary](https://danielboaron23.github.io/designers-build-summary/) | הכשרה עתידית ב-AI |
+| E09 | [Design AI UI Resources](https://designai-ui-resources.vercel.app/) | ספריית משאבים |
+
+## כיסוי אשכולות
+
+מיפוי ראשוני: 80/91 אשכולות עם לפחות התאמה אחת; 5/6 חתכים. התאמה אינה כיסוי מלא של תתי-נושאים.
+
+| מזהה | אשכול | מקורות בסקירה ראשונית |
+|---|---|---|
+| HF-01 | יסודות המקצוע | R001, R002, R003 |
+| HF-02 | עיצוב ממוקד אדם | R001, R012, R045 |
+| HF-03 | תפיסה חזותית | R015 |
+| HF-04 | זיכרון ולמידת ממשק | R004 |
+| HF-05 | מודלים מנטליים | R005 |
+| HF-06 | עקרונות אינטראקציה אנושית | R048 |
+| HF-07 | שימושיות והיוריסטיקות | R004 |
+| HF-08 | קבלת החלטות | פער לסקירה |
+| HF-09 | שגיאות אנוש | R004 |
+| HF-10 | גורמי אנוש מתקדמים | R017 |
+| UR-01 | תכנון מחקר | R001, R006, R007, R045, R049 |
+| UR-02 | מחקר משני | R049, R055 |
+| UR-03 | גיוס ואתיקה | R007, R009, R041 |
+| UR-04 | מחקר איכותני | R006, R008, R042 |
+| UR-05 | מחקר כמותי | R006, R043 |
+| UR-06 | סינתזה | R042 |
+| UR-07 | מודלים מבוססי מחקר | R013 |
+| UR-08 | בדיקות ארכיטקטורת מידע | R006, R040 |
+| UR-09 | בדיקות שימושיות | R001, R010 |
+| UR-10 | ביקורת מומחים | R011 |
+| UR-11 | ניסויים ומדידה מתקדמת | R006, R043 |
+| PD-01 | הגדרת בעיה וערך | R012, R014, R045 |
+| PD-02 | תהליך עיצוב | R012 |
+| PD-03 | דרישות ואילוצים | R050 |
+| PD-04 | ארכיטקטורת מידע | R040 |
+| PD-05 | תהליכי משתמש | R013 |
+| PD-06 | רעיונאות וחלופות | R012 |
+| PD-07 | Wireframes ופרוטוטייפ | R010 |
+| PD-08 | דפוסי אינטראקציה | R016, R044 |
+| PD-09 | מצבי מערכת | R004, R030 |
+| PD-10 | תעדוף ו-MVP | R051 |
+| PD-11 | מדדי מוצר ואיטרציה | R014, R047 |
+| PD-12 | שיתוף פעולה ומסירה | R002, R050 |
+| PD-13 | חשיבה מערכתית ושירותים | R013 |
+| UI-01 | קומפוזיציה והיררכיה | R015 |
+| UI-02 | טיפוגרפיה | פער לסקירה |
+| UI-03 | צבע | R015 |
+| UI-04 | Layout וריווח | R015, R039 |
+| UI-05 | איקונוגרפיה ודימויים | R053 |
+| UI-06 | רספונסיביות | R025, R039 |
+| UI-07 | רכיבי ממשק | R018, R020 |
+| UI-08 | מצבי רכיבים ואינטראקציות | R021, R023 |
+| UI-09 | יסודות Design System | R052 |
+| UI-10 | בנייה ותחזוקת רכיבים | R052 |
+| UI-11 | Figma ככלי עבודה | R039 |
+| UI-12 | ביקורת UI ואיכות | R011 |
+| UI-13 | Design Systems מתקדמים | R052 |
+| CX-01 | הבנת סביבת עבודה | R016, R017 |
+| CX-02 | מודל נתונים למעצבים | פער לסקירה |
+| CX-03 | טבלאות עתירות מידע | R018, R020 |
+| CX-04 | חיפוש וסינון | R020 |
+| CX-05 | טפסים ותהליכים מורכבים | R021, R044 |
+| CX-06 | פעולות על רשומות | R018, R020 |
+| CX-07 | תפקידים והרשאות | פער לסקירה |
+| CX-08 | Dashboards וויזואליזציה | R014, R019 |
+| CX-09 | Workflows ותהליכי סטטוס | פער לסקירה |
+| CX-10 | התאמה למשתמשים מנוסים | R016 |
+| CX-11 | זמן אמת ועבודה משותפת | פער לסקירה |
+| CX-12 | תכנון תפעולי מתקדם | R016, R017 |
+| AX-01 | יסודות הכלה | R022, R038 |
+| AX-02 | WCAG | R022 |
+| AX-03 | נגישות חזותית | R022 |
+| AX-04 | קלט וניווט | R022, R023 |
+| AX-05 | סמנטיקה וטכנולוגיות מסייעות | R022, R023 |
+| AX-06 | תוכן ומדיה | R022 |
+| AX-07 | נגישות קוגניטיבית | R022 |
+| AX-08 | RTL וטקסט דו-כיווני | R025, R026 |
+| AX-09 | לוקליזציה | פער לסקירה |
+| AX-10 | בדיקות נגישות | R024 |
+| AX-11 | נגישות מתקדמת | R022, R023 |
+| CW-01 | יסודות כתיבה | R027, R028, R029 |
+| CW-02 | מינוח ושמות | R029 |
+| CW-03 | טפסים והנחיות | R021, R028, R030, R044 |
+| CW-04 | משוב ומצבי מערכת | R028, R030 |
+| CW-05 | פעולות רגישות | פער לסקירה |
+| CW-06 | Voice & Tone | R027, R029 |
+| CW-07 | כתיבה בעברית | R026, R027, R028 |
+| CW-08 | ארכיטקטורת תוכן | פער לסקירה |
+| CW-09 | הערכת תוכן | פער לסקירה |
+| LS-01 | ניתוח לומדים | R031, R046 |
+| LS-02 | מיפוי מיומנויות | R001, R002, R032, R046 |
+| LS-03 | תכנון הוראה | R032, R033, R046 |
+| LS-04 | למידה וקוגניציה | R031, R037 |
+| LS-05 | הנגשת ידע למתחילים | R031, R035, R037 |
+| LS-06 | תרגול וזיכרון | R035, R036, R037 |
+| LS-07 | הערכה | R033, R034 |
+| LS-08 | מחוונים ומשוב | R031, R034 |
+| LS-09 | למידה עצמאית | R031, R035, R036 |
+| LS-10 | עיצוב חוויית למידה | R038 |
+| LS-11 | שיפור הכשרה | פער לסקירה |
+| LS-12 | שימוש ב-AI בהוראה | R054 |
+| X-01 | אתיקה, פרטיות, אבטחה ו-dark patterns | R001, R009, R041 |
+| X-02 | עבודה מקצועית, ביקורת ותקשורת | R002, R050 |
+| X-03 | AI literacy למעצבים ועיצוב מוצרי AI | R001, R054 |
+| X-04 | אוריינות טכנולוגית למעצבים | פער לסקירה |
+| X-05 | ניהול ידע ומקורות | R055 |
+| X-06 | חשיבה ביקורתית ותיעוד החלטות | R055 |
+
+## תיעוד
+
+נתיב מוצע: `sources/registry.yaml`. מקור האמת העתידי הוא הריפו לאחר חיבור. לא נכתבו Skills, לא הותקנו כלים ולא הועלה לריפו.
