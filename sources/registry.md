@@ -604,3 +604,12 @@ UNESCO · policy_guidance · LS-12, X-03
 - R145 — [Service Blueprints: Definition](https://www.nngroup.com/articles/service-blueprints-definition/) — פעולות משתמש, frontstage, backstage ותהליכי תמיכה; מפת שירות תלויה בהקשר וראיות; לא מחקר השוואתי.
 - R146 — [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes) — בחירת נאמנות אב טיפוס לפי שאלת הבדיקה; העדפת code prototype בהקשר GOV.UK; לא דרישה לקוד או מחקר סיבתי.
 - R147 — [How the alpha phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works) — בדיקת הנחות מסוכנות וחלופות לפני מימוש; תהליך שירות ציבורי; לא חובה לאמץ שלבים או משכי זמן.
+
+## v0.12 — RB-HF-01
+153 R records at commit. Six new R148–153; R134 reused from concurrent source workstream; R001/R014/R045 revisited. [Review](reviews/RB-HF-01.md). No blanket validation.
+- R148 — [The design disciplines](https://www.theicod.org/en/professional-design/what-is-a-designer/design-disciplines)
+- R149 — [Human Centered Design (HCD)](https://www.nist.gov/itl/iad/human-centered-technologies/human-factors-human-centered-design)
+- R150 — [Usability Testing](https://www.nist.gov/programs-projects/usability-testing)
+- R151 — [Reading 20: Heuristic Evaluation](https://web.mit.edu/6.813/www/sp16/classes/20-heuristic-evaluation/)
+- R152 — [Heuristic Evaluation](https://www.usabilitybok.org/heuristic-evaluation/)
+- R153 — [The Double Diamond](https://www.designcouncil.org.uk/resources/the-double-diamond/)

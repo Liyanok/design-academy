@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.11'
+version: '0.12'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -157,7 +157,7 @@ sources:
   license: "license_not_checked; link_only"
   review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: entire_HCI_CS_Core_web_page_only
+  review_depth: previous_full_page_review; rechecked_HCI_B_C_D_E_F
   priority: P0
   language: en
   level: intermediate
@@ -412,9 +412,9 @@ sources:
   limitations: מדדי שירות ציבורי אינם מדדי מוצר אוניברסליים
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: purpose_benefits_hypotheses_metrics_and_context_sections
   priority: P1
 - id: R015
   parent_source: S04
@@ -969,7 +969,7 @@ sources:
   license: "license_not_checked; link_only"
   review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: main_service_standard_point_1_text_only
+  review_depth: main_why_it_matters_and_what_it_means; previous_full_page_review_retained
   priority: P0
   language: en
   level: beginner
@@ -2739,9 +2739,9 @@ sources:
   limitations: "סיווג צורכי שירות; לא מחקר אמפירי או תבנית אוניברסלית"
   access: public_web; no_purchase_for_reviewed_sections
   license: "GOV.UK general OGL terms; exclusions and specific assets require check; link only"
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: researching_writing_validating_needs_sections
   priority: P1
   language: en
   level: beginner
@@ -3069,6 +3069,138 @@ sources:
   published: "unknown"
   approval_status: in_review
   review_due: '2027-06-08'
+- id: R148
+  parent_source: null
+  title: "The design disciplines"
+  author: "International Council of Design"
+  url: https://www.theicod.org/en/professional-design/what-is-a-designer/design-disciplines
+  evidence_type: professional_framework
+  knowledge_ids:
+  - HF-01
+  scope: "תיאורי דיסציפלינות והחפיפה ביניהן; לא הגדרה אחידה של תפקיד Product Designer"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R149
+  parent_source: null
+  title: "Human Centered Design (HCD)"
+  author: "NIST"
+  url: https://www.nist.gov/itl/iad/human-centered-technologies/human-factors-human-centered-design
+  evidence_type: practice_guide
+  knowledge_ids:
+  - HF-02
+  - PD-02
+  scope: "תיאור עקרונות ופעילויות; מפנה ל-ISO 9241-210:2010, לא אימות תקן 2019"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R150
+  parent_source: null
+  title: "Usability Testing"
+  author: "NIST"
+  url: https://www.nist.gov/programs-projects/usability-testing
+  evidence_type: practice_guide
+  knowledge_ids:
+  - HF-07
+  - UR-09
+  scope: "אפקטיביות, יעילות ושביעות רצון; דוגמאות מדידה, לא אימות תקן מלא"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R151
+  parent_source: null
+  title: "Reading 20: Heuristic Evaluation"
+  author: "MIT 6.813/831 (2016)"
+  url: https://web.mit.edu/6.813/www/sp16/classes/20-heuristic-evaluation/
+  evidence_type: academic_teaching_material
+  knowledge_ids:
+  - HF-07
+  - UR-10
+  scope: "הערכה היוריסטית מול בדיקת משתמשים; חומר הוראה ותיק; לא סקירה שיטתית"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R152
+  parent_source: null
+  title: "Heuristic Evaluation"
+  author: "Usability Body of Knowledge"
+  url: https://www.usabilitybok.org/heuristic-evaluation/
+  evidence_type: professional_synthesis
+  knowledge_ids:
+  - HF-07
+  - UR-10
+  scope: "מגבלות, התרעות שווא, שונות בין מעריכים ומערכות מורכבות; מקורות ראשוניים ותיקים לא נבדקו"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "link_only; reuse_not_cleared"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
+- id: R153
+  parent_source: null
+  title: "The Double Diamond"
+  author: "Design Council"
+  url: https://www.designcouncil.org.uk/resources/the-double-diamond/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - HF-02
+  - PD-01
+  - PD-02
+  scope: "ארבעת שלבי התהליך וחזרה לאחור; מסגרת לא לינארית ולא הוכחת יעילות"
+  limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
+  access: public_html_sections
+  license: "Double Diamond diagram CC BY 4.0 per page; other material not cleared; link_only"
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: metadata_link_and_original_analysis; no source_text_copy
+  approval_status: in_review
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -3197,6 +3329,7 @@ coverage:
   - R076
   - R081
   - R082
+  - R148
   status: initial_match_not_full_coverage
 - knowledge_id: HF-02
   title: עיצוב ממוקד אדם
@@ -3208,6 +3341,8 @@ coverage:
   - R078
   - R081
   - R134
+  - R149
+  - R153
   status: initial_match_not_full_coverage
 - knowledge_id: HF-03
   title: תפיסה חזותית
@@ -3238,6 +3373,9 @@ coverage:
   - R077
   - R079
   - R080
+  - R150
+  - R151
+  - R152
   status: initial_match_not_full_coverage
 - knowledge_id: HF-08
   title: קבלת החלטות
@@ -3325,6 +3463,7 @@ coverage:
   - R080
   - R107
   - R146
+  - R150
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -3332,6 +3471,8 @@ coverage:
   - R011
   - R079
   - R080
+  - R151
+  - R152
   status: initial_match_not_full_coverage
 - knowledge_id: UR-11
   title: ניסויים ומדידה מתקדמת
@@ -3352,6 +3493,7 @@ coverage:
   - R136
   - R137
   - R140
+  - R153
   status: initial_match_not_full_coverage
 - knowledge_id: PD-02
   title: תהליך עיצוב
@@ -3363,6 +3505,8 @@ coverage:
   - R135
   - R136
   - R147
+  - R149
+  - R153
   status: initial_match_not_full_coverage
 - knowledge_id: PD-03
   title: דרישות ואילוצים

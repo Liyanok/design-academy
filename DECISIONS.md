@@ -62,3 +62,6 @@ No new approved methodology or license decision. Recommend limited planning only
 
 
 - Workstream 03 RB-PD-UR-01 (2026-12-08): source discovery and pilot reference supplement under DA-006/D15; no new approved curriculum or claim decision. [Review](sources/reviews/RB-PD-UR-01.md).
+
+## Workstream 01 — RB-HF-01 scope note
+PD-01 prioritized with HF-01/02/07 for pilot within existing approved architecture. No new curriculum, assessment threshold or skill adoption. Entries in_review.

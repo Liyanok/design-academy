@@ -66,3 +66,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-PD-UR-01 (2026-12-08)
 - Registry v0.11: 147 R records at this commit; 15 new screened candidates. [Review](sources/reviews/RB-PD-UR-01.md) covers discovery, problem framing, qualitative synthesis, surveys, sampling, IA, blueprints and prototypes; [pilot handoff](docs/handoffs/SRC-01-pilot.md) supplemented. Academic abstracts, inaccessible Hebrew course and rights gaps remain. No new decisions, purchase, claims or lesson approval.
+
+## Workstream 01 — RB-HF-01 (2026-12-08)
+153 R records at commit including concurrent sources; 14 new CL and four draft KB entries HF-01/02/07, PD-01. Pilot planning handoff available. All in_review; no skill adoption. [Batch](docs/research/RB-HF-01.md).
