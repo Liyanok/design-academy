@@ -67,3 +67,6 @@ No new approved methodology or license decision. Recommend limited planning only
 - Workstream 07 proposal: [Product definition v0.1](docs/product-definition.md) — learner-centered portal, four connected capabilities, external/manual mentoring initially, separate activity/feedback/competency states and measurable product goals. Owner review pending; no new approved decision ID, MVP, architecture or implementation.
 
 - Workstream 07 proposal: [IA and flows v0.1](docs/product-ia-flows.md), hybrid logical IA with integrated learning/practice and cross-cutting progress/reference access. Navigation labels, task grouping and persistence open; product definition still working proposal. No new approved decision ID.
+
+
+- Workstream 03 RB-AX-01 (2026-12-08): source intake under existing accessibility/RTL goal and DA-006. No new approved decision; WCAG 2.2 AA remains project target, not legal or conformance certification. [Review](sources/reviews/RB-AX-01.md).

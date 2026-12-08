@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.11'
+version: '0.12'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -564,7 +564,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_WCAG_2_2_REC_2024_12_12_sections_1_4_1_1_4_3_and_1_4_12_heading; not_full_standard
+  review_depth: selected_WCAG_2_2_criteria_1_4_1_1_4_3_1_4_12_heading_previous_batch;_2_4_11_and_2_5_8_with_exceptions_current_batch;_not_full_standard
   priority: P0
 - id: R023
   parent_source: S15
@@ -583,7 +583,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: APG_intro_non_normative_status_and_linked_patterns_grid_dialog_readme;_not_full_guide
   priority: P1
 - id: R024
   parent_source: S14
@@ -599,7 +599,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: indexed_excerpt_on_limits_of_automated_tools;_not_full_page
   priority: P1
 - id: R025
   parent_source: S16
@@ -616,7 +616,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: opened_page_intro_on_structural_direction;_not_full_article
   priority: P1
 - id: R026
   parent_source: S16
@@ -633,7 +633,7 @@ sources:
   license: not_checked
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: opened_page_intro_on_mixed_direction_inline_text;_not_full_article
   priority: P1
 - id: R027
   parent_source: null
@@ -3069,6 +3069,368 @@ sources:
   published: "unknown"
   approval_status: in_review
   review_due: '2027-06-08'
+- id: R148
+  parent_source: null
+  title: "Accessibility Principles"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/fundamentals/accessibility-principles/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - AX-01
+  - AX-02
+  scope: "יסודות נגישות והקשר בין רכיבים ותקנים"
+  limitations: "מבוא, לא תחליף לבדיקה לפי קריטריונים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_excerpt
+  priority: P0
+  language: "en"
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R149
+  parent_source: null
+  title: "Digital Accessibility Foundations — Free Online Course"
+  author: "W3C WAI / UNESCO IITE"
+  url: https://www.w3.org/WAI/courses/foundations-course/
+  evidence_type: course_reference
+  knowledge_ids:
+  - AX-01
+  - AX-02
+  - AX-10
+  scope: "קורס עצמאי למעצבים וללא רקע טכני"
+  limitations: "דף הקורס בלבד; 16–20 שעות לפי ספק, מסלול audit חינמי, הרשמה לא נוסתה; לפי דף קנוני זמין לפחות עד מרץ 2027; אין להוסיף שעות אוטומטית"
+  access: "public_listing; free_audit_advertised; account_required; enrollment_not_tested"
+  license: "specific reuse and AI ingestion rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: course_listing_and_syllabus_only
+  priority: P1
+  language: "en"
+  level: beginner
+  learner_use: optional_selected_modules_pending_review
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R150
+  parent_source: null
+  title: "Read Me First — ARIA Authoring Practices Guide"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-05
+  - AX-11
+  scope: "שימוש מושכל ב-ARIA ותמיכה בטכנולוגיות מסייעות"
+  limitations: "מדריך לא נורמטיבי; דוגמאות אינן ערובה לתאימות"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: indexed_and_page_headings
+  priority: P1
+  language: "en"
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living guide"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R151
+  parent_source: null
+  title: "Grid (Interactive Tabular Data and Layout Containers) Pattern"
+  author: "W3C WAI APG"
+  url: https://www.w3.org/WAI/ARIA/apg/patterns/grid/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-04
+  - AX-05
+  - AX-11
+  - CX-03
+  scope: "הבחנה בין טבלה ל-grid אינטראקטיבי, ניווט ועריכה"
+  limitations: "בחירת grid תלויה בצורך; לא כל טבלה היא grid; נדרש יישום ובדיקת מקלדת וקורא מסך"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: "en"
+  level: intermediate
+  learner_use: recommended_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living guide"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R152
+  parent_source: null
+  title: "Dialog (Modal) Pattern"
+  author: "W3C WAI APG"
+  url: https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-04
+  - AX-05
+  - AX-11
+  - UI-08
+  scope: "ניהול פוקוס במודאל והחלטות על פוקוס ראשוני"
+  limitations: "הקשר ותוכן משפיעים על פוקוס ראשוני; לא בדיקת מימוש"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: "en"
+  level: intermediate
+  learner_use: recommended_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living guide"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R153
+  parent_source: null
+  title: "Easy Checks — A First Review of Web Accessibility"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/test-evaluate/preliminary/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - AX-10
+  scope: "בדיקת נגישות בסיסית למתחילים"
+  limitations: "בדיקה ראשונית בלבד; קיימת טיוטת גרסה חדשה; לא אימות תאימות"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_excerpt
+  priority: P0
+  language: "en"
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R154
+  parent_source: null
+  title: "Involving Users in Evaluating Web Accessibility"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/test-evaluate/involving-users/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - AX-10
+  - AX-11
+  - UR-09
+  scope: "שילוב משתמשים עם מוגבלות בהערכה לצד בדיקת תקן"
+  limitations: "מחקר עם משתמשים אינו מכסה לבדו את התקן; לא מדגם מייצג"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: "en"
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R155
+  parent_source: null
+  title: "An alt Decision Tree"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/tutorials/images/decision-tree/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-06
+  scope: "בחירת חלופה טקסטואלית לפי תפקיד התמונה"
+  limitations: "נדרש לשקול הקשר; לא כל התמונות דורשות תיאור, לא כל תרשים מסתפק ב-alt קצר"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_excerpt
+  priority: P1
+  language: "en"
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R156
+  parent_source: null
+  title: "Captions/Subtitles"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/media/av/captions/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-06
+  scope: "כתוביות נגישות לעומת תרגום ותמלול"
+  limitations: "סוג מדיה ותוכן קובעים תחולה; יש לבדוק קריטריון נורמטיבי בנפרד"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: "en"
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R157
+  parent_source: null
+  title: "Making Content Usable for People with Cognitive and Learning Disabilities"
+  author: "W3C COGA"
+  url: https://www.w3.org/TR/coga-usable/
+  evidence_type: informative_working_group_note
+  knowledge_ids:
+  - AX-07
+  - AX-11
+  scope: "חסמים קוגניטיביים ושיתוף משתמשים"
+  limitations: "הנחיות משלימות ולא דרישות WCAG; אין להכליל לכל מוגבלות או להסתמך על מספרי זיכרון ללא מחקר"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: "en"
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2021-04-29"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R158
+  parent_source: null
+  title: "Localization vs. Internationalization"
+  author: "W3C Internationalization"
+  url: https://www.w3.org/International/questions/qa-i18n.var
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - AX-09
+  - AX-08
+  scope: "לוקליזציה לעומת תשתית בינאום"
+  limitations: "הגדרה כללית; אינה מפרט מימוש או מחקר שימושיות"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "W3C document-specific license and third-party assets not fully checked; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+  language: "en"
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R159
+  parent_source: null
+  title: "Date/Time Charts: Hebrew — CLDR 50"
+  author: "Unicode Consortium"
+  url: https://unicode.org/cldr/charts/50/verify/dates/he.html
+  evidence_type: locale_data_reference
+  knowledge_ids:
+  - AX-09
+  - AX-08
+  scope: "תצוגת תאריכים, מערכות ספרות וכיוון פסקה בעברית"
+  limitations: "גרסה מסוימת; דוגמאות CLDR ולא העדפת משתמש מוכחת; אין להסיק שכל מוצר צריך לוח עברי"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "Unicode Terms of Use distinguish data/software license from web charts; no copying chart or AI corpus clearance"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_excerpt
+  priority: P1
+  language: "en/he"
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "CLDR 50"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R160
+  parent_source: null
+  title: "Right to left — Human Interface Guidelines"
+  author: "Apple Developer"
+  url: https://developer.apple.com/design/human-interface-guidelines/right-to-left
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - AX-08
+  - UI-05
+  scope: "היפוך ממשק ואייקונים לפי משמעות"
+  limitations: "הנחיות Apple, לא תקן אוניברסלי; גוף הדף לא נגיש בבדיקה"
+  access: "indexed_excerpt; direct_full_page_not_available"
+  license: "specific reuse and AI ingestion rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P1
+  language: "en"
+  level: beginner
+  learner_use: optional_pending_full_review
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R161
+  parent_source: null
+  title: "ת״י 5568 חלק 1 — נגישות אתרי אינטרנט (ספטמבר 2023)"
+  author: "מכון התקנים הישראלי"
+  url: https://www.gov.il/BlobFolder/legalinfo/israeli_accessibility_standards_pdf/he/sitedocs_si-5568-1-september-2023.pdf
+  evidence_type: national_standard
+  knowledge_ids:
+  - AX-02
+  scope: "אסמכתה ישראלית, הקשר ל-WCAG 2.0 והתוספות הלאומיות"
+  limitations: "מהדורת 2023 בלבד; לא בדיקת כל הסעיפים, תיקונים או תחולה משפטית; לא קביעה שזו המהדורה האחרונה"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "copyright retained by Standards Institution of Israel; publicly accessible does not authorize redistribution or AI ingestion"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_pdf_pages_and_screenshots
+  priority: P0
+  language: "he"
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2023-09"
+  approval_status: in_review
+  review_due: '2027-03-08'
+- id: R162
+  parent_source: null
+  title: "נגישות אינטרנט — מידע ממשלתי"
+  author: "נציבות שוויון זכויות לאנשים עם מוגבלות"
+  url: https://www.gov.il/he/Departments/Topics/internet_accessibility
+  evidence_type: government_guidance_index
+  knowledge_ids:
+  - AX-02
+  - AX-10
+  scope: "אינדקס עברי להנחיות, שאלות נפוצות ותקנים"
+  limitations: "אינדקס בלבד, לא אסמכתה מספקת לחובת אתר מסוים; נדרשת בדיקת הדין והתיקונים"
+  access: "indexed_excerpt; direct_full_page_not_available"
+  license: "specific reuse and AI ingestion rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P1
+  language: "he"
+  level: intermediate
+  learner_use: mentor_reference_pending_access
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-08'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -3325,6 +3687,7 @@ coverage:
   - R080
   - R107
   - R146
+  - R154
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -3479,6 +3842,7 @@ coverage:
   - R105
   - R106
   - R112
+  - R160
   status: initial_match_not_full_coverage
 - knowledge_id: UI-06
   title: רספונסיביות
@@ -3498,6 +3862,7 @@ coverage:
   source_ids:
   - R021
   - R023
+  - R152
   status: initial_match_not_full_coverage
 - knowledge_id: UI-09
   title: יסודות Design System
@@ -3552,6 +3917,7 @@ coverage:
   - R118
   - R120
   - R132
+  - R151
   status: initial_match_not_full_coverage
 - knowledge_id: CX-04
   title: חיפוש וסינון
@@ -3628,11 +3994,17 @@ coverage:
   source_ids:
   - R022
   - R038
+  - R148
+  - R149
   status: initial_match_not_full_coverage
 - knowledge_id: AX-02
   title: WCAG
   source_ids:
   - R022
+  - R148
+  - R149
+  - R161
+  - R162
   status: initial_match_not_full_coverage
 - knowledge_id: AX-03
   title: נגישות חזותית
@@ -3647,22 +4019,30 @@ coverage:
   source_ids:
   - R022
   - R023
+  - R151
+  - R152
   status: initial_match_not_full_coverage
 - knowledge_id: AX-05
   title: סמנטיקה וטכנולוגיות מסייעות
   source_ids:
   - R022
   - R023
+  - R150
+  - R151
+  - R152
   status: initial_match_not_full_coverage
 - knowledge_id: AX-06
   title: תוכן ומדיה
   source_ids:
   - R022
+  - R155
+  - R156
   status: initial_match_not_full_coverage
 - knowledge_id: AX-07
   title: נגישות קוגניטיבית
   source_ids:
   - R022
+  - R157
   status: initial_match_not_full_coverage
 - knowledge_id: AX-08
   title: RTL וטקסט דו-כיווני
@@ -3670,21 +4050,35 @@ coverage:
   - R025
   - R026
   - R108
+  - R158
+  - R159
+  - R160
   status: initial_match_not_full_coverage
 - knowledge_id: AX-09
   title: לוקליזציה
-  source_ids: []
-  status: gap
+  source_ids:
+  - R158
+  - R159
+  status: initial_match_not_full_coverage
 - knowledge_id: AX-10
   title: בדיקות נגישות
   source_ids:
   - R024
+  - R149
+  - R153
+  - R154
+  - R162
   status: initial_match_not_full_coverage
 - knowledge_id: AX-11
   title: נגישות מתקדמת
   source_ids:
   - R022
   - R023
+  - R150
+  - R151
+  - R152
+  - R154
+  - R157
   status: initial_match_not_full_coverage
 - knowledge_id: CW-01
   title: יסודות כתיבה

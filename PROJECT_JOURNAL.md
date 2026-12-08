@@ -261,3 +261,8 @@ Created [product definition v0.1](docs/product-definition.md) after rechecking D
 
 ## 2026-12-08 — Workstream 07: journey, flow and IA draft
 Compared hierarchy-only, activity-only and hybrid information architecture. Recommended canonical curriculum with cross-cutting progress/reference entry points to preserve context and avoid duplication. Created [IA and flows v0.1](docs/product-ia-flows.md), mapping nine scenarios and goals to flows, content relations, pending-feedback and lost-state recovery, and seven tree-test tasks. Reconciled approved D18 practice framework and pending assessment stage 5. Continuation authorized drafting, not final scope approval. No primary research, tree tests, visual design, new dependencies or implementation. Next: requirements, edge cases and MVP prioritization.
+
+
+## 2026-12-08 — Workstream 03: accessibility, Hebrew and RTL
+- Preserved 147 existing records, added R148–R162. Closed AX-09 discovery gap with W3C i18n and CLDR Hebrew references; practical WAI course, APG patterns, COGA, evaluation and media guidance. Verified WCAG 2.2 selected clauses and inspected SI 5568 2023 PDF notice/introduction visually; distinguished professional target from legal obligation. Apple and gov.il index full pages unavailable; WAI listing canonical date differed from cached tracking link. No enrollment, purchase, copied content or website accessibility test.
+- [RB-AX-01](sources/reviews/RB-AX-01.md) records scope and rights. 162 unique R IDs and new coverage links checked structurally; 11/11 AX clusters initially mapped; no full parser or human review. Next: UX writing/content design, DS and remaining research/rights gaps. No syllabus change or claim approval.

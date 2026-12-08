@@ -70,3 +70,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 - Workstream 07: [Product definition v0.1](docs/product-definition.md) created; proposed vision, capability boundaries, seven goals/measures, nine usage scenarios and risk register, aligned D01–D17. Pending review, primary research/pilot, IA, requirements and MVP. No implementation.
 
 - Workstream 07: [User journeys, flows and IA v0.1](docs/product-ia-flows.md) drafted against D01–D18 and methodology v0.5. Hybrid logical IA, nine flows, content relationships and seven tree-test tasks proposed. No navigation approval, user testing, MVP or implementation. Next: detailed requirements and edge cases; validate with pilot.
+
+## Workstream 03 — RB-AX-01 (2026-12-08)
+- Registry v0.12: 162 records at this commit; 15 new screened, five existing depth updates. [Review](sources/reviews/RB-AX-01.md). All 11 AX clusters initially mapped; locale, Hebrew, practical accessibility and standards distinctions. WAI course listing reviewed, not enrolled. SI 5568 2023 limited pages, no legal compliance conclusion. No release or claim approval.

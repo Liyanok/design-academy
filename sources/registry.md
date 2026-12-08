@@ -604,3 +604,21 @@ UNESCO · policy_guidance · LS-12, X-03
 - R145 — [Service Blueprints: Definition](https://www.nngroup.com/articles/service-blueprints-definition/) — פעולות משתמש, frontstage, backstage ותהליכי תמיכה; מפת שירות תלויה בהקשר וראיות; לא מחקר השוואתי.
 - R146 — [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes) — בחירת נאמנות אב טיפוס לפי שאלת הבדיקה; העדפת code prototype בהקשר GOV.UK; לא דרישה לקוד או מחקר סיבתי.
 - R147 — [How the alpha phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works) — בדיקת הנחות מסוכנות וחלופות לפני מימוש; תהליך שירות ציבורי; לא חובה לאמץ שלבים או משכי זמן.
+
+## v0.12 — RB-AX-01 (2026-12-08)
+162 R records; 15 new screened candidates and 5 existing records revisited. All 11 AX clusters now have initial mapping, not full coverage. [Review](reviews/RB-AX-01.md).
+- R148 — [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/) — יסודות נגישות והקשר בין רכיבים ותקנים; מבוא, לא תחליף לבדיקה לפי קריטריונים.
+- R149 — [Digital Accessibility Foundations — Free Online Course](https://www.w3.org/WAI/courses/foundations-course/) — קורס עצמאי למעצבים וללא רקע טכני; דף הקורס בלבד; 16–20 שעות לפי ספק, מסלול audit חינמי, הרשמה לא נוסתה; לפי דף קנוני זמין לפחות עד מרץ 2027; אין להוסיף שעות אוטומטית.
+- R150 — [Read Me First — ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/) — שימוש מושכל ב-ARIA ותמיכה בטכנולוגיות מסייעות; מדריך לא נורמטיבי; דוגמאות אינן ערובה לתאימות.
+- R151 — [Grid (Interactive Tabular Data and Layout Containers) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/grid/) — הבחנה בין טבלה ל-grid אינטראקטיבי, ניווט ועריכה; בחירת grid תלויה בצורך; לא כל טבלה היא grid; נדרש יישום ובדיקת מקלדת וקורא מסך.
+- R152 — [Dialog (Modal) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) — ניהול פוקוס במודאל והחלטות על פוקוס ראשוני; הקשר ותוכן משפיעים על פוקוס ראשוני; לא בדיקת מימוש.
+- R153 — [Easy Checks — A First Review of Web Accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/) — בדיקת נגישות בסיסית למתחילים; בדיקה ראשונית בלבד; קיימת טיוטת גרסה חדשה; לא אימות תאימות.
+- R154 — [Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/) — שילוב משתמשים עם מוגבלות בהערכה לצד בדיקת תקן; מחקר עם משתמשים אינו מכסה לבדו את התקן; לא מדגם מייצג.
+- R155 — [An alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) — בחירת חלופה טקסטואלית לפי תפקיד התמונה; נדרש לשקול הקשר; לא כל התמונות דורשות תיאור, לא כל תרשים מסתפק ב-alt קצר.
+- R156 — [Captions/Subtitles](https://www.w3.org/WAI/media/av/captions/) — כתוביות נגישות לעומת תרגום ותמלול; סוג מדיה ותוכן קובעים תחולה; יש לבדוק קריטריון נורמטיבי בנפרד.
+- R157 — [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) — חסמים קוגניטיביים ושיתוף משתמשים; הנחיות משלימות ולא דרישות WCAG; אין להכליל לכל מוגבלות או להסתמך על מספרי זיכרון ללא מחקר.
+- R158 — [Localization vs. Internationalization](https://www.w3.org/International/questions/qa-i18n.var) — לוקליזציה לעומת תשתית בינאום; הגדרה כללית; אינה מפרט מימוש או מחקר שימושיות.
+- R159 — [Date/Time Charts: Hebrew — CLDR 50](https://unicode.org/cldr/charts/50/verify/dates/he.html) — תצוגת תאריכים, מערכות ספרות וכיוון פסקה בעברית; גרסה מסוימת; דוגמאות CLDR ולא העדפת משתמש מוכחת; אין להסיק שכל מוצר צריך לוח עברי.
+- R160 — [Right to left — Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/right-to-left) — היפוך ממשק ואייקונים לפי משמעות; הנחיות Apple, לא תקן אוניברסלי; גוף הדף לא נגיש בבדיקה.
+- R161 — [ת״י 5568 חלק 1 — נגישות אתרי אינטרנט (ספטמבר 2023)](https://www.gov.il/BlobFolder/legalinfo/israeli_accessibility_standards_pdf/he/sitedocs_si-5568-1-september-2023.pdf) — אסמכתה ישראלית, הקשר ל-WCAG 2.0 והתוספות הלאומיות; מהדורת 2023 בלבד; לא בדיקת כל הסעיפים, תיקונים או תחולה משפטית; לא קביעה שזו המהדורה האחרונה.
+- R162 — [נגישות אינטרנט — מידע ממשלתי](https://www.gov.il/he/Departments/Topics/internet_accessibility) — אינדקס עברי להנחיות, שאלות נפוצות ותקנים; אינדקס בלבד, לא אסמכתה מספקת לחובת אתר מסוים; נדרשת בדיקת הדין והתיקונים.
