@@ -21,7 +21,7 @@ Discovery and professional foundation; parallel curriculum, source research, lea
 - [Curriculum v1.0](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): owner approved v0.3; v1.0 preserves 9 modules, 36 units, 108 topic headings and 300-hour target (75 instruction, 164 practice, 61 feedback/assessment), adds review clarifications on whole tasks, retrieval, cross-cutting accessibility and realistic CF levels. [Pilot handoff CUR-01](docs/handoffs/CUR-01-pilot.md), M01-U02 selected for planning (5-hour estimate). Implementation, source claims, time, rubrics and availability still unvalidated. No lessons or site design produced.
 
 ## Learning methodology (workstream 04)
-- [Methodology v0.2](docs/learning-methodology.md): stage 1 framework approved; stage 2 implementation proposal (LP-01–15, aligned CF levels and four axes, Visual QA, Graphic to Product, focused and integrated practice, pilot illustration). No final lesson templates or assessments.
+- [Methodology v0.3](docs/learning-methodology.md): stages 1–2 approved (LP-01–15); stage 3 proposed logical program/module/unit/lesson/activity hierarchy, four lesson types, duration estimates, evidence mapping, progress distinctions, five-hour pilot example. No final templates or assessments.
 - Research batches RB-LS-01/02 remain in_review; framework approval does not promote evidence status. Timing, thresholds, mentor capacity and implementation remain open; pilot M01-U02 selected in D15.
 
 ## Next steps
