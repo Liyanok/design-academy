@@ -18,7 +18,7 @@ Discovery and professional foundation; parallel curriculum, source research, lea
 - [DA-006](docs/decisions/DA-006-standards-and-research.md) approves incremental research batches and templates, beginning with Learning Science & Instructional Design. No deep review or installed Skills yet.
 
 ## Curriculum progress (workstream 02)
-- [Curriculum v0.2](docs/curriculum.md): approved scope changes, draft competency domain map, prerequisite map and nine proposed modules (300 hours, 10–12 weeks). The detailed competency objectives, actual workload, assessment thresholds and pilot remain open. Reverse engineering is one proposed substantial exercise with transfer task, not a central axis. Sources reviewed narrowly for instructional sequencing; not full KB validation.
+- [Curriculum v0.3](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): nine modules, 36 units, 108 lesson headings, measurable outcomes, prerequisites, practice/evidence, CF levels and knowledge anchors; 300 hours (75 instruction, 164 practice, 61 assessment/feedback). Draft 12-week schedule, milestone gates, proposed pilot M01-U02 and mentor estimate. Reverse engineering is one exercise with transfer. Structural counts and sums checked; duration, assessments, source claims, mentor/participant availability and pilot remain unvalidated. No lessons or site design yet.
 
 ## Next steps
 1. Reconcile any additional artifacts from active workstreams; begin research batches using approved standards and coordinate source registry changes.
