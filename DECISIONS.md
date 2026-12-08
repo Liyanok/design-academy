@@ -36,3 +36,6 @@ Historical rationale: [PROJECT_JOURNAL.md](PROJECT_JOURNAL.md). Do not publish n
 Owner approved methodology and continuation. [Implementation note](sources/source-methodology.md) records weighted triage and reuse checks; DA-006 remains governing. Canonical YAML retained instead of proposed JSON. Individual source or claim approval is not implied.
 
 - Workstream 07 proposals (not approved): see [product discovery draft](docs/product-discovery.md). Training/practice/reference scope, benchmark research plan, measurement candidates and progress semantics require validation. No new approved decision IDs.
+
+## Workstream 01 — scope note (2026-12-08)
+Continuation after RB-LS-02 authorizes focused RB-LS-03; not claim approval. Proposed learner diagnostics, competency mapping and guided SRL remain in review; prior decisions unchanged.

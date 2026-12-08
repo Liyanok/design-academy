@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.5'
+version: '0.6'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -181,9 +181,9 @@ sources:
   limitations: מסגרת בריטית מקצועית, לא רף חובה למתחיל בישראל
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: screened
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: occupation_profile_KSBs_selected_duties
   priority: P0
 - id: R003
   parent_source: S04
@@ -1651,6 +1651,155 @@ sources:
   published: "unknown"
   approval_status: in_review
   review_due: '2027-06-08'
+- id: R083
+  parent_source: null
+  title: "Performance-Based Prior Knowledge Assessments"
+  author: "CMU Eberly Center"
+  url: https://www.cmu.edu/teaching/assessment/priorknowledge/performancebased.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-01
+  scope: "אבחון ביצוע ללא ציון; מדריך מוסדי, לא ניסוי"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_html_observed
+  license: "CC BY-NC-SA 4.0; link_only"
+  review_status: full_text_reviewed
+  review_date: '2026-12-08'
+  review_depth: complete_short_guidance_page
+  priority: P0
+- id: R084
+  parent_source: null
+  title: "Prior Knowledge Self-Assessments"
+  author: "CMU Eberly Center"
+  url: https://www.cmu.edu/teaching/assessment/priorknowledge/selfassessments.html
+  evidence_type: practice_guide
+  knowledge_ids:
+  - LS-01
+  - LS-09
+  scope: "הערכה עצמית וגבולות דיוק; אינו כלי מתוקף"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R085
+  parent_source: null
+  title: "Domain-specific prior knowledge and learning: A meta-analysis"
+  author: "Simonsmeier et al. (2021 online)"
+  url: https://doi.org/10.1080/00461520.2021.1939700
+  evidence_type: peer_reviewed_meta_analysis
+  knowledge_ids:
+  - LS-01
+  - LS-04
+  scope: "דף מו״ל לא נפתח; תוצאות חיפוש והפניה ב-R086 בלבד"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_search_excerpt_only
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P0
+- id: R086
+  parent_source: null
+  title: "Toward an understanding of when prior knowledge helps or hinders learning"
+  author: "Brod (2021)"
+  url: https://www.nature.com/articles/s41539-021-00103-w
+  evidence_type: peer_reviewed_commentary
+  knowledge_ids:
+  - LS-01
+  - LS-04
+  scope: "הפעלת ידע, רלוונטיות והתאמה; פרשנות ולא ניסוי עצמאי"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R087
+  parent_source: null
+  title: "What is an occupational standard?"
+  author: "Skills England"
+  url: https://occupational-maps.skillsengland.education.gov.uk/what-is-an-occupational-standard/
+  evidence_type: competency_framework_guidance
+  knowledge_ids:
+  - LS-02
+  scope: "ידע, מיומנויות והתנהגויות לפי תפקיד; לא תקן ישראלי"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R088
+  parent_source: null
+  title: "A Review of Self-regulated Learning: Six Models and Four Directions for Research"
+  author: "Panadero (2017)"
+  url: https://doi.org/10.3389/fpsyg.2017.00422
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-09
+  scope: "מודלים של ויסות עצמי; לא מטא-אנליזה חדשה"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R089
+  parent_source: null
+  title: "Supporting Self-Regulated Learning in Distance Learning Contexts at Higher Education Level"
+  author: "Edisherashvili et al. (2022)"
+  url: https://doi.org/10.3389/fpsyg.2021.792422
+  evidence_type: peer_reviewed_systematic_review
+  knowledge_ids:
+  - LS-09
+  - LS-10
+  scope: "38 מחקרים על תמיכה בלמידה מרחוק; אין אומדן אפקט אחיד"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_html_observed
+  license: link_only; reuse_not_cleared
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_relevant_sections
+  priority: P0
+- id: R090
+  parent_source: null
+  title: "Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation"
+  author: "Theobald (2021)"
+  url: https://doi.org/10.1016/j.cedpsych.2021.101976
+  evidence_type: peer_reviewed_meta_analysis
+  knowledge_ids:
+  - LS-09
+  scope: "מו״ל חסום; תוצאות חיפוש בלבד"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_search_excerpt_only
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P0
+- id: R091
+  parent_source: null
+  title: "Learning Styles: Concepts and Evidence"
+  author: "Pashler et al. (2008)"
+  url: https://pubmed.ncbi.nlm.nih.gov/26162104/
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-01
+  - LS-10
+  scope: "תקציר וקטעי חיפוש בלבד; השערת התאמת סגנון הוראה"
+  limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
+  access: public_search_excerpt_only
+  license: link_only; reuse_not_cleared
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P0
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -1733,6 +1882,42 @@ external_workflow_candidates:
   license: not_checked
   access: public_entry_point; dependencies_unchecked
   limitations: לא ראיה עצמאית לטענה מקצועית; יש לבדוק תוכן, רישיון, תלויות, אבטחה ו-Evals לפני אימוץ
+- id: E10
+  parent_source: null
+  title: "GarethManning learning-target-authoring-guide"
+  url: https://github.com/GarethManning/education-agent-skills/blob/main/skills/original-frameworks/learning-target-authoring-guide/SKILL.md
+  scope: "frontmatter וקטעי קובץ; שיטה מקורית emerging; מטרות ורמות"
+  review_status: candidate; no_adoption
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: not_claim_evidence; full_file_license_security_and_evals_pending
+- id: E11
+  parent_source: null
+  title: "joelrkohlman/instructional-design"
+  url: https://github.com/joelrkohlman/instructional-design
+  scope: "ADDIE/SAM; תוצאת חיפוש בלבד; raw חסום"
+  review_status: candidate; no_adoption
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: not_claim_evidence; full_file_license_security_and_evals_pending
+- id: E12
+  parent_source: null
+  title: "scibly-dev/skills"
+  url: https://github.com/scibly-dev/skills
+  scope: "L&D; תוצאת חיפוש בלבד; raw חסום"
+  review_status: candidate; no_adoption
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: not_claim_evidence; full_file_license_security_and_evals_pending
+- id: E13
+  parent_source: null
+  title: "learning-commons-org/agent-skills"
+  url: https://github.com/learning-commons-org/agent-skills
+  scope: "K-12; תיאור README; התאמה מוגבלת ותלות אפשרית ב-MCP"
+  review_status: candidate; no_adoption
+  license: not_checked
+  access: public_entry_point; dependencies_unchecked
+  limitations: not_claim_evidence; full_file_license_security_and_evals_pending
 coverage:
 - knowledge_id: HF-01
   title: יסודות המקצוע
@@ -2186,6 +2371,11 @@ coverage:
   source_ids:
   - R031
   - R046
+  - R083
+  - R084
+  - R085
+  - R086
+  - R091
   status: initial_match_not_full_coverage
 - knowledge_id: LS-02
   title: מיפוי מיומנויות
@@ -2194,6 +2384,7 @@ coverage:
   - R002
   - R032
   - R046
+  - R087
   status: initial_match_not_full_coverage
 - knowledge_id: LS-03
   title: תכנון הוראה
@@ -2209,6 +2400,8 @@ coverage:
   - R037
   - R056
   - R057
+  - R085
+  - R086
   status: initial_match_not_full_coverage
 - knowledge_id: LS-05
   title: הנגשת ידע למתחילים
@@ -2266,11 +2459,17 @@ coverage:
   - R058
   - R069
   - R071
+  - R084
+  - R088
+  - R089
+  - R090
   status: initial_match_not_full_coverage
 - knowledge_id: LS-10
   title: עיצוב חוויית למידה
   source_ids:
   - R038
+  - R089
+  - R091
   status: initial_match_not_full_coverage
 - knowledge_id: LS-11
   title: שיפור הכשרה

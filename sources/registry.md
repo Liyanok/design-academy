@@ -518,3 +518,16 @@ UNESCO · policy_guidance · LS-12, X-03
 - R081 — [UX – אפיון ועיצוב חווית משתמש](https://campus.gov.il/course/digitaltech-gov-ux-he/) — מועמד ללמידה עצמאית בעברית; רק דף קטלוג אותר; תוכן, משך, דרישות, עלות והרשמה טרם אומתו.
 - R082 — [UI – עיצוב ממשק משתמש](https://campus.gov.il/course/digitaltech-gov-ui-he/) — מועמד לחיזוק עיצוב חזותי ומיומנויות ממשק בעברית; רק דף קטלוג אותר; תוכן, משך, דרישות, עלות והרשמה טרם אומתו.
 תיקון תחביר קיים: LS-11 כלל source_ids ריק לצד R064; תוקן לרשימה תקינה בהתאם לשיוך המקור הקיים.
+
+## v0.6 — RB-LS-03
+91 רשומות R, כולל 8 מקורות שנוספו במקביל בשיחת המקורות ו-9 מקורות לאצווה זו. 13 מועמדי E. נשמרו R075–082 הקיימים; האצווה קיבלה R083–091. YAML קנוני. אין אישור גורף.
+- R083 — [Performance-Based Prior Knowledge Assessments](https://www.cmu.edu/teaching/assessment/priorknowledge/performancebased.html)
+- R084 — [Prior Knowledge Self-Assessments](https://www.cmu.edu/teaching/assessment/priorknowledge/selfassessments.html)
+- R085 — [Domain-specific prior knowledge and learning: A meta-analysis](https://doi.org/10.1080/00461520.2021.1939700)
+- R086 — [Toward an understanding of when prior knowledge helps or hinders learning](https://www.nature.com/articles/s41539-021-00103-w)
+- R087 — [What is an occupational standard?](https://occupational-maps.skillsengland.education.gov.uk/what-is-an-occupational-standard/)
+- R088 — [A Review of Self-regulated Learning: Six Models and Four Directions for Research](https://doi.org/10.3389/fpsyg.2017.00422)
+- R089 — [Supporting Self-Regulated Learning in Distance Learning Contexts at Higher Education Level](https://doi.org/10.3389/fpsyg.2021.792422)
+- R090 — [Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation](https://doi.org/10.1016/j.cedpsych.2021.101976)
+- R091 — [Learning Styles: Concepts and Evidence](https://pubmed.ncbi.nlm.nih.gov/26162104/)
+- E10–E13: [מועמדים פדגוגיים](external-reviews/RB-LS-03-candidates.md).

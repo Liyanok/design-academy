@@ -192,3 +192,6 @@
 
 ## 2026-12-08 — Workstream 07: initial product discovery
 Created [product discovery draft](docs/product-discovery.md) after reviewing existing requirements and project decisions. Proposed training + practice + reference library; distinguished learning completion from competence. Initial public documentation benchmark of five products; no logged-in testing or user research yet. Considered local progress versus remote monitoring; deferred architecture, MVP, accounts and UI pending needs validation. Duration target 2–3 months reported in curriculum discussion; curriculum owner to reconcile existing draft. No implementation, private learner records or new paid dependency. Next: mentor/learner research, task walkthroughs and pilot.
+
+## 2026-12-08 — Workstream 01 RB-LS-03
+Compared prior knowledge vs observed performance, tool mastery vs professional competence, unsupported independence vs guided SRL. Proposed diagnostics, KSB mapping and scaffolded SRL. Added 9 sources, 12 CL, 3 draft KB, 4 Skill candidates. Publisher access and review gaps recorded. Parallel workstreams changed main and independently allocated R075–082; preserved those IDs and reassigned unpublished RB-LS-03 records to R083–091, with references updated. No private learner data, final syllabus/site changes or new paid dependency. [Research](docs/research/RB-LS-03.md).

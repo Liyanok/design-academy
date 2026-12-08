@@ -39,3 +39,6 @@ No website deployment, finalized syllabus, validated skill implementation or lea
 
 ## Product discovery (07)
 Initial [product discovery draft](docs/product-discovery.md) recorded: audience, problem hypotheses, desk benchmark, candidate measurements and research plan. No primary research or approved MVP yet. Next: mentor/learner interviews and task-based benchmark; align with curriculum and methodology.
+
+## Workstream 01 — RB-LS-03 update (2026-12-08)
+Current registry: 91 R records (including eight independently added by workstream 03), 13 external candidates; 41 claim records in three learning-science batches, 9/12 clusters with draft KB entries. RB-LS-01/02 closed for limited planning only; RB-LS-03 in_review. No approved or installed Skills. [Batch](docs/research/RB-LS-03.md). Other workstream decisions unchanged.
