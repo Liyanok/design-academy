@@ -65,3 +65,5 @@ No new approved methodology or license decision. Recommend limited planning only
 - Workstream 03 RB-PD-UR-01 (2026-12-08): source discovery and pilot reference supplement under DA-006/D15; no new approved curriculum or claim decision. [Review](sources/reviews/RB-PD-UR-01.md).
 
 - Workstream 07 proposal: [Product definition v0.1](docs/product-definition.md) — learner-centered portal, four connected capabilities, external/manual mentoring initially, separate activity/feedback/competency states and measurable product goals. Owner review pending; no new approved decision ID, MVP, architecture or implementation.
+
+- Workstream 07 proposal: [IA and flows v0.1](docs/product-ia-flows.md), hybrid logical IA with integrated learning/practice and cross-cutting progress/reference access. Navigation labels, task grouping and persistence open; product definition still working proposal. No new approved decision ID.
