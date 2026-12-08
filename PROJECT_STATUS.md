@@ -73,3 +73,5 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-AX-01 (2026-12-08)
 - Registry v0.12: 162 records at this commit; 15 new screened, five existing depth updates. [Review](sources/reviews/RB-AX-01.md). All 11 AX clusters initially mapped; locale, Hebrew, practical accessibility and standards distinctions. WAI course listing reviewed, not enrolled. SI 5568 2023 limited pages, no legal compliance conclusion. No release or claim approval.
+
+- Workstream 07: [Requirements v0.2](docs/requirements.md) replaces brief draft with 49 FR, 12 NFR, 9 business rules, independent state semantics and 27 edge cases; acceptance criteria trace to PG/UF. WCAG 2.2 AA proposed. No tested implementation, final scope or priority. Next: MVP prioritization and validation.
