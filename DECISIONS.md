@@ -57,3 +57,5 @@ No new approved methodology or license decision. Recommend limited planning only
 
 
 - Workstream 03 RB-CX-01 (2026-12-08): source discovery under D02/D13/DA-006, no new approved decision. [Review](sources/reviews/RB-CX-01.md) distinguishes implementation patterns and empirical/technical sources; all candidates in_review.
+
+- Workstream 07 clarification: derive pedagogical requirements from D14/D16/D17 and D15, and use user research for context and unmet needs. Proposed product translations in [product research](docs/product-research.md); no new approved scope or technical decision.
