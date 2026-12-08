@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.2'
+version: '0.3'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -781,10 +781,10 @@ sources:
   scope: השוואת אסטרטגיות למידה ותרגול
   limitations: תוצאות משתנות לפי חומר ומשימת הערכה; אין להסיק לו״ז קבוע
   access: public_web; no_new_purchase_identified
-  license: not_checked
+  license: link_only; reuse_not_authorized
   review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: results_moderators_discussion
+  review_depth: methods_results_discussion; critical_appraisal_partial
   priority: P0
 - id: R037
   parent_source: S22
@@ -1159,10 +1159,10 @@ sources:
   scope: "תקציר ומסגרת הערכה; סקירה ארוכה לא נקראה במלואה"
   limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
   access: public_abstract_or_text_observed
-  license: not_checked
-  review_status: screened
+  license: link_only; reuse_not_authorized
+  review_status: section_reviewed
   review_date: '2026-12-08'
-  review_depth: abstract_or_index_only
+  review_depth: sections_8_4_8_5_9_1_9_5; full_article_pending
   priority: P0
 - id: R059
   parent_source: null
@@ -1204,13 +1204,94 @@ sources:
   evidence_type: peer_reviewed_meta_analysis
   knowledge_ids:
   - LS-06
-  scope: "תוצאת אינדקס בלבד; העברה ותנאים מגבילים"
+  scope: העברת ידע לאחר שליפה; תנאים והטיית פרסום
   limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
-  access: public_abstract_or_text_observed
-  license: not_checked
+  access: author_hosted_text; link_only
+  license: link_only; reuse_not_authorized
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: author_pdf_abstract_inclusion_bias_moderators; full_article_pending
+  priority: P0
+- id: R062
+  parent_source: null
+  title: "Retrieval Practice Consistently Benefits Student Learning"
+  author: "Agarwal, Nunes & Blunt (2021)"
+  url: https://doi.org/10.1007/s10648-021-09595-9
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-06
+  scope: "סקירה שיטתית של תרגול שליפה בכיתה; לא הכשרה מקוונת עצמאית"
+  limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
+  access: author_hosted_text; link_only
+  license: link_only; reuse_not_authorized
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_sections_and_methods
+  priority: P0
+- id: R063
+  parent_source: null
+  title: "When Problem Solving Followed by Instruction Works: Evidence for Productive Failure"
+  author: "Sinha & Kapur (2021)"
+  url: https://doi.org/10.3102/00346543211019105
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-05
+  scope: "ראיה מסייגת לסדר הוראה לפני פתרון; בעיקר מתמטיקה ופיזיקה"
+  limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
+  access: public_full_text_observed
+  license: link_only; reuse_not_authorized
+  review_status: section_reviewed
+  review_date: '2026-12-08'
+  review_depth: selected_sections_and_methods
+  priority: P0
+- id: R064
+  parent_source: null
+  title: "Transfer of Training: A Meta-Analytic Review"
+  author: "Blume et al. (2010)"
+  url: https://doi.org/10.1177/0149206309352880
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-06
+  - LS-11
+  scope: "העברת הכשרה לעבודה; קשרים עם סביבת עבודה ומוטיבציה; תקציר בלבד"
+  limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
+  access: public_abstract
+  license: link_only; reuse_not_authorized
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: abstract_or_index_only
+  review_depth: abstract_only
+  priority: P0
+- id: R065
+  parent_source: null
+  title: "Similarity matters: A meta-analysis of interleaved learning and its moderators"
+  author: "Brunmair & Richter (2019)"
+  url: https://pubmed.ncbi.nlm.nih.gov/31556629/
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-06
+  scope: "שילוב בעיות והבדלים בין סוגי חומר; תקציר בלבד"
+  limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
+  access: public_abstract
+  license: link_only; reuse_not_authorized
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_only
+  priority: P0
+- id: R066
+  parent_source: null
+  title: "Distributed practice in verbal recall tasks: A review and quantitative synthesis"
+  author: "Cepeda et al. (2006)"
+  url: https://doi.org/10.1037/0033-2909.132.3.354
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - LS-06
+  scope: "מטא-אנליזה ממוקדת בזיכרון מילולי; תקציר בלבד"
+  limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
+  access: public_abstract
+  license: link_only; reuse_not_authorized
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_only
   priority: P0
 external_workflow_candidates:
 - id: E01
@@ -1764,6 +1845,7 @@ coverage:
   - R037
   - R056
   - R057
+  - R063
   status: initial_match_not_full_coverage
 - knowledge_id: LS-06
   title: תרגול וזיכרון
@@ -1775,6 +1857,10 @@ coverage:
   - R059
   - R060
   - R061
+  - R062
+  - R064
+  - R065
+  - R066
   status: initial_match_not_full_coverage
 - knowledge_id: LS-07
   title: הערכה
@@ -1804,6 +1890,7 @@ coverage:
 - knowledge_id: LS-11
   title: שיפור הכשרה
   source_ids: []
+  - R064
   status: gap
 - knowledge_id: LS-12
   title: שימוש ב-AI בהוראה

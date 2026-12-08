@@ -482,3 +482,11 @@ UNESCO · policy_guidance · LS-12, X-03
 - R060 — [Spacing Effects in Learning](https://doi.org/10.1111/j.1467-9280.2008.02209.x) — screened
 - R061 — [Transfer of test-enhanced learning](https://pubmed.ncbi.nlm.nih.gov/29733621/) — screened
 סטטוסים: R031 full_text_reviewed; R032 full_text_reviewed; R033 full_text_reviewed; R035 section_reviewed; R036 section_reviewed; R037 screened. ראו [סקירות](reviews/RB-LS-01.md).
+
+## v0.3 — RB-LS-01 follow-up (2026-12-08)
+66 רשומות R. נוספו R062–R066; עומק הסקירה של R036/R058/R061 עודכן. הרישום הקנוני הוא YAML; הנתונים הקודמים הם תמונת מצב היסטורית. section_reviewed = סעיפים נבחרים בלבד, לא טקסט מלא.
+- R062 — [Retrieval Practice Consistently Benefits Student Learning](https://doi.org/10.1007/s10648-021-09595-9) — סקירה שיטתית של תרגול שליפה בכיתה; לא הכשרה מקוונת עצמאית
+- R063 — [When Problem Solving Followed by Instruction Works: Evidence for Productive Failure](https://doi.org/10.3102/00346543211019105) — ראיה מסייגת לסדר הוראה לפני פתרון; בעיקר מתמטיקה ופיזיקה
+- R064 — [Transfer of Training: A Meta-Analytic Review](https://doi.org/10.1177/0149206309352880) — העברת הכשרה לעבודה; קשרים עם סביבת עבודה ומוטיבציה; תקציר בלבד
+- R065 — [Similarity matters: A meta-analysis of interleaved learning and its moderators](https://pubmed.ncbi.nlm.nih.gov/31556629/) — שילוב בעיות והבדלים בין סוגי חומר; תקציר בלבד
+- R066 — [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://doi.org/10.1037/0033-2909.132.3.354) — מטא-אנליזה ממוקדת בזיכרון מילולי; תקציר בלבד
