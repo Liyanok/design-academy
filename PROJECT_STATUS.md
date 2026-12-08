@@ -66,3 +66,5 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-PD-UR-01 (2026-12-08)
 - Registry v0.11: 147 R records at this commit; 15 new screened candidates. [Review](sources/reviews/RB-PD-UR-01.md) covers discovery, problem framing, qualitative synthesis, surveys, sampling, IA, blueprints and prototypes; [pilot handoff](docs/handoffs/SRC-01-pilot.md) supplemented. Academic abstracts, inaccessible Hebrew course and rights gaps remain. No new decisions, purchase, claims or lesson approval.
+
+- Workstream 07: [Product definition v0.1](docs/product-definition.md) created; proposed vision, capability boundaries, seven goals/measures, nine usage scenarios and risk register, aligned D01–D17. Pending review, primary research/pilot, IA, requirements and MVP. No implementation.
