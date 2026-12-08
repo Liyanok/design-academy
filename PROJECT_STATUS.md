@@ -33,3 +33,6 @@ Learning hours, mentorship capacity, target independence, pilot topic, verified 
 
 ## Boundaries
 No website deployment, finalized syllabus, validated skill implementation or learning outcome measurement yet. Do not treat public documentation as approved course content.
+
+## Source intake (workstream 03, 2026-12-08)
+- [RB-HF-01](sources/reviews/RB-HF-01.md): five existing entries reviewed at varying depth; eight new screened candidates, including two Hebrew course listings. 82 R IDs, registry v0.5. Not claim-level KB validation. ISO link metadata only; no purchase or AI ingestion. Methodology reconciled with DA-006. Full-text, rights and independent evidence gaps remain.

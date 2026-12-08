@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.4'
+version: '0.5'
 date: '2026-12-08'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -154,11 +154,18 @@ sources:
   scope: מיפוי יסודות HCI ואחריות מקצועית
   limitations: מסגרת למדעי המחשב, לא תוכנית UX למתחיל
   access: public_web; no_new_purchase_identified
-  license: not_checked
-  review_status: screened
+  license: "license_not_checked; link_only"
+  review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: entire_HCI_CS_Core_web_page_only
   priority: P0
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: link_only_pending_rights
+  published: "CS2023"
+  approval_status: in_review
+  review_due: '2027-06-08'
 - id: R002
   parent_source: S02
   title: Digital user experience (UX) professional
@@ -189,11 +196,18 @@ sources:
   scope: הגדרת UX והיקפו
   limitations: הגדרה מקצועית, לא מחקר השוואתי
   access: public_web; no_new_purchase_identified
-  license: not_checked
-  review_status: screened
+  license: "NNg copyright; translation requires written permission; AI reuse not cleared"
+  review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: entire_short_article
   priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: link_only_pending_rights
+  published: "1998-08-08"
+  approval_status: in_review
+  review_due: '2027-06-08'
 - id: R004
   parent_source: S04
   title: 10 Usability Heuristics for User Interface Design
@@ -208,11 +222,18 @@ sources:
   scope: כללי ביקורת שימושיות
   limitations: היוריסטיקות אינן תקן או בדיקת משתמשים; לבדוק הרשאות לשימוש באיורים
   access: public_web; no_new_purchase_identified
-  license: attribution_requested_on_page; other_rights_unchecked
+  license: "NNg copyright; translation requires written permission; AI reuse not cleared"
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: selected_sections_1_3_4_5_6_7_8_9_10; not_full_text
   priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: link_only_pending_rights
+  published: "1994-04-24; reviewed 2024-01-30"
+  approval_status: in_review
+  review_due: '2027-06-08'
 - id: R005
   parent_source: S04
   title: Mental Models and User Experience Design
@@ -347,11 +368,18 @@ sources:
   scope: Double Diamond וחקירת חלופות
   limitations: לא תהליך לינארי או מרשם לכל משימה
   access: public_web; no_new_purchase_identified
-  license: CC BY 4.0 stated for framework
+  license: "CC BY 4.0 notice on framework work; scope_check_before_asset_reuse"
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: framework_process_and_principles; not_full_site
   priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: link_and_original_analysis_only_pending_scope_check
+  published: "framework launched 2004"
+  approval_status: in_review
+  review_due: '2027-06-08'
 - id: R013
   parent_source: S04
   title: User Journeys vs. User Flows
@@ -938,11 +966,18 @@ sources:
   scope: הבנת צרכים והקשר שימוש
   limitations: תקן שירות בריטי, לא חובה מקומית
   access: public_web; no_new_purchase_identified
-  license: not_checked
-  review_status: screened
+  license: "license_not_checked; link_only"
+  review_status: full_text_reviewed
   review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_depth: main_service_standard_point_1_text_only
   priority: P0
+  language: en
+  level: beginner
+  learner_use: recommended_candidate
+  ai_use: link_only_pending_rights
+  published: "2019-05-08; updated 2022-05-30"
+  approval_status: in_review
+  review_due: '2027-06-08'
 - id: R046
   parent_source: S21
   title: Design Your Course
@@ -1425,6 +1460,197 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_only
   priority: P0
+- id: R075
+  parent_source: null
+  title: "Introduction to Human-Computer Interaction — Chapter 33: Design processes"
+  author: "Kasper Hornbæk, Per Ola Kristensson, Antti Oulasvirta (2025)"
+  url: https://doi.org/10.1093/oso/9780192864543.003.0033
+  evidence_type: academic_textbook
+  knowledge_ids:
+  - HF-02
+  - PD-02
+  scope: "השוואת תהליכי עיצוב, איטרציה והנדסת שימושיות"
+  limitations: "נבדקו סעיפים 33.1 ותחילת 33.2; לא כל הפרק; אינו מחקר השוואתי"
+  access: "public_html_sections"
+  license: "CC BY-NC-ND 4.0 per book copyright page; AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: selected_sections
+  priority: P0
+  language: en
+  level: intermediate
+  learner_use: optional_selected_reading
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-06-06"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R076
+  parent_source: null
+  title: "Introduction to Human-Computer Interaction — Chapter 1"
+  author: "Hornbæk, Kristensson, Oulasvirta (2025)"
+  url: https://academic.oup.com/book/60808/chapter/528998676
+  evidence_type: academic_textbook
+  knowledge_ids:
+  - HF-01
+  scope: "מיפוי HCI, UX ושימושיות"
+  limitations: "תוצאת חיפוש בלבד; פתיחת הפרק נכשלה"
+  access: "public_open_access_listing; chapter_access_failed"
+  license: "CC BY-NC-ND 4.0 per book copyright page; AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P0
+  language: en
+  level: intermediate
+  learner_use: optional_pending_review
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-06-06"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R077
+  parent_source: null
+  title: "ISO 9241-11:2018 — Usability: Definitions and concepts"
+  author: "ISO"
+  url: https://www.iso.org/standard/63500.html
+  evidence_type: international_standard
+  knowledge_ids:
+  - HF-07
+  scope: "הפניה ביבליוגרפית לתקן שימושיות"
+  limitations: "דף קטלוג בלבד; התקן המלא לא נרכש; אין אימות סעיפים"
+  access: "public_catalog; full_standard_paid_159_CHF_at_check"
+  license: "ISO copyright; AI/TDM prohibited without express permission"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: catalog_metadata_only
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_link_only_no_AI_content_ingestion
+  published: "2018-03"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R078
+  parent_source: null
+  title: "ISO 9241-210:2019 — Human-centred design for interactive systems"
+  author: "ISO"
+  url: https://www.iso.org/standard/77520.html
+  evidence_type: international_standard
+  knowledge_ids:
+  - HF-02
+  scope: "הפניה ביבליוגרפית לתקן עיצוב ממוקד אדם"
+  limitations: "דף קטלוג בלבד; התקן המלא לא נרכש; אין אימות סעיפים"
+  access: "public_catalog; full_standard_paid_179_CHF_at_check"
+  license: "ISO copyright; AI/TDM prohibited without express permission"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: catalog_metadata_only
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_link_only_no_AI_content_ingestion
+  published: "2019-07"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R079
+  parent_source: null
+  title: "Heuristic evaluation of user interfaces"
+  author: "Jakob Nielsen, Rolf Molich (1990)"
+  url: https://doi.org/10.1145/97243.97281
+  evidence_type: peer_reviewed_conference_paper
+  knowledge_ids:
+  - HF-07
+  - UR-10
+  scope: "מקור היסטורי ראשוני להערכה היוריסטית"
+  limitations: "תקציר בלבד; DOI open failed; אין להסיק שיעורי איתור או גודל צוות"
+  access: "public_abstract"
+  license: "reuse_not_cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_only
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_and_link_only_pending_review
+  published: "1990"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R080
+  parent_source: null
+  title: "The Evaluator Effect: A Chilling Fact About Usability Evaluation Methods"
+  author: "Morten Hertzum, Niels Ebbe Jacobsen (2001)"
+  url: https://www.tandfonline.com/doi/abs/10.1207/S15327590IJHC1304_05
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - HF-07
+  - UR-10
+  - UR-09
+  scope: "מקור מסייג בנוגע לשונות בין מעריכים"
+  limitations: "תקציר בלבד; לא נבדקו שיטות ומדדים; קיימת גם גרסת פרסום 2003, לא ראיה עצמאית"
+  access: "public_abstract"
+  license: "reuse_not_cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: abstract_only
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: not_required
+  ai_use: metadata_and_link_only_pending_review
+  published: "2001"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R081
+  parent_source: null
+  title: "UX – אפיון ועיצוב חווית משתמש"
+  author: "Campus IL / מערך הדיגיטל הלאומי"
+  url: https://campus.gov.il/course/digitaltech-gov-ux-he/
+  evidence_type: course_reference
+  knowledge_ids:
+  - HF-01
+  - HF-02
+  - PD-02
+  scope: "מועמד ללמידה עצמאית בעברית"
+  limitations: "רק דף קטלוג אותר; תוכן, משך, דרישות, עלות והרשמה טרם אומתו"
+  access: "public_listing; enrollment_unverified"
+  license: "reuse_not_cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P1
+  language: he
+  level: beginner_candidate
+  learner_use: optional_pending_course_review
+  ai_use: metadata_and_link_only
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
+- id: R082
+  parent_source: null
+  title: "UI – עיצוב ממשק משתמש"
+  author: "Campus IL / מערך הדיגיטל הלאומי"
+  url: https://campus.gov.il/course/digitaltech-gov-ui-he/
+  evidence_type: course_reference
+  knowledge_ids:
+  - HF-01
+  - UI-01
+  scope: "מועמד לחיזוק עיצוב חזותי ומיומנויות ממשק בעברית"
+  limitations: "רק דף קטלוג אותר; תוכן, משך, דרישות, עלות והרשמה טרם אומתו"
+  access: "public_listing; enrollment_unverified"
+  license: "reuse_not_cleared"
+  review_status: screened
+  review_date: '2026-12-08'
+  review_depth: search_excerpt_only
+  priority: P1
+  language: he
+  level: beginner_candidate
+  learner_use: optional_pending_course_review
+  ai_use: metadata_and_link_only
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-08'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -1514,6 +1740,9 @@ coverage:
   - R001
   - R002
   - R003
+  - R076
+  - R081
+  - R082
   status: initial_match_not_full_coverage
 - knowledge_id: HF-02
   title: עיצוב ממוקד אדם
@@ -1521,6 +1750,9 @@ coverage:
   - R001
   - R012
   - R045
+  - R075
+  - R078
+  - R081
   status: initial_match_not_full_coverage
 - knowledge_id: HF-03
   title: תפיסה חזותית
@@ -1546,6 +1778,9 @@ coverage:
   title: שימושיות והיוריסטיקות
   source_ids:
   - R004
+  - R077
+  - R079
+  - R080
   status: initial_match_not_full_coverage
 - knowledge_id: HF-08
   title: קבלת החלטות
@@ -1617,11 +1852,14 @@ coverage:
   source_ids:
   - R001
   - R010
+  - R080
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
   source_ids:
   - R011
+  - R079
+  - R080
   status: initial_match_not_full_coverage
 - knowledge_id: UR-11
   title: ניסויים ומדידה מתקדמת
@@ -1640,6 +1878,8 @@ coverage:
   title: תהליך עיצוב
   source_ids:
   - R012
+  - R075
+  - R081
   status: initial_match_not_full_coverage
 - knowledge_id: PD-03
   title: דרישות ואילוצים
@@ -1704,6 +1944,7 @@ coverage:
   title: קומפוזיציה והיררכיה
   source_ids:
   - R015
+  - R082
   status: initial_match_not_full_coverage
 - knowledge_id: UI-02
   title: טיפוגרפיה
@@ -2033,9 +2274,9 @@ coverage:
   status: initial_match_not_full_coverage
 - knowledge_id: LS-11
   title: שיפור הכשרה
-  source_ids: []
+  source_ids:
   - R064
-  status: gap
+  status: initial_match_not_full_coverage
 - knowledge_id: LS-12
   title: שימוש ב-AI בהוראה
   source_ids:

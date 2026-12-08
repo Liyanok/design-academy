@@ -30,3 +30,7 @@ D01–D13 are management-level summaries; detailed professional decisions retain
 - Publication timing, pilot topic, success thresholds and licensing of original project assets remain open.
 
 Historical rationale: [PROJECT_JOURNAL.md](PROJECT_JOURNAL.md). Do not publish nonpublic information.
+
+
+## Source methodology clarification (workstream 03, 2026-12-08)
+Owner approved methodology and continuation. [Implementation note](sources/source-methodology.md) records weighted triage and reuse checks; DA-006 remains governing. Canonical YAML retained instead of proposed JSON. Individual source or claim approval is not implied.

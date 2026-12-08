@@ -501,3 +501,20 @@ UNESCO · policy_guidance · LS-12, X-03
 - R072 — [Designing for authentic assessment: a scoping review](https://doi.org/10.1007/s10734-025-01588-9) — ממדי אותנטיות, אתגר, קריטריונים ומשוב (section_reviewed)
 - R073 — [Assessing 21st Century Skills: Measurement Considerations](https://www.ncbi.nlm.nih.gov/books/NBK84220/) — תוקף, מהימנות והוגנות בהערכה (section_reviewed)
 - R074 — [The use of scoring rubrics: Reliability, validity and educational consequences](https://doi.org/10.1016/j.edurev.2007.05.002) — מחוונים, עקביות ותוקף (screened)
+
+## v0.5 — RB-HF-01 source intake (2026-12-08)
+82 רשומות R; 8 מועמדים חדשים ו-5 מקורות קיימים נבדקו בהיקף המפורט ב-[סקירה](reviews/RB-HF-01.md). YAML קנוני; סטטוסים קודמים היסטוריים. אין אישור תוכן אוטומטי.
+- R001: full_text_reviewed (entire_HCI_CS_Core_web_page_only).
+- R003: full_text_reviewed (entire_short_article).
+- R004: screened (selected_sections_1_3_4_5_6_7_8_9_10; not_full_text).
+- R012: screened (framework_process_and_principles; not_full_site).
+- R045: full_text_reviewed (main_service_standard_point_1_text_only).
+- R075 — [Introduction to Human-Computer Interaction — Chapter 33: Design processes](https://doi.org/10.1093/oso/9780192864543.003.0033) — השוואת תהליכי עיצוב, איטרציה והנדסת שימושיות; נבדקו סעיפים 33.1 ותחילת 33.2; לא כל הפרק; אינו מחקר השוואתי.
+- R076 — [Introduction to Human-Computer Interaction — Chapter 1](https://academic.oup.com/book/60808/chapter/528998676) — מיפוי HCI, UX ושימושיות; תוצאת חיפוש בלבד; פתיחת הפרק נכשלה.
+- R077 — [ISO 9241-11:2018 — Usability: Definitions and concepts](https://www.iso.org/standard/63500.html) — הפניה ביבליוגרפית לתקן שימושיות; דף קטלוג בלבד; התקן המלא לא נרכש; אין אימות סעיפים.
+- R078 — [ISO 9241-210:2019 — Human-centred design for interactive systems](https://www.iso.org/standard/77520.html) — הפניה ביבליוגרפית לתקן עיצוב ממוקד אדם; דף קטלוג בלבד; התקן המלא לא נרכש; אין אימות סעיפים.
+- R079 — [Heuristic evaluation of user interfaces](https://doi.org/10.1145/97243.97281) — מקור היסטורי ראשוני להערכה היוריסטית; תקציר בלבד; DOI open failed; אין להסיק שיעורי איתור או גודל צוות.
+- R080 — [The Evaluator Effect: A Chilling Fact About Usability Evaluation Methods](https://www.tandfonline.com/doi/abs/10.1207/S15327590IJHC1304_05) — מקור מסייג בנוגע לשונות בין מעריכים; תקציר בלבד; לא נבדקו שיטות ומדדים; קיימת גם גרסת פרסום 2003, לא ראיה עצמאית.
+- R081 — [UX – אפיון ועיצוב חווית משתמש](https://campus.gov.il/course/digitaltech-gov-ux-he/) — מועמד ללמידה עצמאית בעברית; רק דף קטלוג אותר; תוכן, משך, דרישות, עלות והרשמה טרם אומתו.
+- R082 — [UI – עיצוב ממשק משתמש](https://campus.gov.il/course/digitaltech-gov-ui-he/) — מועמד לחיזוק עיצוב חזותי ומיומנויות ממשק בעברית; רק דף קטלוג אותר; תוכן, משך, דרישות, עלות והרשמה טרם אומתו.
+תיקון תחביר קיים: LS-11 כלל source_ids ריק לצד R064; תוקן לרשימה תקינה בהתאם לשיוך המקור הקיים.
