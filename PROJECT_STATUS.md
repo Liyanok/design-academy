@@ -126,3 +126,5 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 06 (2026-12-09): [pilot assessment v0.1](docs/assessment-pilot.md) drafts four criterion IDs, A03–05 learner practices, analytic rubric, A01/A06 specifications and feedback/revision. Private A01/A06 and mentor guide prepared separately; not in public repo. Structural review 120/120/60 and O→R alignment only; no actual pilot, human calibration, full lesson alignment or release. Next 05 coordination, P01 source/rights, P03 mentor calibration, P04 QA.
+
+- Workstream 07 (2026-12-09): D24 explicitly approved, GM01–06 lightweight engagement in R1; GM07 remains deferred. Requirements v0.3, MVP v0.3, PRD v1.2 and PROD-01 v0.3 updated. Original 49 FR allocations preserved; FR50 achievement recognition and FR51 flexible goals added: 51 total (38/11/2), 32 EC, 10 engagement safeguards in addition to original BR. Pending assessment conditions, feasibility of optional goal persistence, cost/effort, design and pilot/QA. No implementation or release.
