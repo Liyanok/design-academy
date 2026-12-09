@@ -123,3 +123,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-AI-01 (2026-12-09)
 - Registry v0.17: 245 R records at commit; 22 new screened. [Review](sources/reviews/RB-AI-01.md): AI for research/design, fixation and critical thinking abstracts, NN/g context study with methodology, NIST risk profile selected section, PAIR/HAX, Figma and OpenAI current guidance; adjacent first X-04 mapping. No new mandatory AI tool, hours, product integration or purchase. Next reconcile provisional aliases with 01 and run registry/rights/coverage QA and learner resource curation.
+
+
+- Workstream 06 (2026-12-09): [pilot assessment v0.1](docs/assessment-pilot.md) drafts four criterion IDs, A03–05 learner practices, analytic rubric, A01/A06 specifications and feedback/revision. Private A01/A06 and mentor guide prepared separately; not in public repo. Structural review 120/120/60 and O→R alignment only; no actual pilot, human calibration, full lesson alignment or release. Next 05 coordination, P01 source/rights, P03 mentor calibration, P04 QA.
