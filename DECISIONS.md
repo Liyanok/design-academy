@@ -100,3 +100,5 @@ D21 supersedes earlier pending-approval notes for these four product decisions o
 
 
 - Workstream 03 RB-FIG-01 (2026-12-09): source intake and free-plan feasibility mapping under D05/D13/D15/DA-006. [Review](sources/reviews/RB-FIG-01.md). No new approved decision, library choice, paid dependency or syllabus change.
+
+- Workstream 07 proposal (2026-12-09): [Gamification & engagement v0.1](docs/product-gamification.md), GM01–07. Owner authorized exploration, not detailed scope approval. D21 unchanged; limited recognition and optional goal field pending approval/estimate; no new CF, gates, points/streaks, paid services or telemetry. Coordinate with 04/06 and 08 before adoption.
