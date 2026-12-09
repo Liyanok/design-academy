@@ -218,3 +218,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 KB-METADATA-01 (2026-12-09): optional version-matched documentary metadata overlays proposed under DA-006; retain original raw fields and claims, distinguish missing confidence from low evidence, use proposed synonym mapping only as navigation and preserve unresolved types/aliases. [Audit](docs/research/KB-METADATA-01.md). No approved schema migration, source/claim promotion, new registry IDs or QA closure; targeted appraisal and runtime validation remain pending.
+
+
+- Workstream 01 EVAL-SETUP-01 (2026-12-09): [evaluation setup](evals/README.md) proposes local Codex using existing included entitlement where available, pinned text-only A/B/C/D fixture comparisons distinct from native runtime tests; 7 seed cases, maximum 40 runs, staged smoke first. No new subscription, API spend, automatic activation, CI credentials, approved runtime adoption or new release gate. Preparation checks executed; actual model runs and human approval pending.
