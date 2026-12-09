@@ -125,3 +125,5 @@ a.learning-action-link:hover{background:var(--primary-hover);color:var(--primary
 
 /* Keep foreground/background pairs atomic on primary action links, including theme changes. */
 a.learning-action-link{transition-property:box-shadow,transform!important}
+
+.backup-filename{min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere;align-self:center}
