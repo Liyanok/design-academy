@@ -357,3 +357,7 @@ Shell CI 48414944812 passed 39/39, including normalized token values, mobile Esc
 
 ## Workstream 09 — screen composition candidate (2026-12-10)
 Shared learning UI CI 48417012160 passed 40/40. Added responsive home orientation/next-action grid, journey activity layout, distinct objectives and semantic reading article, formative practice before explicit completion and end-of-activity navigation through f573469. Two new browser tests; CI pending. No new pedagogy gate, real content, original artwork/font or final visual approval. Screenshot review and DESIGN-02 handoff remain pending.
+
+
+## Workstream 09 — remaining screen composition candidate (2026-12-10)
+Screen composition CI 48418148845 passed 42/42. Refined task evidence grouping, progress hierarchy (learning before local data management when ready; recovery first otherwise), backup warning/upload styling and responsive bilingual glossary filters/results through beab1df. Two new browser tests, CI pending. No real content, original artwork/font transfer, visual sign-off or release. Next: consolidate visual evidence and handoff to 08/10; authorized original assets and production content gates remain open.
