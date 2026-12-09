@@ -1,0 +1,12 @@
+# QA-R01 — Initial cross-document review
+2026-12-09 | Workstream 10 | Bounded documentary review, not source appraisal or human validation.
+Read README, AGENTS, workstreams, PROJECT_STATUS (blob 1c7ce20bf4d0606fd63a7a97f01db22eda6868ba), curriculum (8c86db43d56b3f9fe9beb34001de53e6ceb5ac27), curriculum-detail (501c038d23f29928277cf2aef90fd67c6c5ec27c, selected lines), methodology (95a88744e5d910a72ac1352eb7d485d9c16a4822, selected sections), CUR-01 (bb7c7763738d3fd3b5d6d39e6970e9c6f5cd351c), LEARN-01 (0f32ea7adf5d9c3a27b4a5fb44c84e43221818bc). Read snapshot excerpts; no full repository audit.
+Pass (document alignment only): M01-U02, CF3, no Figma prerequisite, 120/120/60 minutes, delayed retrieval, original fictional examples, pilot separate from website. LEARN-01 explicitly distinguishes planning from release.
+## QA-0001 — suspected P1
+LEARN-01 time map baseline 10 vs post 20 minutes, post S4 general guidance. Document already recognizes mismatch and requires matched criteria/conditions or explicit differences. Risk: attributing raw gain to learning when time/support/tasks differ. Owner 06/04: define comparable common subset, log permitted support, avoid raw gain claims when unmatched; calibrate parallel tasks. Retest actual tasks/rubric and sample scoring; open.
+## QA-0002 — improvement P2
+PROJECT_STATUS Established / Existing research foundation describes initial 55 items and initial drafts; later chronological entries report substantially newer counts and approvals. Historical entries are useful but current summary can mislead readers. Owner 00: date historical snapshots, provide canonical current status with links; preserve history. Retest current summary against approved decisions and artifacts; open.
+## QA-0003 — suspected P1
+Curriculum-detail feasibility section: 300h top-down budget, no external reserve; actual time not measured. Explicit mitigation already exists, so not a confirmed defect. Owner 02/04: record net learner and mentor time separately, review at week 2/G1; identify scope reductions preserving core outcomes and dependencies. Retest measured pilot plus early units; one pilot cannot validate whole course. Open.
+## Blocked/not checked
+P01 evidence/rights and P02–P05 actual pilot package, calibration, accessibility and readiness not verified. No external source claims validated, no site tested, no reviewed deliverables altered. No automatic notification. Next: inspect pilot-critical claims and actual package when available.
