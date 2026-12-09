@@ -1,0 +1,11 @@
+# KM-07 — Cross-review
+2026-12-09 | Workstream 01 | in_review | release blocked
+9/9 CW clusters represented, 25 unique CL; 91/91 draft cluster coverage from prior 82/91 baseline, not yet independently re-counted across all eight domains. 
+## Cross-domain checks
+- CW-01/02 ↔ HF-04/05, PD-01/08, UI-07: clarity and precise action/state meaning, not arbitrary brevity; consistent terms and audience expertise.
+- CW-03/04 ↔ AX-03/05/06/07, CX-04/05/06/09/11/12: label/instruction standard separate from design-system preference, preserve permissible input, actual system state, scope and recovery; no invented success, cause, progress, undo or timing. Permission failure distinct from no data only when disclosure safe.
+- CW-05 ↔ X-01, CX-07, AX-07: risk-based confirmation, permitted information, actual reversibility; privacy/consent recommendations are preliminary and not legal advice.
+- CW-06/07 ↔ AX-08/09: Hebrew/English terms, direction, inclusive wording as testable options; no final brand voice, gender-personalization or translation rule. Government PDF reopen failed and empirical Hebrew evidence missing.
+- CW-08/09 ↔ UR-08/09, PD-11, LS-08: task-based content structure and comprehension evidence, no assumed reading percentage, F-pattern in Hebrew, universal metric threshold, telemetry or learner tracking.
+## QA
+Structural IDs, heading coverage and canonical R identifiers checked; original fictional examples; no copied assets, internal content, purchases or changes to approved decisions. Rights, exact claim locators, independent review, actual content/accessibility evaluation and candidate alias reconciliation pending. P0: separate pilot M01-U02 P01 wording and rights assessment before release; prioritize actual pilot needs per 03 owner-approved targeted maintenance. P1: Hebrew comprehension/inclusive language, consent/permissions, bulk failures and measurement evidence; native review. Skill gate N/A until drafts authored and evaluated. Next: full inventory and cross-domain consistency audit across eight KMs; create traceable retrieval index, then draft seven skills and evals under DA-006. 91/91 is draft coverage only; not approval of KB or proof that every subtopic is covered.
