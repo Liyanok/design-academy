@@ -153,3 +153,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Owner approval (2026-12-09), workstream 03: close initial source-foundation setup and transition to targeted research and maintenance, as recommended in [SRC-02](docs/handoffs/SRC-02-source-foundation.md). Existing DA-006 scope and approval gates remain unchanged. This is process approval only, not approval of individual sources, claims, lessons or pilot release. Prioritize P01 with 01/05 and source checks driven by actual unit needs.
+
+
+- Owner approval (2026-12-09), workstream 10: adopt QA workflow, eight domains, iterative gates and findings classification. [QA procedure](docs/qa/README.md). Existing canonical gates remain; no release approval or changes to reviewed deliverables.
