@@ -194,3 +194,6 @@ Owner approved the measurement approach and metrics planning in chat. Use mixed 
 
 ## Workstream 09 — owner approval (2026-12-09)
 Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with Base UI, Tabler, code-first component catalog (Figma optional for site development), Markdown/structured content, Playwright/axe and GitHub Pages as initial hosting target. Local progress and backup remain feasibility-dependent; no deployment approval, final design or learner content approval. Evidence: [TECH-06](https://github.com/Liyanok/design-academy/blob/docs/tech-feasibility-2026-12-09/docs/technology/TECH-06-stack-decision-proposal.md), [browser run](https://github.com/Liyanok/design-academy/actions/runs/48374715646). Earlier open stack/library wording superseded for this decision. Foundation implementation authorized in separate branch; D21/D24 and pilot gates unchanged.
+
+
+- Workstream 11 owner approval (2026-12-09): stage 4 [MEASURE-01 v0.2](docs/handoffs/MEASURE-01-pilot-protocol.md), three pilot types and preparation protocol approved in chat; not authorization to run. Stages 5 analysis preparation and 6 improvement workflow [proposed](docs/feedback-analysis-improvement.md), reuse QA classification and register, no new gates.
