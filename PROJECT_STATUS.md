@@ -182,3 +182,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 05 (2026-12-09): [learner-facing draft](content/drafts/M01-U02/learner/README.md) and [five original visual mockups](content/drafts/M01-U02/illustrations.html) saved; L03 v0.2 wording refined per source review. Six learner Markdown files + static HTML companion; attempted single HTML assembly failed, modular fallback used. Mechanical check 19 relative links, 5 unique figure IDs/captions, no detected internal metadata; no live browser/RTL/accessibility or learner timing tests. [Review update](content/drafts/M01-U02/review.md). P01–05 remain open; next independent QA and source/assessment readiness; no release, no site implementation.
+
+
+## Workstream 01 — Stage 15 KB-QA-01 (2026-12-09)
+- [Cross-domain audit](docs/research/KB-QA-01-cross-domain.md): snapshot 0a2ccf48d9660be6e8624e7af67859a76c68cb2d, recounted all 91 draft clusters and 300 distinct CL IDs across 8 KMs (plus six cross-cutting slices, not extra KB clusters). Mixed storage/schemas, eight pending aliases and targeted subtopic gaps documented. Scoped consistency review, no final approval or independent verification. [KB-01 pilot claims](docs/handoffs/KB-01-pilot-claims.md): reviewed actual learner lessons, scoped source support, two minor wording recommendations and traceability update for 05; P01 still in_review with 03/05/10 and owner. Next stage 16 retrieval index, then draft skills and evals. No release or new decision.
