@@ -168,3 +168,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — foundation closeout approved (2026-12-09)
 - Initial source foundation delivered and owner approved transition to targeted maintenance. [SRC-02 v0.2](docs/handoffs/SRC-02-source-foundation.md) is the cross-stream handoff. P01 remains blocked/in_review; pilot claim/rights review, newly pending aliases and related versions, full YAML validation and source-specific checks remain open. No release or claim status promotion. Prioritize actual pilot needs over broad source collection; no automatic background work or monitoring.
+
+
+## Workstream 10 — QA setup (2026-12-09)
+- [QA infrastructure](docs/qa/README.md) created; [initial bounded review](docs/qa/review-reports/QA-R01.md) and [register](docs/qa/findings-register.md): two suspected P1 risks, one P2 improvement, no confirmed defects in reviewed scope. Pilot gates remain unresolved; next inspect actual draft content and assessment, pilot claims and rights. No automatic cross-chat delivery or release approval.
