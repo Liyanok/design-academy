@@ -1,0 +1,154 @@
+name: Site component bootstrap
+on:
+  push:
+    branches: [dev/site-foundation]
+    paths: ['.github/workflows/site-components-bootstrap.yml']
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate reviewed candidate in isolated checkout
+        shell: bash
+        working-directory: site
+        run: |
+          set -euo pipefail
+          # Generate upstream source in a temporary project; do not overwrite the existing site.
+          npx --yes shadcn@4.24.1 init --template vite --base base --rtl --defaults --name "$RUNNER_TEMP/shadcn-seed"
+          cd "$RUNNER_TEMP/shadcn-seed"
+          npx --yes shadcn@4.24.1 add button dialog checkbox radio-group progress alert --yes
+          npx --yes shadcn@4.24.1 migrate icons --from lucide --to tabler --yes
+          cd "$GITHUB_WORKSPACE/site"
+          mkdir -p src/components/ui src/lib
+          cp "$RUNNER_TEMP/shadcn-seed"/src/components/ui/*.tsx src/components/ui/
+          cp "$RUNNER_TEMP/shadcn-seed"/src/lib/utils.ts src/lib/utils.ts
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'
+          const seed=process.env.RUNNER_TEMP+'/shadcn-seed/'
+          const load=p=>JSON.parse(fs.readFileSync(p,'utf8'))
+          const save=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n')
+          const p=load('package.json'), s=load(seed+'package.json'), lock=load(seed+'package-lock.json')
+          for(const key of Object.keys(s.dependencies||{})){
+            if(key.startsWith('@fontsource')||key==='react'||key==='react-dom') continue
+            const v=lock.packages['node_modules/'+key]?.version
+            if(!v)throw Error('missing resolved version: '+key)
+            p.dependencies[key]=v
+          }
+          save('package.json',p)
+          const config=load(seed+'components.json')
+          config.tailwind.css='src/styles.css'
+          config.aliases={components:'@/components',utils:'@/lib/utils',ui:'@/components/ui',lib:'@/lib',hooks:'@/hooks'}
+          save('components.json',config)
+          const ts=load('tsconfig.json')
+          ts.compilerOptions.paths={'@/*':['./src/*']}
+          save('tsconfig.json',ts)
+          JS
+          cat > vite.config.ts <<'EOF'
+          import {defineConfig} from 'vite'
+          import react from '@vitejs/plugin-react'
+          import tailwindcss from '@tailwindcss/vite'
+          export default defineConfig({base:'./',plugins:[react(),tailwindcss()],resolve:{alias:{'@':new URL('./src',import.meta.url).pathname}}})
+          EOF
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('src/styles.css')
+          s=p.read_text()
+          s=s.replace('@import "tailwindcss";','@import "tailwindcss";\n@import "tw-animate-css";\n@import "shadcn/tailwind.css";')
+          s += """
+          /* Candidate semantic adapter for the upstream component styles. */
+          :root{--card:var(--surface);--card-foreground:var(--foreground);--popover:var(--surface);--popover-foreground:var(--foreground);--secondary:#eee8f7;--secondary-foreground:#34254f;--muted-foreground:var(--muted);--accent:#eee8f7;--accent-foreground:#34254f;--input:var(--border);--destructive:#a3263c;--destructive-foreground:#fff;--primary-subtle:#eee8f7}
+          :root.dark{--secondary:#322746;--secondary-foreground:#f0ebf8;--accent:#322746;--accent-foreground:#f0ebf8;--destructive:#ffb0bd;--destructive-foreground:#38101c;--primary-subtle:#322746}
+          @theme inline{--color-card:var(--card);--color-card-foreground:var(--card-foreground);--color-popover:var(--popover);--color-popover-foreground:var(--popover-foreground);--color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);--color-muted:var(--primary-subtle);--color-muted-foreground:var(--muted-foreground);--color-accent:var(--accent);--color-accent-foreground:var(--accent-foreground);--color-border:var(--border);--color-input:var(--input);--color-destructive:var(--destructive);--color-destructive-foreground:var(--destructive-foreground);--radius-sm:calc(var(--radius) - 4px);--radius-md:calc(var(--radius) - 2px);--radius-lg:var(--radius);--radius-xl:calc(var(--radius) + 4px)}
+          """
+          p.write_text(s)
+          p=Path('src/App.tsx')
+          s=p.read_text().replace("import {Button} from './components/Button'","import {Button} from '@/components/ui/button'\nimport {IconMoon} from '@tabler/icons-react'\nimport {Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription} from '@/components/ui/dialog'\nimport {Checkbox} from '@/components/ui/checkbox'\nimport {RadioGroup, RadioGroupItem} from '@/components/ui/radio-group'\nimport {Progress} from '@/components/ui/progress'\nimport {Alert} from '@/components/ui/alert'")
+          s=s.replace("const [count,setCount]=useState(0)","const [count,setCount]=useState(0)\n const [done,setDone]=useState(false)\n const [answer,setAnswer]=useState('a')")
+          s=s.replace('>מצב כהה</Button>','><IconMoon aria-hidden="true" size={16}/>מצב כהה</Button>')
+          s=s.replace('<section aria-labelledby="tokens">','<section aria-labelledby="practice"><h2 id="practice">תרגול דמיוני</h2><Progress value={done?100:40} aria-label="התקדמות בדוגמה"/><div className="my-4"><RadioGroup value={answer} onValueChange={setAnswer} aria-label="בחירת תשובה"><div className="flex items-center gap-2"><RadioGroupItem id="a" value="a"/><label htmlFor="a">אפשרות ראשונה</label></div><div className="flex items-center gap-2"><RadioGroupItem id="b" value="b"/><label htmlFor="b">אפשרות שנייה</label></div></RadioGroup></div><div className="flex items-center gap-2 my-4"><Checkbox id="done" checked={done} onCheckedChange={v=>setDone(v===true)}/><label htmlFor="done">סיימתי את הדוגמה</label></div><Alert>{done?"הושלם בדיווח עצמי בלבד":"טרם הושלם"}</Alert><div className="my-4"><Dialog><DialogTrigger render={<Button/>}>פתיחת הסבר</DialogTrigger><DialogContent><DialogTitle>הסבר לתרגיל</DialogTitle><DialogDescription>תוכן דמיוני בלבד.</DialogDescription></DialogContent></Dialog></div></section><section aria-labelledby="tokens">')
+          p.write_text(s)
+          PY
+          cat >> tests/foundation.spec.ts <<'EOF'
+          test('generated components: dialog focus and practice controls',async({page})=>{
+            await page.goto('/')
+            const trigger=page.getByRole('button',{name:'פתיחת הסבר'})
+            await trigger.focus()
+            await page.keyboard.press('Enter')
+            await expect(page.getByRole('dialog',{name:'הסבר לתרגיל'})).toBeVisible()
+            await page.keyboard.press('Escape')
+            await expect(page.getByRole('dialog')).toHaveCount(0)
+            await expect(trigger).toBeFocused()
+            const check=page.getByRole('checkbox',{name:'סיימתי את הדוגמה'})
+            await check.focus()
+            await page.keyboard.press('Space')
+            await expect(check).toBeChecked()
+            await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow','100')
+            await page.getByRole('radio',{name:'אפשרות שנייה'}).click()
+            await expect(page.getByRole('radio',{name:'אפשרות שנייה'})).toBeChecked()
+          })
+          EOF
+          npm install --no-audit --no-fund
+          npm run build
+          npx playwright install --with-deps chromium
+          npm test
+          # Verify the lock is usable, not only generated.
+          npm ci --no-audit --no-fund
+          npm run build
+          git status --short
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tested-component-candidate
+          path: |
+            site/package.json
+            site/package-lock.json
+            site/components.json
+            site/tsconfig.json
+            site/vite.config.ts
+            site/src/styles.css
+            site/src/App.tsx
+            site/src/components/ui/
+            site/src/lib/utils.ts
+            site/tests/foundation.spec.ts
+          retention-days: 7
+  record:
+    needs: generate
+    runs-on: ubuntu-latest
+    # This job only copies verified candidate files to the same isolated branch.
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev/site-foundation
+      - uses: actions/download-artifact@v4
+        with:
+          name: tested-component-candidate
+          path: candidate
+      - name: Record tested source and lockfile
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -f candidate/package-lock.json
+          test -f candidate/components.json
+          for f in package.json package-lock.json components.json tsconfig.json vite.config.ts src/styles.css src/App.tsx src/lib/utils.ts tests/foundation.spec.ts; do
+            mkdir -p "site/$(dirname "$f")"
+            cp "candidate/$f" "site/$f"
+            git add "site/$f"
+          done
+          mkdir -p site/src/components/ui
+          cp candidate/src/components/ui/*.tsx site/src/components/ui/
+          git add site/src/components/ui
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "feat: record tested shadcn RTL components and dependency lock"
+          git push origin HEAD:refs/heads/dev/site-foundation
