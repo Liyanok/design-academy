@@ -1,0 +1,13 @@
+# Design Academy — draft Skills
+2026-12-09 | Workstream 01 | in_review
+Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL.md`, not intended for runtime auto-discovery. This placement is a proposal to keep drafts inactive; do not install/import before approval. Repository-relative links outside skill packages require repo access; portability, packaging and runtime invocation not tested. No new paid dependency or license decision.
+| Skill | Draft | Status |
+|---|---|---|
+| Knowledge & Evidence Management | [SKILL.md](drafts/knowledge-evidence-management/SKILL.md) | v0.1.0 in_review |
+| UX & Product Design | — | not_started |
+| UI & Design Systems | — | not_started |
+| Design & Content Review | — | not_started |
+| Curriculum Design | — | not_started |
+| Learning Content Design | — | not_started |
+| Practice & Assessment | — | not_started |
+[Knowledge index](../knowledge/index/README.md) · [Architecture](../docs/knowledge-architecture.md) · [Quality gates](../docs/standards/quality-checklist.md) · [KEM candidate Evals](../evals/test-cases/knowledge-evidence-management-v0.1.md) (not run).
