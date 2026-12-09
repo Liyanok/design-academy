@@ -468,3 +468,7 @@ Owner approved measurement tools; [MEASURE-01](docs/handoffs/MEASURE-01-pilot-pr
 
 ## 2026-12-09 — Workstream 09 foundation kickoff
 Owner explicitly approved TECH-06 stack after comparative smoke builds and corrected 3/3 browser retest. Recorded approval in DECISIONS.md. Chose isolated site/ directory and dev/site-foundation branch to protect concurrent content/documentation work. Created minimal synthetic component gallery, provisional theme tokens, RTL, temporary Base UI button, exact direct dependency versions and browser/CI checks. Draft PR #3; CI run 48380288270 initiated, not yet verified at record time. Lockfile, actual shadcn component source, Tabler, content and storage contracts remain outstanding. No real content, merge, paid dependency or publication. Lesson: distinguish verified experimental results from new application code and keep design approval separate from technical authorization.
+
+
+## 2026-12-09 — Workstream 11 analysis and improvement planning
+Stage 4 approved; proposed [workflow](docs/feedback-analysis-improvement.md) separates evidence, interpretation, prioritization and measured effect. Reuse QA P0–P3 and existing register to avoid duplicate defect tracking; RICE rejected for now because reach is unmeasured. Verification contract distinguishes implementation from learning benefit. Existing QA-0001/0003/0013/0017 and 0011/0012 referenced for measurement coordination, not new findings. No results, private records or release approval.
