@@ -30,3 +30,7 @@ Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL
 
 ## Draft revisions (stages 18.5–18.6)
 [SKILL-REV-01](../docs/research/SKILL-REV-01.md): all seven draft instructions now v0.1.1, link the proposed coordination contract and use a consistent missing-repo fallback. Version 0.1.0 remains pinned in existing Eval fixtures. Seven structural retests and 154 relative link occurrences checked; no missing targets. Historical authoring reports establish lightweight structural checks only; see clarification in SKILL-REV-01 section 4. The contract remains proposed, no native activation, independent behavioral runs or approval. Do not treat existing v0.1.0 fixtures as tests of v0.1.1.
+
+
+## Draft-use handoff (stage 19)
+[SKILL-01](../docs/handoffs/SKILL-01-draft-use.md) describes limited manual use of the draft instructions during project authoring, responsibilities, source verification and maintenance. It is an in_review handoff, not installation, release or Gate C approval. Actual behavioral tests remain pending.
