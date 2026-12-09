@@ -108,3 +108,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-UI-01 (2026-12-09)
 - [RB-UI-01](docs/research/RB-UI-01.md): 22 unique CL and six draft KB entries (UI-01–06); 52/91 draft cluster coverage based on workstream 01 batches. 17 claim-level source reviews (13 existing R, four provisional aliases), including selected Rello et al. PDF sections and screenshot; WCAG criteria distinguished from DS guidance. Prior 03 source intake preserved. No new approved tokens, visual design, release, installation or purchases. Rights, Hebrew typography empirical evidence, independent appraisal and source reconciliation remain. Next UI-07–13.
+
+## Workstream 03 — RB-FIG-01 (2026-12-09)
+- Registry v0.16: 223 R records at commit, 20 new screened and R039 revisited. [Review](sources/reviews/RB-FIG-01.md): official Figma beginner curriculum, layout, components, variables, prototype/handoff and Starter limitations; existing unit reference mapping, no new required hours or subscription. Documentation only, no account/course/feature tests. Next AI in design and source-alias reconciliation/registry QA.

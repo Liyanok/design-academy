@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.15'
+version: '0.16'
 date: '2026-12-09'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -864,8 +864,8 @@ sources:
   access: public_web; no_new_purchase_identified
   license: not_checked
   review_status: screened
-  review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_date: '2026-12-09'
+  review_depth: selected_Hug_Fill_Fixed_min_max_Ignore_auto_layout_nesting_sections; not_full_article
   priority: P1
 - id: R040
   parent_source: S04
@@ -4406,6 +4406,490 @@ sources:
   published: "updated 2026-09-16"
   approval_status: in_review
   review_due: '2027-03-09'
+- id: R204
+  parent_source: S17
+  title: "Course overview: Figma Design for beginners (2025)"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025
+  evidence_type: course_reference
+  knowledge_ids:
+  - UI-11
+  scope: "קורס בסיסי מבוסס פרויקט פורטפוליו"
+  limitations: "נבדק מבוא בלבד, לא סרטונים או קובץ תרגול; פורסם מאי 2025; ממשק עשוי להשתנות; חשבון נדרש"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_selected_modules
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-05"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R205
+  parent_source: S17
+  title: "FD4B: Navigate Figma Design files"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/30925881896727-FD4B-Navigate-Figma-Design-files
+  evidence_type: official_tutorial
+  knowledge_ids:
+  - UI-11
+  scope: "ניווט, סרגלים, שכבות ושמות"
+  limitations: "ממשק תלוי גרסה; לא נבדקו וידאו/תרגול בפועל"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R206
+  parent_source: S17
+  title: "Frames in Figma Design"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-11
+  - UI-06
+  scope: "Frames, nesting and creation"
+  limitations: "נבדק חלק מהעמוד; פריים אינו מסך מיושם בקוד"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R207
+  parent_source: S17
+  title: "Create and manage pages"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360038511293-Create-and-manage-pages
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-11
+  scope: "ארגון עמודים ומגבלת Starter"
+  limitations: "עד שלושה עמודים בקובצי צוות Starter; לא להסיק ללא בדיקה לגבי drafts"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R208
+  parent_source: S17
+  title: "Export static designs from Figma"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-11
+  - PD-12
+  scope: "ייצוא שכבות, פורמטים והגדרות"
+  limitations: "הרשאות עשויות להגביל ייצוא; ייצוא תמונה אינו מסירה מלאה"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R209
+  parent_source: S17
+  title: "Apply constraints to define how layers resize"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-06
+  - UI-11
+  scope: "Constraints ויחס לפריים אב"
+  limitations: "שכבת ילד בזרימת auto layout משתמשת בכללים אחרים; Ignore auto layout חריג"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R210
+  parent_source: S17
+  title: "Create a responsive card with auto layout and constraints"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/18894664907287-Create-a-responsive-card-with-auto-layout-and-constraints
+  evidence_type: official_tutorial
+  knowledge_ids:
+  - UI-04
+  - UI-06
+  - UI-11
+  scope: "תרגול גמישות ופריסה מקוננת"
+  limitations: "נבדקו סעיפים בלבד; אין לחייב כלי AI ליצירת תמונות; אפשר צורה מקומית; קיטום בדוגמה אינו כלל אוניברסלי"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_adapted_exercise
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R211
+  parent_source: S17
+  title: "Components collection: Components fundamentals"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/39635555294743-Components-collection-Components-fundamentals
+  evidence_type: official_tutorial
+  knowledge_ids:
+  - UI-10
+  - UI-11
+  scope: "Main component, instances, overrides"
+  limitations: "נבדק טקסט, לא הסרטון; override ושינוי main תלויי נכס"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R212
+  parent_source: S17
+  title: "Explore component properties"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-08
+  - UI-10
+  - UI-11
+  scope: "Boolean, text, instance swap, variant, slot"
+  limitations: "Slot מופיע בתיעוד הנוכחי; זכאות מסלול לא אומתה; לא לאחד מצבים המחייבים חיבורי prototype ללא בדיקה"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R213
+  parent_source: S17
+  title: "Create and use variants"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-08
+  - UI-10
+  - UI-11
+  scope: "Variants, sets and selecting values"
+  limitations: "ריבוי variants עלול להשפיע על ביצועים לפי ספק; אין אומדן; publish בתשלום"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R214
+  parent_source: S17
+  title: "Overview of variables, collections, and modes"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-11
+  - UI-13
+  scope: "Color/number/string/boolean, aliases, collections, modes, styles"
+  limitations: "מספר modes לפי מסלול; משתנה אינו בהכרח טוקן סמנטי; Figma Motion מחוץ להיקף"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R215
+  parent_source: S17
+  title: "Create and manage variables and collections"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-09
+  - UI-11
+  scope: "יצירת collections ותחזוקה"
+  limitations: "נבדקו סעיפים נבחרים; מחיקה יכולה לנתק שימושים; אין לבצע על ספרייה אמיתית"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R216
+  parent_source: S17
+  title: "Components collection: Library fundamentals"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/39723547036055-Components-collection-Library-fundamentals
+  evidence_type: official_tutorial
+  knowledge_ids:
+  - UI-10
+  - UI-11
+  - UI-13
+  scope: "ספריות, פרסום ושינויים"
+  limitations: "מקומיים בחינם, פרסום בתשלום; לא נבדק סרטון/ספרייה בפועל"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R217
+  parent_source: S17
+  title: "Guide to prototyping in Figma"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - PD-07
+  - UI-08
+  - UI-11
+  scope: "Flows, starting points and sharing"
+  limitations: "prototype אינו מימוש מלא או אישור נגישות"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R218
+  parent_source: S17
+  title: "Create and manage prototype flows"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360039823894-Create-and-manage-prototype-flows
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - PD-07
+  - UI-11
+  scope: "יצירה, הרצה ושיתוף תרחישים"
+  limitations: "נדרש edit ליצירה; שיתוף לפי הרשאה; לא נבדק בפועל"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R219
+  parent_source: S17
+  title: "Share files and prototypes"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360040531773-Share-files-and-prototypes
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - PD-12
+  - UI-11
+  scope: "שיתוף קובץ, frame ופרוטוטייפ"
+  limitations: "הרשאות קובץ/מסלול חלות; לא לפרסם תרגילי לומדים או מידע פרטי"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R220
+  parent_source: S17
+  title: "Guide to Dev Mode in Figma"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode-in-Figma
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - PD-12
+  - UI-11
+  - UI-13
+  scope: "הבנת Dev Mode, inspection, ready for dev"
+  limitations: "תלוי מסלול ומושב; לא דרישה לתכנות או לרכישה; לא נבדק בממשק"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R221
+  parent_source: S17
+  title: "Compare Figma plans and features"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360040328273-Compare-Figma-plans-and-features
+  evidence_type: product_plan_reference
+  knowledge_ids:
+  - UI-11
+  - UI-13
+  scope: "השוואת Starter ומסלולים בתשלום"
+  limitations: "מצב לפי תיעוד 2026-12-09; לא נבדק בחשבון; מסלולים משתנים"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R222
+  parent_source: S17
+  title: "Starter plan overview"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/13838684089751-Starter-plan-overview
+  evidence_type: product_plan_reference
+  knowledge_ids:
+  - UI-11
+  scope: "מגבלות קבצים, תיקיות, היסטוריה והרשאות"
+  limitations: "3 Design/Sites יחד בתיקיית צוות, drafts ללא מגבלת מספר; לא הובטחו הרשאות עריכה ל-drafts"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R223
+  parent_source: S17
+  title: "Figma Community copyright and licensing"
+  author: Figma Learn
+  url: https://help.figma.com/hc/en-us/articles/360042296374-Figma-Community-copyright-and-licensing
+  evidence_type: rights_guidance
+  knowledge_ids:
+  - UI-11
+  - UI-13
+  scope: "רישיונות קבצים, plugins/widgets והפצה"
+  limitations: "רישיון CC BY 4.0 לקבצים חינמיים לפי Figma; לבדוק קובץ ונכסי צד ג; plugins אינם באותו רישיון; AI reuse לא הוערך"
+  access: public_web; practice_requires_account; feature_entitlement_varies
+  license: "Figma Help Center article; document-specific copying, translation and AI reuse rights not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -4758,6 +5242,8 @@ coverage:
   - R010
   - R146
   - R147
+  - R217
+  - R218
   status: initial_match_not_full_coverage
 - knowledge_id: PD-08
   title: דפוסי אינטראקציה
@@ -4794,6 +5280,9 @@ coverage:
   source_ids:
   - R002
   - R050
+  - R208
+  - R219
+  - R220
   status: initial_match_not_full_coverage
 - knowledge_id: PD-13
   title: חשיבה מערכתית ושירותים
@@ -4838,6 +5327,7 @@ coverage:
   - R103
   - R110
   - R113
+  - R210
   status: initial_match_not_full_coverage
 - knowledge_id: UI-05
   title: איקונוגרפיה ודימויים
@@ -4854,6 +5344,9 @@ coverage:
   - R025
   - R039
   - R103
+  - R206
+  - R209
+  - R210
   status: initial_match_not_full_coverage
 - knowledge_id: UI-07
   title: רכיבי ממשק
@@ -4872,6 +5365,9 @@ coverage:
   - R194
   - R195
   - R199
+  - R212
+  - R213
+  - R217
   status: initial_match_not_full_coverage
 - knowledge_id: UI-09
   title: יסודות Design System
@@ -4885,6 +5381,8 @@ coverage:
   - R192
   - R193
   - R202
+  - R214
+  - R215
   status: initial_match_not_full_coverage
 - knowledge_id: UI-10
   title: בנייה ותחזוקת רכיבים
@@ -4901,12 +5399,37 @@ coverage:
   - R198
   - R199
   - R202
+  - R211
+  - R212
+  - R213
+  - R214
+  - R216
   status: initial_match_not_full_coverage
 - knowledge_id: UI-11
   title: Figma ככלי עבודה
   source_ids:
   - R039
   - R192
+  - R204
+  - R205
+  - R206
+  - R207
+  - R208
+  - R209
+  - R210
+  - R211
+  - R212
+  - R213
+  - R214
+  - R215
+  - R216
+  - R217
+  - R218
+  - R219
+  - R220
+  - R221
+  - R222
+  - R223
   status: initial_match_not_full_coverage
 - knowledge_id: UI-12
   title: ביקורת UI ואיכות
@@ -4940,6 +5463,11 @@ coverage:
   - R201
   - R202
   - R203
+  - R214
+  - R216
+  - R220
+  - R221
+  - R223
   status: initial_match_not_full_coverage
 - knowledge_id: CX-01
   title: הבנת סביבת עבודה

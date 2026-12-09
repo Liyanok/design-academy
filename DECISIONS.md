@@ -97,3 +97,6 @@ Continuation within approved map; no new curriculum, UX score, site requirement 
 
 ## Workstream 07 — scope approval (2026-12-09)
 D21 supersedes earlier pending-approval notes for these four product decisions only. Approval is a planning baseline, not measured evidence, blanket approval of every detailed behavior, storage implementation or deployment. Proceed to workstream 08, coordinate pilot and validate navigation. OPN-01 closed; OPN-02–10 remain open.
+
+
+- Workstream 03 RB-FIG-01 (2026-12-09): source intake and free-plan feasibility mapping under D05/D13/D15/DA-006. [Review](sources/reviews/RB-FIG-01.md). No new approved decision, library choice, paid dependency or syllabus change.

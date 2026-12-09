@@ -334,3 +334,8 @@ Owner explicitly approved four proposed product decisions. Recorded D21, updated
 
 ## 2026-12-09 — Workstream 01: RB-UI-01
 - Reused 03's visual source intake, rechecked selected Carbon, GOV.UK, Ant, NN/g, W3C and web.dev sections; Rello et al. (2016) PDF abstract/methods/results/limitations and first-page screenshot. Desktop text-reading results not a universal UI/Hebrew font size. Separated WCAG 2.2 contrast, text resize/spacing, target size, reflow from system-specific values. Added 22 unique CL, six KB drafts. Four provisional aliases pending 03 reconciliation. No source assets copied, Figma design changes, paid tools, skills installed or curriculum/site changes. All in_review. [Batch](docs/research/RB-UI-01.md).
+
+
+## 2026-12-09 — Workstream 03: Figma practical learning sources
+- Preserved 203 IDs, added R204–R223, updated R039. Compared official training with approved curriculum; beginner course listing requires Starter account but no paid plan, videos/companion file not viewed. Starter constraints recorded (local assets yes, cross-file libraries/multiple modes/conditional prototypes/Dev Mode paid; three team Design/Sites files and three team-file pages). Proposed local one-file practice and manual handoff; no purchase or syllabus change. Community free file licensing differs from plugins and documentation; individual rights pending. [RB-FIG-01](sources/reviews/RB-FIG-01.md).
+- 223 unique IDs and new coverage links structurally checked. No YAML parser or live tool test, no actual Figma work, no claim approval. Next AI, alias reconciliation and learner curation.
