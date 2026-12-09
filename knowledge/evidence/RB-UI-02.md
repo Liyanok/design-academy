@@ -1,0 +1,27 @@
+# RB-UI-02 — Component and design-system evidence
+2026-12-09 | in_review | local confidence, not GRADE. [Reviews](../../sources/reviews/RB-UI-02.md).
+| Claim ID | Claim | Type / epistemic / confidence | Source locator | Boundary |
+|---|---|---|---|---|
+| CL-UI-07-001 | Match control role and appearance to intended action vs navigation. | professional_guidance / verified / moderate | R023 button About | APG informative, not appearance-only test |
+| CL-UI-07-002 | Radio group represents at most one selected option; checkboxes can represent independent choices and mixed group state. | professional_guidance / verified / moderate | R023 radio/checkbox About | not always a required initial selection |
+| CL-UI-07-003 | Switch expresses binary on/off; select-only and editable combobox behaviors differ. | professional_guidance / verified / moderate | R023 switch/combobox About | immediate persistence depends on product; don't promise it |
+| CL-UI-08-001 | Specify applicable visual states and content/viewport behavior for a component. | professional_guidance / verified / moderate | R198 states/behaviors | not every state applies to every control |
+| CL-UI-08-002 | Focus and selection/check state are distinct and can coexist. | professional_guidance / inferred / moderate | R023 radio keyboard, tabs About, checkbox | don't encode independent dimensions as mutually exclusive |
+| CL-UI-08-003 | Keyboard-operable UI must have an operation mode showing keyboard focus. | normative_requirement / verified / high | R022 SC 2.4.7 AA | no universal ring style; other relevant criteria apply |
+| CL-UI-08-004 | When a component receives keyboard focus, author-created content must not entirely obscure it at AA minimum. | normative_requirement / verified / high | R022 SC 2.4.11 | notes on movable/user-opened content; enhanced AAA distinct |
+| CL-UI-09-001 | Tokens can represent roles whose concrete values differ by theme. | professional_guidance / verified / moderate | R190 roles/values; R191 semantic | no guarantee of accessible palette |
+| CL-UI-09-002 | Ant and PatternFly document different token layering approaches. | professional_guidance / verified / moderate | R189 derivation; R191 token layers | no universal required layer count |
+| CL-UI-09-003 | DTCG 2025.10 specifies an interchange format, not a W3C Recommendation. | professional_guidance / verified / high | R188 Abstract/Status | does not guarantee interoperability |
+| CL-UI-09-004 | Figma variables and modes can represent contextual design values; styles can group values. | professional_guidance / verified / moderate | R214 modes/styles | not every variable semantic; code mapping separate |
+| CL-UI-10-001 | Choose existing suitable component/pattern before introducing a duplicate. | professional_guidance / verified / moderate | R196 usefulness/uniqueness | context-specific exception justified; approved project reuse hierarchy applies |
+| CL-UI-10-002 | Figma Boolean visibility, text, instance swap and variant properties support different customization needs. | professional_guidance / verified / moderate | R212 property types | Boolean not replacement for prototype-connected variants in every case |
+| CL-UI-10-003 | Composing behavior onto a different underlying element can break accessible interaction. | professional_guidance / verified / moderate | R195 changing element | code-specific illustration; test implementation |
+| CL-UI-11-001 | Auto layout supports content-driven parent sizes, available-space child sizes, fixed and min/max dimensions. | professional_guidance / verified / moderate | R039 sizing | parent/child constraints interact; not CSS implementation proof |
+| CL-UI-11-002 | Excessively large component sets may affect Figma performance because variants are imported together. | professional_guidance / verified / moderate | R213 caution | vendor guidance, no universal numeric limit |
+| CL-UI-11-003 | Mode switching can support multiple design contexts; available number of modes depends on plan. | professional_guidance / verified / moderate | R214 variable modes | no entitlement guarantee; local exercises fallback |
+| CL-UI-12-001 | Design-system QA should cover specification, behavior, states, tokens, implementation and documentation. | professional_guidance / verified / moderate | R198 checklist | Carbon example; adapt scope |
+| CL-UI-12-002 | Stories can render specific component states for review, but state rendering is not a functional test. | professional_guidance / inferred / moderate | R199 story definition | not a mandatory Storybook adoption |
+| CL-UI-12-003 | Automated accessibility checks are partial and should be complemented by appropriate manual/behavioral checks. | professional_guidance / inferred / moderate | R200 addon description; CL-UI-08-003/004 | no conformance claim or percentage of coverage |
+| CL-UI-13-001 | A contribution process can assess need, uniqueness and tested usability before publishing a shared component. | professional_guidance / verified / moderate | R196 new proposals/before publication | scale governance to team |
+| CL-UI-13-002 | Candidate components can have explicit proposal and review status distinct from approved use. | professional_guidance / verified / moderate | R197 Phase 1; R196 | lifecycle stages and duration not universal |
+22 new CL; no new global IDs. All in_review; source section support not final claim or course approval. Existing HF/PD/AX links retained. No empirical claims of a universally best system or productivity gain.
