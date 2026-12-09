@@ -201,3 +201,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — Stage 17.2 SKILL-UXP-01 (2026-12-09)
 - [UX & Product Design draft](skills/drafts/ux-product-design/SKILL.md) v0.1.0 in_review, [workflow reference](skills/drafts/ux-product-design/references/product-workflow.md), [12 candidate Evals](evals/test-cases/ux-product-design-v0.1.md), [structural review](docs/research/SKILL-UXP-01.md). 48 lines, 8/8 sections, 30 relative link targets found, RT-04/05/10 aligned, 12 unique cases not_run. Two of seven Skills drafted, 22 candidate cases across KEM/UXP. No runtime/behavioral tests, approval, benchmark, Figma edit or new scope; next UI & Design Systems. P01 remains separate.
+
+
+## Workstream 11 — feedback and measurement (2026-12-09)
+Stages 1–2 approved in chat; [toolkit v0.1](docs/feedback-measurement-toolkit.md) stage 3 draft, 10 blank record specifications, mapped to existing M01-U02 activities and canonical assessment. Await owner/04/06 alignment review and readiness plan. P06 not run; no measured outcomes or telemetry. Completed records private only.
