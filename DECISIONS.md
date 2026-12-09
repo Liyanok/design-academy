@@ -165,3 +165,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 05 (2026-12-09): modular learner-view draft + five static HTML illustrations created under existing D15/D22/D23. Temporary editorial format, not approved technical stack or release. Single HTML assembly unsuccessful; independent QA and source/assessment gates open. [Review](content/drafts/M01-U02/review.md).
+
+
+- Workstream 06 proposal (2026-12-09): [ASSESS-01](docs/handoffs/ASSESS-01-pilot-readiness.md) documents integrated alignment, equivalent static public/private representations and matched comparison conditions; rubric v0.2 and 300 minutes unchanged. Separate private mentor calibration materials v0.3; human calibration and QA retest pending. No new decision or release approval.
