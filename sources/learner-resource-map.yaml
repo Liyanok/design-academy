@@ -1,0 +1,259 @@
+# Unit-specific candidate projection, not a duplicate source registry.
+version: '0.1'
+date: '2026-12-09'
+status: draft_not_release_ready
+registry_version: '0.19'
+snapshot_commit: 'aca6c8efaaf31effada024e4a710a1c8f4c5dbf0'
+required_external_reading_default: false
+estimated_minutes: 'selected excerpt only, untested, not additive to 300h'
+units:
+- unit_id: M01-U01
+  learner_candidates:
+  - {source_id: R003, role: core_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "הבחנה UX/UI/usability"}
+  - {source_id: R204, role: guided_practice, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "מבוא לקורס ודרישות"}
+  - {source_id: R284, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "תפקידים ושיתוף פעולה"}
+  mentor_reference_ids: [R002, R163, R083]
+  note_he: "אבחון וגישה בלבד; לא מבחן אנגלית."
+- unit_id: M01-U02
+  learner_candidates:
+  - {source_id: R045, role: core_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "Why/What: משתמש, משימה והקשר"}
+  - {source_id: R135, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "הגדרה ודוגמאות לניסוח בעיה"}
+  - {source_id: R003, role: core_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "הבחנה בין UX, UI ושימושיות"}
+  mentor_reference_ids: [R134, R133, R012, R004, R101, R106, R165, R166, R167]
+  note_he: "פיילוט: קריאה אופציונלית; עברית מספיקה למשימה; ללא Figma או AI."
+- unit_id: M01-U03
+  learner_candidates:
+  - {source_id: R205, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "ניווט ושכבות"}
+  - {source_id: R206, role: guided_practice, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "יצירה וקינון Frames"}
+  - {source_id: R208, role: professional_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "ייצוא שכבה"}
+  mentor_reference_ids: [R204, R207]
+  note_he: "עיון נבחר; לא כל הקורס."
+- unit_id: M01-U04
+  learner_candidates:
+  - {source_id: R004, role: core_reference, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "היוריסטיקות 1,4,5,6,9"}
+  - {source_id: R005, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "מודל מנטלי והקשר"}
+  - {source_id: R048, role: core_reference, estimated_minutes: 7, required: false, release_status: pending_review, scope_he: "סימנים לפעולה"}
+  mentor_reference_ids: [R109, R169, R170, R171, R246, R249, R292, R250, R251]
+  note_he: "חוקי UX אינם מוחלטים; מחקרים לחונכת."
+- unit_id: M02-U01
+  learner_candidates:
+  - {source_id: R015, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "היררכיה ואיזון"}
+  - {source_id: R102, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "Spacing scale"}
+  - {source_id: R103, role: further_reading, estimated_minutes: 6, required: false, release_status: pending_review, scope_he: "השוואת סקאלות"}
+  mentor_reference_ids: [R109, R110, R107]
+  note_he: "יישור וגריד לפי משימה."
+- unit_id: M02-U02
+  learner_candidates:
+  - {source_id: R101, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "טיפוגרפיה productive/expressive"}
+  - {source_id: R104, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "תפקידי צבע"}
+  - {source_id: R105, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "אייקונים ויישור"}
+  mentor_reference_ids: [R108, R106, R111, R112, R113, R288, R053]
+  note_he: "תרגול עברי וניגודיות; לא העתקת פלטה."
+- unit_id: M02-U03
+  learner_candidates:
+  - {source_id: R039, role: guided_practice, estimated_minutes: 15, required: false, release_status: pending_review, scope_he: "Hug/Fill/Fixed, min/max וקינון"}
+  - {source_id: R209, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Constraints"}
+  - {source_id: R210, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "כרטיס גמיש עם טקסט משתנה"}
+  mentor_reference_ids: [R290, R291]
+  note_he: "עיון בלבד; ביצוע במסגרת התרגול."
+- unit_id: M02-U04
+  learner_candidates:
+  - {source_id: R015, role: core_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "חזרה להיררכיה"}
+  - {source_id: R102, role: professional_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "ריווח בהשוואה"}
+  - {source_id: R107, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "בדיקה חזותית"}
+  mentor_reference_ids: [R223, R267, R268, R272, R225]
+  note_he: "מקור מורשה או דמיוני; ללא פרסום צילום Mobbin."
+- unit_id: M03-U01
+  learner_candidates:
+  - {source_id: R180, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "כפתורים והיררכיית פעולות"}
+  - {source_id: R181, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Label/hint/input"}
+  - {source_id: R211, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "Main component/instances"}
+  mentor_reference_ids: [R023, R021, R213, R212]
+  note_he: "דוגמאות מספריות שונות; מקלדת ופעולה."
+- unit_id: M03-U02
+  learner_candidates:
+  - {source_id: R030, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "הודעת שגיאה ושדה"}
+  - {source_id: R126, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Error summary"}
+  - {source_id: R175, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "ניסוח בהיר"}
+  mentor_reference_ids: [R187, R275, R251, R022, R176]
+  note_he: "ניסוח מקורי בעברית; R187 בדיקה נוספת."
+- unit_id: M03-U03
+  learner_candidates:
+  - {source_id: R152, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Modal ופוקוס"}
+  - {source_id: R177, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "סוגי התראות"}
+  - {source_id: R179, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Empty states"}
+  mentor_reference_ids: [R023, R044, R131, R276, R277]
+  note_he: "בחירה לפי הקשר, לא Toast תמיד."
+- unit_id: M03-U04
+  learner_candidates:
+  - {source_id: R148, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "POUR"}
+  - {source_id: R153, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "בדיקות ראשוניות"}
+  - {source_id: R025, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "כיוון בסיס RTL"}
+  mentor_reference_ids: [R022, R026, R108, R111, R112, R113, R289, R290, R155, R157, R160, R161]
+  note_he: "לא אישור תאימות או מסקנה משפטית."
+- unit_id: M04-U01
+  learner_candidates:
+  - {source_id: R138, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "שאלות וקבוצות מחקר"}
+  - {source_id: R055, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "הערכת אמינות"}
+  - {source_id: R228, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "משתמשים סינתטיים מול ראיות"}
+  mentor_reference_ids: [R006, R007, R041, R224, R267, R268]
+  note_he: "פרטיות; אין המצאת מחקר."
+- unit_id: M04-U02
+  learner_candidates:
+  - {source_id: R008, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "ריאיון לא מנחה"}
+  - {source_id: R139, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "תצפית והקשר"}
+  - {source_id: R009, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "הסכמה ופרטיות"}
+  mentor_reference_ids: [R041, R142, R143]
+  note_he: "סימולציה אינה ראיה אנושית."
+- unit_id: M04-U03
+  learner_candidates:
+  - {source_id: R140, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "חילוץ וקיבוץ ממצאים"}
+  - {source_id: R134, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Writing/Validating user needs"}
+  - {source_id: R259, role: further_reading, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "מפת חוויה"}
+  mentor_reference_ids: [R260, R142, R143, R228, R229]
+  note_he: "מודלים מבוססי ראיות או מסומנים כהשערות."
+- unit_id: M04-U04
+  learner_candidates:
+  - {source_id: R135, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "בעיה ותחום"}
+  - {source_id: R050, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "User story וקריטריונים"}
+  - {source_id: R014, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "מדד ומטרה"}
+  mentor_reference_ids: [R051, R137, R269, R279, R280]
+  note_he: "אין סף הצלחה לא מדוד."
+- unit_id: M05-U01
+  learner_candidates:
+  - {source_id: R013, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Journey לעומת Flow"}
+  - {source_id: R144, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "בדיקת ניווט"}
+  - {source_id: R182, role: professional_reference, estimated_minutes: 6, required: false, release_status: pending_review, scope_he: "ארגון תוכן"}
+  mentor_reference_ids: [R270, R271, R040, R261, R262]
+  note_he: "מסלול חלופי וכשל."
+- unit_id: M05-U02
+  learner_candidates:
+  - {source_id: R146, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "מטרת אבטיפוס"}
+  - {source_id: R012, role: further_reading, estimated_minutes: 6, required: false, release_status: pending_review, scope_he: "הרחבה וצמצום"}
+  mentor_reference_ids: [R272, R273, R225, R227]
+  note_he: "חלופות עצמאיות; מחקרים אינם כלל גורף."
+- unit_id: M05-U03
+  learner_candidates:
+  - {source_id: R217, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "Flows ו-interactions"}
+  - {source_id: R218, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "יצירה והרצה"}
+  - {source_id: R275, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "סקירה לפני אישור"}
+  mentor_reference_ids: [R146, R219, R276, R277, R121]
+  note_he: "לוגיקה מותנית לפי זכאות, חלופת פריימים."
+- unit_id: M05-U04
+  learner_candidates:
+  - {source_id: R010, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "הכנת משימה ותצפית"}
+  - {source_id: R011, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "בדיקת מומחים"}
+  - {source_id: R184, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "בדיקת הבנת תוכן"}
+  mentor_reference_ids: [R079, R080, R154, R165, R262]
+  note_he: "לא כמות משתתפים אוניברסלית."
+- unit_id: M06-U01
+  learner_candidates:
+  - {source_id: R052, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "מהי מערכת עיצוב"}
+  - {source_id: R189, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Ant: מבנה טוקנים"}
+  - {source_id: R190, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Carbon: themes"}
+  mentor_reference_ids: [R191, R193, R188, R196, R202]
+  note_he: "מערכת שלישית R191/R193 במדריך; לא בחירת ספרייה."
+- unit_id: M06-U02
+  learner_candidates:
+  - {source_id: R212, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "Boolean/Text/Swap/Variant"}
+  - {source_id: R213, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "Variants ושמות"}
+  - {source_id: R196, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "שימוש חוזר והרחבה"}
+  mentor_reference_ids: [R195, R198, R211]
+  note_he: "Slot רק אם זכאות אומתה."
+- unit_id: M06-U03
+  learner_candidates:
+  - {source_id: R202, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "טוקן לפי משמעות"}
+  - {source_id: R214, role: guided_practice, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "Collections/Aliases/Modes"}
+  - {source_id: R216, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "פרסום ושימוש בספרייה"}
+  mentor_reference_ids: [R188, R189, R191, R215, R221]
+  note_he: "מושב בתשלום; חלופה מקומית; לא סנכרון קוד אוטומטי."
+- unit_id: M06-U04
+  learner_candidates:
+  - {source_id: R189, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "תיעוד Ant והתאמה"}
+  - {source_id: R193, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "דפוסים ותבניות Fiori"}
+  - {source_id: R196, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "הצדקת הרחבה"}
+  mentor_reference_ids: [R190, R191, R195, R197, R198]
+  note_he: "השוואה בלי לחייב ספרייה ראשית."
+- unit_id: M07-U01
+  learner_candidates:
+  - {source_id: R117, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "משתמשים מומחים והקשר"}
+  - {source_id: R122, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "ישויות וקשרים"}
+  - {source_id: R017, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "שכבות מורכבות"}
+  mentor_reference_ids: [R016, R132, R245]
+  note_he: "מודל מושגי, לא DB או קוד."
+- unit_id: M07-U02
+  learner_candidates:
+  - {source_id: R127, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "States/transitions"}
+  - {source_id: R125, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "התקדמות בתהליך"}
+  - {source_id: R121, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "טיוטה מול שמירה"}
+  mentor_reference_ids: [R131, R250, R251]
+  note_he: "אין חובה לשימוש בכלי Stately."
+- unit_id: M07-U03
+  learner_candidates:
+  - {source_id: R117, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "מורכבות ומשימות"}
+  - {source_id: R175, role: professional_reference, estimated_minutes: 6, required: false, release_status: pending_review, scope_he: "הסבר פעולה חסומה"}
+  mentor_reference_ids: [R123, R124, R176, R179]
+  note_he: "RBAC ומטריצת הרשאות בהסבר עברי; UI אינו אכיפה."
+- unit_id: M07-U04
+  learner_candidates:
+  - {source_id: R121, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "טיוטה ומצב רשומה"}
+  - {source_id: R120, role: professional_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "בחירה מרובה"}
+  - {source_id: R251, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "Undo ואזהרות"}
+  mentor_reference_ids: [R128, R125, R126, R131, R250]
+  note_he: "התנגשויות לפי מדיניות מוצר, לא קוד."
+- unit_id: M08-U01
+  learner_candidates:
+  - {source_id: R018, role: core_reference, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "צפיפות/מיון/בחירה"}
+  - {source_id: R118, role: professional_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "השוואת טבלה"}
+  - {source_id: R120, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "טווח פעולה מרובה"}
+  mentor_reference_ids: [R020, R151, R289, R290]
+  note_he: "Keyboard/grid במפרט; אין הבטחת נגישות."
+- unit_id: M08-U02
+  learner_candidates:
+  - {source_id: R119, role: core_reference, estimated_minutes: 12, required: false, release_status: pending_review, scope_he: "סינון וניקוי"}
+  - {source_id: R179, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "תוצאות ריקות"}
+  - {source_id: R117, role: further_reading, estimated_minutes: 6, required: false, release_status: pending_review, scope_he: "משימות מומחה"}
+  mentor_reference_ids: [R118, R132, R120]
+  note_he: "AND/OR וטווח מוגדרים."
+- unit_id: M08-U03
+  learner_candidates:
+  - {source_id: R129, role: core_reference, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "גרף לפי שאלה"}
+  - {source_id: R019, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "עקרונות ויזואליזציה"}
+  - {source_id: R014, role: further_reading, estimated_minutes: 6, required: false, release_status: pending_review, scope_he: "מדד ומטרה"}
+  mentor_reference_ids: [R130, R252, R022, R112]
+  note_he: "יחידות, רעננות, צבע לא ערוץ יחיד."
+- unit_id: M08-U04
+  learner_candidates:
+  - {source_id: R153, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "בדיקות נגישות"}
+  - {source_id: R107, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "בדיקה חזותית מול ביצוע"}
+  - {source_id: R132, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "מערכות מורכבות"}
+  mentor_reference_ids: [R198, R200, R201, R131]
+  note_he: "צילום מסך אינו בדיקת התנהגות."
+- unit_id: M09-U01
+  learner_candidates:
+  - {source_id: R284, role: core_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "תפקיד מעצב"}
+  - {source_id: R050, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "קריטריוני קבלה"}
+  - {source_id: R245, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "דפדפן ושרת"}
+  mentor_reference_ids: [R224, R239, R282, R283, R240]
+  note_he: "AI לפי פרטיות ואימות; ללא קוד."
+- unit_id: M09-U02
+  learner_candidates:
+  - {source_id: R117, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "עיון במורכבות"}
+  - {source_id: R118, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "מפרט טבלה"}
+  - {source_id: R121, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "טיוטה ושמירה"}
+  mentor_reference_ids: [R272, R273, R188, R195]
+  note_he: "עיון לפי פער; לא מדריך פתרון מלא."
+- unit_id: M09-U03
+  learner_candidates:
+  - {source_id: R010, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "חזרה לבדיקת שמישות"}
+  - {source_id: R153, role: professional_reference, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "בדיקות נגישות"}
+  - {source_id: R232, role: further_reading, estimated_minutes: 8, required: false, release_status: pending_review, scope_he: "קריטריוני ביקורת AI"}
+  mentor_reference_ids: [R080, R154, R165, R198, R200]
+  note_he: "AI משוב בלבד; לא ציון מחייב."
+- unit_id: M09-U04
+  learner_candidates:
+  - {source_id: R285, role: guided_practice, estimated_minutes: 10, required: false, release_status: pending_review, scope_he: "ארגון קובץ ומסירה"}
+  - {source_id: R219, role: professional_reference, estimated_minutes: 5, required: false, release_status: pending_review, scope_he: "קישור ושיתוף"}
+  - {source_id: R199, role: further_reading, estimated_minutes: 7, required: false, release_status: pending_review, scope_he: "תיעוד מצבי רכיב"}
+  mentor_reference_ids: [R220, R198, R200, R201, R284]
+  note_he: "Dev Mode לפי זכאות; הערכת העברה ללא AI."
