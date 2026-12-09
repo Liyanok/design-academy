@@ -600,3 +600,7 @@ Reviewed actual CI 48414261445 logs: build and release block succeeded, 36 tests
 
 ## 2026-12-10 — Workstream 09 shared learning UI
 Verified shell CI 48414944812 (39 passed). Implemented reusable learning compositions in LearningUI.tsx using existing shadcn Alert and button variants, Tabler icons, semantic CSS variables and native progress with real counts. Applied to journey cards, feedback/competency labels, knowledge-check notice, recall card and save-error message. Status always includes text, unknown progress does not invent a percentage. Native progress retained for exact denominator semantics. No new dependencies or data changes. Added both-theme 320px and axe regression through fc8613a; CI pending. Remaining: inspect actual screenshots, approved logo/art and font transfer, complete high-fidelity compositions and independent review. No deployment.
+
+
+## 2026-12-10 — Workstream 09 screen composition
+Verified shared UI CI 48417012160 (40 passed). Rechecked DESIGN-02 and high-fidelity V1. Reused journey/status/action primitives in responsive home and activity layouts, quiet article and objective panel, moved explicit completion below formative practice and next navigation below task evidence. Completion remains available without a mandatory quiz; no new content or assessment requirements. Added browser layout/DOM order and axe tests through f573469; CI pending. Structural candidate only, no approved logo/art transfer or font verification, no screenshot visual review yet, no deployment.
