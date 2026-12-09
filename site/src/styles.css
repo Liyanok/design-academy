@@ -70,3 +70,24 @@ input[type=search],select,input[type=file]{min-height:44px}
 .evidence-grid dd{margin-block-start:.375rem}
 @media(min-width:900px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .recall-card{margin-block:1rem;background:var(--muted);min-block-size:10rem}
+
+/* DESIGN-02 screen compositions: structural candidate, approved art still pending. */
+.journey-composition{display:grid;gap:1rem;margin-block:1rem;min-inline-size:0}
+.journey-composition>section{margin:0;min-inline-size:0}
+.journey-orientation,.journey-next{display:flex;flex-direction:column;gap:.75rem}
+.journey-orientation{background:var(--primary-subtle);padding-block:2rem!important}
+.journey-orientation h2{font-size:clamp(1.5rem,3vw,2.5rem);line-height:1.25;max-inline-size:24ch}
+.learning-eyebrow{font-size:.875rem;font-weight:600;color:var(--primary)}
+.journey-next .actions{margin-block:.25rem;align-items:center}
+.journey-map>h2{margin-block-end:.5rem}
+.journey-activity-list{display:grid;gap:.75rem;margin-block:1rem}
+.journey-activity-list .learning-card{height:100%}
+.journey-activity-list .activity-symbol{color:var(--primary);margin-block-start:.125rem}
+.lesson-objectives{background:var(--primary-subtle);padding:1rem;border-radius:var(--radius);margin-block-end:1.5rem}
+.lesson-objectives h2{margin-block-end:.5rem;font-size:1.125rem}
+.lesson-article{min-inline-size:0;overflow-wrap:anywhere}
+.lesson-next{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding-block:1rem;border-block-start:1px solid var(--border)}
+.lesson-next a{display:inline-flex;align-items:center;min-block-size:44px}
+.activity-completion{border-block-start:3px solid var(--primary)}
+.activity-completion h2{margin-block-end:.75rem}
+@media(min-width:900px){.journey-composition[data-view=home]{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.journey-composition[data-view=home] .journey-map{grid-column:1/-1}.journey-composition:not([data-view=unit]) .journey-activity-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
