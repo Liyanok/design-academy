@@ -187,3 +187,6 @@ Owner approved the measurement approach and metrics planning in chat. Use mixed 
 
 
 - Workstream 11 owner approval (2026-12-09): stage 3 measurement toolkit approved in chat; [v0.2](docs/feedback-measurement-toolkit.md). Stage 4 [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md) proposed; existing P01–P06, CF/S and 300-minute budget unchanged. Separate learning, usability and integrated pilots proposed, not release authorization.
+
+
+- Workstream 01 SKILL-DCR-01 (2026-12-09): Design & Content Review v0.1.0 draft under DA-006, reuses workstream 10 approved finding classification, severity and gates. [Structural review](docs/research/SKILL-DCR-01.md). No new QA policy, score scale, approved scope, claim promotion, release or activation; actual Evals and human review pending.
