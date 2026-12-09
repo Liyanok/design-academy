@@ -158,3 +158,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-CURATE-01 (2026-12-09)
 - [Learner resources v0.1](sources/learner-resources.md), [overlay](sources/learner-resource-map.yaml), [review](sources/reviews/RB-CURATE-01.md): 36/36 units, 106 optional learner placements / 84 distinct IDs, 171 mentor placements / 119 distinct IDs, 175 combined. Verified at commit 83ac2630bddfb13e9d9aa653ff85e5b485ce61c0. No source or syllabus edit, added hours or purchase. Five pilot links reopened, SRC-01 updated; P01 and release remain open. Next summary handoff, targeted pilot readiness and outstanding aliases.
+
+
+## Workstream 01 — RB-AX-KM-01 / KM-06 cross-review (2026-12-09)
+- [Batch](docs/research/RB-AX-KM-01.md) and [audit](docs/research/KM-06-cross-review.md): 28 unique CL, 11 KB drafts, 20 review rows (19 canonical, one candidate). All AX clusters represented, 82/91 overall draft coverage from prior 71/91 snapshot. Normative WCAG 2.2 criteria separated from APG, COGA and I18N guidance, AA planning target separate from actual legal/conformance claims. Re-fetch checked IDs and headings. All in_review; exact criterion recheck, rights, independent review, candidate reconciliation, Hebrew/RTL research, actual implementation and pilot P01 remain open. Next KM-07. No installed Skills or curriculum change.
