@@ -10,7 +10,7 @@ test('DESIGN-02 candidate semantic roles and control geometry in both themes',as
  for(const mode of ['light','dark'] as const){
   if(mode==='dark')await page.getByRole('button',{name:'מצב כהה'}).click()
   await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(mode==='dark'))
-  await expect.poll(()=>page.locator('html').evaluate((el,keys)=>Object.fromEntries(keys.map(k=>[k,getComputedStyle(el).getPropertyValue('--'+k).trim().toUpperCase()])),Object.keys(tokens[mode]))).toEqual(tokens[mode])
+  await expect.poll(()=>page.locator('html').evaluate((el,keys)=>Object.fromEntries(keys.map(k=>[k,getComputedStyle(el).getPropertyValue('--'+k).trim().toUpperCase().replace(/^#([0-9A-F])([0-9A-F])([0-9A-F])$/,'#$1$1$2$2$3$3')])),Object.keys(tokens[mode]))).toEqual(tokens[mode])
   const button=page.getByRole('button',{name:'פעולת דוגמה'})
   expect((await button.boundingBox())!.height).toBeGreaterThanOrEqual(44)
   for(const tone of ['success','warning','info','error'])await expect(page.locator('[data-tone="'+tone+'"]')).toBeVisible()
