@@ -221,3 +221,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 EVAL-SETUP-01 (2026-12-09): [evaluation setup](evals/README.md) proposes local Codex using existing included entitlement where available, pinned text-only A/B/C/D fixture comparisons distinct from native runtime tests; 7 seed cases, maximum 40 runs, staged smoke first. No new subscription, API spend, automatic activation, CI credentials, approved runtime adoption or new release gate. Preparation checks executed; actual model runs and human approval pending.
+
+
+- Workstream 01 EVAL-SMOKE-PREFLIGHT-01 (2026-12-09): original EV-UXP-04 retained for smoke/rehearsal due to documented worked-example overlap; frozen observable rubric and separate supplementary TR-UXP-01 transfer probe proposed for testing. [Protocol](evals/protocols/EV-UXP-04-smoke.md), [blocked execution record](evals/results/EV-UXP-04-preflight.md). No new approved gate, change to Skill versions/catalog count, model result, activation, QA closure or paid service.
