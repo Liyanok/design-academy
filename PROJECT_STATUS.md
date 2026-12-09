@@ -225,3 +225,7 @@ Owner approved TECH-06. Initial 12-file site scaffold plus CI created on dev/sit
 
 ## Workstream 11 — stages 5–6 preparation (2026-12-09)
 Stages 1–4 approved; [analysis and improvement workflow](docs/feedback-analysis-improvement.md) v0.1 proposed. Stage 5 analysis execution awaits real pilot; stage 6 process draft, no actual feedback backlog items. Existing QA references coordinated, no closure. P06 not_run.
+
+
+## Workstream 01 — Stage 17.5 SKILL-CUR-01 (2026-12-09)
+- [Curriculum Design draft](skills/drafts/curriculum-design/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/curriculum-design/references/curriculum-workflow.md), [14 candidate Evals](evals/test-cases/curriculum-design-v0.1.md), [structural review](docs/research/SKILL-CUR-01.md). 48 lines, 8/8 sections, 44 relative link occurrences with no missing targets, RT-01 aligned, 14 distinct cases not_run. Five of seven Skills drafted, 64 candidate Evals. Existing curriculum and pilot scope preserved; QA-0003/0013–0017 remain open. Actual Evals, human review, official validator and runtime packaging pending. Next Learning Content Design.
