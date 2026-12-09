@@ -237,3 +237,7 @@ Stages 1–6 planning approved; [longitudinal measurement and retrospective](doc
 
 ## Workstream 01 — Stage 17.6 SKILL-LCD-01 (2026-12-09)
 - [Learning Content Design draft](skills/drafts/learning-content-design/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/learning-content-design/references/lesson-workflow.md), [15 candidate Evals](evals/test-cases/learning-content-design-v0.1.md), [structural review](docs/research/SKILL-LCD-01.md). 48 lines, 8/8 sections, 58 relative link occurrences with no missing targets, RT-02 aligned, 15 distinct cases not_run. Six of seven Skills drafted, 79 candidate Evals. Current curriculum/methodology and assessment conditions preserved; no claim promotion or pilot readiness. Actual Evals, human review, validator and runtime packaging pending. Next Practice & Assessment.
+
+
+## Workstream 11 — planning closure (2026-12-09)
+All eight planning stages approved; toolkit, MEASURE-01, analysis/improvement and longitudinal/retrospective plans are the reference set. Actual analysis awaits evidence. P01–P05 must be resolved under LEARN-01 before P06; mentor calibration, private storage/access/retention approval and explicit run permission remain unverified. No new planning dependency on other workstreams; next action is final readiness review, not additional methodology. No measured outcomes.
