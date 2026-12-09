@@ -2,7 +2,7 @@
 name: curriculum-design
 description: "Design or revise competency-based training programs and learning paths for novice UX/UI and product designers. Use for learner analysis, competency mapping, observable objectives, curriculum architecture, prerequisites, sequencing, time budgets, whole-task progression, pilot planning and curriculum handoffs. Preserve approved scope and coordinate learning methodology, lesson authorship, assessment and evidence review with their owners."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Reuse known learner profile, target professional role and tasks, starting knowle
 - Extended: new program or significant scope/sequence change; compare alternatives, validate feasibility and role needs, plan whole-task progression, dependency graph, assessment and pilot. Escalate disputed learning claims to KEM.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. For a mixed course/lesson/task request, establish or preserve objectives, prerequisites and budget first; then hand off bounded lesson and assessment outputs without silently changing their scope.
+
 Read current [AGENTS](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md), [DA-006](../../../docs/decisions/DA-006-standards-and-research.md) and [retrieval contract](../../../knowledge/index/README.md). Follow [curriculum](../../../docs/curriculum.md), [unit details](../../../docs/curriculum-detail.md), [methodology](../../../docs/learning-methodology.md), [CUR-01](../../../docs/handoffs/CUR-01-pilot.md), [LEARN-01](../../../docs/handoffs/LEARN-01-pilot.md) for current academy work. Use [routes](../../../knowledge/index/task-routes.json) RT-01; LS-01/02/03/05/07 and conditional LS-04/06/08/09/10/11/12, X-05 and professional clusters matched to tasks through [map](../../../knowledge/knowledge-map.md). Retrieve original KB/CL and exact source limits; in_review is provisional. [KEM draft](../knowledge-evidence-management/SKILL.md) governs claim review; [review draft](../design-content-review/SKILL.md) supports independent critique. Read [curriculum workflow](references/curriculum-workflow.md) for detailed alignment and dependency checks. For a new course define its own profile and budget; academy-specific numbers and decisions do not automatically transfer.
 
 ## Method
