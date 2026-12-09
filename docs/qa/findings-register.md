@@ -14,6 +14,13 @@
 | QA-0010 | Suspected | P1 | Skill runtime depends on repository-relative paths outside package | 01 + 09 | Open; target-runtime and fallback tests |
 | QA-0011 | Improvement | P2 | Extend baseline evaluation to distinguish skill and knowledge contribution | 01 + 10 | Open |
 | QA-0012 | Improvement | P2 | Add cross-skill coordination evaluations | 01 + 10 | Open |
+| QA-0013 | Suspected | P1 | Early independent performance targets need validation | 02 + 04 + 06 | Open |
+| QA-0014 | Improvement | P2 | Explicit earlier use of existing design system instances | 02 + 05 + 06 | Open |
+| QA-0015 | Confirmed | P2 | Module versus unit prerequisite semantics ambiguous | 02 + 07 + 09 | Open |
+| QA-0016 | Improvement | P2 | Introduce relevant accessibility basics before component/form practice | 02 + 04 + 05 | Open |
+| QA-0017 | Suspected | P1 | Mentor workload estimate unvalidated | 04 + 06 + 11 | Open |
 
 
-See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). No release approval. Findings recorded for owners, not automatically delivered.
+
+
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). No release approval. Findings recorded for owners, not automatically delivered.
