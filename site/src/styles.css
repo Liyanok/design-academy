@@ -117,3 +117,8 @@ input[type=search],select,input[type=file]{min-height:44px}
 .glossary-definition h3{font-size:1.5rem;margin-block-end:.75rem}
 .glossary-definition>p:not(.muted){font-size:1.125rem;line-height:1.8;margin-block-end:.75rem}
 @media(min-width:900px){.glossary-filters{grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto}.glossary-results{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-composition[data-view=progress]{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.journey-composition[data-view=progress] .journey-activity-list{grid-template-columns:minmax(0,1fr)}}
+
+/* Visual review: unlayered anchor defaults must not override primary CTA foreground. */
+a.learning-action-link{color:var(--primary-foreground);background:var(--primary);text-decoration:none}
+a.learning-action-link:hover{background:var(--primary-hover);color:var(--primary-foreground)}
+.journey-orientation .learning-eyebrow[dir=ltr]{text-align:right}
