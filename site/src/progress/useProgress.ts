@@ -1,7 +1,8 @@
 import {useEffect,useState} from 'react'
-import {browserProgress,KEY,saveProgress} from './storage'
+import {browserProgress,KEY,saveProgress,restoreProgress} from './storage'
 import {setActivity} from './model'
-import type {ActivityRecord} from './model'
+import type {Snapshot} from './storage'
+import type {ActivityRecord,ProgressData} from './model'
 export function useProgress(){
  const [snapshot,setSnapshot]=useState(browserProgress)
  const [error,setError]=useState(false)
@@ -15,5 +16,9 @@ export function useProgress(){
   try{setSnapshot(saveProgress(window.localStorage,snapshot,setActivity(snapshot.data,activity)));setError(false)}
   catch{setError(true);setSnapshot(browserProgress())}
  }
- return {snapshot,error,mark}
+ function restore(previous:Snapshot,data:ProgressData){
+  try{setSnapshot(restoreProgress(window.localStorage,previous,data));setError(false);return true}
+  catch{setError(true);setSnapshot(browserProgress());return false}
+ }
+ return {snapshot,error,mark,restore}
 }
