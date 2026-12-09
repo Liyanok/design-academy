@@ -144,3 +144,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 03 RB-CURATE-01 (2026-12-09): proposed resource projection under D15/D23/DA-006 and Figma clarification. [Map](sources/learner-resources.md). 1–3 learner candidates per unit, optional by default. No new curriculum, reading requirement, hours, source approval or site schema. Review before use.
+
+
+- Workstream 01 RB-AX-KM-01 (2026-12-09): integrated KM-06 draft coverage under DA-006; existing WCAG 2.2 AA planning target unchanged, no conformance/legal claim, approved new decision, release or skill installation. [Audit](docs/research/KM-06-cross-review.md).
