@@ -253,3 +253,7 @@ All eight planning stages approved; toolkit, MEASURE-01, analysis/improvement an
 
 ## Workstream 01 — Stage 18.1 SKILL-SYSTEM-01 (2026-12-09)
 - [Cross-skill audit](docs/research/SKILL-SYSTEM-01.md): 7 instructions, 7 references, 7 Eval catalogs; 217 relative link occurrences checked, no missing targets, 140/147 instruction links outside package, 15 inter-skill links; 95 unique candidate cases all not_run. [Shared coordination contract](skills/coordination-contract.md) proposed (not activated): lead-by-deliverable, scoped retrieval, precedence, fallback and handoff. EV-UIDS-12 fixture corrected for approved TECH-06, no change to seven v0.1.0 Skills. Four updated/new files read back with 36 relative links, no missing targets. QA-0008–0012 remain open. Next 18.2 original claim metadata and locator audit; runtime/evaluation/human review pending. Gate C and standalone pilot readiness separate.
+
+
+## Workstream 09 — component integration verified (2026-12-09)
+Bootstrap run 48385294552 passed 2/2 Playwright tests, npm ci and rebuild; record job pushed 34da27f to dev/site-foundation. Verified package-lock.json and components.json (base-nova, RTL, Tabler). CI updated to Ubuntu 24.04 and npm ci at 32e3aab; regular CI retest pending. README refreshed. Contrast transition fix passed automated checks only, not full conformance. Next navigation/content foundation; no merge or deployment.
