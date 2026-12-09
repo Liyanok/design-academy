@@ -103,3 +103,5 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-PD-02 / KM-03 cross-review (2026-12-09)
 - [RB-PD-02](docs/research/RB-PD-02.md): 18 CL and six KB drafts; 39 unique PD claims across three evidence files, 13/13 PD clusters, 46/91 overall draft coverage at this batch. [KM-03 cross-review](docs/research/KM-03-cross-review.md) conceptual/structural, release blocked. Owner clarified designer belongs to product team and collaborates with development team, reflected in PD-12. No syllabus changes, implementation, Skill installation, or new paid tools. Local source aliases, full appraisal, rights and independent review remain. Next KM-04.
+
+- Workstream 07 (2026-12-09): D21 explicitly approved by owner: personal learning portal, hybrid IA, MVP 37/10/2, and local progress/manual backup as leading feasibility candidate. [PRD v1.1](docs/product-prd.md) Gate A complete; [PROD-01 v0.2](docs/handoffs/PROD-01-design.md) ready for workstream 08. OPN-01 closed; OPN-02–10 open. No empirical validation, detailed visual design, technical implementation or release approval. Continue pilot independently.
