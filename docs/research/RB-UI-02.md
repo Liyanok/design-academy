@@ -1,0 +1,5 @@
+# RB-UI-02 — UI & Design Systems completion batch
+2026-12-09 | Workstream 01 | in_review | targeted
+UI-07–13. Reused RB-DS-01/RB-FIG-01 source intake, inspected current selected sections of APG, WCAG, Ant, PatternFly, Carbon, Material codelab, DTCG, Figma, Radix, GOV.UK/USWDS and Storybook. 17 existing-ID source review rows, 22 claims, seven draft KB entries. No new global IDs or PDFs; no empirical studies reviewed in this batch. R216/R221 previously screened, no account/entitlement tests. No full M3 token specification or private library review. 
+[Reviews](../../sources/reviews/RB-UI-02.md) · [Evidence](../../knowledge/evidence/RB-UI-02.md) · [KB](../../knowledge/ui-design/RB-UI-02-knowledge.md) · [Cross-review](KM-04-cross-review.md).
+Gate A/B partial: selected source locators, type and boundaries, original examples, no duplication, no rights clearance or independent review. C not applicable, no active Skills. D planning only. No changed syllabus/PRD, Figma work, coding, subscriptions or design decisions. Next KM-05 complex enterprise systems.
