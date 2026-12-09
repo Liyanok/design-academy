@@ -22,7 +22,8 @@ jobs:
         run: |
           set -euo pipefail
           # Generate upstream source in a temporary project; do not overwrite the existing site.
-          npx --yes shadcn@4.24.1 init --template vite --base base --rtl --defaults --name "$RUNNER_TEMP/shadcn-seed"
+          cd "$RUNNER_TEMP"
+          npx --yes shadcn@4.24.1 init --template vite --base base --rtl --defaults --name shadcn-seed
           cd "$RUNNER_TEMP/shadcn-seed"
           npx --yes shadcn@4.24.1 add button dialog checkbox radio-group progress alert --yes
           npx --yes shadcn@4.24.1 migrate icons --from lucide --to tabler --yes
