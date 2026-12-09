@@ -30,6 +30,7 @@
 - [אפיון מוצר מרכזי — PRD (בסיס תכנון מאושר D21)](docs/product-prd.md)
 - [דרישות](docs/requirements.md)
 - [תעדוף MVP](docs/product-mvp.md)
+- [גיימיפיקציה — הרחבה מאושרת D24](docs/product-gamification.md)
 - [העברה לעיצוב — PROD-01](docs/handoffs/PROD-01-design.md)
 - [הנחיות עיצוב](docs/design-guidelines.md)
 - [מפת דרכים](docs/roadmap.md)
