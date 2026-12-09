@@ -11,7 +11,7 @@ test('localized backup picker supports keyboard and cancellation without mutatio
  await picker.focus()
  await expect(picker).toBeFocused()
  const chooserPromise=page.waitForEvent('filechooser',{timeout:5000})
- await page.keyboard.press('Enter')
+ await picker.press('Space')
  const chooser=await chooserPromise
  const name='גיבוי-'+('long-file-name-'.repeat(12))+'.json'
  await chooser.setFiles({name,mimeType:'application/json',buffer:Buffer.from(JSON.stringify(createBackupV2(migrateV1(emptyProgress()))))})
