@@ -4,10 +4,12 @@ Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL
 | Skill | Draft | Status |
 |---|---|---|
 | Knowledge & Evidence Management | [SKILL.md](drafts/knowledge-evidence-management/SKILL.md) | v0.1.0 in_review |
-| UX & Product Design | — | not_started |
+| UX & Product Design | [SKILL.md](drafts/ux-product-design/SKILL.md) | v0.1.0 in_review |
 | UI & Design Systems | — | not_started |
 | Design & Content Review | — | not_started |
 | Curriculum Design | — | not_started |
 | Learning Content Design | — | not_started |
 | Practice & Assessment | — | not_started |
 [Knowledge index](../knowledge/index/README.md) · [Architecture](../docs/knowledge-architecture.md) · [Quality gates](../docs/standards/quality-checklist.md) · [KEM candidate Evals](../evals/test-cases/knowledge-evidence-management-v0.1.md) (not run).
+
+[UXP candidate Evals](../evals/test-cases/ux-product-design-v0.1.md) (not run).
