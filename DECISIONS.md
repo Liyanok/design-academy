@@ -82,3 +82,5 @@ Continuation within approved map; no new curriculum, UX score, site requirement 
 
 
 - Workstream 03 RB-CW-01 (2026-12-09): owner clarification — English sources acceptable, quality and relevance first; primary teaching language Hebrew unchanged (D03). Learner English proficiency pending; no change to mandatory reading or syllabus. [Methodology](sources/source-methodology.md), [source review](sources/reviews/RB-CW-01.md).
+
+- Workstream 07 proposal (2026-12-09): [consolidated PRD v1.0-draft](docs/product-prd.md) and [PROD-01 handoff](docs/handoffs/PROD-01-design.md). D20 reflected; stage 7 content templates proposed. Direction B, hybrid IA, 37/10/2 allocation, local+backup candidate and gate A await owner scope approval. Feedback required but not yet requested gap proposed for coordination, not a new approved status. No new decision ID, design/development authorization, technology or release approval.
