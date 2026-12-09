@@ -329,3 +329,7 @@ Migration candidate CI 48405419301 passed 24/24. Activated demo v2 storage under
 
 ## Workstream 09 — demo learning evidence vertical slice (2026-12-09)
 Active v2 storage CI 48406263632 passed 27/27. Read 08 high-fidelity V2 and foundations, ASSESS-01, D24. Added fictional task feedback, separate reported mentor outcome, explicit artifact recognition and read-only progress panel through 41db8bf. Browser regression pending. No real rules, final visual design, approved content, release or deployment. Coordinate DESIGN-02/08 review and real evidence conditions with 04/06; actual pilot remains gated.
+
+
+## Workstream 09 — formative interaction candidate (2026-12-09)
+Demo evidence CI 48407256681 passed 28/28. Added separately validated synthetic formative content, single-choice check with explanation/retry and optional recall reveal/navigation in demo lesson through 4b493b6. No scores, new completion/competency/recognition or persisted answers. Two tests added; CI pending. Real content, open-response checks, final design and publication remain pending.
