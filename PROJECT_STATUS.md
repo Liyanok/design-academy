@@ -197,3 +197,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — Stage 17.1 SKILL-KEM-01 (2026-12-09)
 - [First Skill draft](skills/drafts/knowledge-evidence-management/SKILL.md) v0.1.0 in_review, [review protocol](skills/drafts/knowledge-evidence-management/references/review-protocol.md), [manifest](skills/README.md), [10 candidate Evals](evals/test-cases/knowledge-evidence-management-v0.1.md). [Structural review](docs/research/SKILL-KEM-01.md): 49 lines, name/description/metadata checks, all eight sections, 32 relative link targets found, RT-09/12 aligned, 10 unique cases not_run. Draft location not intended for active runtime; actual validation, portability, baseline/Evals, human review and approval pending. Next UX & Product Design; no pilot/claim approval change.
+
+
+## Workstream 01 — Stage 17.2 SKILL-UXP-01 (2026-12-09)
+- [UX & Product Design draft](skills/drafts/ux-product-design/SKILL.md) v0.1.0 in_review, [workflow reference](skills/drafts/ux-product-design/references/product-workflow.md), [12 candidate Evals](evals/test-cases/ux-product-design-v0.1.md), [structural review](docs/research/SKILL-UXP-01.md). 48 lines, 8/8 sections, 30 relative link targets found, RT-04/05/10 aligned, 12 unique cases not_run. Two of seven Skills drafted, 22 candidate cases across KEM/UXP. No runtime/behavioral tests, approval, benchmark, Figma edit or new scope; next UI & Design Systems. P01 remains separate.
