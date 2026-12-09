@@ -1,0 +1,34 @@
+# Visual craft and component workflow — v0.1.0
+2026-12-09 | in_review | supporting operational draft, not a new standard. See [KM-04 review](../../../../docs/research/KM-04-cross-review.md), [KM-06 review](../../../../docs/research/KM-06-cross-review.md) and [retrieval contract](../../../../knowledge/index/README.md).
+
+## 1. Visual craft: inspect, explain, repair, recheck
+Use the actual task and content, not personal taste alone. Record the visual role, observation, possible impact, reference/constraint, proposed change and check. Distinguish verified properties from screenshot estimates.
+| Lens | Observe and decide | Check |
+|---|---|---|
+| Hierarchy UI-01/HF-03 | Primary task, title, key data, controls, grouping; relative weight, contrast, proximity | competing emphasis, reading/semantic order, meaningful groups; no forced symmetry |
+| Typography UI-02 | Role-based styles, family/weight, size, line-height, numeric alignment, Hebrew/English glyphs | realistic text, wrapping/ellipsis, contrast, resize/text-spacing; no universal minimum font size inferred |
+| Color UI-03 | Semantic roles for action, selection, status, foreground/surface/border; theme mapping | actual foreground/background compositing, all relevant states, non-color information, exact AX criterion |
+| Spacing UI-04 | Shared axes, internal padding vs intergroup gap, logical start/end, optical alignment | repeated instances and density; no arbitrary 8px grid mandate |
+| Icons/imagery UI-05 | coherent family, meaning, weight, nominal size, optical consistency, label ambiguous actions | glyph vs pointer target, names, RTL directional meaning, rights |
+| Responsive UI-06 | content priority, wrap/stack, min/max, overflow, local scroll, breakpoints from content | target widths and intermediate sizes, long values, keyboard, zoom/reflow, touch; do not hide essential data |
+For examples, contrast/hierarchy may improve perceived grouping, but only observation/user evaluation establishes task outcome. Separate useful graphic design skills from additional interactive behavior requirements without devaluing graphic design.
+
+## 2. Component decision order
+1. Reuse actual compatible instance/variant with existing properties.
+2. Compose supported existing components and patterns; preserve semantics and maintainability.
+3. Extend an existing component through supported properties/variants or a proposed library contribution; justify scope and version.
+4. New only after a demonstrated gap; prototype locally where authorized, review with design system owner and engineering before publish.
+Accessibility and task fit take precedence over mere consistency. A different component name is not proof of a missing behavior. Do not detach to avoid understanding overrides. Do not force an unsafe pattern to fit.
+Examples: button vs link according to action/navigation; radio vs checkbox according to selection model; searchable combobox when search/option context warrants; dialog vs drawer vs inline edit according to interruption, context, risk and actual requirements. Test semantic behavior, not only styling. No universal option-count threshold.
+
+## 3. Authorized Figma inspection and build
+Before actual write: resolve correct file/frame/destination and permission. Inspect page context, owner's available Ant library or current approved project-specific assets as applicable, actual component definitions/instances and supported property values, variable collections/modes/aliases/bindings, text styles, icons and constraints. Use tool-supported actual IDs only. The owner's instruction for actual Figma work is to reuse Ant components/properties and variables where possible; the academy's public teaching/system library choice is separate and must follow current approved decisions. If access conflicts or is unavailable, document gap; do not publish private assets or simulate real library usage.
+Build with suitable instances, Auto Layout nesting, semantic variable bindings (color, size/spacing when appropriate and available), meaningful naming and accessible sizing. Keep independent dimensions distinct: component variant, text content, optional icon, instance swap, layout and theme. Respect actual valid combinations. Do not invent feature entitlement or force Cartesian products. Preserve unrelated layers and prototype links. For local placeholders mark provisional and do not treat them as library components.
+Reinspect results after authorized writes: actual node IDs, instance ancestry/main component and supported overrides; binding vs same hex; layout behavior at target widths; long Hebrew/English, optional content, interaction states and theme when relevant. Review rendered preview where possible. Document not_checked for unavailable capabilities. A tool success response alone is not visual QA. Do not claim developer-ready code just from Figma; verify mapping with engineering.
+
+## 4. State, RTL and handoff matrix
+For a component record purpose, role, allowed action, state and transition, copy, actual values/tokens, properties, size/spacing/constraints, responsive variants, accessible name, keyboard/focus expectation, status messages, pointer target, validation and recovery. Focus + selected may coexist; loading and disabled are not synonymous. Keep business, async, access and interaction states separate (PD-09, UI-08). Use AX-03/04/05/08/09/11 exact applicable criteria and boundaries. Directional arrows may mirror by meaning; search, settings, numerals and intrinsic symbols generally do not; mixed text must be tested. No claim of screen-reader/browser behavior from layers. Actual WCAG target and legal applicability separate.
+Handoff: actual design revision, supported state examples, intended behavior, technical questions, component/token mapping and acceptance criteria, test responsibilities and gaps. For shared changes record proposal, evidence of need, alternatives, compatibility, review, publication owner, version/deprecation and migration. Do not create a parallel system to bypass review.
+
+## 5. Fictional example — library reservation action
+A reservation row contains a text title, mixed-direction ID and archive action. Candidate: existing button/icon button whose semantic action, label, size and states meet the need. Reuse with actual supported label and icon property, bind existing semantic action/background/spacing variables when available. If the available component has no supported accessible name or target area, do not call the pattern compliant; propose a compatible alternative with engineering. For a longer Hebrew title, inspect truncation/wrapping and whether action remains reachable. Compare default/focused/disabled/pending/result; never show success on pending. If archive scope or reversibility is unknown, return to UXP before finalizing confirmation or undo. This is an original proposed example, not an inspected Figma asset or tested implementation.
