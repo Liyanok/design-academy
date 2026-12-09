@@ -190,3 +190,7 @@ Owner approved the measurement approach and metrics planning in chat. Use mixed 
 
 
 - Workstream 01 SKILL-DCR-01 (2026-12-09): Design & Content Review v0.1.0 draft under DA-006, reuses workstream 10 approved finding classification, severity and gates. [Structural review](docs/research/SKILL-DCR-01.md). No new QA policy, score scale, approved scope, claim promotion, release or activation; actual Evals and human review pending.
+
+
+## Workstream 09 — owner approval (2026-12-09)
+Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with Base UI, Tabler, code-first component catalog (Figma optional for site development), Markdown/structured content, Playwright/axe and GitHub Pages as initial hosting target. Local progress and backup remain feasibility-dependent; no deployment approval, final design or learner content approval. Evidence: [TECH-06](https://github.com/Liyanok/design-academy/blob/docs/tech-feasibility-2026-12-09/docs/technology/TECH-06-stack-decision-proposal.md), [browser run](https://github.com/Liyanok/design-academy/actions/runs/48374715646). Earlier open stack/library wording superseded for this decision. Foundation implementation authorized in separate branch; D21/D24 and pilot gates unchanged.
