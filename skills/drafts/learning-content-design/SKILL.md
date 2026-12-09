@@ -2,7 +2,7 @@
 name: learning-content-design
 description: "Create and revise accessible Hebrew-first UX/UI and product-design learning materials for beginners. Use for concept explanations, how-to lessons, analysis lessons, case studies, original examples and visual demonstrations, glossaries, formative checks and learner-ready content. Align with approved curriculum, objectives, evidence and assessment support; coordinate source review, assessment and independent QA with their owners."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Read learner starting knowledge, current unit/lesson IDs, objectives and prerequ
 - Extended: complex unfamiliar subject, contested claims, new tool workflow or multi-unit change; coordinate owners, check prerequisites and support, source boundaries, dependencies and testing. Do not scale all lessons before pilot evidence.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. RT-02 is an example route, not a fixed topic list. For lesson plus assessment requests, keep the lesson lead and hand rubric, support conditions and live keys to the assessment owner. Track actual learner-view assets and source traceability alongside the author record.
+
 Read current [AGENTS](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md), [DA-006](../../../docs/decisions/DA-006-standards-and-research.md), [curriculum](../../../docs/curriculum.md), [unit details](../../../docs/curriculum-detail.md), [methodology](../../../docs/learning-methodology.md) and [learning templates](../../../templates/learning/README.md). Use [retrieval contract](../../../knowledge/index/README.md), [routes](../../../knowledge/index/task-routes.json) RT-02, LS-03/04/05/06/08/09/10/12, CW and AX-06/08 as relevant; retrieve actual domain KB/CL from [map](../../../knowledge/knowledge-map.md). [KEM draft](../knowledge-evidence-management/SKILL.md), [Curriculum draft](../curriculum-design/SKILL.md) and [review draft](../design-content-review/SKILL.md) guide collaboration, not active dependencies. For M01-U02 use current [CUR-01](../../../docs/handoffs/CUR-01-pilot.md), [LEARN-01](../../../docs/handoffs/LEARN-01-pilot.md), [CONTENT-01](../../../docs/handoffs/CONTENT-01-pilot.md), [KB-01](../../../docs/handoffs/KB-01-pilot-claims.md), [source review](../../../sources/reviews/RB-PILOT-SRC-01.md) and actual current lesson/assessment revisions. In_review is not approved; verify exact claim wording, current locator and intended-use rights before mandatory publication. See [authoring workflow](references/lesson-workflow.md).
 
 ## Method
