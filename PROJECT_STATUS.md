@@ -229,3 +229,7 @@ Stages 1–4 approved; [analysis and improvement workflow](docs/feedback-analysi
 
 ## Workstream 01 — Stage 17.5 SKILL-CUR-01 (2026-12-09)
 - [Curriculum Design draft](skills/drafts/curriculum-design/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/curriculum-design/references/curriculum-workflow.md), [14 candidate Evals](evals/test-cases/curriculum-design-v0.1.md), [structural review](docs/research/SKILL-CUR-01.md). 48 lines, 8/8 sections, 44 relative link occurrences with no missing targets, RT-01 aligned, 14 distinct cases not_run. Five of seven Skills drafted, 64 candidate Evals. Existing curriculum and pilot scope preserved; QA-0003/0013–0017 remain open. Actual Evals, human review, official validator and runtime packaging pending. Next Learning Content Design.
+
+
+## Workstream 11 — stages 7–8 preparation (2026-12-09)
+Stages 1–6 planning approved; [longitudinal measurement and retrospective](docs/feedback-longitudinal-retrospective.md) v0.1 proposed, aligned with C01–15 and G0–6. Stage 5 execution and all empirical claims await real evidence. After owner approves stages 7–8, transition to readiness and evidence-driven maintenance; P01–05 must be resolved before P06. No personal data, site implementation or benchmark results.
