@@ -1,0 +1,47 @@
+# Assessment feedback — rule examples and acceptance tests
+2026-12-09 | v0.1 | Workstream 06 | design test, not product implementation
+[Model](assessment-feedback-model.md) | [Requirements](requirements.md) | [D24 engagement](product-gamification.md)
+## Executed internal simulation
+A small isolated JavaScript simulation checked authored decision examples for single-select result routing and proposed recognition eligibility. No learner data or real key. No code added to the website. Boolean input "human" stands for a reported actual mentor decision; it does NOT authenticate an identity or claim system verification. The simulation assumed valid authored item metadata and valid artifact evidence references; it does not validate either. It cannot test storage, UI, accessibility, security, AI reliability or pedagogy.
+Result: 18/18 synthetic cases matched expected result. This checks consistency of the stated rules only, not independent validation.
+| Case | Expected | Simulated | Match |
+|---|---|---|---|
+| Q01 valid key | correct | correct | pass |
+| Q02 valid distractor | incorrect | incorrect | pass |
+| Q03 unanswered | blank | blank | pass |
+| Q04 invalid option | invalid | invalid | pass |
+| Q05 stale version | version_mismatch | version_mismatch | pass |
+| Q06 unreviewed item | not_scored | not_scored | pass |
+| Q07 private assessment | not_scored | not_scored | pass |
+| A01 unapproved recognition | false | false | pass |
+| A02 artifact reported | true | true | pass |
+| A03 duplicate | false | false | pass |
+| A04 revision click without evidence | false | false | pass |
+| A05 revision evidence | true | true | pass |
+| A06 AI-only target | false | false | pass |
+| A07 human target complete | true | true | pass |
+| A08 human target missing evidence | false | false | pass |
+| A09 critical flag | false | false | pass |
+| A10 unsuitable support | false | false | pass |
+| A11 calibration pending | false | false | pass |
+Result order: nonpublic/unreviewed -> not scored; version mismatch -> no score; blank -> no score; unknown choice -> invalid; valid selection -> compare stable option ID. Recognition: approved rule, no duplicate, artifact evidence required; revision also needs change/reason; target also needs actual human judgment, complete evidence, suitable support, calibrated target, no open critical flag. In production, even eligible recognition must preserve provenance and state, not confer CF. Exact rule catalog unapproved.
+## Acceptance examples for 07/09/10 (not run)
+| Scenario | Expected behavior / related requirements |
+|---|---|
+| Blank answer, keyboard-only submit | prompt without wrong score or reveal; focus/readable status; FR27/28, EC08 |
+| Valid wrong answer | explanatory feedback after attempt; retry permitted without inflating completion; FR26–28 |
+| Open answer with plausible alternative | rubric and human review, no keyword scoring; FR29, EC09 |
+| Ambiguous or invalid authored item | remove from scoring, revise and re-review; no misleading grade |
+| Required review no record | show requirement and 'טרם תועד', not 'לא נדרש' or 'ממתין'; FR30/37 |
+| Learner marks review awaiting | no claimed transmission or SLA; FR30/37 |
+| Completed task needs correction | keep separate completion, revision, competency; FR31/32/33/37, EC07 |
+| Mentor unavailable | allow unrelated work, no automatic gate, show dependency only when applicable; FR34/35, EC06 |
+| Learner reports mentor outcome | label reported source, not authenticated; FR30/33, EC24 |
+| AI gives solution on independent assessment | evidence unsuitable for required condition; human reassessment with fresh variant; FR23/33, EC10 |
+| AI recommends an ungrounded claim | learner can flag/ignore, no grade; mentor if unresolved; no API required |
+| Reopen/retry/import same achievement | idempotent stable rule ID; preserve attempt history as supported; FR26/50, EC28/29 |
+| Prior target later needs reassessment | preserve historical recognition, distinguish current evidence; FR33/50 |
+| Public source/build inspection | no private assessment item/key or learner data; practice key discoverable, never advertise security; FR25/NFR06, EC27 |
+| No valid local state / no completed core denominator | unknown distinguished from zero; no invented competency; FR36/37 |
+| Hebrew/RTL, mixed terminology, keyboard/reduced motion | readable result/feedback, no color-only or animation dependency; NFR01/EC31 |
+No site exists for these tests yet; all not_run. 10 to review actual authored items, accessibility and product implementation under existing QA gates; 06/mentor calibrate assessment. No new gate, service or scope.
