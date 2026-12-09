@@ -2,7 +2,7 @@
 name: ui-design-systems
 description: "Design and refine accessible, coherent user interfaces through visual hierarchy, typography, color, spacing, iconography, responsive layouts, component selection, interaction states, design tokens and Figma workflows. Use for UI design, design-system reuse and extension, component specifications, visual craft improvements and design-to-development handoff; coordinate product behavior, evidence and independent review with neighboring skills."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Read existing brief, actual frame/design, approved scope, target roles/tasks, da
 - Extended: new system/pattern, dense grid, new theme or major component change; coordinate product/engineering, examine reuse/compatibility, accessibility, localization, governance and regression. Route contested/quantitative/normative claims to KEM.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. Distinguish the approved academy site stack from authorized owner Figma library use. If review and edit are combined, keep findings separate from authorized changes and report exactly which checks remain untested.
+
 Read [AGENTS](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md), [DA-006](../../../docs/decisions/DA-006-standards-and-research.md), [retrieval contract](../../../knowledge/index/README.md), [map](../../../knowledge/knowledge-map.md) and [routes](../../../knowledge/index/task-routes.json) RT-06. For academy design read current [PRD](../../../docs/product-prd.md), [design guidelines](../../../docs/design-guidelines.md), [interaction architecture](../../../docs/design/interaction-architecture.md) and relevant newer 08 decisions/artifacts; historical guidance may be superseded. Do not infer final library from a user preference or old document. Use UI-01–13, HF-03/04/06, AX as needed; add PD-08/09/12, CX-03/04/05/06/08/10/11 and CW for complex behaviors. Read original KB/CL and applicable exact source/criterion through the index; in_review is provisional. See [visual and component workflow](references/ui-workflow.md). Consult [UXP draft](../ux-product-design/SKILL.md) for product behavior and [KEM draft](../knowledge-evidence-management/SKILL.md) for claim/source scope; these are draft references, not installed dependencies.
 
 ## Method
