@@ -209,3 +209,7 @@ Stages 1–2 approved in chat; [toolkit v0.1](docs/feedback-measurement-toolkit.
 
 ## Workstream 01 — Stage 17.3 SKILL-UIDS-01 (2026-12-09)
 - [UI & Design Systems draft](skills/drafts/ui-design-systems/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/ui-design-systems/references/ui-workflow.md), [14 candidate Evals](evals/test-cases/ui-design-systems-v0.1.md), [structural review](docs/research/SKILL-UIDS-01.md). 48 lines, 8/8 sections, 30 relative link targets found, RT-06 aligned, 14 unique cases not_run. Three of seven Skills drafted, 36 candidate Evals. Actual Figma library/variables not inspected; runtime validation, behavior tests, human review and approval pending. Next Design & Content Review. No design/library/claim approval change; P01 separate.
+
+
+## Workstream 11 — stage 4 readiness (2026-12-09)
+Stages 1–3 approved; [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md) v0.1 proposed protocol, exploratory hypotheses, observation and analysis rules. P01–P05 remain unresolved; P06 not_run. Owner approval of stage 4 and operational readiness pending. No actual results.
