@@ -353,3 +353,7 @@ Design integration CI 48414261445: 36/37 passed; all sampled reflow checks passe
 
 ## Workstream 09 — reusable learning UI candidate (2026-12-10)
 Shell CI 48414944812 passed 39/39, including normalized token values, mobile Escape/focus and route reflow. Added shared learning card, semantic status, notice, action link and completion meter integrated into journey, evidence, formative and save-error views through fc8613a. One additional browser test; CI pending. No final visual approval, original artwork/font transfer or publication.
+
+
+## Workstream 09 — screen composition candidate (2026-12-10)
+Shared learning UI CI 48417012160 passed 40/40. Added responsive home orientation/next-action grid, journey activity layout, distinct objectives and semantic reading article, formative practice before explicit completion and end-of-activity navigation through f573469. Two new browser tests; CI pending. No new pedagogy gate, real content, original artwork/font or final visual approval. Screenshot review and DESIGN-02 handoff remain pending.
