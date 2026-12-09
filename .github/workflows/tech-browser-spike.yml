@@ -36,7 +36,7 @@ jobs:
             const [dark,setDark]=useState(false)
             const [answer,setAnswer]=useState('a')
             const [done,setDone]=useState(false)
-            useEffect(()=>{document.documentElement.dir='rtl';document.documentElement.lang='he';document.documentElement.classList.toggle('dark',dark)},[dark])
+            useEffect(()=>{document.documentElement.dir='rtl';document.documentElement.lang='he';document.documentElement.classList.toggle('light',!dark);document.documentElement.classList.toggle('dark',dark)},[dark])
             return <DirectionProvider direction="rtl"><div className="min-h-screen bg-background text-foreground p-4">
             <header className="flex flex-wrap items-center justify-between gap-3"><span>Design Academy — הדגמה</span><Button onClick={()=>setDark(!dark)}>שינוי מצב תצוגה</Button></header>
             <div className="mx-auto mt-6 grid max-w-5xl gap-6 md:grid-cols-[14rem_minmax(0,1fr)]">
@@ -65,9 +65,10 @@ jobs:
             await page.goto('/')
             await expect(page.locator('html')).toHaveAttribute('dir','rtl')
             await expect(page.locator('html')).toHaveAttribute('lang','he')
-            for(const dark of [false,true]){
-              if(dark) await page.getByRole('button',{name:'שינוי מצב תצוגה'}).click()
-              await expect(page.locator('html')).toHaveClass(dark?/dark/:/^$/)
+            for(const dark of [false,true,false]){
+              if(dark !== await page.locator('html').evaluate(el=>el.classList.contains('dark'))) await page.getByRole('button',{name:'שינוי מצב תצוגה'}).click()
+              await expect(page.locator('html')).toHaveClass(dark?/\bdark\b/:/\blight\b/)
+              expect(await page.locator('html').evaluate(el=>el.classList.contains('dark'))).toBe(dark)
               expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
             }
           })
