@@ -484,3 +484,7 @@ Stages 5–6 process approved. Proposed [stages 7–8](docs/feedback-longitudina
 
 ## 2026-12-09 — Workstream 01: stage 17.6 SKILL-LCD-01
 - Authored Learning Content Design v0.1.0 draft, lesson workflow and 15 candidate Evals. Used approved four lesson types and content templates, LS knowledge, actual pilot material, KB-01/source review, RT-02 and current QA findings. Emphasized Hebrew-first original explanations, professional reasoning, meaningful visual comparisons, task-specific media, verified tool instructions, support/transfer and author/learner view consistency. No protected translations or private assessment keys; current 06 criteria and time budget preserved. Re-fetched four files: 58 relative links found, eight sections, frontmatter, RT-02 and 15 unique cases checked. [Review](docs/research/SKILL-LCD-01.md). No actual lesson changes, model Evals, human validation, accessibility/learner tests, activation or new paid dependency. Six Skills drafted; next Practice & Assessment.
+
+
+## 2026-12-09 — Workstream 11 planning closure
+Owner approved stages 7–8. All eight planning stages complete; stop expanding metrics before evidence to avoid unnecessary overhead. Use existing P01–P06 readiness, private records and human calibration; no pilot run or empirical results. [Longitudinal and retrospective plan](docs/feedback-longitudinal-retrospective.md) v0.2. Resume with readiness review and actual pilot evidence, then delayed retrieval and targeted improvements. No automatic cross-chat action or publication of individual evidence.
