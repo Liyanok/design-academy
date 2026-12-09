@@ -193,3 +193,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — Stage 16 KB-INDEX-01 (2026-12-09)
 - [Retrieval index](knowledge/index/README.md), [structural verification](docs/research/KB-INDEX-01.md): 91 unique clusters, 6 cross-cutting slices, 300 unique claims, 7 proposed skill slugs and 12 task profiles. Source blobs and map match at check; no orphan IDs or missing indexed paths; all 12 route expansion checks passed. 22 claims lack a lexical reference match; read original row/report and aliases rather than invent references. All claims remain in_review. File-based progressive retrieval proposal; no LLM/runtime/performance or release validation. Next stage 17: draft seven Skills under DA-006; pilot P01 and source rights independent.
+
+
+## Workstream 01 — Stage 17.1 SKILL-KEM-01 (2026-12-09)
+- [First Skill draft](skills/drafts/knowledge-evidence-management/SKILL.md) v0.1.0 in_review, [review protocol](skills/drafts/knowledge-evidence-management/references/review-protocol.md), [manifest](skills/README.md), [10 candidate Evals](evals/test-cases/knowledge-evidence-management-v0.1.md). [Structural review](docs/research/SKILL-KEM-01.md): 49 lines, name/description/metadata checks, all eight sections, 32 relative link targets found, RT-09/12 aligned, 10 unique cases not_run. Draft location not intended for active runtime; actual validation, portability, baseline/Evals, human review and approval pending. Next UX & Product Design; no pilot/claim approval change.
