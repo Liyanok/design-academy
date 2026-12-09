@@ -159,3 +159,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 RB-CW-KM-01 (2026-12-09): completed KM-07 draft coverage under DA-006. No new approved decision, claim promotion, voice/gender policy, release or Skill installation. [Audit](docs/research/KM-07-cross-review.md).
+
+
+- Workstream 06 proposal (2026-12-09): [practice pattern library v0.1](docs/practice-pattern-library.md) expands existing PT-01–16 with candidate briefs, evidence, criteria, feedback and transfer variants, not new canonical templates, activities, gates or curriculum. Eight families are authoring organization only. Specific timings/anchors remain proposals, not approved assessment thresholds or site navigation. No new decision approval.
