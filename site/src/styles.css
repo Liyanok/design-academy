@@ -39,3 +39,15 @@ input[type=search],select,input[type=file]{min-height:44px}
 [data-tone=error]{color:var(--error);background:var(--error-background)}
 .status-sample{padding:.75rem;border-radius:.5rem;font-size:.875rem}
 @media(max-width:767px){.learning-prose{font-size:1.0625rem}.academy-header{gap:.5rem;padding:.75rem}.academy-header>a{flex-basis:100%}}
+
+/* DESIGN-02 contextual location and disclosure refinement. */
+.academy-breadcrumb{margin-block-end:1rem;font-size:.875rem;color:var(--muted-foreground)}
+.academy-breadcrumb ol{display:flex;flex-wrap:wrap;align-items:center;gap:.375rem;list-style:none;padding:0;margin:0}
+.academy-breadcrumb li{display:flex;align-items:center;gap:.375rem;min-inline-size:0;overflow-wrap:anywhere}
+.academy-breadcrumb li svg{flex:none}
+.academy-breadcrumb [aria-current=page]{color:var(--foreground);font-weight:600}
+.context-unit{font-size:.875rem;color:var(--muted-foreground);font-weight:600;padding:.5rem .75rem}
+.academy-header nav a,.course-context nav a{min-block-size:44px;display:flex;align-items:center}
+.academy-header nav a:hover,.course-context nav a:hover{background:var(--muted)}
+.academy-header nav a[data-active=true]:hover,.course-context nav a[aria-current=page]:hover{background:var(--primary-subtle)}
+@media(max-width:767px){.academy-header{display:grid;grid-template-columns:minmax(0,1fr) auto}.academy-header>a{grid-column:1/-1}.academy-header nav{grid-column:1/-1;grid-row:3;flex-direction:column}.academy-header>.mobile-menu{justify-self:start}.academy-header>[aria-pressed]{justify-self:end}.course-context{padding:.75rem}}
