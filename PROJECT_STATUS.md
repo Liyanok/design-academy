@@ -89,3 +89,5 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-CW-01 (2026-12-09)
 - Registry v0.14: 187 records at commit, 13 new screened, three prior depth updates. [Review](sources/reviews/RB-CW-01.md). 9/9 CW clusters initially mapped; sensitive actions, content structure/testing and Hebrew guide. English sources accepted; learner reading proficiency and support pending. Hebrew instruction unchanged. PDF screenshot and Campus IL direct access failed. No claim or syllabus approval.
+
+- Workstream 07 (2026-12-09): [PRD v1.0-draft](docs/product-prd.md) and [PROD-01 design handoff](docs/handoffs/PROD-01-design.md) prepared. D20 reflected (methodology stages 1–6 approved; stage 7 templates proposed). Mechanical traceability: 49 FR all uniquely allocated with matching names, valid PG/UF references; 12 NFR, 9 BR, 27 EC. Approval gate A, 10 open dependencies, feedback-before-request gap documented; no design authorization, primary research, pilot, technical estimates or deployment. Next: owner scope review, formative validation and parallel content pilot; 08 design after approval.
