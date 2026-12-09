@@ -129,3 +129,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 05 (2026-12-09): 05 checked the draft assessment-pilot O/R map, allowing draft authoring of L01 under existing D15/D22/D23; no new approved rubric, curriculum, source, site schema or release decision. [CONTENT-01 update](docs/handoffs/CONTENT-01-pilot.md).
+
+
+- Workstream 06 proposal (2026-12-09): [assessment v0.2](docs/assessment-pilot.md) and [internal review](docs/assessment-pilot-review.md) refine practice representations, R03/R04 distinction, incomplete evidence and neutral matched task conditions. Existing D15/D23/D24 retained; local target remains proposed pending mentor calibration. No approved new decision.
