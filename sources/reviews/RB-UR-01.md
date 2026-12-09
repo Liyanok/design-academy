@@ -1,0 +1,18 @@
+# RB-UR-01 — Source reviews: research plan, recruitment, interviews, synthesis, evaluation
+2026-12-09 | in_review | Workstream 01. Existing source IDs from registry v0.13, no new global IDs. Scoped selection; not systematic. 
+| ID | Source & location examined | depth and limits |
+|---|---|---|
+| R007 | https://www.gov.uk/service-manual/user-research/plan-round-of-user-research — objectives, participants (74–95) | section_reviewed; operational advice, no causal claim |
+| R138 | https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service — questions/groups/methods, rounds/participant numbers (74–121) | section_reviewed; round planning guidance not statistical sampling or fixed cadence |
+| R009 | https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research — informed consent, accessible information, managing data (70–96,105–133) | section_reviewed; UK institutional/legal context, not Israeli legal advice |
+| R041 | https://www.gov.uk/service-manual/user-research/managing-user-research-data-participant-privacy — scope/definitions (70–87) | section_reviewed; not complete legal audit |
+| R008 | https://www.gov.uk/service-manual/user-research/using-in-depth-interviews — when to use, conduct (69–91,118–159) | section_reviewed; self-report, social desirability/recall bias not measured |
+| R139 | https://www.gov.uk/service-manual/user-research/contextual-research-and-observation — purpose and observation choices (68–96) | section_reviewed; tradeoff naturalistic observation vs probing, not controlled effect |
+| R140 | https://www.gov.uk/service-manual/user-research/analyse-a-research-session — extract, sort, findings, action (84–139) | section_reviewed; practical affinity sorting; not formal thematic analysis, group consensus isn't objective truth |
+| R010 | https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing — tasks, session, dummy data, assistive technology (70–102,118–169) | section_reviewed; think-aloud, assistance, test context change behavior; not universal session lengths |
+| R165 | https://www.nist.gov/programs-projects/usability-testing — description (126–131) | section_reviewed; performance and subjective response, no universal target |
+| R080 related version | https://mortenhertzum.dk/publ/IJHCI2003.pdf (2003 preprint DOI 10.1207/S15327590IJHC1501_14), sections 3,4.1,4.3,6/6.1 and Table 1 | section_reviewed; 11 studies, historical heterogeneous methods; not independent of R080 2001, no AI performance data. Visual screenshots pp1,16 inspected. |
+| R142 | https://doi.org/10.1177/1049732315617444 / https://pubmed.ncbi.nlm.nih.gov/26613970/ | indexed abstract/snippets only, publisher/PubMed full access failed; information power framework candidate, no numeric threshold |
+| R143 | https://www.sciencedirect.com/science/article/pii/S0277953621008558 / https://pubmed.ncbi.nlm.nih.gov/34785096/ | indexed abstract only; systematic review suggests contextual saturation ranges, not a universal participant count. PubMed access blocked. |
+## Rights, gaps, method
+GOV.UK and NIST institutional guidance; source dependence within GOV.UK documented. Prior rights review in RB-PD-UR-01; fresh GOV.UK terms/OGL retrieval failed, no reproduction of assets/text, only original synthesis and links. Full rights/retractions not verified. R142/143 not upgraded to full review; no use of search excerpts as stand-alone mandatory evidence. Need stronger empirical evidence on sampling, interview bias, think-aloud reactivity, synthesis methods, remote/accessible research; UR-02/05/07/08/11 not covered. All in_review.
