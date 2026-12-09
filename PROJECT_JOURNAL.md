@@ -411,3 +411,7 @@ Read authored M01-U02 drafts (L01 v0.2, L02/L03 v0.1), glossary and assessment/L
 
 ## 2026-12-09 — Workstream 03 foundation closeout
 Owner accepted recommendation to conclude initial setup and move to on-demand research/maintenance. Preserved source inventory and draft curation, DA-006 evidence/rights rules, pilot gates and open maintenance tasks. No new source, curriculum, procurement or release decision. Updated SRC-02, decision log and status; future checks triggered by actual needs or explicit requests.
+
+
+## 2026-12-09 — Workstream 10: independent QA setup
+Owner approved QA workflow. Reviewed curriculum and methodology excerpts, pilot handoffs and project documentation; consistent pilot scope/time/CF3 found. Recorded QA-0001 assessment comparability, QA-0002 status summary clarity, QA-0003 timing feasibility. Existing mitigations acknowledged; no confirmed defects or empirical validation. Created six QA files; reused canonical gates, deferred empty directories until needed. No reviewed deliverables modified. Next review actual draft package and pilot evidence.
