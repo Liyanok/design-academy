@@ -23,3 +23,6 @@ Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL
 [LCD candidate Evals](../evals/test-cases/learning-content-design-v0.1.md) (not run).
 
 [PA candidate Evals](../evals/test-cases/practice-assessment-v0.1.md) (not run).
+
+## Integration review (stage 18.1)
+[Cross-skill coordination contract](coordination-contract.md) — v0.1 proposed, in_review, not yet activated or incorporated into individual packages. [Cross-skill audit](../docs/research/SKILL-SYSTEM-01.md). Seven drafts and 95 candidate Evals; no behavioral validation yet. EV-UIDS-12 fixture updated for the approved TECH-06 site stack; stable ID retained.
