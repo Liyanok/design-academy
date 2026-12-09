@@ -127,3 +127,5 @@ a.learning-action-link:hover{background:var(--primary-hover);color:var(--primary
 a.learning-action-link{transition-property:box-shadow,transform!important}
 
 .backup-filename{min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere;align-self:center}
+
+.backup-upload .backup-picker{display:inline-flex;position:relative;align-items:center;justify-content:center;min-block-size:44px;padding:.5rem 1rem;border:1px solid var(--input);border-radius:.5rem;background:var(--background);color:var(--foreground);font-weight:500;margin:0;cursor:pointer}.backup-picker input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.backup-picker:focus-within{outline:3px solid var(--ring);outline-offset:3px}.backup-picker[data-disabled=true]{opacity:.6;cursor:not-allowed}.backup-picker:hover:not([data-disabled=true]){background:var(--muted)}
