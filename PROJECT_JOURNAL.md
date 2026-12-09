@@ -612,3 +612,7 @@ Verified composition CI 48418148845 (42 passed). Added fieldset/legend grouping 
 
 ## 2026-12-10 — actual application review
 Verified 44 tests and obtained artifact 16340458511. Visual review revealed primary action link foreground matching background in both themes despite passing prior axe; explicitly set foreground and hover color, aligned brand eyebrow, added computed contrast regression and 20-screen capture. Local preview blocked by browser administrator policy; CI verification pending through 621d600. Created TECH-07 review handoff; no closure of visual/QA/release gates.
+
+
+## 2026-12-10 — Workstream 09 visual review follow-up
+Direct CTA test found transient dark theme contrast failure (44/45 passed; 4.01:1). Restrict action link transition properties, preserve threshold. Downloaded artifact 16342826455; inspected contact sheets of all 20 actual screenshots. Settled CTA visible; native upload control English in Hebrew app, replaced with Hebrew button, local filename and empty state, retains native OS picker/preview/confirm and focus on cancel. New keyboard/long filename/cancel test through 7dfbf5c, CI pending. Original hifi V2 attachment located but raw-file access denied; original asset master not transferred or verified. No public asset upload, release or visual sign-off.
