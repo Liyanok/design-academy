@@ -1,0 +1,12 @@
+# Design Academy — Code-first design workflow
+2026-12-09 | Workstream 08 | v0.1
+Owner accepted the recommendation to omit mandatory Figma production design and proceed with code-first, design-led workflow. This does not approve a stack, final art, implementation or publication. Figma remains optional for experiments. Preserve D21/D24, existing IA, professional and accessibility requirements. No private assets or paid services.
+## Revised sequence
+- 6A / 09: technical feasibility and library recommendation per [DESIGN-01](../handoffs/DESIGN-01-development.md). No verified stack choice in PROJECT_STATUS at this review.
+- 6B / 08: in parallel, finish visual identity, logo/wordmark, illustration direction and meaningful achievement art, prepare semantic light/dark roles. [Art direction](art-direction.md) and [refinement](visual-direction-refinement.md) remain proposals where not explicitly approved. No additional gamification mechanism or competency rule.
+- 6C: after 09 decision and owner approval, implement canonical semantic tokens and foundations in code. One shared contract and modes.
+- 6D: reusable primitives and learning compositions plus local/development component preview page or equivalent; choose Storybook only if justified by stack/effort. Do not ship internal evaluator content or keys in preview or public repo.
+- 7: high-fidelity vertical slice in browser, first M01-U02 after orientation/diagnostic. Draft lessons now recorded under content/drafts/M01-U02/learner per PROJECT_STATUS; not release-approved. Use safe fictional placeholders or clearly marked permitted draft preview; do not present as approved learning materials. Expand only after review.
+- 8: design review, learner formative tests, accessibility, RTL/bidi, mobile, light/dark, all relevant R1 states and edge cases, QA, release gates. Keep screenshot/version rationale and test reports for case study.
+## Ownership
+08 owns visual and interaction decisions; 09 owns implementation and build; 10 owns independent QA. Use one repo and agreed review/branch workflow; do not independently duplicate production code in parallel chats. Review assets, licenses, typography, themes and component states. Design approval and implementation readiness remain distinct. 6B can progress without final tech decision; 6C/D production depend on it. No new global decision ID or scope expansion; Gate B/C/D remain open until actual evidence and approval.
