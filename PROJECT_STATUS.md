@@ -333,3 +333,7 @@ Active v2 storage CI 48406263632 passed 27/27. Read 08 high-fidelity V2 and foun
 
 ## Workstream 09 — formative interaction candidate (2026-12-09)
 Demo evidence CI 48407256681 passed 28/28. Added separately validated synthetic formative content, single-choice check with explanation/retry and optional recall reveal/navigation in demo lesson through 4b493b6. No scores, new completion/competency/recognition or persisted answers. Two tests added; CI pending. Real content, open-response checks, final design and publication remain pending.
+
+
+## Workstream 09 — demo glossary and reference navigation (2026-12-09)
+Formative CI 48407879712 passed 30/30. Added validated demo glossary, Hebrew/English/known alias filter, subject filter, deep links by term ID, no-result/clear and in-session lesson reference return (scroll/focus) through 379b659. Three tests added; CI pending. No global search, real glossary/source import, final design or release. Unsubmitted formative interaction state not preserved across reference navigation.
