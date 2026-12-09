@@ -349,3 +349,7 @@ Journey CI 48413092849 passed 35/35. Read current DESIGN-02 and foundations v0.1
 
 ## Workstream 09 — DESIGN-02 shell refinement (2026-12-09)
 Design integration CI 48414261445: 36/37 passed; all sampled reflow checks passed, token assertion failed on equivalent #FFF vs #FFFFFF minification. Fixed assertion normalization at 2fc433c (expected palette unchanged). Added separate mobile menu keyboard Escape/focus recovery, mutually exclusive disclosures, RTL breadcrumbs and header refinement through c5b8a3a; two additional tests, CI pending. Grouped full curriculum navigation, original assets/font, visual screenshot review and release remain pending.
+
+
+## Workstream 09 — reusable learning UI candidate (2026-12-10)
+Shell CI 48414944812 passed 39/39, including normalized token values, mobile Escape/focus and route reflow. Added shared learning card, semantic status, notice, action link and completion meter integrated into journey, evidence, formative and save-error views through fc8613a. One additional browser test; CI pending. No final visual approval, original artwork/font transfer or publication.
