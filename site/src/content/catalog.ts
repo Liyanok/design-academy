@@ -1,3 +1,5 @@
+import glossaryRaw from '../../content-fixtures/glossary.json'
+import {validateGlossary} from './glossary'
 import formativeRaw from '../../content-fixtures/formative.json'
 import {validateFormative} from './formative'
 import raw from '../../content-fixtures/demo.json'
@@ -9,3 +11,5 @@ export const children=(id:string)=>catalog.entries.filter(e=>e.parent===id)
 const formativeLesson=getEntry(formativeRaw.lessonId)
 if(!formativeLesson||formativeLesson.kind!=='lesson')throw Error('Missing formative lesson')
 export const formative=validateFormative(formativeRaw,formativeLesson)
+
+export const glossaryTerms=validateGlossary(glossaryRaw,catalog.entries.filter(e=>e.kind==='lesson').map(e=>e.id))
