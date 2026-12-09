@@ -21,15 +21,15 @@ Discovery and professional foundation; parallel curriculum, source research, lea
 - [Curriculum v1.0](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): owner approved v0.3; v1.0 preserves 9 modules, 36 units, 108 topic headings and 300-hour target (75 instruction, 164 practice, 61 feedback/assessment), adds review clarifications on whole tasks, retrieval, cross-cutting accessibility and realistic CF levels. [Pilot handoff CUR-01](docs/handoffs/CUR-01-pilot.md), M01-U02 selected for planning (5-hour estimate). Implementation, source claims, time, rubrics and availability still unvalidated. No lessons or site design produced.
 
 ## Learning methodology (workstream 04)
-- [Methodology v0.8](docs/learning-methodology.md): stages 1–7 approved; [template kit v0.2](templates/learning/README.md), [stage 8 QA](docs/learning-methodology-qa.md) and [LEARN-01 pilot authoring handoff](docs/handoffs/LEARN-01-pilot.md) prepared, stage 8 pending owner review. Structural checks passed; actual source/rights clearance, content and calibrated assessment, accessibility and pilot readiness blocked. No live pilot or full course.
+- [Methodology v0.9](docs/learning-methodology.md): stages 1–8 approved (D23); [template kit v0.2](templates/learning/README.md), [QA](docs/learning-methodology-qa.md) and [LEARN-01 v0.2](docs/handoffs/LEARN-01-pilot.md) are the planning/authoring baseline. Stage 9 preparation: 01/03 evidence/rights and 05/06 drafts in parallel, then calibrated assessment, actual QA and owner readiness approval. Pilot delivery blocked; no live pilot, full course, or measured outcomes.
 - Research batches RB-LS-01–03 closed for limited planning only; KB remains in_review; framework approval does not promote evidence status. Timing, thresholds, mentor capacity and implementation remain open; pilot M01-U02 selected in D15.
 
 ## Next steps
 1. Reconcile any additional artifacts from active workstreams; begin research batches using approved standards and coordinate source registry changes.
 2. Curriculum planning baseline approved; validate pilot sources and pedagogical implementation in parallel.
-3. Coordinate selected pilot M01-U02 with workstreams 01/03/04/05/06; agree lesson/assessment templates and readiness.
-4. Produce one complete pilot unit; make it available even before the site is complete.
-5. Define product MVP requirements and information architecture; then design, implement and test.
+3. Prepare M01-U02 via approved LEARN-01: 01/03 close pilot-specific evidence/rights; 05/06 draft coordinated materials and calibrate assessment.
+4. Complete actual pilot QA and private readiness checks; obtain approval to run the standalone pilot before site completion.
+5. In parallel, proceed with product design under approved planning baseline D21; implementation and release remain subject to their gates.
 6. Collect pilot feedback and revise knowledge, content and product.
 
 ## Open

@@ -1,6 +1,6 @@
 # LEARN-01 — Pilot authoring & readiness handoff
-2026-12-09 | v0.1 | Workstream 04 → 01/02/03/05/06/07/10/11 | Authoring plan ready_for_approval; release blocked.
-Read [CUR-01](CUR-01-pilot.md), [SRC-01](SRC-01-pilot.md), [KM-08](KM-08-pilot.md), [RB-HF-01](RB-HF-01-pilot.md), [methodology](../learning-methodology.md), [QA](../learning-methodology-qa.md), [template guide](../../templates/learning/README.md), [DA-006](../standards/README.md). CUR-01 remains canonical scope, no parallel curriculum. D15/D17–D22 preserved; D21 product planning baseline permits design, not pilot delivery or deployment.
+2026-12-09 | v0.2 | Workstream 04 → 01/02/03/05/06/07/10/11 | Authoring handoff approved by owner (D23); release blocked.
+Read [CUR-01](CUR-01-pilot.md), [SRC-01](SRC-01-pilot.md), [KM-08](KM-08-pilot.md), [RB-HF-01](RB-HF-01-pilot.md), [methodology](../learning-methodology.md), [QA](../learning-methodology-qa.md), [template guide](../../templates/learning/README.md), [DA-006](../standards/README.md). CUR-01 remains canonical scope, no parallel curriculum. D15/D17–D23 preserved; D21 product planning baseline permits design, not pilot delivery or deployment.
 ## Scope
 M01-U02 — מגרפיקה לחשיבה מוצרית; after M01-U01. No Figma skill prerequisite; original fictional civilian examples, Hebrew/RTL + English professional terms. CF3 guided application; assessment S4 general guidance documented; K1–2; no requirement for CF4. 5h net estimated; standalone before site. 
 ## Objective-to-evidence map (planning, 06 finalizes criterion IDs and anchors)
@@ -44,3 +44,16 @@ Totals 120/120/60 = 300. Slots may interleave lesson/practice while preserving p
 3. 10 reviews actual standalone materials: no critical blockers; readable and accessible alternatives, instructions and source links checked. Owner approves use, learner/mentor available, private log prepared. No website needed.
 4. 04/11 observe pilot, preserve nonidentifying lessons, review after delayed retrieval and revise method/templates with owner. Do not extrapolate from one learner. 
 No learner submission, identity, live exam or actual scores in public repository. No new technology or paid tool decision. Status may change only with recorded evidence.
+
+## Execution order and readiness checklist (approved handoff, implementation not verified)
+Use this as the single handoff, not a new curriculum. Required owners check current files and report artifact path/version, evidence, pass/fail/not_checked/N/A with reason and blockers. No automatic cross-chat action implied.
+| Gate | Owner | Required evidence | Current status at approval |
+|---|---|---|---|
+| P01 | 01 + 03 | exact pilot claim scope and approved usable evidence, locators/rights/free access; report any unresolved claim | blocked / in_review |
+| P02 | 05 + 06 | coordinated draft unit/activities, complete trace O01–04 to evidence and rubric; no Figma, totals 120/120/60 | not_checked; no verified complete package |
+| P03 | 06 + mentor | matched baseline/post criteria or explicit differences, descriptive anchors and sample calibration, permitted support, private live tasks and keys | not_checked |
+| P04 | 10 + 05/06 | actual assembled accessible standalone package reviewed; all critical checks pass, no unresolved critical not_checked; sources/rights verified | not_checked |
+| P05 | owner + 04/11 | learner/mentor availability, private records, format and approval to run; M01-U01 prerequisite verified | not_checked |
+| P06 | 04/11 | after readiness: pilot observations, evidence comparison and later retrieval, revised recommendations | not_run |
+P01 and P02 drafting can run in parallel; no learner release until P01–P05 resolved. Before writing, 05/06 agree O/criterion map together; P03 calibrated after sample tasks drafted. 02 confirms any necessary scope/time revision, not a separate new syllabus. 00 coordinates decisions. 07/08/09 continue independently within D21 and their own approvals; site, account/DB and installed Skills are not pilot prerequisites. 
+Stage 9 evaluation: distinguish learning, usability of the materials and delivery feasibility. Record actual minutes and support per activity, observable task evidence and rubric criteria, revision response, mentor workload including preparation, instructions/English/access barriers, next-step understanding and delayed retrieval. Compare only like conditions or report confounds. Use private record (learning-log template), no individual data or live keys in public repo. After initial run, diagnose content/instruction, tool/access, prerequisite, workload and assessment issues; prioritize blockers, assign owners and update versioned decisions. Recheck at M02/M03; use evidence before scaling. No empirical success claim, no forced threshold on time. Approval of this checklist is approval to prepare, not authorization to run prior to readiness.
