@@ -19,6 +19,15 @@ jobs:
           node-version: '22'
       - run: npm ci --no-audit --no-fund
       - run: npm run build
+      - name: Verify release remains blocked
+        run: |
+          if npx vite build --mode release --outDir release-check > release-check.log 2>&1; then
+            cat release-check.log
+            echo 'Release unexpectedly allowed'; exit 1
+          fi
+          cat release-check.log
+          grep -F 'RELEASE_BLOCKED: approved export and release entry not implemented' release-check.log
+          test ! -d release-check
       - run: npx playwright install --with-deps chromium
       - run: npm test
       - uses: actions/upload-artifact@v4
@@ -28,4 +37,6 @@ jobs:
           path: |
             site/package-lock.json
             site/dist/
+            site/test-results/
+            site/release-check.log
           retention-days: 7
