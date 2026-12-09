@@ -285,3 +285,7 @@ Navigation CI run 48386760404 passed 3/3. Content contract candidate, isolated s
 
 ## Workstream 01 — Stage 18.4 EVAL-CLOUD-ATTEMPT-01 (2026-12-09)
 - [Codex Cloud attempt](evals/results/EV-UXP-04-smoke-attempt.md), commit 40fdbcc3a03348f87a93a529aae98488a70fcd3e: actual pinned-repository clone and A/D fixture preparation reported successful; read-back inventory independently cross-checked against manifest (7 shared / 17 combined files, exact 17 blob IDs). Evaluator files reportedly absent. Nested Codex CLI app-server startup blocked by read-only filesystem/SQLite/socket ownership constraints; zero model calls, no output or scores, effective isolation and quota unverified. All 95 behavioral Evals remain not_run; Gate C and QA-0010–0012 open. Recommend no repeated Cloud nested invocation; use authorized local Codex if available or explicitly scoped fresh-session qualitative review without claiming controlled/native validation. Continue standalone pilot preparation in parallel. No Skill activation or new spend.
+
+
+## Workstream 09 — release safety preflight (2026-12-09)
+Content foundation run 48396575004 passed 5/5 after Node JSON import correction. Added candidate exact ID/version approval allowlist preflight, positive/negative tests and explicit Vite release mode block with CI verification, through e1ce0ce. Ordinary build still development fixture preview. No release export/entry, Markdown expansion or real content integration; no deployment. New CI pending verification.
