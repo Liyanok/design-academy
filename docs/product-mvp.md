@@ -1,5 +1,5 @@
 # Design Academy — MVP scope and release roadmap
-2026-12-09 | v0.1 | Workstream 07 | Proposed for owner approval; no design or implementation authorization
+2026-12-09 | v0.2 | Workstream 07 | Planning scope approved D21; detailed implementation and release pending
 Inputs: [requirements v0.2](requirements.md), [definition](product-definition.md), [IA/flows](product-ia-flows.md), [roadmap](roadmap.md), [curriculum](curriculum.md) v1.0, [methodology](learning-methodology.md) v0.6, [CUR-01](handoffs/CUR-01-pilot.md), [decisions](../DECISIONS.md) D01–D19. Stages 1–5 approved, stage 6 proposed; D19 approves assessment principles but not calibrated scores. Earlier product docs reflect historical snapshots; this document updates planning status only. No new learning taxonomy or changes to syllabus.
 
 ## Scope rationale
@@ -96,3 +96,7 @@ Success measures per PG01–07 and CUR-01; threshold calibration remains with 06
 
 ## Next and QA
 Full mapping generated from exact current 49 FR IDs (unique/complete), NFR retained, D19 reflected; no changes to curriculum or methodology, no new service or implementation. Open: approval of B direction/scope, technical feasibility and costs, backup contract, exact supported devices and content readiness, 04 stage 6+ and 06 rubrics, tree test/primary pilot. Product direction, labels, FR/NFR and thresholds not blanket-approved by continuation. Next: consolidate product specification, resolve dependencies, prepare 08/09 handoff after explicit approval. 
+
+
+## Owner approval — 2026-12-09 (D21)
+The 37/10/2 allocation and personal learning portal scope are approved as the planning baseline. Local progress + manual backup is approved as the leading feasibility candidate only. Historical proposal wording above does not override D21; design planning can begin. No final storage technology, implementation estimate, measured validation or release approval. No change to any FR allocation.
