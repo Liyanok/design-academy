@@ -273,3 +273,7 @@ Regular locked CI run 48385942548 passed. Navigation shell candidate added to de
 
 ## Workstream 09 — navigation CI verified (2026-12-09)
 Run 48386760404 completed successfully: locked npm ci, TypeScript/Vite build, Chromium and 3/3 Playwright tests. All six generated component files and package-lock.json verified on dev/site-foundation; PR #3 remains open draft. Component bootstrap monitoring objective complete; no new feature or deployment. Hosted base-path, complete accessibility and final design validation remain open.
+
+
+## Workstream 01 — Stage 18.4 EVAL-SMOKE-PREFLIGHT-01 (2026-12-09)
+- [Actual preflight](evals/results/EV-UXP-04-preflight.md): first pair execution blocked, no model outputs. Local Node/Git available; Codex executable absent, direct GitHub DNS failed, no connector model invocation available. 17/17 selected original blobs matched pinned source; A 7 shared files, D 17. Discovered exact 20/137 and 18/2 overlap with UXP worked example: original EV-UXP-04 designated smoke/rehearsal only. [Frozen six-criterion rubric](evals/protocols/EV-UXP-04-smoke.md), [distinct supplementary transfer fixture](evals/fixtures/uxp-transfer.json) TR-UXP-01 (not added to original catalog); four files read back, 21 links checked, transfer 17 blobs and rubric/input matched. No actual isolation/native discovery/model runs or scores. Next: execute A1/D1 using authorized existing Codex environment, then transfer after review of smoke. 95 original Evals all not_run, QA-0010–0012 and Gate C open, pilot separate. No paid dependency or activation.
