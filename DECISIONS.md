@@ -224,3 +224,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 EVAL-SMOKE-PREFLIGHT-01 (2026-12-09): original EV-UXP-04 retained for smoke/rehearsal due to documented worked-example overlap; frozen observable rubric and separate supplementary TR-UXP-01 transfer probe proposed for testing. [Protocol](evals/protocols/EV-UXP-04-smoke.md), [blocked execution record](evals/results/EV-UXP-04-preflight.md). No new approved gate, change to Skill versions/catalog count, model result, activation, QA closure or paid service.
+
+
+- Workstream 01 EVAL-CLOUD-ATTEMPT-01 (2026-12-09): [Cloud execution attempt](evals/results/EV-UXP-04-smoke-attempt.md) records successful reported A/D fixture preparation but blocked model startup; inventory cross-check passed. Recommend deferring repeated nested Cloud execution, retaining all behavioral tests not_run and using supported local Codex or separately labeled qualitative review if appropriate. No new approved runtime, paid dependency, Skill activation or Gate C change.
