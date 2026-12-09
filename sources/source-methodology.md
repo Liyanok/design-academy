@@ -21,3 +21,7 @@ Owner confirmed an existing paid Figma seat is available for the designated lear
 
 ## Learner resource curation — 2026-12-09
 [Curated map](learner-resources.md) and [R ID overlay](learner-resource-map.yaml) v0.1 are a draft projection of 36 units. Canonical metadata remains in registry.yaml. Proposed default 1–3 optional learner links per unit, selected-section estimates only; mentor/AI references separate. Exact access, rights, claim support and fit checked before release. No new hours or mandatory reading. [Review](reviews/RB-CURATE-01.md).
+
+
+## Foundation handoff — 2026-12-09
+[SRC-02](../docs/handoffs/SRC-02-source-foundation.md) consolidates delivered inventory, QA, draft curation, role boundaries and prioritized maintenance queue. Proposed transition to targeted maintenance after owner review; no promotion of source/claim approval. [Focused pilot check](reviews/RB-PILOT-SRC-01.md) addresses eight linked sources and intended original-Hebrew scope, not full corpus rights or P01 closure.

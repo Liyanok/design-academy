@@ -147,3 +147,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 RB-AX-KM-01 (2026-12-09): integrated KM-06 draft coverage under DA-006; existing WCAG 2.2 AA planning target unchanged, no conformance/legal claim, approved new decision, release or skill installation. [Audit](docs/research/KM-06-cross-review.md).
+
+
+- Workstream 03 SRC-02 (2026-12-09): foundation handoff and focused pilot-source check under DA-006; [handoff](docs/handoffs/SRC-02-source-foundation.md). Propose transition to targeted maintenance after owner review. Scoped link/original-Hebrew use recommendation only; no new claim/source approval or P01 closure, no syllabus, procurement or release decision.

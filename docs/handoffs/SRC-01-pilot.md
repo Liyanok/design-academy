@@ -21,3 +21,7 @@ Owner decision: retain quality-first source selection; decide whether additional
 
 ## Curation checkpoint — 2026-12-09
 [Curated map](../../sources/learner-resources.md), M01-U02: optional R045 (Why/What, lines 69–83), R135 (definition/examples, lines 49–65), R003 (definition/distinction, lines 49–55). R134 (needs/research, lines 71–104) and R004 (contents/status feedback, lines 51–79) reopened for authors. All five returned readable public text on 2026-12-09. Original Hebrew explanation sufficient; no required English reading, Figma or AI. No new time; full heuristics in M01-U04. Link-only, no copying/translation clearance. P01 remains open for claim review, exact reuse/access and approval. Registry statuses unchanged.
+
+
+## Focused authored-draft source check — 2026-12-09
+[RB-PILOT-SRC-01](../../sources/reviews/RB-PILOT-SRC-01.md) reviews L01 v0.2, L02/L03 v0.1 and glossary; eight main public links reopened, publisher rights notices checked for link/original-explanation scope. 03 recommends bounded use only; no third-party copies/translations, assets, ISO quote or AI corpus clearance. L03 wording suggestion, CL review and final approval remain for 01/05. P01 remains blocked/in_review. [SRC-02 foundation handoff](SRC-02-source-foundation.md) records cross-stream actions. No added reading/time or paid dependency.
