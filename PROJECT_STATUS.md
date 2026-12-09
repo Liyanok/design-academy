@@ -341,3 +341,7 @@ Formative CI 48407879712 passed 30/30. Added validated demo glossary, Hebrew/Eng
 
 ## Workstream 09 — demo journey and next-action candidate (2026-12-09)
 Glossary CI 48408573398 passed 33/33. Implemented home/path/unit/progress journey panels, explicit start/resume, recommendation rationale, missing/corrupt/legacy recovery, revision and pending-feedback alternatives, core-only counts through 39d8123. Two tests added; CI pending. Demo order and classification only; real prerequisites, curriculum map, goal persistence, final visual integration and release remain open.
+
+
+## Workstream 09 — DESIGN-02 token integration candidate (2026-12-09)
+Journey CI 48413092849 passed 35/35. Read current DESIGN-02 and foundations v0.1. Reconciled candidate light/dark semantic role variables (decorative border vs input boundary, muted surface vs text, hover and status pairs), 44px default buttons, reading typography/width and responsive header; added status specimens and actual-app review screenshot/reflow tests through 90eccb7. CI pending. Arial fallback retained, no font/logo/photocollage asset transfer, no final visual approval or publication. 08 review and 10 independent QA required.
