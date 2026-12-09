@@ -217,3 +217,7 @@ Stages 1–3 approved; [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md) 
 
 ## Workstream 01 — Stage 17.4 SKILL-DCR-01 (2026-12-09)
 - [Design & Content Review draft](skills/drafts/design-content-review/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/design-content-review/references/review-workflow.md), [14 candidate Evals](evals/test-cases/design-content-review-v0.1.md), [structural review](docs/research/SKILL-DCR-01.md). 48 lines, 8/8 sections, 39 relative link targets found, RT-07/08/11 aligned, 14 unique cases not_run. Four of seven Skills drafted, 50 candidate Evals. Uses approved workstream 10 severity/classification/gates; no competing QA register, findings closure or approval. QA-0010–0012 remain open; cross-skill and comparison proposals included, not tested. Next Curriculum Design; runtime and human review pending.
+
+
+## Workstream 09 — approved stack and foundation (2026-12-09)
+Owner approved TECH-06. Initial 12-file site scaffold plus CI created on dev/site-foundation, draft PR #3: https://github.com/Liyanok/design-academy/pull/3. Run https://github.com/Liyanok/design-academy/actions/runs/48380288270 initiated; result not yet verified at this record. Temporary Base UI adapter, shadcn source and Tabler pending, lockfile not committed, content ingestion and storage pending. No deployment or merge. Figma optional for website workflow; learning curriculum unchanged.
