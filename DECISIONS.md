@@ -197,3 +197,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 11 owner approval (2026-12-09): stage 4 [MEASURE-01 v0.2](docs/handoffs/MEASURE-01-pilot-protocol.md), three pilot types and preparation protocol approved in chat; not authorization to run. Stages 5 analysis preparation and 6 improvement workflow [proposed](docs/feedback-analysis-improvement.md), reuse QA classification and register, no new gates.
+
+
+- Workstream 01 SKILL-CUR-01 (2026-12-09): Curriculum Design v0.1.0 draft under DA-006; reusable backward alignment, whole-task progression and prerequisite/budget checks consistent with approved curriculum and methodology. [Structural review](docs/research/SKILL-CUR-01.md). No new curriculum, competency scale, threshold, hours, approved scope or release decision; actual Evals and human review pending.
