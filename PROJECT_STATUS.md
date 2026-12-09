@@ -325,3 +325,7 @@ Learning evidence CI 48401358125 passed 19/19. Added isolated v2 progress schema
 
 ## Workstream 09 — active demo v2 storage (2026-12-09)
 Migration candidate CI 48405419301 passed 24/24. Activated demo v2 storage under separate key, explicit legacy migration confirmation, original v1 bytes retained, versioned activity updates, v1/v2 backup reader and per-domain replacement preview through 3ee2b85. Added storage/legacy migration browser and failure tests; CI pending. Real feedback/assessment/recognition inputs, registry, final design, production data and deployment not enabled.
+
+
+## Workstream 09 — demo learning evidence vertical slice (2026-12-09)
+Active v2 storage CI 48406263632 passed 27/27. Read 08 high-fidelity V2 and foundations, ASSESS-01, D24. Added fictional task feedback, separate reported mentor outcome, explicit artifact recognition and read-only progress panel through 41db8bf. Browser regression pending. No real rules, final visual design, approved content, release or deployment. Coordinate DESIGN-02/08 review and real evidence conditions with 04/06; actual pilot remains gated.
