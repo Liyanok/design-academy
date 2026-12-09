@@ -308,3 +308,8 @@ Created [PRD v1.0-draft](docs/product-prd.md) as a canonical index linking rathe
 
 ## 2026-12-09 — Workstream 03: pilot-based language support
 Owner confirmed keeping professional sources as selected and deferring translation needs until the pilot. Recorded a proposed formative checkpoint separating reading-language barriers from professional comprehension. Original Hebrew teaching and English terminology retained; no individual learner data, translated source material, new hours or procurement. Translation rights and support scope remain open.
+
+
+## 2026-12-09 — Workstream 03: Design Systems
+- Preserved 187 existing IDs, added R188–R203. Compared token taxonomies and portable interchange without treating any as universal; contrasted full systems and unstyled primitives. Added governance and QA sources. M3 JS shell and SAP token detail inaccessible; official codelab/public architecture used, internal-labeled sections excluded. Storybook visual tests refer to Chromatic; costs not assessed and no integration adopted. [RB-DS-01](sources/reviews/RB-DS-01.md).
+- 203 unique IDs and new cross-links structurally verified; full parser, independent appraisal, tests and rights review not run. All candidates screened/in_review. No private designs, mandatory reading, code installation or new decision. Next Figma practical resources, alias reconciliation and remaining gaps.

@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.14'
+version: '0.15'
 date: '2026-12-09'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -4007,6 +4007,405 @@ sources:
   published: unknown
   approval_status: in_review
   review_due: '2027-06-09'
+- id: R188
+  parent_source: null
+  title: "Design Tokens Format Module 2025.10"
+  author: "Design Tokens Community Group"
+  url: https://www.w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/
+  evidence_type: community_technical_specification
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-13
+  scope: "מפרט חילופי טוקנים, שמות, טיפוסים, קבוצות והפניות"
+  limitations: "לא W3C Standard או Recommendation; לא תבנית ארכיטקטורה מחייבת; לא נבדק מימוש"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "W3C Community FSA notice; implementation rights distinct from redistribution/AI rights"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-10-28"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R189
+  parent_source: null
+  title: "Customize Theme"
+  author: "Ant Design"
+  url: https://ant.design/docs/react/customize-theme/?locale=en-US
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-13
+  scope: "Seed, Map, Alias, component overrides, theme algorithms"
+  limitations: "דוקומנטציה חיה עם אפשרויות מגרסה 6; לא אומתה גרסת ספרייה מותקנת; לא כל ארכיטקטורה צריכה שכבות אלה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R190
+  parent_source: null
+  title: "Themes — Overview"
+  author: "IBM Carbon Design System"
+  url: https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-03
+  - UI-09
+  - UI-13
+  scope: "טוקנים לפי שימוש ושינוי ערכים לפי theme"
+  limitations: "תיעוד Carbon; שינוי טוקן חל רק על רכיבים המחוברים אליו; לא מוכיח חיסכון כמותי"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R191
+  parent_source: null
+  title: "Design tokens overview"
+  author: "PatternFly"
+  url: https://www.patternfly.org/foundations-and-styles/design-tokens/overview/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-13
+  scope: "Palette/Base/Semantic, naming, Figma and CSS"
+  limitations: "מתייחס ל-PatternFly 6; אין להסיק סנכרון אוטומטי בכל כלי או תאימות נגישות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "PatternFly 6"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R192
+  parent_source: null
+  title: "Create an accessible and personalized theme and brand with Material Design 3"
+  author: "Google Android Developers"
+  url: https://developer.android.com/codelabs/m3-design-theming
+  evidence_type: official_tutorial
+  knowledge_ids:
+  - UI-03
+  - UI-09
+  - UI-11
+  - UI-13
+  scope: "תרגול תפקידים סמנטיים, ערכת צבע, Figma variables"
+  limitations: "מדריך מעשי בהקשר Material; לא נבדקו קובץ תרגול, תוסף, זמינות הרשאה או כל השיעור; צבע אוטומטי אינו הבטחת נגישות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: optional_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R193
+  parent_source: null
+  title: "SAP Design System (v1.139)"
+  author: "SAP Fiori Design Web"
+  url: https://www.sap.com/design-system/fiori-design-web/v1-139/discover/sap-design-system/sap-fiori
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-13
+  scope: "רכיבים, דפוסים, floorplans, themes ומפרטים"
+  limitations: "גרסה נקובה, לא טענה שזו האחרונה; היקף SAP ולא מודל אוניברסלי; מקטעים פנימיים לא נכללו"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "v1.139"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R194
+  parent_source: null
+  title: "Introduction — Radix Primitives"
+  author: "Radix"
+  url: https://www.radix-ui.com/primitives/docs/overview/introduction
+  evidence_type: library_documentation
+  knowledge_ids:
+  - UI-07
+  - UI-08
+  - UI-10
+  scope: "ספריית primitives ללא עיצוב מובנה, התאמה והרכבה"
+  limitations: "ספריית קוד ולא מערכת עיצוב מלאה; התאמה דורשת עיצוב ובדיקת התנהגות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R195
+  parent_source: null
+  title: "Composition — Radix Primitives"
+  author: "Radix"
+  url: https://www.radix-ui.com/primitives/docs/guides/composition
+  evidence_type: library_documentation
+  knowledge_ids:
+  - UI-08
+  - UI-10
+  - AX-05
+  scope: "הרכבת התנהגות על רכיבים ושימור סמנטיקה"
+  limitations: "API React; לא תרגול קוד חובה; שינוי אלמנט עלול לפגוע בנגישות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "living documentation"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R196
+  parent_source: null
+  title: "Contribution criteria"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/community/contribution-criteria/
+  evidence_type: governance_guide
+  knowledge_ids:
+  - UI-10
+  - UI-12
+  - UI-13
+  scope: "קריטריונים להצעה ולפרסום רכיבים ודפוסים"
+  limitations: "תהליך ממשלתי ספציפי; אין לחייב אותה בירוקרטיה בצוות קטן"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "OGL general terms subject to exceptions; specific assets/AI rights not checked"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R197
+  parent_source: null
+  title: "USWDS component lifecycle"
+  author: "U.S. Web Design System"
+  url: https://designsystem.digital.gov/components/lifecycle/
+  evidence_type: governance_guide
+  knowledge_ids:
+  - UI-10
+  - UI-13
+  scope: "הצעה, בשלות, שחרור והוצאה משימוש"
+  limitations: "הגדרות של USWDS; שלבים ומשך אינם דרישה אוניברסלית; המשך מחזור החיים לא נקרא במלואו"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R198
+  parent_source: null
+  title: "Component checklist"
+  author: "IBM Carbon Design System"
+  url: https://www.carbondesignsystem.com/getting-started/contributing/component-checklist
+  evidence_type: governance_guide
+  knowledge_ids:
+  - UI-10
+  - UI-12
+  - UI-13
+  scope: "Definition of done, מפרט עיצוב, קוד, בדיקה ותיעוד"
+  limitations: "סקירה מוגבלת של המבוא והכותרות בלבד; רשימת הבדיקות המלאה טרם הוערכה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "updated 2026-09-01"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R199
+  parent_source: null
+  title: "What's a story?"
+  author: "Storybook"
+  url: https://storybook.js.org/docs/get-started/whats-a-story/
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-08
+  - UI-10
+  - UI-12
+  - UI-13
+  scope: "תיעוד מצבי רכיב וקלט משתנה בסביבת קוד"
+  limitations: "Story אינה בהכרח בדיקת התנהגות; דורש קוד של רכיב; לא התקנה או המלצה על stack"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "docs v11"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R200
+  parent_source: null
+  title: "Accessibility tests"
+  author: "Storybook"
+  url: https://storybook.js.org/docs/writing-tests/accessibility-testing/
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-12
+  - UI-13
+  - AX-10
+  - AX-11
+  scope: "בדיקות נגישות אוטומטיות של מצבים ושילוב CI"
+  limitations: "אוטומציה חלקית; לא אישור תאימות; שילוב מסוים תלוי Vite וגרסה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "docs v11"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R201
+  parent_source: null
+  title: "Visual tests"
+  author: "Storybook"
+  url: https://storybook.js.org/docs/writing-tests/visual-testing/
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-12
+  - UI-13
+  scope: "השוואת צילומי רכיבים ל-baseline"
+  limitations: "האינטגרציה המתועדת משתמשת ב-Chromatic; תנאי מחיר לא נבדקו; אין המלצה לרכישה; תמונה אינה בדיקת פונקציונליות מלאה"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "docs v11"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R202
+  parent_source: null
+  title: "Design tokens explained"
+  author: "Atlassian Design"
+  url: https://atlassian.design/foundations/tokens/design-tokens/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - UI-09
+  - UI-10
+  - UI-13
+  scope: "בחירת טוקן לפי משמעות, מצבים ו-themes"
+  limitations: "הנחיות Atlassian; לא ראיה אמפירית ליתרונות; ערכות מותג אינן מבטיחות תאימות"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R203
+  parent_source: null
+  title: "USWDS maturity model"
+  author: "U.S. Web Design System"
+  url: https://designsystem.digital.gov/maturity-model/
+  evidence_type: governance_guide
+  knowledge_ids:
+  - UI-13
+  scope: "אימוץ הדרגתי ותחזוקת הערכת בשלות"
+  limitations: "סקירה ממוקדת בסייג העדכניות; גיליון 2020 אינו מומלץ כיום; לא כלי מדידה מתוקף"
+  access: public_web; no_purchase_required_for_reviewed_sections
+  license: "document-specific reuse and AI corpus rights not verified; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "updated 2026-09-16"
+  approval_status: in_review
+  review_due: '2027-03-09'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -4427,6 +4826,8 @@ coverage:
   - R104
   - R111
   - R112
+  - R190
+  - R192
   status: initial_match_not_full_coverage
 - knowledge_id: UI-04
   title: Layout וריווח
@@ -4460,6 +4861,7 @@ coverage:
   - R018
   - R020
   - R180
+  - R194
   status: initial_match_not_full_coverage
 - knowledge_id: UI-08
   title: מצבי רכיבים ואינטראקציות
@@ -4467,22 +4869,44 @@ coverage:
   - R021
   - R023
   - R152
+  - R194
+  - R195
+  - R199
   status: initial_match_not_full_coverage
 - knowledge_id: UI-09
   title: יסודות Design System
   source_ids:
   - R052
   - R104
+  - R188
+  - R189
+  - R190
+  - R191
+  - R192
+  - R193
+  - R202
   status: initial_match_not_full_coverage
 - knowledge_id: UI-10
   title: בנייה ותחזוקת רכיבים
   source_ids:
   - R052
+  - R188
+  - R189
+  - R191
+  - R193
+  - R194
+  - R195
+  - R196
+  - R197
+  - R198
+  - R199
+  - R202
   status: initial_match_not_full_coverage
 - knowledge_id: UI-11
   title: Figma ככלי עבודה
   source_ids:
   - R039
+  - R192
   status: initial_match_not_full_coverage
 - knowledge_id: UI-12
   title: ביקורת UI ואיכות
@@ -4492,11 +4916,30 @@ coverage:
   - R105
   - R106
   - R107
+  - R196
+  - R198
+  - R199
+  - R200
+  - R201
   status: initial_match_not_full_coverage
 - knowledge_id: UI-13
   title: Design Systems מתקדמים
   source_ids:
   - R052
+  - R188
+  - R189
+  - R190
+  - R191
+  - R192
+  - R193
+  - R196
+  - R197
+  - R198
+  - R199
+  - R200
+  - R201
+  - R202
+  - R203
   status: initial_match_not_full_coverage
 - knowledge_id: CX-01
   title: הבנת סביבת עבודה
@@ -4640,6 +5083,7 @@ coverage:
   - R152
   - R174
   - R181
+  - R195
   status: initial_match_not_full_coverage
 - knowledge_id: AX-06
   title: תוכן ומדיה
@@ -4680,6 +5124,7 @@ coverage:
   - R153
   - R154
   - R162
+  - R200
   status: initial_match_not_full_coverage
 - knowledge_id: AX-11
   title: נגישות מתקדמת
@@ -4691,6 +5136,7 @@ coverage:
   - R152
   - R154
   - R157
+  - R200
   status: initial_match_not_full_coverage
 - knowledge_id: CW-01
   title: יסודות כתיבה

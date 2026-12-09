@@ -87,3 +87,6 @@ Continuation within approved map; no new curriculum, UX score, site requirement 
 
 
 - Workstream 03 language follow-up (2026-12-09), owner confirmed: retain quality-first professional sources, decide translation/support needs based on the pilot. Supersedes the pending proficiency-check action in the earlier language clarification, not D03 (Hebrew instruction). Translation scope is open. [Source methodology](sources/source-methodology.md); [pilot handoff](docs/handoffs/SRC-01-pilot.md).
+
+
+- Workstream 03 RB-DS-01 (2026-12-09): comparative source intake under D13/DA-006; no new approved decision, library/stack selection, or paid integration. [Review](sources/reviews/RB-DS-01.md).

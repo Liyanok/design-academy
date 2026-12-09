@@ -97,3 +97,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 03 language follow-up (2026-12-09): professional source selection unchanged; translation/support decision deferred until pilot observations. Hebrew instruction remains; [pilot language checkpoint](docs/handoffs/SRC-01-pilot.md) proposed for coordination. No new reading requirement, curriculum change or translated content.
+
+## Workstream 03 — RB-DS-01 (2026-12-09)
+- Registry v0.15: 203 R records at commit; 16 new screened. [Review](sources/reviews/RB-DS-01.md): DTCG, Ant, Carbon, PatternFly, Material, SAP, Radix, governance and Storybook. M3 canonical/SAP token detail inaccessible; fallback official pages used. No selection of library, purchases, syllabus change or claim approval. Next Figma source expansion and pending alias reconciliation with 01.
