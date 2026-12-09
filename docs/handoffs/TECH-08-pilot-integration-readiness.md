@@ -14,3 +14,6 @@ Added pilot-plan.ts planning metadata: 12 slots, 120 instruction + 120 practice 
 - Font trial: pending, logo/art blocked.
 - Independent design/QA approval: requested via this handoff, not performed/closed.
 - Pilot adapter: implemented candidate, regression pending, actual content blocked by P01–P05. No release.
+
+## Verified follow-up
+Font trial CI 48423161563 passed 47/47. Actual artifact 16342787939 contains locally bundled Hebrew/Latin fonts and license; reviewed contact sheet of six home/lesson captures. Added exact trial package resolution/integrity to committed lockfile, pinned package, imported local face, preserved license via prebuild and added permanent browser/font/license test through b1c1d98. Integrated run 48423662015 pending; visual approval still external. Pilot planning/adapter CI 48423263972 passed 48/48, including both new synthetic preflight tests; actual content remains unapproved. Release.md updated at c05def4. No asset master transfer or independent sign-off.
