@@ -212,3 +212,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 SKILL-PA-01 (2026-12-09): Practice & Assessment v0.1.0 draft under DA-006, reuses approved methodology and existing assessment artifacts; evidence-specific tasks, protected live keys, support boundaries, proposed anchors subject to human calibration. [Structural review](docs/research/SKILL-PA-01.md). All seven Skills drafted, not approved or active; no new gate, scoring threshold, scope, automation or release decision. Next stage 18 cross-skill evaluation and dependency review.
+
+
+- Workstream 01 SKILL-SYSTEM-01 (2026-12-09): [cross-skill coordination contract](skills/coordination-contract.md) proposed under DA-006, lead-by-deliverable and bounded retrieval/fallback, no new approved architecture or active router. Corrected EV-UIDS-12 fixture against existing TECH-06 approval, seven Skill versions unchanged. [Audit](docs/research/SKILL-SYSTEM-01.md). QA and actual Evals/human approval pending.
