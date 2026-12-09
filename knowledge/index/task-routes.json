@@ -1,0 +1,305 @@
+{
+  "schema_version": "0.1",
+  "approval_status": "in_review",
+  "note": "Proposed routing, not installed skills. Select profiles by task intent, not keyword automation. Workstream codes indicate coordination.",
+  "skills": [
+    {
+      "id": "curriculum-design",
+      "name": "Curriculum Design",
+      "primary": [
+        "LS",
+        "X-05"
+      ],
+      "coordination": "02",
+      "boundary": "Curriculum, objectives, sequencing; no silent changes."
+    },
+    {
+      "id": "learning-content-design",
+      "name": "Learning Content Design",
+      "primary": [
+        "LS",
+        "CW"
+      ],
+      "coordination": "05",
+      "boundary": "Explanations, examples and learning content; not changing curriculum or rubric."
+    },
+    {
+      "id": "practice-assessment",
+      "name": "Practice & Assessment",
+      "primary": [
+        "LS"
+      ],
+      "coordination": "06",
+      "boundary": "Exercises, assessments and rubrics; not certifying competence."
+    },
+    {
+      "id": "ux-product-design",
+      "name": "UX & Product Design",
+      "primary": [
+        "HF",
+        "UR",
+        "PD",
+        "CX"
+      ],
+      "coordination": "07",
+      "boundary": "Problem framing, research, flows, requirements and alternatives; not approving scope."
+    },
+    {
+      "id": "ui-design-systems",
+      "name": "UI & Design Systems",
+      "primary": [
+        "HF",
+        "UI",
+        "AX"
+      ],
+      "coordination": "08",
+      "boundary": "Components, tokens, layout, Figma design; not claiming tested implementation."
+    },
+    {
+      "id": "design-content-review",
+      "name": "Design & Content Review",
+      "primary": [
+        "UR-10",
+        "UI-12",
+        "AX-10",
+        "LS-08"
+      ],
+      "coordination": "10",
+      "boundary": "Critique, evidence and retest; no silent edits or human certification."
+    },
+    {
+      "id": "knowledge-evidence-management",
+      "name": "Knowledge & Evidence Management",
+      "primary": [
+        "X-05",
+        "UR-02",
+        "UR-06"
+      ],
+      "coordination": "01/03",
+      "boundary": "Claim-level synthesis; registry ownership remains with 03."
+    }
+  ],
+  "routes": [
+    {
+      "id": "RT-01",
+      "task": "Plan a novice training unit",
+      "skill": "curriculum-design",
+      "core": [
+        "LS-01",
+        "LS-02",
+        "LS-03",
+        "LS-05",
+        "LS-07"
+      ],
+      "conditional": [
+        "X-05",
+        "HF-01",
+        "PD-01"
+      ],
+      "guard": "Use approved syllabus and prerequisites; changes are proposals."
+    },
+    {
+      "id": "RT-02",
+      "task": "Write a lesson on usability",
+      "skill": "learning-content-design",
+      "core": [
+        "LS-03",
+        "LS-05",
+        "HF-01",
+        "HF-07",
+        "CW-01"
+      ],
+      "conditional": [
+        "AX-06",
+        "X-05"
+      ],
+      "guard": "Match objectives and assessment; check claim wording and rights; no release if in_review."
+    },
+    {
+      "id": "RT-03",
+      "task": "Build a task or rubric",
+      "skill": "practice-assessment",
+      "core": [
+        "LS-02",
+        "LS-07",
+        "LS-08",
+        "LS-12"
+      ],
+      "conditional": [
+        "X-01",
+        "X-06",
+        "PD-01",
+        "UR-10"
+      ],
+      "guard": "Independent vs supported work, mentor calibration, private assessment keys."
+    },
+    {
+      "id": "RT-04",
+      "task": "Frame a product problem or workflow",
+      "skill": "ux-product-design",
+      "core": [
+        "HF-02",
+        "UR-01",
+        "PD-01",
+        "PD-03",
+        "PD-05"
+      ],
+      "conditional": [
+        "CX-02",
+        "CX-09",
+        "X-01"
+      ],
+      "guard": "Keep assumptions separate; do not invent research or permissions."
+    },
+    {
+      "id": "RT-05",
+      "task": "Specify bulk archive in a professional table",
+      "skill": "ux-product-design",
+      "core": [
+        "CX-03",
+        "CX-06",
+        "CX-07",
+        "PD-09",
+        "CW-04",
+        "AX-11"
+      ],
+      "conditional": [
+        "CX-11",
+        "AX-04",
+        "AX-05",
+        "CW-05",
+        "X-04"
+      ],
+      "guard": "Selection scope, authorization, partial failure, actual restore and announcements; no fabricated backend."
+    },
+    {
+      "id": "RT-06",
+      "task": "Design a component in Figma",
+      "skill": "ui-design-systems",
+      "core": [
+        "UI-07",
+        "UI-08",
+        "UI-09",
+        "UI-10",
+        "UI-11",
+        "AX-04",
+        "AX-05"
+      ],
+      "conditional": [
+        "AX-03",
+        "AX-08",
+        "X-04"
+      ],
+      "guard": "Inspect owner-approved components/properties/variables if accessible; reuse, compose, extend, then new; otherwise label fallback."
+    },
+    {
+      "id": "RT-07",
+      "task": "Review a screenshot",
+      "skill": "design-content-review",
+      "core": [
+        "UR-10",
+        "HF-07",
+        "UI-12",
+        "AX-03",
+        "CW-02"
+      ],
+      "conditional": [
+        "PD-09",
+        "AX-04",
+        "AX-05",
+        "AX-10"
+      ],
+      "guard": "Observations vs inferred impact; no assumed focus order, permissions, contrast from unknown colors or measured behavior."
+    },
+    {
+      "id": "RT-08",
+      "task": "Review an actual RTL interactive flow",
+      "skill": "design-content-review",
+      "core": [
+        "AX-04",
+        "AX-05",
+        "AX-08",
+        "AX-10",
+        "AX-11",
+        "UI-08"
+      ],
+      "conditional": [
+        "AX-09",
+        "CX-03",
+        "CW-07"
+      ],
+      "guard": "Inspect implementation if available; distinguish observed vs untested; native Hebrew/AT review."
+    },
+    {
+      "id": "RT-09",
+      "task": "Resolve a disputed empirical UX claim",
+      "skill": "knowledge-evidence-management",
+      "core": [
+        "UR-02",
+        "UR-06",
+        "UR-11",
+        "HF-08"
+      ],
+      "conditional": [
+        "X-05",
+        "X-06"
+      ],
+      "guard": "Read original row and source, limitations, counterevidence, rights; Fitts-specific gap remains."
+    },
+    {
+      "id": "RT-10",
+      "task": "Write error/permission copy",
+      "skill": "ux-product-design",
+      "core": [
+        "CW-03",
+        "CW-04",
+        "CW-05",
+        "CW-07",
+        "PD-09",
+        "CX-07"
+      ],
+      "conditional": [
+        "AX-05",
+        "AX-08",
+        "X-01"
+      ],
+      "guard": "Actual state and authorization; no invented cause or retry; coordinate artifact owner."
+    },
+    {
+      "id": "RT-11",
+      "task": "Review AI-assisted learner feedback",
+      "skill": "design-content-review",
+      "core": [
+        "LS-07",
+        "LS-08",
+        "LS-12",
+        "UR-10"
+      ],
+      "conditional": [
+        "X-01",
+        "X-03",
+        "X-06"
+      ],
+      "guard": "No autonomous competence certification; evidence and human calibration."
+    },
+    {
+      "id": "RT-12",
+      "task": "Knowledge unavailable or stale",
+      "skill": "knowledge-evidence-management",
+      "core": [
+        "X-05",
+        "UR-02"
+      ],
+      "conditional": [
+        "X-06"
+      ],
+      "guard": "Stop claim promotion; read current file or provisional independent research; never pretend access."
+    }
+  ],
+  "triage": [
+    "targeted",
+    "standard",
+    "extended"
+  ],
+  "release_gate": "DA-006; verified does not mean approved."
+}
