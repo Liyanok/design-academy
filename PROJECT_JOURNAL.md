@@ -304,3 +304,7 @@ Created [PRD v1.0-draft](docs/product-prd.md) as a canonical index linking rathe
 
 ## 2026-12-09 — Workstream 01: RB-PD-01
 - Compared Double Diamond, Lean UX and Opportunity Solution Tree as complementary frameworks, not proven superior methods. Reviewed GOV.UK requirements and prototype guidance, MoJ IA, NN/g/IxDF flows. Inspected sections of Dow et al. (2010) and Houde & Hill (1997) PDF originals; checked first-page screenshots. Dow experiment involved graphic ads, so transfer to UX is indirect. Added 17 CL, six KB drafts + PD-01 supplement. Verified 21 unique PD claims including four previous ones. No source copying, new purchases, active skills or curriculum/site changes; five provisional source aliases pending reconciliation. All in_review. [Batch](docs/research/RB-PD-01.md).
+
+
+## 2026-12-09 — Workstream 03: pilot-based language support
+Owner confirmed keeping professional sources as selected and deferring translation needs until the pilot. Recorded a proposed formative checkpoint separating reading-language barriers from professional comprehension. Original Hebrew teaching and English terminology retained; no individual learner data, translated source material, new hours or procurement. Translation rights and support scope remain open.

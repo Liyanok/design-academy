@@ -94,3 +94,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-PD-01 (2026-12-09)
 - [RB-PD-01](docs/research/RB-PD-01.md): 17 new claims, six new draft KB entries and PD-01 supplement; 21 unique PD claim IDs across HF-01 and PD-01 batches; 7/13 PD clusters and 40/91 total draft coverage. 13 source reviews (8 existing R, 5 local aliases); two academic PDF section reviews with page image checks. No full appraisal, rights clearance, release or Skill installation. Next PD-08–13; preserve pilot and other workstreams.
+
+
+- Workstream 03 language follow-up (2026-12-09): professional source selection unchanged; translation/support decision deferred until pilot observations. Hebrew instruction remains; [pilot language checkpoint](docs/handoffs/SRC-01-pilot.md) proposed for coordination. No new reading requirement, curriculum change or translated content.

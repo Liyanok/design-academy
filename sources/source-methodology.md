@@ -9,3 +9,7 @@
 
 ## Language clarification — 2026-12-09
 Owner accepts English professional sources; selection by quality, fit, access and rights rather than language alone. Hebrew remains primary instructional language with English terminology. Learner English reading level pending; owner will check. Required independent reading volume and supports remain open; do not publish individual learner information. Hebrew-specific sources still needed for language-dependent UX. No change to D03 or source rights policy.
+
+
+## Pilot-based language support — 2026-12-09
+Owner confirmed retaining professional source selection regardless of English/Hebrew for now, with translation/support needs to be decided after the pilot. Hebrew instruction and English terminology remain unchanged. Assess language-related barriers separately from professional competency; no requirement to translate the whole catalog or remove English references. Suggested observation: comprehension of a short relevant source excerpt or original Hebrew explanation, reading effort and need for clarification, without publishing individual results. Prefer original Hebrew explanations and glossaries if needed; translation or redistribution of third-party material remains subject to rights. No new mandatory reading or hours.

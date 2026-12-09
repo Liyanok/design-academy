@@ -13,3 +13,7 @@
 ## Source supplement — RB-PD-UR-01 (2026-12-08)
 - R133 [Discovery](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works), R135 [Problem Statements](https://www.nngroup.com/articles/problem-statements/) — candidate references for identifying user/context, separating problem from feature request; reviewed sections, professional guidance. R134 connects user need to a user story; not necessary to teach the full template in the pilot.
 - R136/R137 and R147 are enrichment for later discovery/assumption testing; no additional required learner reading or time. Maintain original examples and link references only. Claims HF-02/HF-07/PD-01 still require 01 appraisal; pilot not release-ready by source intake alone.
+
+
+## Language support checkpoint — 2026-12-09
+Owner decision: retain quality-first source selection; decide whether additional Hebrew support or translation is needed after the pilot. Core teaching in Hebrew with English terms. Proposed formative check for 04/05/06: distinguish understanding of the professional concept from English reading difficulty; use a short optional source-based task and original Hebrew explanation as needed, within existing time. Record only aggregate/nonidentifying findings in public documentation. Translation scope and permissions remain open; no new graded language requirement.
