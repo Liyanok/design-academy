@@ -1,0 +1,21 @@
+# RB-UR-01 — Evidence Records
+2026-12-09 | v0.1 | all in_review. Confidence is local, not GRADE. [Source reviews](../../sources/reviews/RB-UR-01.md); [KM-01 cross-review](../../docs/research/KM-01-cross-review.md).
+| Claim ID | claim | type / epistemic status / confidence | source / locator | boundary |
+|---|---|---|---|---|
+| CL-UR-01-001 | Research questions and decision needs precede method selection. | professional_guidance / verified / moderate | R007 objectives; R138 methods | not a fixed sequential discovery phase |
+| CL-UR-01-002 | The research plan should be revised as findings and priorities change. | professional_guidance / verified / moderate | R138 opening, focus on questions | no mandatory cadence or timeline |
+| CL-UR-01-003 | Sample size depends on question, method and relevant user groups. | professional_guidance / verified / moderate | R138 participant numbers; R142/143 indexed abstracts qualify | do not infer saturation or statistical representativeness from counts; academic evidence depth limited |
+| CL-UR-03-001 | Recruit relevant actual/likely users and consider access needs. | professional_guidance / verified / moderate | R007 Find participants; R138 groups | convenience sample bias, no guarantee of coverage |
+| CL-UR-03-002 | Explain purpose, participation, recording and data use in accessible language before collecting informed consent. | professional_guidance / verified / moderate | R009 What informed consent is/Getting | professional ethics, not blanket legal opinion |
+| CL-UR-03-003 | Research data must be handled within agreed purpose and protected. | professional_guidance / verified / moderate | R009 Managing; R041 scope | project rule: no raw personal data/participant recordings in public repo or unauthorized AI |
+| CL-UR-04-001 | Open neutral questions about concrete past experiences help explore work and problems without suggesting answers. | professional_guidance / verified / moderate | R008 Do the interview | recalled accounts not direct behavior evidence |
+| CL-UR-04-002 | Observing activities in context can reveal barriers/workarounds not evident in interview accounts. | professional_guidance / verified / moderate | R139 When to do | not guarantee of unbiased/complete behavior |
+| CL-UR-04-003 | Asking participants to explain while acting can alter their activity. | professional_guidance / verified / moderate | R139 Design visits | method tradeoff; magnitude not estimated |
+| CL-UR-06-001 | Keep observations separate from interpretations and proposed actions. | professional_guidance / verified / moderate | R140 Extract/Determine/Decide | interpretation unavoidable, not objectively bias-free |
+| CL-UR-06-002 | Keep links to supporting and contrary observations when synthesizing findings. | professional_guidance / inferred / moderate | R140 sorting/findings; CL-HF-07-005 | project safeguard; rare severe issue can matter, not majority vote |
+| CL-UR-09-001 | Test tasks should express realistic goals without revealing the interface path. | professional_guidance / verified / moderate | R010 Design tasks | test goals/task scope needed, accessibility accommodations allowed |
+| CL-UR-09-002 | Record observed completion, errors, effort and participant response separately. | professional_guidance / verified / moderate | R165 Description | don't equate satisfaction with success; time depends on setting |
+| CL-UR-09-003 | Record moderator help when evaluating task completion. | professional_guidance / inferred / moderate | R010 Run session; R165 | supported completion distinct from independent completion; no rigid rule against help |
+| CL-UR-10-001 | Expert review and usability testing provide different evidence; neither is exhaustive. | professional_guidance / verified / moderate | R010 when; CL-HF-07-002/005 | reviewer disagreement possible in both; no universal superiority |
+| CL-UR-10-002 | Report potential problem, observation, impact hypothesis and validation suggestion separately. | professional_guidance / inferred / moderate | CL-HF-07-003/005; R140 | not an empirically validated AI scoring method |
+All 16 claims traced to inspected source sections or existing HF claims, no full independent review. No claims of fixed N, universal quantitative metric, legal compliance or AI grading validity. 
