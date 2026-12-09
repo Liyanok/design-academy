@@ -4,9 +4,13 @@ import {LearningNotice} from '@/components/LearningUI'
 import {Button} from '@/components/ui/button'
 import {IconMoon,IconMenu2,IconChevronDown,IconChevronLeft} from '@tabler/icons-react'
 import {learningIndex,getRoute,href,primary} from './navigation'
-import {getEntry,catalog,formative,glossaryTerms} from './content/catalog'
+import {getEntry,catalog,formative,glossaryTerms,openCheck} from './content/catalog'
 import {termPath} from './content/glossary'
 import {GlossaryPanel} from './content/GlossaryPanel'
+import {PrerequisiteNote} from './content/PrerequisiteNote'
+import {OpenCheck} from './content/OpenCheck'
+import {ResetPanel} from './progress/ResetPanel'
+import {GoalPanel} from './progress/GoalPanel'
 import {FormativePanel} from './content/FormativePanel'
 import {useProgress} from './progress/useProgress'
 import {BackupPanel} from './progress/BackupPanel'
@@ -32,7 +36,7 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  const path=route?.path
  const library=path==='/library'||(path?.startsWith('/library/')??false)
  const selectedTerm=glossaryTerms.find(t=>termPath(t.id)===path)
- const {snapshot,error,mark,restore,migrate,report}=useProgress()
+ const {snapshot,error,mark,restore,migrate,report,reset}=useProgress()
  const writable=snapshot.status==='ready'||snapshot.status==='missing'
  const data='data' in snapshot?snapshot.data:undefined
  const summary=data?summarizeV2(data,catalog.entries.filter(e=>e.kind==='lesson'||e.kind==='practice')):undefined
@@ -50,7 +54,7 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  const started=trackable&&data?.activities.some(a=>a.id===trackable.id&&a.contentVersion===trackable.version&&a.state==='in_progress')
  const journeyProps={items:journeyItems,snapshot,groups:learningIndex.groups}
  const unitItems=journeyItems.filter(i=>group?.activities.some(a=>a.entryId===i.id))
- const notice=snapshot.status==='legacy'?'נמצאה התקדמות מגרסה קודמת.':snapshot.status==='missing'?'לא נמצאה היסטוריית התקדמות בדפדפן זה.':snapshot.status==='corrupt'?'לא ניתן לקרוא את ההתקדמות. הנתונים לא שונו.':snapshot.status==='unavailable'?'האחסון המקומי אינו זמין.':null
+ const notice=snapshot.status==='legacy'?'נמצאה התקדמות מגרסה קודמת.':snapshot.status==='missing'?'לא נמצאה היסטוריית התקדמות בדפדפן זה.':snapshot.status==='corrupt'?'לא ניתן לקרוא את ההתקדמות. הנתונים לא שונו.':snapshot.status==='unavailable'?'האחסון המקומי אינו זמין.':snapshot.status==='unsupported'?'הנתונים נוצרו בגרסה חדשה יותר. לא ניתן לשנות אותם בגרסה זו.':null
  useEffect(()=>{const update=()=>{setHash(location.hash);setMenu(false);setContext(false)};window.addEventListener('hashchange',update);return()=>window.removeEventListener('hashchange',update)},[])
  useEffect(()=>{document.title=(route?.label??'עמוד לא נמצא')+' | Design Academy';if(referenceOrigin.current&&path===referenceOrigin.current.path){const {y,termId}=referenceOrigin.current;referenceOrigin.current=null;document.getElementById('reference-'+termId)?.focus({preventScroll:true});window.scrollTo({top:y,behavior:'instant'});return}if(!library)referenceOrigin.current=null;if(hash)heading.current?.focus()},[hash,route,path,library])
  const storagePanel=path==='/progress'?<section className="progress-storage" aria-labelledby="progress-storage-title"><h2 id="progress-storage-title">התקדמות מקומית בדוגמה</h2>{notice&&<p>{notice}</p>}{snapshot.status==='legacy'&&<><p>אפשר לשדרג {snapshot.data.activities.length} רשומות פעילות. העותק המקורי יישאר ללא שינוי. לא ייווצרו הערכות או הישגים חדשים.</p><Button onClick={migrate}>אישור שדרוג ההתקדמות</Button></>}{error&&<LearningNotice tone="error" title="השמירה לא אומתה." announce>בדקו את המידע ונסו שוב.</LearningNotice>}{snapshot.status==='ready'&&summary&&<><p>{summary.completed} מתוך {summary.total} פעילויות דוגמה</p>{summary.historical>0&&<p>{summary.historical} רשומות מגרסאות קודמות או מפעילויות לא זמינות.</p>}</>}<p>השלמה בדיווח עצמי בלבד, לא הערכת כשירות. אין סנכרון בין מכשירים. מחיקת נתוני הדפדפן עלולה למחוק את ההתקדמות.</p><a href={href('/path')}>חזרה למסלול</a></section>:null
@@ -65,10 +69,14 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  {path==='/progress'&&snapshot.status!=='ready'&&storagePanel}
  {path==='/progress'&&<JourneyPanel {...journeyProps} view="progress"/>}
  {lessonFormative&&<FormativePanel key={entry?.id} content={lessonFormative}/>}
+ {entry?.id===openCheck.lessonId&&entry.version===openCheck.lessonVersion&&<OpenCheck key={entry.id} content={openCheck}/>}
+ {entry?.kind==='practice'&&group&&<PrerequisiteNote entryId={entry.id} group={group} data={snapshot.status==='ready'?data:undefined}/>}
  {trackable&&<section className="activity-completion" aria-labelledby="completion-title"><h2 id="completion-title">התקדמות בדוגמה</h2>{notice&&<p>{notice}</p>}{snapshot.status==='legacy'&&<a href={href('/progress')}>לשדרוג ההתקדמות</a>}{error&&<LearningNotice tone="error" title="השמירה לא אומתה." announce>בדקו את המידע ונסו שוב.</LearningNotice>}{completed?<p>הפעילות הושלמה בדיווח עצמי.</p>:<div className="actions">{started?<p>הפעילות בתהליך.</p>:<Button variant="outline" disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'in_progress'})}>סימון התחלת פעילות</Button>}<Button disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'completed'})}>סימון השלמת פעילות</Button></div>}<p className="muted">הדיווח נשמר בדפדפן בלבד ואינו מעיד על כשירות מקצועית.</p></section>}
  {data&&(entry?.id===DEMO_TASK.id||path==='/progress')&&<DemoEvidencePanel data={data} writable={writable} report={report} readOnly={path==='/progress'}/>}
  {course&&<nav className="lesson-next" aria-label="המשך ביחידה"><a href={href('/path')}>חזרה למסלול</a>{nextRoute?<a href={href(nextRoute.path)}>ל{nextRoute.label}</a>:group&&entry?.kind!=='unit'?<a href={href(group.unitPath)}>חזרה ליחידה</a>:null}</nav>}
  {path==='/progress'&&snapshot.status==='ready'&&storagePanel}
+ {(path==='/'||path==='/progress')&&<GoalPanel/>}
  {path==='/progress'&&<BackupPanel snapshot={snapshot} restore={restore}/>}
+ {path==='/progress'&&<ResetPanel snapshot={snapshot} reset={reset}/>}
  <footer><a href={href('/help')}>עזרה</a> · <a href={href('/components')}>קטלוג רכיבים — פיתוח</a></footer></main></div></>
 }
