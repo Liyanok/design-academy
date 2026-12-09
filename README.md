@@ -26,7 +26,10 @@
 - [סילבוס ראשוני](docs/curriculum.md)
 - [מתודולוגיה](docs/learning-methodology.md)
 - [מקורות מקצועיים](docs/sources.md)
+- [אפיון מוצר מרכזי — PRD (טיוטה)](docs/product-prd.md)
 - [דרישות](docs/requirements.md)
+- [תעדוף MVP](docs/product-mvp.md)
+- [העברה לעיצוב — PROD-01](docs/handoffs/PROD-01-design.md)
 - [הנחיות עיצוב](docs/design-guidelines.md)
 - [מפת דרכים](docs/roadmap.md)
 
