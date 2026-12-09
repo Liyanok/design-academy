@@ -297,3 +297,7 @@ Content foundation run 48396575004 passed 5/5 after Node JSON import correction.
 
 ## Workstream 09 — Markdown renderer candidate (2026-12-09)
 Release preflight CI 48397137876 passed 7/7 and exact release-mode block. Markdown bootstrap d22fa7b proposes pinned react-markdown 10.1.0 + remark-gfm 4.0.1, local asset registry, HTTPS/internal hash links, raw HTML ignored, semantic responsive tables, fixtures and browser checks. Workflow only records verified candidate/lock to dev branch; pending results. No canonical Markdown import, approved content, merge or deployment.
+
+
+## Workstream 01 — stages 18.5–18.6 SKILL-REV-01 (2026-12-09)
+- [Revision and structural retest](docs/research/SKILL-REV-01.md): eight manually inspected coordination scenarios; all seven draft SKILL.md updated to v0.1.1, in_review. Added shared coordination link, bounded retrieval, no-repo fallback and role-specific boundaries; remaining original content preserved exactly by read-back comparison with v0.1.0. 154 relative links, none missing; [manifest](skills/README.md) updated. Historical external-spec claims clarified; official validator not run. Existing v0.1.0 fixtures unchanged; future experiments must pin v0.1.1 and shared contract separately. No independent sessions, native runtime, actual behavioral retest, source/QA promotion or approval. 95 formal cases and transfer probe remain not_run. Next stage 19 limited draft-use handoff, final approval/installation pending actual evidence. Pilot separate.
