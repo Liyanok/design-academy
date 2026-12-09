@@ -227,3 +227,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 EVAL-CLOUD-ATTEMPT-01 (2026-12-09): [Cloud execution attempt](evals/results/EV-UXP-04-smoke-attempt.md) records successful reported A/D fixture preparation but blocked model startup; inventory cross-check passed. Recommend deferring repeated nested Cloud execution, retaining all behavioral tests not_run and using supported local Codex or separately labeled qualitative review if appropriate. No new approved runtime, paid dependency, Skill activation or Gate C change.
+
+
+- Workstream 01 QUAL-01 (2026-12-09): owner accepted proceeding with qualitative review after Cloud blocker. [Documentary walkthrough](evals/results/qualitative-pilot-walkthrough-01.md) and [fresh-chat protocol](evals/protocols/qualitative-chat-v0.1.md) distinguish manual application from independent qualitative samples and controlled/native Evals. No replacement of Gate C, change to approved lesson/assessment or Skill activation. Actual fresh-chat results pending.
