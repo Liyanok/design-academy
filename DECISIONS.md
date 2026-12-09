@@ -126,3 +126,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 - Owner clarification (2026-12-09), approved exception within D05/D13: an existing paid Figma seat is available and authorized for the designated learner. Starter-only constraint superseded for this training; free alternative for future learners, no new purchase, exact entitlement/AI credits/Dev Mode unverified. Curriculum goals/hours unchanged. [Methodology](sources/source-methodology.md); [curriculum detail](docs/curriculum-detail.md).
 - Workstream 03 RB-QA-01: registry status normalization and metadata QA under DA-006, not new claim/source approval. [Report](sources/reviews/RB-QA-01.md).
+
+
+- Workstream 05 (2026-12-09): 05 checked the draft assessment-pilot O/R map, allowing draft authoring of L01 under existing D15/D22/D23; no new approved rubric, curriculum, source, site schema or release decision. [CONTENT-01 update](docs/handoffs/CONTENT-01-pilot.md).
