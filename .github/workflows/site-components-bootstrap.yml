@@ -65,6 +65,8 @@ jobs:
           s=s.replace('@import "tailwindcss";','@import "tailwindcss";\n@import "tw-animate-css";\n@import "shadcn/tailwind.css";')
           s += """
           /* Candidate semantic adapter for the upstream component styles. */
+          /* Switch text and background atomically; avoid intermediate low-contrast colors on theme/hover changes. */
+          [data-slot=button], [data-slot=dialog-trigger]{transition-property:box-shadow,transform!important}
           :root{--card:var(--surface);--card-foreground:var(--foreground);--popover:var(--surface);--popover-foreground:var(--foreground);--secondary:#eee8f7;--secondary-foreground:#34254f;--muted-foreground:var(--muted);--accent:#eee8f7;--accent-foreground:#34254f;--input:var(--border);--destructive:#a3263c;--destructive-foreground:#fff;--primary-subtle:#eee8f7}
           :root.dark{--secondary:#322746;--secondary-foreground:#f0ebf8;--accent:#322746;--accent-foreground:#f0ebf8;--destructive:#ffb0bd;--destructive-foreground:#38101c;--primary-subtle:#322746}
           @theme inline{--color-card:var(--card);--color-card-foreground:var(--card-foreground);--color-popover:var(--popover);--color-popover-foreground:var(--popover-foreground);--color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);--color-muted:var(--primary-subtle);--color-muted-foreground:var(--muted-foreground);--color-accent:var(--accent);--color-accent-foreground:var(--accent-foreground);--color-border:var(--border);--color-input:var(--input);--color-destructive:var(--destructive);--color-destructive-foreground:var(--destructive-foreground);--radius-sm:calc(var(--radius) - 4px);--radius-md:calc(var(--radius) - 2px);--radius-lg:var(--radius);--radius-xl:calc(var(--radius) + 4px)}
