@@ -301,3 +301,7 @@ Release preflight CI 48397137876 passed 7/7 and exact release-mode block. Markdo
 
 ## Workstream 01 — stages 18.5–18.6 SKILL-REV-01 (2026-12-09)
 - [Revision and structural retest](docs/research/SKILL-REV-01.md): eight manually inspected coordination scenarios; all seven draft SKILL.md updated to v0.1.1, in_review. Added shared coordination link, bounded retrieval, no-repo fallback and role-specific boundaries; remaining original content preserved exactly by read-back comparison with v0.1.0. 154 relative links, none missing; [manifest](skills/README.md) updated. Historical external-spec claims clarified; official validator not run. Existing v0.1.0 fixtures unchanged; future experiments must pin v0.1.1 and shared contract separately. No independent sessions, native runtime, actual behavioral retest, source/QA promotion or approval. 95 formal cases and transfer probe remain not_run. Next stage 19 limited draft-use handoff, final approval/installation pending actual evidence. Pilot separate.
+
+
+## Workstream 09 — local progress candidate (2026-12-09)
+Markdown bootstrap 48397705651 passed 8/8; record pushed renderer and lock at 011cfa2. Demo-only versioned activity progress model, localStorage adapter, explicit completion and progress view implemented through d87fb99. Missing/corrupt/unavailable states, stale-write detection, duplicate and version-aware summary tests added. CI pending. No real learner data, backup/import, final storage approval, feedback/competency/recognition/goals, or deployment.
