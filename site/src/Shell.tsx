@@ -4,7 +4,7 @@ import {LearningNotice} from '@/components/LearningUI'
 import {Button} from '@/components/ui/button'
 import {IconMoon,IconMenu2,IconChevronDown,IconChevronLeft} from '@tabler/icons-react'
 import {learningIndex,getRoute,href,primary} from './navigation'
-import {getEntry,catalog,formative,glossaryTerms,openCheck,planFor} from './content/catalog'
+import {getEntry,formative,glossaryTerms,openCheck,planFor} from './content/catalog'
 import {termPath} from './content/glossary'
 import {GlossaryPanel} from './content/GlossaryPanel'
 import {PrerequisiteNote} from './content/PrerequisiteNote'
@@ -40,7 +40,7 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  const {snapshot,error,mark,restore,migrate,report,reset}=useProgress()
  const writable=snapshot.status==='ready'||snapshot.status==='missing'
  const data='data' in snapshot?snapshot.data:undefined
- const summary=data?summarizeV2(data,catalog.entries.filter(e=>e.kind==='lesson'||e.kind==='practice')):undefined
+ const summary=data?summarizeV2(data,journeyItems.filter(i=>i.available&&i.classification==='core')):undefined
  const course=!!route?.entryId
  const entry=getEntry(route?.entryId??'')
  const group=learningIndex.groupFor(route?.unitId??'')
@@ -66,13 +66,14 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  <div className="academy-layout" data-context={course}>
  {course&&<aside className="course-context" onKeyDown={e=>{if(e.key==='Escape'&&context&&contextTrigger.current?.getClientRects().length){e.preventDefault();setContext(false);contextTrigger.current.focus()}}}><Button ref={contextTrigger} className="mobile-menu" variant="outline" aria-expanded={context} aria-controls="course-nav" onClick={()=>{setMenu(false);setContext(v=>!v)}}><IconChevronDown aria-hidden="true" size={16}/>פעילויות ביחידה</Button><nav id="course-nav" aria-label="פעילויות ביחידה" data-open={context}><p className="context-unit">{unitTitle}</p>{activities.map(p=>planFor(p.entryId)?.available===false?<span className="context-unit" key={p.path}>{p.label} — מתוכנן</span>:<a key={p.path} href={href(p.path)} aria-current={current(p.path)}>{p.label}</a>)}</nav></aside>}
  <main className="academy-main" data-reading={!!trackable}>{course&&<nav className="academy-breadcrumb" aria-label="מיקום במסלול"><ol><li><a href={href('/path')}>מסלול ההכשרה</a></li><li><IconChevronLeft size={14} aria-hidden="true"/><span>{moduleTitle}</span></li>{group&&entry?.kind!=='unit'&&<li><IconChevronLeft size={14} aria-hidden="true"/><a href={href(group.unitPath)}>{unitTitle}</a></li>}<li><IconChevronLeft size={14} aria-hidden="true"/><span aria-current="page">{route?.label}</span></li></ol></nav>}<h1 id="main-heading" ref={heading} tabIndex={-1}>{route?.label??'עמוד לא נמצא'}</h1><p className="muted">סביבת פיתוח — תוכן דמיוני בלבד, לא שיעור מאושר.</p>
+ {!unavailable&&entry?.kind==='practice'&&<PrerequisiteNote entryId={entry.id} data={snapshot.status==='ready'?data:undefined}/>}
  {path==='/components'?gallery:!route?<section><p>הכתובת אינה זמינה.</p><a href={href('/')}>חזרה לראשי</a></section>:path==='/'?<JourneyPanel {...journeyProps} view="home"/>:path==='/path'?<JourneyPanel {...journeyProps} view="path"/>:library?<GlossaryPanel terms={glossaryTerms} selected={selectedTerm}/>:path==='/progress'?null:course&&unavailable?<section aria-label="תוכן לא זמין"><LearningNotice tone="info" title="התוכן עדיין אינו זמין">פעילות זו מתוכננת. היא אינה נספרת בהתקדמות הזמינה.</LearningNotice><a href={href('/path')}>חזרה למסלול</a></section>:course?<section className="lesson-content" data-kind={entry?.kind} aria-label="תוכן הפעילות">{entry?<><div className="lesson-objectives"><h2>מטרות הדוגמה</h2><ul className="list-disc ps-6">{entry.objectives.map(o=><li key={o}>{o}</li>)}</ul></div><article className="lesson-article"><ContentBody body={entry.body}/>{relatedTerms.map(t=><p key={t.id} className="my-4"><a id={'reference-'+t.id} href={href(termPath(t.id))} onClick={()=>{if(path)referenceOrigin.current={path,y:window.scrollY,termId:t.id}}}>{t.he} — <bdi lang="en" dir="ltr">{t.en}</bdi> במילון</a></p>)}</article></>:<p>תוכן היחידה יתווסף רק לאחר אישור.</p>}</section>:<section><p>התוכן טרם זמין. אין חשבון או נתוני לומד אמיתיים בסביבת הדוגמה.</p><a href={href('/')}>חזרה לראשי</a></section>}
  {entry?.kind==='unit'&&group&&<JourneyPanel {...journeyProps} items={unitItems} groups={[group]} view="unit"/>}
  {path==='/progress'&&snapshot.status!=='ready'&&storagePanel}
  {path==='/progress'&&<JourneyPanel {...journeyProps} view="progress"/>}
  {lessonFormative&&<FormativePanel key={entry?.id} content={lessonFormative}/>}
  {!unavailable&&entry?.id===openCheck.lessonId&&entry.version===openCheck.lessonVersion&&<OpenCheck key={entry.id} content={openCheck}/>}
- {!unavailable&&entry?.kind==='practice'&&<PrerequisiteNote entryId={entry.id} data={snapshot.status==='ready'?data:undefined}/>}
+ 
  {trackable&&<section className="activity-completion" aria-labelledby="completion-title"><h2 id="completion-title">התקדמות בדוגמה</h2>{notice&&<p>{notice}</p>}{snapshot.status==='legacy'&&<a href={href('/progress')}>לשדרוג ההתקדמות</a>}{error&&<LearningNotice tone="error" title="השמירה לא אומתה." announce>בדקו את המידע ונסו שוב.</LearningNotice>}{completed?<p>הפעילות הושלמה בדיווח עצמי.</p>:<div className="actions">{started?<p>הפעילות בתהליך.</p>:<Button variant="outline" disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'in_progress'})}>סימון התחלת פעילות</Button>}<Button disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'completed'})}>סימון השלמת פעילות</Button></div>}<p className="muted">הדיווח נשמר בדפדפן בלבד ואינו מעיד על כשירות מקצועית.</p></section>}
  {data&&(!unavailable&&entry?.id===DEMO_TASK.id||path==='/progress')&&<DemoEvidencePanel data={data} writable={writable} report={report} readOnly={path==='/progress'}/>}
  {course&&<nav className="lesson-next" aria-label="המשך ביחידה"><a href={href('/path')}>חזרה למסלול</a>{nextRoute&&planFor(nextRoute.entryId)?.available!==false?<a href={href(nextRoute.path)}>ל{nextRoute.label}</a>:group&&entry?.kind!=='unit'?<a href={href(group.unitPath)}>חזרה ליחידה</a>:null}</nav>}
