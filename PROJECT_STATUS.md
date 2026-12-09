@@ -120,3 +120,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 05 — pilot content preparation (2026-12-09)
 [CONTENT-01 v0.1](docs/handoffs/CONTENT-01-pilot.md) created (draft): three lesson outlines, objective-to-evidence/criterion proposal and time allocation matching LEARN-01. 06 agreement not verified; P01 remains blocked, P02 not complete. Next: 06 coordination before authoring, then original Hebrew content, glossary, accessible examples and review. No learner-ready unit or pilot result.
+
+## Workstream 03 — RB-AI-01 (2026-12-09)
+- Registry v0.17: 245 R records at commit; 22 new screened. [Review](sources/reviews/RB-AI-01.md): AI for research/design, fixation and critical thinking abstracts, NN/g context study with methodology, NIST risk profile selected section, PAIR/HAX, Figma and OpenAI current guidance; adjacent first X-04 mapping. No new mandatory AI tool, hours, product integration or purchase. Next reconcile provisional aliases with 01 and run registry/rights/coverage QA and learner resource curation.

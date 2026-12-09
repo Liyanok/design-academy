@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.16'
+version: '0.17'
 date: '2026-12-09'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -4890,6 +4890,561 @@ sources:
   published: "living documentation"
   approval_status: in_review
   review_due: '2027-03-09'
+- id: R224
+  parent_source: null
+  title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+  author: "Autio et al. / NIST"
+  url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+  evidence_type: institutional_risk_framework
+  knowledge_ids:
+  - X-01
+  - X-03
+  - X-05
+  scope: "סיכוני מידע שגוי, פרטיות והערכת תוצרים"
+  limitations: "מסגרת ניהול סיכונים, לא תקן תאימות מחייב או מדריך משפטי; לא נסקרו כל 64 העמודים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_pdf_sections_and_page_screenshot
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024-07"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R225
+  parent_source: null
+  title: "The Effects of Generative AI on Design Fixation and Divergent Thinking"
+  author: "Wadinambiarachchi et al. / CHI 2024"
+  url: https://hcirxiv.org/2024.chi.1018/
+  evidence_type: peer_reviewed_experiment_abstract
+  knowledge_ids:
+  - PD-06
+  - X-03
+  - X-06
+  scope: "קיבעון והיקף רעיונאות עם מחולל תמונות"
+  limitations: "תקציר בלבד, ניסוי בין קבוצות N=60 במשימת רעיונאות חזותית; לא כלל לכל משימת UX או לכל מודל"
+  access: "public_abstract; full_text_not_reviewed"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: abstract_or_abstract_and_figure_caption
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R226
+  parent_source: null
+  title: "The Impact of Generative AI on Critical Thinking"
+  author: "Lee et al. / CHI 2025"
+  url: https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/
+  evidence_type: peer_reviewed_survey_abstract
+  knowledge_ids:
+  - X-03
+  - X-06
+  - LS-12
+  scope: "חשיבה ביקורתית וביטחון בתוצרי AI"
+  limitations: "סקר דיווח עצמי של 319 עובדי ידע; קשר סטטיסטי אינו סיבתיות או הוכחת אובדן כישורים; לא נקרא מאמר מלא"
+  access: "public_abstract; full_text_not_reviewed"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: abstract_or_abstract_and_figure_caption
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R227
+  parent_source: null
+  title: "Generative AI enhances individual creativity but reduces the collective diversity of novel content"
+  author: "Doshi & Hauser / Science Advances"
+  url: https://pubmed.ncbi.nlm.nih.gov/38996021/
+  evidence_type: peer_reviewed_experiment_abstract
+  knowledge_ids:
+  - PD-06
+  - X-03
+  - X-06
+  scope: "יצירתיות אישית לעומת שונות בין תוצרים"
+  limitations: "משימת כתיבת סיפורים קצרים, לא UX; תקציר וכיתוב איור בלבד; לא אומתו שיטות מלאות"
+  access: "public_abstract; full_text_not_reviewed"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: abstract_or_abstract_and_figure_caption
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024-07-12"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R228
+  parent_source: null
+  title: "Synthetic Users: If, When, and How to Use AI-Generated Research"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/synthetic-users/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-03
+  - UR-04
+  - UR-07
+  - X-03
+  scope: "פרופילים ותשובות מדומות מול מחקר עם אנשים"
+  limitations: "דוגמאות תלויות כלי ותקופה; אין להסיק תוקף לכל מודל; סימולציה אינה ראיית משתמשים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R229
+  parent_source: null
+  title: "Synthetic Users vs. Human Respondents: Same Conclusion, Less Variation"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/
+  evidence_type: applied_research_report
+  knowledge_ids:
+  - UR-05
+  - UR-07
+  - X-03
+  scope: "שונות בתשובות מלאכותיות לעומת אנושיות"
+  limitations: "מקרה מוגבל לשאלה, כלי וקבוצות נתונות; לא אימות מחקר משתמשים סינתטי באופן כללי"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R230
+  parent_source: null
+  title: "Accelerating Research with AI"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/research-with-ai/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-01
+  - UR-04
+  - UR-06
+  - UR-09
+  - X-03
+  scope: "סיוע במחקר, תיעוד וניתוח, מגבלות תצפית"
+  limitations: "תמונת מצב כלים במועד הפרסום; לא להסיק שמגבלות טכניות קבועות כיום; לא נבדקו שירותים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R231
+  parent_source: null
+  title: "Using AI for UX Work: Study Guide"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/ai-work-study-guide/
+  evidence_type: curated_resource_index
+  knowledge_ids:
+  - X-03
+  - CW-01
+  - UR-01
+  scope: "אינדקס ללמידה לפי משימות מעצב"
+  limitations: "אינדקס בלבד; לא סקירת כל הפריטים והסרטונים; לא ראיה עצמאית"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_index_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: optional_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R232
+  parent_source: null
+  title: "The Core Skill of Design in the AI Era: Critique"
+  author: "Adam Elman / Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/ai-era-critique/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UI-12
+  - X-02
+  - X-03
+  - X-06
+  scope: "קריטריונים להערכת תוצרי AI"
+  limitations: "עוסק בהערכת מערכות AI; העברה לביקורת מסכי UI מוצעת בלבד; לא ולידציה של שופט AI"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026-06-12"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R233
+  parent_source: null
+  title: "Can AI Generate Good Designs from Raw User Data?"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/raw-data-vs-synthesized-data/
+  evidence_type: applied_research_report
+  knowledge_ids:
+  - UR-06
+  - PD-07
+  - UI-12
+  - X-03
+  scope: "השפעת סינתזה והקשר על עיצוב נוצר"
+  limitations: "שתי משימות, שמונה תוצרים לכל שילוב נבחר; הערכה לפי scorecard של בודק אנושי, לא ביצוע משתמשים; מקור ומחקר מתודולוגי תלויים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026-11"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R234
+  parent_source: null
+  title: "How Research Context Affects AI-Generated Interfaces: Methodology"
+  author: "Megan Chan & Rachel Banawa / Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/context-study-methodology/
+  evidence_type: applied_research_methodology
+  knowledge_ids:
+  - UR-06
+  - PD-07
+  - X-03
+  - X-05
+  scope: "תכנון השוואת הקשר AI, שישה תנאים ושתי משימות"
+  limitations: "מתודולוגיה נלווית לאותו מחקר; לא 96 משתמשים ולא ראיה עצמאית; ניתוח מלא טרם בוצע"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026-11-20"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R235
+  parent_source: null
+  title: "AI Prototyping in Real Design Contexts"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/ai-prototyping/
+  evidence_type: applied_research_report
+  knowledge_ids:
+  - PD-07
+  - UI-12
+  - X-03
+  scope: "הקשר מפורט, פרוטוטייפים והערכה היוריסטית"
+  limitations: "בדיקת כלים ומשימה במועד מסוים; לא דירוג מוצרים עדכני, לא בדיקת משתמשים; אין צורך בכלי קוד"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-10-24"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R236
+  parent_source: null
+  title: "User Needs + Defining Success"
+  author: "Google PAIR / People + AI Guidebook"
+  url: https://pair.withgoogle.com/guidebook-v2/chapter/user-needs/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - PD-01
+  - PD-03
+  - X-03
+  scope: "זיהוי ערך AI, סיכוני שגיאה וחלופות"
+  limitations: "מדריך לעיצוב מוצרי AI, לא הוכחת יעילות של כל הנחיה; לא נדרש לפיילוט"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: optional_advanced
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R237
+  parent_source: null
+  title: "Errors + Graceful Failure"
+  author: "Google PAIR / People + AI Guidebook"
+  url: https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - PD-08
+  - PD-09
+  - CW-04
+  - X-03
+  scope: "שליטה, תיקון, המשך משימה כש-AI נכשל"
+  limitations: "עיצוב מוצרי AI מתקדם; לא מפרט מימוש או הוכחת נגישות"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: optional_advanced
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R238
+  parent_source: null
+  title: "Guidelines for Human-AI Interaction"
+  author: "Microsoft HAX Toolkit"
+  url: https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/
+  evidence_type: research_based_professional_guidance
+  knowledge_ids:
+  - HF-10
+  - PD-08
+  - X-03
+  scope: "18 הנחיות אינטראקציה ומסגרת עבודה"
+  limitations: "דף מסגרת; מאמר CHI 2019 המקורי לא נבדק במלואו; לא הוכחה לכל GenAI חדש"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: optional_advanced
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R239
+  parent_source: null
+  title: "Prompt engineering"
+  author: "OpenAI developer documentation"
+  url: https://developers.openai.com/api/docs/guides/prompt-engineering
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - X-03
+  - X-05
+  - X-06
+  scope: "הקשר, הנחיות ברורות, שונות בין תוצרים ומודלים"
+  limitations: "תיעוד ספק ו-API; העברה לצ'אט היא הצעה; אין צורך ב-API או בתכנות, אין הבטחת דיוק"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R240
+  parent_source: null
+  title: "Data controls in ChatGPT"
+  author: "OpenAI Help Center"
+  url: https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt
+  evidence_type: product_policy_reference
+  knowledge_ids:
+  - X-01
+  - X-03
+  scope: "הבחנה בין אימון, שמירה, התאמה אישית וחשבונות"
+  limitations: "מדיניות משתנה; ביטול אימון אינו אישור להזנת מידע רגיש; לא נבדקו הגדרות חשבון"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R241
+  parent_source: null
+  title: "Get started with Figma AI"
+  author: "Figma Learn"
+  url: https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-11
+  - CW-01
+  - PD-07
+  - X-03
+  scope: "מיפוי יכולות עיצוב, כתיבה, תמונות, אינטראקציות וזכאות"
+  limitations: "תיעוד ספק, לא בדיקת תוצרים; Starter מוגבל, זכאות תלויה מוצר/מושב/credits"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: optional_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R242
+  parent_source: null
+  title: "Use First Draft with Figma AI"
+  author: "Figma Learn"
+  url: https://help.figma.com/hc/en-us/articles/23955143044247-Use-First-Draft-with-Figma-AI
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-11
+  - PD-07
+  - X-03
+  scope: "יצירת טיוטת ממשק עריכה"
+  limitations: "לא כלול ב-Starter לפי הדף; לא נבדקו תוצרים, שימוש בספרייה, התאמת RTL או רכיבים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R243
+  parent_source: null
+  title: "Manage AI settings and content training for your team or organization"
+  author: "Figma Learn"
+  url: https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization
+  evidence_type: product_policy_reference
+  knowledge_ids:
+  - X-01
+  - X-03
+  - UI-11
+  scope: "הפרדת זמינות AI ואימון על תוכן"
+  limitations: "לא נבדקו/שונו הגדרות חשבון; מדיניות משתנה; אין היתר לשימוש במידע רגיש"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R244
+  parent_source: null
+  title: "How Figma AI credits work"
+  author: "Figma Learn"
+  url: https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work
+  evidence_type: product_plan_reference
+  knowledge_ids:
+  - UI-11
+  - X-03
+  scope: "צריכת credits ותלות במשימה"
+  limitations: "הערכות ספק, לא מדידת שימוש או מחיר; אין צורך במנוי/credits נוספים"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-01-09'
+- id: R245
+  parent_source: null
+  title: "How the web works"
+  author: "MDN Web Docs"
+  url: https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works
+  evidence_type: introductory_technical_documentation
+  knowledge_ids:
+  - X-04
+  - PD-12
+  scope: "אוריינות בסיסית: דפדפן, שרת, בקשה ותגובה"
+  limitations: "מודל אינטרנט בסיסי; לא קורס פיתוח ולא כיסוי מלא של APIs, performance or security"
+  access: "public_web; no_purchase_required_for_reviewed_material"
+  license: "document-specific reuse, translation and AI corpus rights not cleared; metadata/link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: selected_relevant_sections
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_selected_sections
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_or_living_document"
+  approval_status: in_review
+  review_due: '2027-03-09'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -5089,6 +5644,7 @@ coverage:
   title: גורמי אנוש מתקדמים
   source_ids:
   - R017
+  - R238
   status: initial_match_not_full_coverage
 - knowledge_id: UR-01
   title: תכנון מחקר
@@ -5100,6 +5656,8 @@ coverage:
   - R049
   - R134
   - R138
+  - R230
+  - R231
   status: initial_match_not_full_coverage
 - knowledge_id: UR-02
   title: מחקר משני
@@ -5116,6 +5674,7 @@ coverage:
   - R138
   - R142
   - R143
+  - R228
   status: initial_match_not_full_coverage
 - knowledge_id: UR-04
   title: מחקר איכותני
@@ -5126,6 +5685,8 @@ coverage:
   - R139
   - R142
   - R143
+  - R228
+  - R230
   status: initial_match_not_full_coverage
 - knowledge_id: UR-05
   title: מחקר כמותי
@@ -5133,12 +5694,16 @@ coverage:
   - R006
   - R043
   - R141
+  - R229
   status: initial_match_not_full_coverage
 - knowledge_id: UR-06
   title: סינתזה
   source_ids:
   - R042
   - R140
+  - R230
+  - R233
+  - R234
   status: initial_match_not_full_coverage
 - knowledge_id: UR-07
   title: מודלים מבוססי מחקר
@@ -5146,6 +5711,8 @@ coverage:
   - R013
   - R140
   - R145
+  - R228
+  - R229
   status: initial_match_not_full_coverage
 - knowledge_id: UR-08
   title: בדיקות ארכיטקטורת מידע
@@ -5165,6 +5732,7 @@ coverage:
   - R154
   - R165
   - R184
+  - R230
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -5195,6 +5763,7 @@ coverage:
   - R137
   - R140
   - R168
+  - R236
   status: initial_match_not_full_coverage
 - knowledge_id: PD-02
   title: תהליך עיצוב
@@ -5215,6 +5784,7 @@ coverage:
   - R050
   - R133
   - R134
+  - R236
   status: initial_match_not_full_coverage
 - knowledge_id: PD-04
   title: ארכיטקטורת מידע
@@ -5235,6 +5805,8 @@ coverage:
   - R137
   - R146
   - R147
+  - R225
+  - R227
   status: initial_match_not_full_coverage
 - knowledge_id: PD-07
   title: Wireframes ופרוטוטייפ
@@ -5244,12 +5816,19 @@ coverage:
   - R147
   - R217
   - R218
+  - R233
+  - R234
+  - R235
+  - R241
+  - R242
   status: initial_match_not_full_coverage
 - knowledge_id: PD-08
   title: דפוסי אינטראקציה
   source_ids:
   - R016
   - R044
+  - R237
+  - R238
   status: initial_match_not_full_coverage
 - knowledge_id: PD-09
   title: מצבי מערכת
@@ -5260,6 +5839,7 @@ coverage:
   - R177
   - R178
   - R179
+  - R237
   status: initial_match_not_full_coverage
 - knowledge_id: PD-10
   title: תעדוף ו-MVP
@@ -5283,6 +5863,7 @@ coverage:
   - R208
   - R219
   - R220
+  - R245
   status: initial_match_not_full_coverage
 - knowledge_id: PD-13
   title: חשיבה מערכתית ושירותים
@@ -5430,6 +6011,10 @@ coverage:
   - R221
   - R222
   - R223
+  - R241
+  - R242
+  - R243
+  - R244
   status: initial_match_not_full_coverage
 - knowledge_id: UI-12
   title: ביקורת UI ואיכות
@@ -5444,6 +6029,9 @@ coverage:
   - R199
   - R200
   - R201
+  - R232
+  - R233
+  - R235
   status: initial_match_not_full_coverage
 - knowledge_id: UI-13
   title: Design Systems מתקדמים
@@ -5676,6 +6264,8 @@ coverage:
   - R182
   - R183
   - R187
+  - R231
+  - R241
   status: initial_match_not_full_coverage
 - knowledge_id: CW-02
   title: מינוח ושמות
@@ -5707,6 +6297,7 @@ coverage:
   - R177
   - R178
   - R179
+  - R237
   status: initial_match_not_full_coverage
 - knowledge_id: CW-05
   title: פעולות רגישות
@@ -5882,6 +6473,7 @@ coverage:
   - R098
   - R099
   - R100
+  - R226
   status: initial_match_not_full_coverage
 - knowledge_id: X-01
   title: אתיקה, פרטיות, אבטחה ו-dark patterns
@@ -5889,30 +6481,64 @@ coverage:
   - R001
   - R009
   - R041
+  - R224
+  - R240
+  - R243
   status: initial_match_not_full_coverage
 - knowledge_id: X-02
   title: עבודה מקצועית, ביקורת ותקשורת
   source_ids:
   - R002
   - R050
+  - R232
   status: initial_match_not_full_coverage
 - knowledge_id: X-03
   title: AI literacy למעצבים ועיצוב מוצרי AI
   source_ids:
   - R001
   - R054
+  - R224
+  - R225
+  - R226
+  - R227
+  - R228
+  - R229
+  - R230
+  - R231
+  - R232
+  - R233
+  - R234
+  - R235
+  - R236
+  - R237
+  - R238
+  - R239
+  - R240
+  - R241
+  - R242
+  - R243
+  - R244
   status: initial_match_not_full_coverage
 - knowledge_id: X-04
   title: אוריינות טכנולוגית למעצבים
-  source_ids: []
-  status: gap
+  source_ids:
+  - R245
+  status: initial_match_not_full_coverage
 - knowledge_id: X-05
   title: ניהול ידע ומקורות
   source_ids:
   - R055
+  - R224
+  - R234
+  - R239
   status: initial_match_not_full_coverage
 - knowledge_id: X-06
   title: חשיבה ביקורתית ותיעוד החלטות
   source_ids:
   - R055
+  - R225
+  - R226
+  - R227
+  - R232
+  - R239
   status: initial_match_not_full_coverage

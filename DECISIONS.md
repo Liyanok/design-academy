@@ -105,3 +105,6 @@ D21 supersedes earlier pending-approval notes for these four product decisions o
 
 
 - Workstream 05 (2026-12-09): [CONTENT-01](docs/handoffs/CONTENT-01-pilot.md) proposes pre-authoring coordination for existing M01-U02 O01–04, lesson structure and fictional example. No new approved decision, rubric, source approval or change to D15/D22/D23. Await 06 agreement; P01 release gap remains.
+
+
+- Workstream 03 RB-AI-01 (2026-12-09): source intake under D03/D05/D13/D15/DA-006; AI remains cross-cutting with independent assessment unchanged. No new approved tool, AI feature integration, procurement, or syllabus decision. [Review](sources/reviews/RB-AI-01.md).
