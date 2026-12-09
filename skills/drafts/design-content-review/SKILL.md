@@ -2,7 +2,7 @@
 name: design-content-review
 description: "Review existing UX/UI designs, product specifications, design systems, accessibility, learning materials, assessments and AI feedback. Use for evidence-based critique, defect identification, severity and risk assessment, actionable recommendations, scoped QA and retesting. Distinguish confirmed issues, suspected issues and improvements; never replace human approval or claim unperformed tests."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Read the current artifact/version, task and intended audience, relevant requirem
 - Extended: release readiness, cross-artifact conflicts, consequential accessibility/security, assessment validity or complex system; inspect dependencies, critical gates, representative complete tasks and independent evidence as available. Escalate disputed claims to KEM and implementation checks to responsible owners.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. For learner-facing feedback route assessment decisions to Practice & Assessment; for auditing existing feedback retain this review lead. Return findings to the artifact owner, not silent edits; preserve self-review versus independent human review.
+
 Read current [AGENTS](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md), [DA-006](../../../docs/decisions/DA-006-standards-and-research.md), [retrieval contract](../../../knowledge/index/README.md), [map](../../../knowledge/knowledge-map.md) and [routes](../../../knowledge/index/task-routes.json) RT-07/08/11. Follow approved [QA procedure](../../../docs/qa/README.md), [standards](../../../docs/qa/quality-standards.md), [gates](../../../docs/qa/quality-gates.md), [register](../../../docs/qa/findings-register.md) and [finding template](../../../docs/qa/templates/finding.md); do not invent a parallel taxonomy or QA ID. Retrieve UR-10, HF-07, UI-12, AX-10, LS-08, relevant artifact clusters and exact CL/source locators; all in_review knowledge is provisional. For academy review read current actual canonical artifacts (PRD, requirements, curriculum, learning methodology, assessment and pilot handoffs as applicable), not just their summaries. See [review workflow](references/review-workflow.md). [KEM](../knowledge-evidence-management/SKILL.md), [UXP](../ux-product-design/SKILL.md) and [UIDS](../ui-design-systems/SKILL.md) are draft references, not activated dependencies.
 
 ## Method
