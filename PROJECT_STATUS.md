@@ -233,3 +233,7 @@ Stages 1–4 approved; [analysis and improvement workflow](docs/feedback-analysi
 
 ## Workstream 11 — stages 7–8 preparation (2026-12-09)
 Stages 1–6 planning approved; [longitudinal measurement and retrospective](docs/feedback-longitudinal-retrospective.md) v0.1 proposed, aligned with C01–15 and G0–6. Stage 5 execution and all empirical claims await real evidence. After owner approves stages 7–8, transition to readiness and evidence-driven maintenance; P01–05 must be resolved before P06. No personal data, site implementation or benchmark results.
+
+
+## Workstream 01 — Stage 17.6 SKILL-LCD-01 (2026-12-09)
+- [Learning Content Design draft](skills/drafts/learning-content-design/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/learning-content-design/references/lesson-workflow.md), [15 candidate Evals](evals/test-cases/learning-content-design-v0.1.md), [structural review](docs/research/SKILL-LCD-01.md). 48 lines, 8/8 sections, 58 relative link occurrences with no missing targets, RT-02 aligned, 15 distinct cases not_run. Six of seven Skills drafted, 79 candidate Evals. Current curriculum/methodology and assessment conditions preserved; no claim promotion or pilot readiness. Actual Evals, human review, validator and runtime packaging pending. Next Practice & Assessment.
