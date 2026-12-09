@@ -25,5 +25,10 @@
 | QA-0021 | Improvement | P2 | Recognition identity across rule versions | 07 + 06 + 09 | Open |
 | QA-0022 | Suspected | P1 | MVP implementation effort and end-to-end slice unvalidated | 07 + 09 | Open |
 | QA-0023 | Suspected | P2 | Modular learner package delivery/navigation untested | 05 + 09 | Open |
+| QA-0024 | Confirmed | P1 | Component bootstrap failed; planned component source absent | 09 | Open |
+| QA-0025 | Confirmed | P1 | Dependency lockfile absent; routine CI uses npm install | 09 | Open |
+| QA-0026 | Suspected | P1 | Generated-source write workflow and final-head CI provenance | 09 | Open |
+| QA-0027 | Improvement | P2 | Expand gallery tests to actual component and lesson flows | 08 + 09 + 10 | Open |
+| QA-0028 | Improvement | P2 | Reconcile design handoff with optional Figma/code-first process | 08 + 09 | Open |
 
-See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). No release approval. Findings recorded for owners, not automatically delivered.
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). See also [QA-R07](review-reports/QA-R07.md). No release approval. Findings recorded for owners, not automatically delivered.
