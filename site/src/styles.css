@@ -122,3 +122,6 @@ input[type=search],select,input[type=file]{min-height:44px}
 a.learning-action-link{color:var(--primary-foreground);background:var(--primary);text-decoration:none}
 a.learning-action-link:hover{background:var(--primary-hover);color:var(--primary-foreground)}
 .journey-orientation .learning-eyebrow[dir=ltr]{text-align:right}
+
+/* Keep foreground/background pairs atomic on primary action links, including theme changes. */
+a.learning-action-link{transition-property:box-shadow,transform!important}
