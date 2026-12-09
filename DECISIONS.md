@@ -174,3 +174,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 SKILL-KEM-01 (2026-12-09): proposed draft Skill directory and shared-repo references under DA-006, first v0.1.0 candidate, no new approved architecture/activation or claim promotion. [Structural review](docs/research/SKILL-KEM-01.md). Runtime validation, Evals, human review and owner approval pending.
+
+
+- Workstream 01 SKILL-UXP-01 (2026-12-09): UX & Product Design v0.1.0 draft under DA-006, proportionate method with optional E04 research lenses and complex-system workflow reference. [Structural review](docs/research/SKILL-UXP-01.md). No new approved scope, library choice, external Skill adoption, knowledge promotion or activation; Evals and human review pending.
