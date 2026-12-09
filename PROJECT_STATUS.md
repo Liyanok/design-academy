@@ -189,3 +189,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 06 (2026-12-09): [ASSESS-01](docs/handoffs/ASSESS-01-pilot-readiness.md), assessment plan v0.3, three [practice mockups](content/drafts/M01-U02/learner/practice-screens.html) linked from learner practice. Reviewed actual private A01/A06 locally and prepared equivalent static HTML and Markdown plus separate blind calibration worksheet and comparison (8 synthetic samples), outside public repo. P02 O/R alignment confirmed in scope, package QA pending; QA-0001/0004/0006 mitigation/retest requested, no closure; P01/P03–05 pending, P06 not run. No new hours, rubric anchors or tool.
+
+
+## Workstream 01 — Stage 16 KB-INDEX-01 (2026-12-09)
+- [Retrieval index](knowledge/index/README.md), [structural verification](docs/research/KB-INDEX-01.md): 91 unique clusters, 6 cross-cutting slices, 300 unique claims, 7 proposed skill slugs and 12 task profiles. Source blobs and map match at check; no orphan IDs or missing indexed paths; all 12 route expansion checks passed. 22 claims lack a lexical reference match; read original row/report and aliases rather than invent references. All claims remain in_review. File-based progressive retrieval proposal; no LLM/runtime/performance or release validation. Next stage 17: draft seven Skills under DA-006; pilot P01 and source rights independent.
