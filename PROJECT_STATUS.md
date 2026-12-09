@@ -293,3 +293,7 @@ Content foundation run 48396575004 passed 5/5 after Node JSON import correction.
 
 ## Workstream 01 — QUAL-01 (2026-12-09)
 - [In-context pilot walkthrough](evals/results/qualitative-pilot-walkthrough-01.md): actual L03 author/learner text, original HF/UR claim records and 06 rubric inspected using DCR/LCD/PA draft guidance; scoped wording refinement already recommended in KB-01 still present, visual asset traceability and HF-06 linkage improvements proposed. 05/01/03/10 own edits/review; no new QA ID or P01/P04 closure. [Fresh-chat protocol](evals/protocols/qualitative-chat-v0.1.md) and A/D input files prepared for TR-UXP-01. Four files read back, 22 links checked, 7/17 pinned inventories and identical task verified. Current assistant cannot initiate separate independent chats; fresh-chat samples not run. Manual walkthrough is not an Eval, native activation or evidence of improvement over baseline. All 95 original Evals and formal transfer probe remain not_run; Gate C and QA-0010–0012 open. No repeated Cloud execution, spend or delay to unrelated pilot.
+
+
+## Workstream 09 — Markdown renderer candidate (2026-12-09)
+Release preflight CI 48397137876 passed 7/7 and exact release-mode block. Markdown bootstrap d22fa7b proposes pinned react-markdown 10.1.0 + remark-gfm 4.0.1, local asset registry, HTTPS/internal hash links, raw HTML ignored, semantic responsive tables, fixtures and browser checks. Workflow only records verified candidate/lock to dev branch; pending results. No canonical Markdown import, approved content, merge or deployment.
