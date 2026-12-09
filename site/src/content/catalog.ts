@@ -1,3 +1,4 @@
+import openRaw from '../../content-fixtures/open-check.json'
 import glossaryRaw from '../../content-fixtures/glossary.json'
 import {validateGlossary} from './glossary'
 import formativeRaw from '../../content-fixtures/formative.json'
@@ -13,3 +14,7 @@ if(!formativeLesson||formativeLesson.kind!=='lesson')throw Error('Missing format
 export const formative=validateFormative(formativeRaw,formativeLesson)
 
 export const glossaryTerms=validateGlossary(glossaryRaw,catalog.entries.filter(e=>e.kind==='lesson').map(e=>e.id))
+
+const openLesson=getEntry(openRaw.lessonId)
+if(!openLesson||openLesson.kind!=='lesson'||openLesson.version!==openRaw.lessonVersion||!openRaw.prompt.trim()||!openRaw.example.trim()||!openRaw.criteria.length||!openRaw.criteria.every(x=>typeof x==='string'&&x.trim()))throw Error('Invalid open self-check')
+export const openCheck=openRaw
