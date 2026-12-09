@@ -9,5 +9,11 @@
 | QA-0005 | Improvement | P2 | Consider earlier meaningful practice | 04 + 05 + 06 | Open |
 | QA-0006 | Confirmed | P1 | Clean learner package not yet assembled (known draft gap) | 05 + 09 | Open |
 | QA-0007 | Improvement | P2 | Include opportunity framing at appropriate scope | 01 + 05 | Open |
+| QA-0008 | Suspected | P1 | Heterogeneous claim metadata and 91 null parsed confidence values | 01 | Open; inspect originals before normalization |
+| QA-0009 | Suspected | P2 | 22 claims lack lexical source references in index | 01 + 03 | Open; original-row locator check |
+| QA-0010 | Suspected | P1 | Skill runtime depends on repository-relative paths outside package | 01 + 09 | Open; target-runtime and fallback tests |
+| QA-0011 | Improvement | P2 | Extend baseline evaluation to distinguish skill and knowledge contribution | 01 + 10 | Open |
+| QA-0012 | Improvement | P2 | Add cross-skill coordination evaluations | 01 + 10 | Open |
 
-See [QA-R02](review-reports/QA-R02.md). No release approval. Findings recorded for owners, not automatically delivered.
+
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). No release approval. Findings recorded for owners, not automatically delivered.
