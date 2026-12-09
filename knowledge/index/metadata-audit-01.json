@@ -1,0 +1,4473 @@
+{
+  "schema_version": "0.1",
+  "status": "in_review",
+  "scope": "Documentary metadata overlay, not a source review or approval; canonical_source_candidates are registry navigation, not proof of relevance or access. Original index and claims remain authoritative; preserve scoped confidence qualifiers.",
+  "index_blob": "66e3b80309977855f100f82c7ca5ed01091c3062",
+  "registry_blob": "a5442263e9d9e173e15eea096c4704b05de4587e",
+  "alias_blob": "65536804b99abcec2530b7215b90d28b3bc55ce6",
+  "source_blobs": {
+    "knowledge/evidence/RB-HF-01.md": "414c3ffa008725a31f3bd782c39d057eef14979c",
+    "knowledge/evidence/RB-HF-02.md": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+    "docs/research/KM-01-cross-review.md": "707eeafd0f987eb9c568911264bcdb70250109c2",
+    "docs/research/RB-HF-03.md": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+    "knowledge/evidence/RB-PD-01.md": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+    "knowledge/evidence/RB-PD-02.md": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/evidence/RB-UI-02.md": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+    "knowledge/evidence/RB-UR-01.md": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+    "knowledge/evidence/RB-UR-02.md": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc"
+  },
+  "summary": {
+    "records": 150,
+    "original_null_confidence": 0,
+    "missing_old_refs": 21,
+    "documentary_candidates_resolved": 21,
+    "canonical_type_unresolved": 0,
+    "unknownIds": [],
+    "errors": [],
+    "mismatched": []
+  },
+  "records": [
+    {
+      "id": "CL-HF-01-001",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 5,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R163 disciplines; R001 HCI-D/E",
+      "index_references_original": [
+        "R163",
+        "R001"
+      ],
+      "canonical_source_candidates": [
+        "R163",
+        "R001"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-01-002",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 6,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R001 HCI-D/E; R164 activities",
+      "index_references_original": [
+        "R001",
+        "R164"
+      ],
+      "canonical_source_candidates": [
+        "R001",
+        "R164"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-01-003",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 7,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R001 HCI-D/E; R165; R014 purpose",
+      "index_references_original": [
+        "R001",
+        "R165",
+        "R014"
+      ],
+      "canonical_source_candidates": [
+        "R001",
+        "R165",
+        "R014"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-02-001",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 8,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R164 principles/activities; R045",
+      "index_references_original": [
+        "R164",
+        "R045"
+      ],
+      "canonical_source_candidates": [
+        "R164",
+        "R045"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-02-002",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 9,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R134 Who to research with; R001 HCI-C",
+      "index_references_original": [
+        "R134",
+        "R001"
+      ],
+      "canonical_source_candidates": [
+        "R134",
+        "R001"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-02-003",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 10,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R168 Evolving; R045",
+      "index_references_original": [
+        "R168",
+        "R045"
+      ],
+      "canonical_source_candidates": [
+        "R168",
+        "R045"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-03-001",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 5,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R109 indexed grouping",
+      "index_references_original": [
+        "R109"
+      ],
+      "canonical_source_candidates": [
+        "R109"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-03-002",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 6,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R109 abstract",
+      "index_references_original": [
+        "R109"
+      ],
+      "canonical_source_candidates": [
+        "R109"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-03-003",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 7,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R109/R172",
+      "index_references_original": [
+        "R109",
+        "R172"
+      ],
+      "canonical_source_candidates": [
+        "R109",
+        "R172"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-04-001",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 8,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R169 indexed conditions",
+      "index_references_original": [
+        "R169"
+      ],
+      "canonical_source_candidates": [
+        "R169"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-04-002",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 9,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R173",
+      "index_references_original": [
+        "R173"
+      ],
+      "canonical_source_candidates": [
+        "R173"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-04-003",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 10,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R172",
+      "index_references_original": [
+        "R172"
+      ],
+      "canonical_source_candidates": [
+        "R172"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-05-001",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 11,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R170 98–101",
+      "index_references_original": [
+        "R170"
+      ],
+      "canonical_source_candidates": [
+        "R170"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-05-002",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 12,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R171 68–77/R172",
+      "index_references_original": [
+        "R171",
+        "R172"
+      ],
+      "canonical_source_candidates": [
+        "R171",
+        "R172"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-05-003",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 13,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R170/R171",
+      "index_references_original": [
+        "R170",
+        "R171"
+      ],
+      "canonical_source_candidates": [
+        "R170",
+        "R171"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-06-001",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 14,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R048 62–72/R171 58–67",
+      "index_references_original": [
+        "R048",
+        "R171"
+      ],
+      "canonical_source_candidates": [
+        "R048",
+        "R171"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-06-002",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 15,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R171 68–85/R172",
+      "index_references_original": [
+        "R171",
+        "R172"
+      ],
+      "canonical_source_candidates": [
+        "R171",
+        "R172"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-06-003",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 16,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R048/R171/R174",
+      "index_references_original": [
+        "R048",
+        "R171",
+        "R174"
+      ],
+      "canonical_source_candidates": [
+        "R048",
+        "R171",
+        "R174"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-06-004",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 17,
+      "source_blob": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "standard_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "proposed_synonym",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R174 SC/intent; R022",
+      "index_references_original": [
+        "R174",
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R174",
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-07-001",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 11,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R165 lines 127–131",
+      "index_references_original": [
+        "R165"
+      ],
+      "canonical_source_candidates": [
+        "R165"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-07-002",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 12,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R166 evaluation/hints; R167 limitations",
+      "index_references_original": [
+        "R166",
+        "R167"
+      ],
+      "canonical_source_candidates": [
+        "R166",
+        "R167"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-07-003",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 13,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R166 How To; R167 limitations",
+      "index_references_original": [
+        "R166",
+        "R167"
+      ],
+      "canonical_source_candidates": [
+        "R166",
+        "R167"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-07-004",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 14,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R166 prioritization; R165; R167",
+      "index_references_original": [
+        "R166",
+        "R165",
+        "R167"
+      ],
+      "canonical_source_candidates": [
+        "R166",
+        "R165",
+        "R167"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-HF-07-005",
+      "path": "docs/research/KM-01-cross-review.md",
+      "line": 12,
+      "source_blob": "707eeafd0f987eb9c568911264bcdb70250109c2",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R080 related version, section 6 (p12), Table 1 (p16).",
+      "index_references_original": [
+        "R080"
+      ],
+      "canonical_source_candidates": [
+        "R080"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Related version of R080; not an independent source. Exact version/registry reconciliation remains pending."
+      ]
+    },
+    {
+      "id": "CL-HF-08-001",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 22,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "low",
+      "confidence_label": "low",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Large assortments do not uniformly produce choice overload (S01/S02 abstracts).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R246",
+        "R247"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S01",
+          "ids": [
+            "R246"
+          ],
+          "scope": "HF3"
+        },
+        {
+          "alias": "HF3-S02",
+          "ids": [
+            "R247"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-08-002",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 23,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "hypothesis",
+      "claim_type_original": "hypothesis",
+      "claim_type_canonical": "hypothesis",
+      "type_status": "literal",
+      "confidence_original": "low",
+      "confidence_label": "low",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Grouping and filters may help when choices are hard to distinguish (S02/S04 indirect).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R247",
+        "R249"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S02",
+          "ids": [
+            "R247"
+          ],
+          "scope": "HF3"
+        },
+        {
+          "alias": "HF3-S04",
+          "ids": [
+            "R249"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-08-003",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 24,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "low",
+      "confidence_label": "low",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Preselected options may influence choices (S03 abstract).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R248"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S03",
+          "ids": [
+            "R248"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-09-001",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 25,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Execution errors differ from errors of intention or understanding (S05 Two Types).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R250"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S05",
+          "ids": [
+            "R250"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-09-002",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 26,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Reversible actions can reduce the cost of accidental actions (S06 Support Undo).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R251"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S06",
+          "ids": [
+            "R251"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-09-003",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 27,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Excessive confirmation dialogs can reduce their usefulness (S06 Preventing Both).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R251"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S06",
+          "ids": [
+            "R251"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-09-004",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 28,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "WCAG 2.2 SC 3.3.1 requires detected input errors to be identified and described in text.",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table.",
+        "Original claim explicitly names WCAG 2.2 SC 3.3.1 or 3.3.4; same report source table explicitly identifies R022."
+      ]
+    },
+    {
+      "id": "CL-HF-09-005",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 29,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "For transactions/submissions in SC 3.3.4 scope, at least one specified safeguard is required: reversibility, checking with correction, or review/confirmation/correction opportunity.",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table.",
+        "Original claim explicitly names WCAG 2.2 SC 3.3.1 or 3.3.4; same report source table explicitly identifies R022."
+      ]
+    },
+    {
+      "id": "CL-HF-10-001",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 30,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "hypothesis",
+      "claim_type_original": "context_pattern",
+      "claim_type_canonical": "context_pattern",
+      "type_status": "literal",
+      "confidence_original": "low",
+      "confidence_label": "low",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "A dynamic-system display could distinguish current state, interpretation and next possible state (S07 theoretical candidate).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R252"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S07",
+          "ids": [
+            "R252"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-HF-10-002",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 31,
+      "source_blob": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "Users should be able to reject or correct unwanted AI output (S09 When Wrong).",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R254"
+      ],
+      "local_aliases": [
+        {
+          "alias": "HF3-S09",
+          "ids": [
+            "R254"
+          ],
+          "scope": "HF3"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "Source references embedded in claim text; match only within HF3 source table."
+      ]
+    },
+    {
+      "id": "CL-PD-01-001",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 15,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R134 Writing/Validating; R045",
+      "index_references_original": [
+        "R134",
+        "R045"
+      ],
+      "canonical_source_candidates": [
+        "R134",
+        "R045"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-01-002",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 16,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R045; R134 Validating; R168 Discover",
+      "index_references_original": [
+        "R045",
+        "R134",
+        "R168"
+      ],
+      "canonical_source_candidates": [
+        "R045",
+        "R134",
+        "R168"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-01-003",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 17,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R014 purpose, benefits, hypotheses, measurement",
+      "index_references_original": [
+        "R014"
+      ],
+      "canonical_source_candidates": [
+        "R014"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-01-004",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 18,
+      "source_blob": "414c3ffa008725a31f3bd782c39d057eef14979c",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R001 HCI-B/E; R014; R164",
+      "index_references_original": [
+        "R001",
+        "R014",
+        "R164"
+      ],
+      "canonical_source_candidates": [
+        "R001",
+        "R014",
+        "R164"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-01-005",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 5,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R133 improvements/goal",
+      "index_references_original": [
+        "R133"
+      ],
+      "canonical_source_candidates": [
+        "R133"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-02-001",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 6,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R012 process",
+      "index_references_original": [
+        "R012"
+      ],
+      "canonical_source_candidates": [
+        "R012"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-02-002",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 7,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD1-S01 boxes 1,2,6",
+      "index_references_original": [
+        "PD1-S01"
+      ],
+      "canonical_source_candidates": [
+        "R269"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S01",
+          "ids": [
+            "R269"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-02-003",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 8,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R137 components",
+      "index_references_original": [
+        "R137"
+      ],
+      "canonical_source_candidates": [
+        "R137"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-02-004",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 9,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R133 constraints; R147 assumptions; PD1-S01 box 7",
+      "index_references_original": [
+        "R133",
+        "R147",
+        "PD1-S01"
+      ],
+      "canonical_source_candidates": [
+        "R133",
+        "R147",
+        "R269"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S01",
+          "ids": [
+            "R269"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-03-001",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 10,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R134 linking",
+      "index_references_original": [
+        "R134"
+      ],
+      "canonical_source_candidates": [
+        "R134"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-03-002",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 11,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R050 criteria",
+      "index_references_original": [
+        "R050"
+      ],
+      "canonical_source_candidates": [
+        "R050"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-03-003",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 12,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R133 understanding constraints",
+      "index_references_original": [
+        "R133"
+      ],
+      "canonical_source_candidates": [
+        "R133"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-04-001",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 13,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD1-S02 user needs/grouping",
+      "index_references_original": [
+        "PD1-S02"
+      ],
+      "canonical_source_candidates": [
+        "R270"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S02",
+          "ids": [
+            "R270"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-04-002",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 14,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD1-S02 audit/grouping/navigation; UR-08",
+      "index_references_original": [
+        "PD1-S02"
+      ],
+      "canonical_source_candidates": [
+        "R270"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S02",
+          "ids": [
+            "R270"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-05-001",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 15,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R013 definitions",
+      "index_references_original": [
+        "R013"
+      ],
+      "canonical_source_candidates": [
+        "R013"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-05-002",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 16,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R013 flow artifacts; PD1-S03 entry/process",
+      "index_references_original": [
+        "R013",
+        "PD1-S03"
+      ],
+      "canonical_source_candidates": [
+        "R013",
+        "R271"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S03",
+          "ids": [
+            "R271"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-06-001",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 17,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "moderate in study",
+      "confidence_label": "moderate",
+      "confidence_qualifier": "in study",
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD1-S04 §3.2,§5",
+      "index_references_original": [
+        "PD1-S04"
+      ],
+      "canonical_source_candidates": [
+        "R272"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S04",
+          "ids": [
+            "R272"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-06-002",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 18,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R012 Develop; R147; PD1-S04 indirect",
+      "index_references_original": [
+        "R012",
+        "R147",
+        "PD1-S04"
+      ],
+      "canonical_source_candidates": [
+        "R012",
+        "R147",
+        "R272"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S04",
+          "ids": [
+            "R272"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-07-001",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 19,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD1-S05 §3.2",
+      "index_references_original": [
+        "PD1-S05"
+      ],
+      "canonical_source_candidates": [
+        "R273"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S05",
+          "ids": [
+            "R273"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-07-002",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 20,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD1-S05 p3",
+      "index_references_original": [
+        "PD1-S05"
+      ],
+      "canonical_source_candidates": [
+        "R273"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD1-S05",
+          "ids": [
+            "R273"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-07-003",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 21,
+      "source_blob": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R146 types/code/production",
+      "index_references_original": [
+        "R146"
+      ],
+      "canonical_source_candidates": [
+        "R146"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-08-001",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 5,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R023 APG modal keyboard",
+      "index_references_original": [
+        "R023"
+      ],
+      "canonical_source_candidates": [
+        "R023"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-08-002",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 6,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S01 disclosure state",
+      "index_references_original": [
+        "PD2-S01"
+      ],
+      "canonical_source_candidates": [
+        "R152",
+        "R274"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S01",
+          "ids": [
+            "R152",
+            "R274"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "PD2-S01 composite registry mapping; select exact relevant document before use."
+      ]
+    },
+    {
+      "id": "CL-PD-08-003",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 7,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S02 When/Change; HF-09",
+      "index_references_original": [
+        "PD2-S02"
+      ],
+      "canonical_source_candidates": [
+        "R275"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S02",
+          "ids": [
+            "R275"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-09-001",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 8,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S03 Error management",
+      "index_references_original": [
+        "PD2-S03"
+      ],
+      "canonical_source_candidates": [
+        "R179"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S03",
+          "ids": [
+            "R179"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-09-002",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 9,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S04 How",
+      "index_references_original": [
+        "PD2-S04"
+      ],
+      "canonical_source_candidates": [
+        "R276"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S04",
+          "ids": [
+            "R276"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-09-003",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 10,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S05 How",
+      "index_references_original": [
+        "PD2-S05"
+      ],
+      "canonical_source_candidates": [
+        "R277"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S05",
+          "ids": [
+            "R277"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-09-004",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 11,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "context_pattern",
+      "claim_type_canonical": "context_pattern",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S03/04/05; PD-05; HF-06",
+      "index_references_original": [
+        "PD2-S03"
+      ],
+      "canonical_source_candidates": [
+        "R179"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S03",
+          "ids": [
+            "R179"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-10-001",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 12,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R051 69–85",
+      "index_references_original": [
+        "R051"
+      ],
+      "canonical_source_candidates": [
+        "R051"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-10-002",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 13,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S07 factors",
+      "index_references_original": [
+        "PD2-S07"
+      ],
+      "canonical_source_candidates": [
+        "R279"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S07",
+          "ids": [
+            "R279"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-10-003",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 14,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S06 definition/caveats",
+      "index_references_original": [
+        "PD2-S06"
+      ],
+      "canonical_source_candidates": [
+        "R278"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S06",
+          "ids": [
+            "R278"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-11-001",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 15,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R014 98–125",
+      "index_references_original": [
+        "R014"
+      ],
+      "canonical_source_candidates": [
+        "R014"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-11-002",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 16,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R014 sources; PD2-S09",
+      "index_references_original": [
+        "R014",
+        "PD2-S09"
+      ],
+      "canonical_source_candidates": [
+        "R014",
+        "R281"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S09",
+          "ids": [
+            "R281"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-11-003",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 17,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S09 why/what",
+      "index_references_original": [
+        "PD2-S09"
+      ],
+      "canonical_source_candidates": [
+        "R281"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S09",
+          "ids": [
+            "R281"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-12-001",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 18,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S10 roles/collaboration",
+      "index_references_original": [
+        "PD2-S10"
+      ],
+      "canonical_source_candidates": [
+        "R282",
+        "R283",
+        "R284"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S10",
+          "ids": [
+            "R282",
+            "R283",
+            "R284"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "PD2-S10 composite registry mapping; select exact relevant document before use."
+      ]
+    },
+    {
+      "id": "CL-PD-12-002",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 19,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S11 81–110",
+      "index_references_original": [
+        "PD2-S11"
+      ],
+      "canonical_source_candidates": [
+        "R285"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S11",
+          "ids": [
+            "R285"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-12-003",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 20,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S11; PD-03-002; HF-07",
+      "index_references_original": [
+        "PD2-S11"
+      ],
+      "canonical_source_candidates": [
+        "R285"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S11",
+          "ids": [
+            "R285"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-PD-13-001",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 21,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S12 skills",
+      "index_references_original": [
+        "PD2-S12"
+      ],
+      "canonical_source_candidates": [
+        "R286",
+        "R287"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S12",
+          "ids": [
+            "R286",
+            "R287"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "PD2-S12 composite registry mapping; select exact relevant document before use."
+      ]
+    },
+    {
+      "id": "CL-PD-13-002",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 22,
+      "source_blob": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "PD2-S12 DfE reflections",
+      "index_references_original": [
+        "PD2-S12"
+      ],
+      "canonical_source_candidates": [
+        "R286",
+        "R287"
+      ],
+      "local_aliases": [
+        {
+          "alias": "PD2-S12",
+          "ids": [
+            "R286",
+            "R287"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": [
+        "PD2-S12 composite registry mapping; select exact relevant document before use."
+      ]
+    },
+    {
+      "id": "CL-UI-01-001",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 5,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R015 hierarchy/balance",
+      "index_references_original": [
+        "R015"
+      ],
+      "canonical_source_candidates": [
+        "R015"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-01-002",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 6,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R015 balance",
+      "index_references_original": [
+        "R015"
+      ],
+      "canonical_source_candidates": [
+        "R015"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-01-003",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 7,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "HF-03-001–003; R015 hierarchy",
+      "index_references_original": [
+        "R015"
+      ],
+      "canonical_source_candidates": [
+        "R015"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-02-001",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 8,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R101 Productive/Expressive",
+      "index_references_original": [
+        "R101"
+      ],
+      "canonical_source_candidates": [
+        "R101"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-02-002",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 9,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "empirical_finding",
+      "claim_type_canonical": "empirical_finding",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "UI1-S01 Results, Table 1, comprehension, limitations",
+      "index_references_original": [
+        "UI1-S01"
+      ],
+      "canonical_source_candidates": [
+        "R288"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UI1-S01",
+          "ids": [
+            "R288"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-02-003",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 10,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R108 Glyph shaping/Characters",
+      "index_references_original": [
+        "R108"
+      ],
+      "canonical_source_candidates": [
+        "R108"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-02-004",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 11,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 1.4.4",
+      "index_references_original": [
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-02-005",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 12,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 1.4.12",
+      "index_references_original": [
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-03-001",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 13,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R104 implementing color",
+      "index_references_original": [
+        "R104"
+      ],
+      "canonical_source_candidates": [
+        "R104"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-03-002",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 14,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 1.4.1",
+      "index_references_original": [
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-03-003",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 15,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 1.4.3; R111 intent",
+      "index_references_original": [
+        "R022",
+        "R111"
+      ],
+      "canonical_source_candidates": [
+        "R022",
+        "R111"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-03-004",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 16,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 1.4.11",
+      "index_references_original": [
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-04-001",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 17,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R102 spacing; R103 static/responsive",
+      "index_references_original": [
+        "R102",
+        "R103"
+      ],
+      "canonical_source_candidates": [
+        "R102",
+        "R103"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-04-002",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 18,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R102 applying spacing; HF-03",
+      "index_references_original": [
+        "R102"
+      ],
+      "canonical_source_candidates": [
+        "R102"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-05-001",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 19,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R053 Stroke/Visual Correction; R105 sizing/alignment",
+      "index_references_original": [
+        "R053",
+        "R105"
+      ],
+      "canonical_source_candidates": [
+        "R053",
+        "R105"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-05-002",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 20,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R106 interpretation",
+      "index_references_original": [
+        "R106"
+      ],
+      "canonical_source_candidates": [
+        "R106"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-05-003",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 21,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R105 touch targets",
+      "index_references_original": [
+        "R105"
+      ],
+      "canonical_source_candidates": [
+        "R105"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-05-004",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 22,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 2.5.8; UI1-S02",
+      "index_references_original": [
+        "R022",
+        "UI1-S02"
+      ],
+      "canonical_source_candidates": [
+        "R022",
+        "R289"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UI1-S02",
+          "ids": [
+            "R289"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-05-005",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 23,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R155 decision tree",
+      "index_references_original": [
+        "R155"
+      ],
+      "canonical_source_candidates": [
+        "R155"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-06-001",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 24,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "UI1-S04 choose breakpoints",
+      "index_references_original": [
+        "UI1-S04"
+      ],
+      "canonical_source_candidates": [
+        "R291"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UI1-S04",
+          "ids": [
+            "R291"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-06-002",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 25,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 1.4.10; UI1-S03",
+      "index_references_original": [
+        "R022",
+        "UI1-S03"
+      ],
+      "canonical_source_candidates": [
+        "R022",
+        "R290"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UI1-S03",
+          "ids": [
+            "R290"
+          ],
+          "scope": "explicit"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-06-003",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 26,
+      "source_blob": "c76da8b751532322d92bfda31bc0375444c7c264",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R025 quick answer",
+      "index_references_original": [
+        "R025"
+      ],
+      "canonical_source_candidates": [
+        "R025"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-07-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 5,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R023 button About",
+      "index_references_original": [
+        "R023"
+      ],
+      "canonical_source_candidates": [
+        "R023"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-07-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 6,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R023 radio/checkbox About",
+      "index_references_original": [
+        "R023"
+      ],
+      "canonical_source_candidates": [
+        "R023"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-07-003",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 7,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R023 switch/combobox About",
+      "index_references_original": [
+        "R023"
+      ],
+      "canonical_source_candidates": [
+        "R023"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-08-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 8,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R198 states/behaviors",
+      "index_references_original": [
+        "R198"
+      ],
+      "canonical_source_candidates": [
+        "R198"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-08-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 9,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R023 radio keyboard, tabs About, checkbox",
+      "index_references_original": [
+        "R023"
+      ],
+      "canonical_source_candidates": [
+        "R023"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-08-003",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 10,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 2.4.7 AA",
+      "index_references_original": [
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-08-004",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 11,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "normative_requirement",
+      "claim_type_canonical": "normative_requirement",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R022 SC 2.4.11",
+      "index_references_original": [
+        "R022"
+      ],
+      "canonical_source_candidates": [
+        "R022"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-09-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 12,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R190 roles/values; R191 semantic",
+      "index_references_original": [
+        "R190",
+        "R191"
+      ],
+      "canonical_source_candidates": [
+        "R190",
+        "R191"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-09-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 13,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R189 derivation; R191 token layers",
+      "index_references_original": [
+        "R189",
+        "R191"
+      ],
+      "canonical_source_candidates": [
+        "R189",
+        "R191"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-09-003",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 14,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "high",
+      "confidence_label": "high",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R188 Abstract/Status",
+      "index_references_original": [
+        "R188"
+      ],
+      "canonical_source_candidates": [
+        "R188"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-09-004",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 15,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R214 modes/styles",
+      "index_references_original": [
+        "R214"
+      ],
+      "canonical_source_candidates": [
+        "R214"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-10-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 16,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R196 usefulness/uniqueness",
+      "index_references_original": [
+        "R196"
+      ],
+      "canonical_source_candidates": [
+        "R196"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-10-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 17,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R212 property types",
+      "index_references_original": [
+        "R212"
+      ],
+      "canonical_source_candidates": [
+        "R212"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-10-003",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 18,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R195 changing element",
+      "index_references_original": [
+        "R195"
+      ],
+      "canonical_source_candidates": [
+        "R195"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-11-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 19,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R039 sizing",
+      "index_references_original": [
+        "R039"
+      ],
+      "canonical_source_candidates": [
+        "R039"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-11-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 20,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R213 caution",
+      "index_references_original": [
+        "R213"
+      ],
+      "canonical_source_candidates": [
+        "R213"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-11-003",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 21,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R214 variable modes",
+      "index_references_original": [
+        "R214"
+      ],
+      "canonical_source_candidates": [
+        "R214"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-12-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 22,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R198 checklist",
+      "index_references_original": [
+        "R198"
+      ],
+      "canonical_source_candidates": [
+        "R198"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-12-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 23,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R199 story definition",
+      "index_references_original": [
+        "R199"
+      ],
+      "canonical_source_candidates": [
+        "R199"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-12-003",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 24,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R200 addon description; CL-UI-08-003/004",
+      "index_references_original": [
+        "R200",
+        "CL-UI-08-003"
+      ],
+      "canonical_source_candidates": [
+        "R200"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-13-001",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 25,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R196 new proposals/before publication",
+      "index_references_original": [
+        "R196"
+      ],
+      "canonical_source_candidates": [
+        "R196"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UI-13-002",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 26,
+      "source_blob": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R197 Phase 1; R196",
+      "index_references_original": [
+        "R197",
+        "R196"
+      ],
+      "canonical_source_candidates": [
+        "R197",
+        "R196"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-01-001",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 5,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R007 objectives; R138 methods",
+      "index_references_original": [
+        "R007",
+        "R138"
+      ],
+      "canonical_source_candidates": [
+        "R007",
+        "R138"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-01-002",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 6,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R138 opening, focus on questions",
+      "index_references_original": [
+        "R138"
+      ],
+      "canonical_source_candidates": [
+        "R138"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-01-003",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 7,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R138 participant numbers; R142/143 indexed abstracts qualify",
+      "index_references_original": [
+        "R138",
+        "R142"
+      ],
+      "canonical_source_candidates": [
+        "R138",
+        "R142",
+        "R143"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-02-001",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 5,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R134 How to research",
+      "index_references_original": [
+        "R134"
+      ],
+      "canonical_source_candidates": [
+        "R134"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-02-002",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 6,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R134 Validating; E04 Steps 0–2; CL-HF-07-002",
+      "index_references_original": [
+        "R134",
+        "E04",
+        "CL-HF-07-002"
+      ],
+      "canonical_source_candidates": [
+        "R134"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-02-003",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 7,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "context_pattern",
+      "claim_type_canonical": "context_pattern",
+      "type_status": "literal",
+      "confidence_original": "low",
+      "confidence_label": "low",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "E04 four pillars",
+      "index_references_original": [
+        "E04"
+      ],
+      "canonical_source_candidates": [],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-03-001",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 8,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R007 Find participants; R138 groups",
+      "index_references_original": [
+        "R007",
+        "R138"
+      ],
+      "canonical_source_candidates": [
+        "R007",
+        "R138"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-03-002",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 9,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R009 What informed consent is/Getting",
+      "index_references_original": [
+        "R009"
+      ],
+      "canonical_source_candidates": [
+        "R009"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-03-003",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 10,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R009 Managing; R041 scope",
+      "index_references_original": [
+        "R009",
+        "R041"
+      ],
+      "canonical_source_candidates": [
+        "R009",
+        "R041"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-04-001",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 11,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R008 Do the interview",
+      "index_references_original": [
+        "R008"
+      ],
+      "canonical_source_candidates": [
+        "R008"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-04-002",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 12,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R139 When to do",
+      "index_references_original": [
+        "R139"
+      ],
+      "canonical_source_candidates": [
+        "R139"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-04-003",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 13,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R139 Design visits",
+      "index_references_original": [
+        "R139"
+      ],
+      "canonical_source_candidates": [
+        "R139"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-05-001",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 8,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R141 development and change over time; S01 questionnaire/pretest",
+      "index_references_original": [
+        "R141"
+      ],
+      "canonical_source_candidates": [
+        "R141",
+        "R257"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S01",
+          "ids": [
+            "R257"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-05-002",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 9,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S01 sampling/reporting; S02 nonresponse",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R257",
+        "R258"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S01",
+          "ids": [
+            "R257"
+          ],
+          "scope": "UR2"
+        },
+        {
+          "alias": "UR2-S02",
+          "ids": [
+            "R258"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-05-003",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 10,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R014 hypotheses/measure; S09 denominators",
+      "index_references_original": [
+        "R014"
+      ],
+      "canonical_source_candidates": [
+        "R014",
+        "R265"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S09",
+          "ids": [
+            "R265"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-05-004",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 11,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S01 analyzing/reporting",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R257"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S01",
+          "ids": [
+            "R257"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-06-001",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 14,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R140 Extract/Determine/Decide",
+      "index_references_original": [
+        "R140"
+      ],
+      "canonical_source_candidates": [
+        "R140"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-06-002",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 15,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R140 sorting/findings; CL-HF-07-005",
+      "index_references_original": [
+        "R140",
+        "CL-HF-07-005"
+      ],
+      "canonical_source_candidates": [
+        "R140"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-07-001",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 12,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R134 Share",
+      "index_references_original": [
+        "R134"
+      ],
+      "canonical_source_candidates": [
+        "R134"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-07-002",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 13,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S03 build/review",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R259"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S03",
+          "ids": [
+            "R259"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-07-003",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 14,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S04 Definition",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R260"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S04",
+          "ids": [
+            "R260"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-08-001",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 15,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S05 Process/Tools",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R261"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S05",
+          "ids": [
+            "R261"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-08-002",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 16,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S06 metrics, turning data into action",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R262"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S06",
+          "ids": [
+            "R262"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-08-003",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 17,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S05 Tools",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R261"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S05",
+          "ids": [
+            "R261"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-09-001",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 16,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R010 Design tasks",
+      "index_references_original": [
+        "R010"
+      ],
+      "canonical_source_candidates": [
+        "R010"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-09-002",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 17,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R165 Description",
+      "index_references_original": [
+        "R165"
+      ],
+      "canonical_source_candidates": [
+        "R165"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-09-003",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 18,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R010 Run session; R165",
+      "index_references_original": [
+        "R010",
+        "R165"
+      ],
+      "canonical_source_candidates": [
+        "R010",
+        "R165"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-10-001",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 19,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "R010 when; CL-HF-07-002/005",
+      "index_references_original": [
+        "R010",
+        "CL-HF-07-002"
+      ],
+      "canonical_source_candidates": [
+        "R010"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-10-002",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 20,
+      "source_blob": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "inferred",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "CL-HF-07-003/005; R140",
+      "index_references_original": [
+        "CL-HF-07-003",
+        "R140"
+      ],
+      "canonical_source_candidates": [
+        "R140"
+      ],
+      "local_aliases": [],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-11-001",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 18,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S07 Form hypothesis; S08 taxonomy",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R263",
+        "R264"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S07",
+          "ids": [
+            "R263"
+          ],
+          "scope": "UR2"
+        },
+        {
+          "alias": "UR2-S08",
+          "ids": [
+            "R264"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-11-002",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 19,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S07 randomization; S09 telemetry; S10 abstract only",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R263",
+        "R265",
+        "R266"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S07",
+          "ids": [
+            "R263"
+          ],
+          "scope": "UR2"
+        },
+        {
+          "alias": "UR2-S09",
+          "ids": [
+            "R265"
+          ],
+          "scope": "UR2"
+        },
+        {
+          "alias": "UR2-S10",
+          "ids": [
+            "R266"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-11-003",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 20,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S08 data quality; S09 imbalance",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R264",
+        "R265"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S08",
+          "ids": [
+            "R264"
+          ],
+          "scope": "UR2"
+        },
+        {
+          "alias": "UR2-S09",
+          "ids": [
+            "R265"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    },
+    {
+      "id": "CL-UR-11-004",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 21,
+      "source_blob": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+      "approval_status": "in_review",
+      "epistemic_status_original": "verified",
+      "claim_type_original": "professional_guidance",
+      "claim_type_canonical": "professional_guidance",
+      "type_status": "literal",
+      "confidence_original": "moderate",
+      "confidence_label": "moderate",
+      "confidence_qualifier": null,
+      "confidence_status": "documented_not_reappraised",
+      "source_locator_original": "S08 Measure early and often",
+      "index_references_original": [],
+      "canonical_source_candidates": [
+        "R264"
+      ],
+      "local_aliases": [
+        {
+          "alias": "UR2-S08",
+          "ids": [
+            "R264"
+          ],
+          "scope": "UR2"
+        }
+      ],
+      "unregistered_ids": [],
+      "external_access": "not_checked",
+      "notes": []
+    }
+  ]
+}
