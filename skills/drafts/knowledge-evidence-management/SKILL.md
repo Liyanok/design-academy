@@ -2,7 +2,7 @@
 name: knowledge-evidence-management
 description: "Verify UX/UI, product design and learning-science claims, retrieve traceable Design Academy knowledge, appraise sources and rights, reconcile conflicting evidence, and maintain knowledge records. Use for professional research, disputed or consequential claims, evidence gaps, stale references, source reviews and knowledge handoffs; support other Skills without taking over their deliverables."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Reuse the existing brief. Establish the question/claim, audience, task/context, 
 - Extended: causal, numeric, contested or high-consequence accessibility, ethics, privacy or learning claims; seek contrary evidence, methods, uncertainty, applicability and alternatives. Official normative text can establish its own requirement; no arbitrary source quotas.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. When supporting another deliverable, return only the requested scoped evidence and limits. Use the optional metadata audit overlays only when their recorded blobs match current originals; undocumented confidence is unknown, and candidate aliases are not validated evidence.
+
 Assume repository access, not an installed or self-contained runtime. Read current [AGENTS.md](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md) and the relevant artifact. Follow [DA-006](../../../docs/decisions/DA-006-standards-and-research.md), [research policy](../../../docs/standards/knowledge-management-policy.md), [quality gates](../../../docs/standards/quality-checklist.md) and [retrieval contract](../../../knowledge/index/README.md).
 Use [task routes](../../../knowledge/index/task-routes.json) RT-09/12, UR-02/06, X-05 and topic-specific clusters; UR-11 for causal interpretation; X-01/06 where relevant. Read [map](../../../knowledge/knowledge-map.md), [cluster index](../../../knowledge/index/clusters.json), relevant claim shard ([01](../../../knowledge/index/claims-01.json), [02](../../../knowledge/index/claims-02.json)), [source registry](../../../sources/registry.md) and [aliases](../../../sources/alias-reconciliation.md). Registry YAML is canonical; Markdown and JSON indices are derived. Read original KB/CL and source locators, not index metadata alone. Line numbers are hints; search durable IDs. All in_review claims are provisional even if verified; no approval promotion, invented metadata or assumption that a missing lexical reference means no evidence. See [review protocol](references/review-protocol.md). For pilot M01-U02 consult current actual artifacts and [KB-01](../../../docs/handoffs/KB-01-pilot-claims.md).
 
