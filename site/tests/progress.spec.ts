@@ -1,3 +1,4 @@
+import {KEY_V2} from '../src/progress/storage-v2'
 import {test,expect} from '@playwright/test'
 import {emptyProgress,parseProgress,setActivity,summarize} from '../src/progress/model'
 import {KEY,loadProgress,saveProgress} from '../src/progress/storage'
@@ -37,9 +38,9 @@ test('explicit self-reported completion persists after reload',async({page})=>{
 })
 test('corrupt local record is not silently overwritten',async({page})=>{
  await page.goto('/#/path/demo/lesson')
- await page.evaluate(k=>localStorage.setItem(k,'broken'),KEY)
+ await page.evaluate(k=>localStorage.setItem(k,'broken'),KEY_V2)
  await page.reload()
  await expect(page.getByText('לא ניתן לקרוא את ההתקדמות. הנתונים לא שונו.')).toBeVisible()
  await expect(page.getByRole('button',{name:'סימון השלמת פעילות'})).toBeDisabled()
- expect(await page.evaluate(k=>localStorage.getItem(k),KEY)).toBe('broken')
+ expect(await page.evaluate(k=>localStorage.getItem(k),KEY_V2)).toBe('broken')
 })
