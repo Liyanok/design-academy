@@ -171,3 +171,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 KB-INDEX-01 (2026-12-09): file-based retrieval index implementation proposal under DA-006; original knowledge and approvals unchanged. Seven proposed slugs and 12 routing profiles are draft implementation details, not new approved architecture, paid dependency or activated Skill. [Verification](docs/research/KB-INDEX-01.md).
+
+
+- Workstream 01 SKILL-KEM-01 (2026-12-09): proposed draft Skill directory and shared-repo references under DA-006, first v0.1.0 candidate, no new approved architecture/activation or claim promotion. [Structural review](docs/research/SKILL-KEM-01.md). Runtime validation, Evals, human review and owner approval pending.
