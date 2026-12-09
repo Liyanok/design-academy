@@ -162,3 +162,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 06 proposal (2026-12-09): [practice pattern library v0.1](docs/practice-pattern-library.md) expands existing PT-01–16 with candidate briefs, evidence, criteria, feedback and transfer variants, not new canonical templates, activities, gates or curriculum. Eight families are authoring organization only. Specific timings/anchors remain proposals, not approved assessment thresholds or site navigation. No new decision approval.
+
+
+- Workstream 05 (2026-12-09): modular learner-view draft + five static HTML illustrations created under existing D15/D22/D23. Temporary editorial format, not approved technical stack or release. Single HTML assembly unsuccessful; independent QA and source/assessment gates open. [Review](content/drafts/M01-U02/review.md).
