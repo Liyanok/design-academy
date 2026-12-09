@@ -313,3 +313,7 @@ Markdown bootstrap 48397705651 passed 8/8; record pushed renderer and lock at 01
 
 ## Workstream 09 — backup and recovery candidate (2026-12-09)
 Local progress CI 48398456212 passed 12/12. Demo JSON backup v1, size/version/scope validation, preview counts, explicit replacement/cancel, export and corrupt-record recovery implemented through 8b650c9. Stale preview protection and negative/browser tests added. CI 48399239601 pending. Manual backup only; no encryption, atomic concurrency guarantee, real learner data or deployment. Feedback/competency/recognition/goals remain unimplemented.
+
+
+## Workstream 09 — learning evidence domain candidate (2026-12-09)
+Backup/recovery CI 48399239601 passed 16/16. Added independent feedback, reported external mentor competency and explicit demo artifact recognition domain functions and tests through ad40c1c. Not connected to UI/storage; v1 backup unchanged. Real rules, assessment calibration, goal persistence and schema migration/backup compatibility require coordination. New CI pending; no merge/deployment.
