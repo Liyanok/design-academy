@@ -172,3 +172,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 10 — QA setup (2026-12-09)
 - [QA infrastructure](docs/qa/README.md) created; [initial bounded review](docs/qa/review-reports/QA-R01.md) and [register](docs/qa/findings-register.md): two suspected P1 risks, one P2 improvement, no confirmed defects in reviewed scope. Pilot gates remain unresolved; next inspect actual draft content and assessment, pilot claims and rights. No automatic cross-chat delivery or release approval.
+
+
+## Workstream 01 — RB-CW-KM-01 / KM-07 cross-review (2026-12-09)
+- [Batch](docs/research/RB-CW-KM-01.md) and [audit](docs/research/KM-07-cross-review.md): 25 unique CL, nine KB drafts, 15 source review rows (14 canonical incl. R187 failed PDF reopen, one candidate). All CW clusters represented; 91/91 overall draft coverage based on previous 82/91 snapshot, not yet full inventory re-count. System truth, scope, recovery and accessible writing cross-linked with CX/AX; Hebrew options are testable proposals, not final voice or language policy. All in_review. Exact pilot P01 evidence and rights review remains a priority; full inventory, retrieval index, skill drafts and evals next. No approved new decisions, curriculum change or installed skills.
