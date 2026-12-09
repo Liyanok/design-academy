@@ -17,6 +17,7 @@
 - [סטטוס](PROJECT_STATUS.md)
 - [יומן תהליך וקייס סטאדי](PROJECT_JOURNAL.md)
 - [הנחיות AI](AGENTS.md)
+- [Skills ובסיס ידע — מסמך העברה לעבודה עם טיוטות](docs/handoffs/SKILL-01-draft-use.md) (in_review; לא התקנה או אישור שימוש סופי).
 - [מפת אחריות ותיאום](docs/workstreams.md)
 - [תקציר ארכיטקטורת ידע](docs/knowledge-architecture.md)
 - [מפת הידע המאושרת](knowledge/knowledge-map.md)
