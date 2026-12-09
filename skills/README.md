@@ -7,7 +7,7 @@ Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL
 | UX & Product Design | [SKILL.md](drafts/ux-product-design/SKILL.md) | v0.1.0 in_review |
 | UI & Design Systems | [SKILL.md](drafts/ui-design-systems/SKILL.md) | v0.1.0 in_review |
 | Design & Content Review | [SKILL.md](drafts/design-content-review/SKILL.md) | v0.1.0 in_review |
-| Curriculum Design | — | not_started |
+| Curriculum Design | [SKILL.md](drafts/curriculum-design/SKILL.md) | v0.1.0 in_review |
 | Learning Content Design | — | not_started |
 | Practice & Assessment | — | not_started |
 [Knowledge index](../knowledge/index/README.md) · [Architecture](../docs/knowledge-architecture.md) · [Quality gates](../docs/standards/quality-checklist.md) · [KEM candidate Evals](../evals/test-cases/knowledge-evidence-management-v0.1.md) (not run).
@@ -17,3 +17,5 @@ Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL
 [UIDS candidate Evals](../evals/test-cases/ui-design-systems-v0.1.md) (not run).
 
 [DCR candidate Evals](../evals/test-cases/design-content-review-v0.1.md) (not run).
+
+[CUR candidate Evals](../evals/test-cases/curriculum-design-v0.1.md) (not run).
