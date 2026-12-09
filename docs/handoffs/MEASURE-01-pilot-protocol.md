@@ -1,8 +1,8 @@
 # MEASURE-01 — Formative pilot measurement protocol
-2026-12-09 | v0.1 | Workstream 11 | stage 4 proposed; stages 1–3 owner approved in chat. Not authorization to run.
+2026-12-09 | v0.2 | Workstream 11 | stages 1–4 owner approved in chat. Not authorization to run.
 Canonical [LEARN-01](LEARN-01-pilot.md), [ASSESS-01](ASSESS-01-pilot-readiness.md), [toolkit](../feedback-measurement-toolkit.md), [assessment](../assessment-pilot.md). No new gates, hours, competency scale, technology or publication approval.
 ## Scope
-Pilot A: learning/materials/delivery, standalone M01-U02 after M01-U01, 300 net minutes, CF3/S4/K1–2, no Figma or English competency. Pilot B (proposed): separate usability test once prototype/site available. Pilot C (proposed): integrated learning/site experience including gamification when implemented. Do not repeat identical assessment as fresh evidence. No website conclusions from standalone materials.
+Pilot A: learning/materials/delivery, standalone M01-U02 after M01-U01, 300 net minutes, CF3/S4/K1–2, no Figma or English competency. Pilot B: separate usability test once prototype/site available. Pilot C: integrated learning/site experience including gamification when implemented. Do not repeat identical assessment as fresh evidence. No website conclusions from standalone materials.
 ## Readiness
 P01 claim/source rights and access 01/03 in_review; P02 05/06 aligned in assessment scope, assembled package partial; P03 06/mentor calibration and matched conditions pending; P04 10 actual package critical QA unresolved; P05 owner/04/11 availability, prerequisite, private record, approved delivery format and explicit permission pending; P06 not_run. Recheck current canonical status before activation. P01–05 required; site/installed skills not prerequisites. Mentor calibration 25–35 min estimate from ASSESS-01 separate from learner time; not measured.
 ## Hypotheses (exploratory, not causal tests)
@@ -14,3 +14,5 @@ Mentor does not need continuous observation; mark unobserved periods as such. Re
 ## Private record and analysis
 Use approved local/private record; storage/retention/access approval belongs to owner P05, no new service. No individual results, artifacts, keys, identifiers or raw observations on public Git. Blank fields only here. Summarize criteria evidence, comparability, completion, time, help, blockers, self-report, revision and delayed retrieval. Keep observation, measure, self-report, hypothesis and recommendation distinct. Report missing data, denominator, context and version; no causal/general efficacy claim from one learner. Site metrics N/A if not tested.
 After unit: 11/04 review FM08/10, prioritize critical blockers, assign 01–10 owners, define verification with equivalent new task when relevant. 10 retests; 00/owner approves material changes. Follow-up after delayed evidence, then decide scale/revise/retest; no automatic expansion. Generalized approved process lessons only in PROJECT_JOURNAL.md. No actual findings or release claimed.
+
+Stage 4 approval is planning only. See [analysis and improvement workflow](../feedback-analysis-improvement.md) for proposed stages 5–6.
