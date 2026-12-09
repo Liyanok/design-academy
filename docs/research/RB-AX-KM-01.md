@@ -1,0 +1,4 @@
+# RB-AX-KM-01 — Accessibility & Internationalization
+2026-12-09 | Workstream 01 | targeted | in_review
+AX-01–11; 28 distinct CL, 11 draft KB entries, 20 review rows (19 canonical + one candidate). Reuses source intake RB-AX-01; prioritizes normative WCAG criteria and direct WAI/I18N guidance, not exhaustive standard reading. [Reviews](../../sources/reviews/RB-AX-KM-01.md) · [Evidence](../../knowledge/evidence/RB-AX-KM-01.md) · [KB](../../knowledge/accessibility/RB-AX-KM-01-knowledge.md) · [Cross-review](KM-06-cross-review.md).
+Choice: one integrated batch instead of arbitrary split, to cross-link visual, semantic, interaction, RTL and complex system behavior. Existing project AA target, Hebrew/RTL, Figma seat policy and curriculum unchanged. No new approved requirement, paid dependency or actual tests. No legal advice. All claims in_review; release blocked.
