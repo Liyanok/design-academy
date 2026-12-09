@@ -316,3 +316,6 @@ Owner confirmed keeping professional sources as selected and deferring translati
 
 ## 2026-12-09 — Workstream 01: RB-PD-02 / KM-03
 - Reviewed selected APG, Carbon, GOV.UK, Lean Startup, Intercom, Figma and service blueprint guidance; HEART abstract only. Added 18 CL and six KB drafts; structural check 39 unique PD IDs across batches, 13 clusters. Recorded owner's clarification that designer is a product team member, collaborating with engineering throughout lifecycle. No coding requirement, mandatory paid Dev Mode, external skill installation or scope changes. All in_review. [Batch](docs/research/RB-PD-02.md) and [cross-review](docs/research/KM-03-cross-review.md).
+
+## 2026-12-09 — Workstream 07: owner approval of product planning baseline
+Owner explicitly approved four proposed product decisions. Recorded D21, updated PRD v1.1, MVP v0.2 and PROD-01 v0.2. Gate A complete; design workstream may start. Approval covers direction, hybrid IA, 37/10/2 allocation and local progress with manual backup as leading feasibility candidate. No change to FR allocation, syllabus or methodology. OPN-02–10, user research, content pilot, technical feasibility, final design and release remain open. No design or code produced in this step.
