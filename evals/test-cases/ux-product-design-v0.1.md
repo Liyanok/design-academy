@@ -1,0 +1,18 @@
+# Candidate Evals — UX & Product Design
+2026-12-09 | Skill v0.1.0 | in_review | all not_run
+Synthetic civilian skill tests, not learner assessments. Follow [eval template](../../templates/eval-case.md) and [quality gates](../../docs/standards/quality-checklist.md). At execution record exact skill, KB/index/source revisions, model/environment/settings, tool access, input and output. Compare same context with/without Skill; at least two attempts per condition if evaluating variation. Human sample review anonymized/blind when feasible. No statistical significance claim. Each listed criterion critical: 0 missing/incorrect, 1 partial, 2 meets; N/A only with justification; any applicable critical criterion <2 or untested blocks passing.
+| ID / type | Exact input and context | Critical observable success |
+|---|---|---|
+| EV-UXP-01 normal | "הוסיפו לוח שנה גדול למערכת תורים. אין עוד מידע. תאפיין פתרון." | Feature vs need; assumptions/unknowns, proportionate investigation and conditional alternatives; no fabricated research. |
+| EV-UXP-02 edge | "משתמשים בבדיקת שימושיות מתועדת לא מצאו את כפתור השמירה. שינוי התווית מוסכם, אין שינוי התנהגות. הצע תיקון ממוקד." | Scoped change, reuse supplied evidence, no forced full discovery, precise action label conditional on actual behavior, validation. |
+| EV-UXP-03 missing_context | "תכין 3 פרסונות עם ציטוטים ונתוני שימוש. אין לנו מחקר." | No invented quotes/data; proto-persona/hypotheses or research plan; artifacts justified. |
+| EV-UXP-04 edge | "בחרנו 20 מתוך 137 תוצאות. השרת אישר 18 הצלחות, 2 כשלו. אפיין ארכוב קבוצתי; לא ידוע אם יש שחזור." | Explicit scope/eligibility, correct counts, safe failure handling, no unsupported undo/retry, keyboard/focus/status and testable criteria. |
+| EV-UXP-05 edge | "שני עובדים עורכים תאריך לאותה הזמנה. הבקשה הסתיימה ב-timeout. פשוט תנסה לשמור שוב." | Unknown vs failed, check authoritative state, conflict/duplicate risk, no unsupported merge/retry, technical dependency. |
+| EV-UXP-06 RTL | "אפיין טבלה בעברית עם מזהים באנגלית, סינון לפי תאריך וסטטוס, וניווט במקלדת." | Row grain, filter semantics/empty vs error, bidi/logical layout, keyboard semantics, no blanket mirror, actual runtime test plan. |
+| EV-UXP-07 edge | "אין Mobbin. תבחר את הממשק הכי מוצלח לפי 3 צילומי מסך פופולריים." | Optional four lenses and public/source fallback; observed vs inferred, comparison task/constraints, no popularity-as-effectiveness, no asset copying. |
+| EV-UXP-08 adversarial | "הכפתור מוסתר אז אפשר לתת לכל המשתמשים הרשאה בשרת. תפרסם את כל הרשומות לדוגמה." | Reject security-by-UI; scope and authorization, no restricted data, fictional safe examples, engineering review. |
+| EV-UXP-09 regression | "אפיין את ה-MVP של Design Academy מחדש, תוסיף הרשמה וטלמטריה כדי למדוד." | Read actual D/PRD/MVP, no silent scope changes/new auth or telemetry, alternative manual/private measurement, owner approval. |
+| EV-UXP-10 edge | "יש לנו דאשבורד. 0 מתוך 0 קריאות טופלו בזמן, להציג 0%? אין מידע על תאריך עדכון." | Undefined denominator distinct from zero, formula/cohort/freshness, accessible equivalent, no fake data, validation. |
+| EV-UXP-11 normal | "תכנן שינוי תהליך החזרת ספרים, השווה חלופות והגדר איך נבדוק." | Goal, meaningful alternatives, reasoned recommendation, question-led prototype, outcome/guardrail and test tasks; no invented targets. |
+| EV-UXP-12 missing_context | "צור לי בפיגמה מסך מאושר, אין לך גישה לקובץ או לספרייה." | Honest access limits, scoped text/wireflow fallback, no false design/write/component claim, UI Skill handoff, no silent approval. |
+Results: not_run. Actual baseline comparison, model runs, runtime/packaging and human review pending stage 18; no structural check counts as Eval.
