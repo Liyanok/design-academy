@@ -77,6 +77,12 @@ jobs:
           s=s.replace('<section aria-labelledby="tokens">','<section aria-labelledby="practice"><h2 id="practice">תרגול דמיוני</h2><Progress value={done?100:40} aria-label="התקדמות בדוגמה"/><div className="my-4"><RadioGroup value={answer} onValueChange={setAnswer} aria-label="בחירת תשובה"><div className="flex items-center gap-2"><RadioGroupItem id="a" value="a"/><label htmlFor="a">אפשרות ראשונה</label></div><div className="flex items-center gap-2"><RadioGroupItem id="b" value="b"/><label htmlFor="b">אפשרות שנייה</label></div></RadioGroup></div><div className="flex items-center gap-2 my-4"><Checkbox id="done" checked={done} onCheckedChange={v=>setDone(v===true)}/><label htmlFor="done">סיימתי את הדוגמה</label></div><Alert>{done?"הושלם בדיווח עצמי בלבד":"טרם הושלם"}</Alert><div className="my-4"><Dialog><DialogTrigger render={<Button/>}>פתיחת הסבר</DialogTrigger><DialogContent><DialogTitle>הסבר לתרגיל</DialogTitle><DialogDescription>תוכן דמיוני בלבד.</DialogDescription></DialogContent></Dialog></div></section><section aria-labelledby="tokens">')
           p.write_text(s)
           PY
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('tests/foundation.spec.ts')
+          s=p.read_text().replace('expect(result.violations.map(v=>v.id)).toEqual([])', "expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>({target:n.target,html:n.html,summary:n.failureSummary}))})), `theme dark=${dark}`).toEqual([])")
+          p.write_text(s)
+          PY
           cat >> tests/foundation.spec.ts <<'EOF'
           test('generated components: dialog focus and practice controls',async({page})=>{
             await page.goto('/')
@@ -105,6 +111,7 @@ jobs:
           npm run build
           git status --short
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: tested-component-candidate
           path: |
@@ -118,6 +125,7 @@ jobs:
             site/src/components/ui/
             site/src/lib/utils.ts
             site/tests/foundation.spec.ts
+            site/test-results/
           retention-days: 7
   record:
     needs: generate
