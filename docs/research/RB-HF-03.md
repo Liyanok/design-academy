@@ -1,0 +1,42 @@
+# RB-HF-03 — Decision making, error recovery, advanced human factors
+2026-12-09 | Workstream 01 | v0.1 | targeted | in_review | initial scoped research, not release.
+HF-08 (L2), HF-09 (L2), HF-10 (L3). Continues RB-HF-02, does not duplicate prior LS research. Goal: context-sensitive UI choices, error recovery and oversight in civilian systems. Search: choice overload meta-analysis; default effect; Hick HCI; slips mistakes; WCAG input assistance; situation awareness; human automation; Human-AI guidelines. Targeted, not systematic. Sources use provisional local aliases to avoid collisions with parallel registry updates; R022 is existing registry ID. All links public, some full text inaccessible. No source text/images redistributed; full rights review pending.
+
+## Source reviews
+| Alias | Source / section | Review depth | limitations |
+|---|---|---|---|
+| HF3-S01 | [Scheibehenne et al. 2010](https://doi.org/10.1086/651235), [repository abstract](https://doi.org/10.5451/unibas-ep48789) | abstract | 63 conditions/50 experiments; mean near zero, substantial heterogeneity; not an interface menu study |
+| HF3-S02 | [Chernev et al. 2015](https://doi.org/10.1016/j.jcps.2014.08.002), Abstract | abstract | 99 observations, moderators; overlap with prior consumer research, not independent replication |
+| HF3-S03 | [Jachimowicz et al. 2019](https://doi.org/10.1017/bpp.2018.43), abstract and search excerpts | screened | defaults influence choices with variation; not evidence of welfare or consent |
+| HF3-S04 | [How Relevant is Hick's Law for HCI? CHI 2020](https://doi.org/10.1145/3313831.3376878), Abstract | screened | critique of extrapolation from reaction time; full argument pending |
+| HF3-S05 | [NN/g Slips](https://www.nngroup.com/articles/slips/), Two Types, General Guidelines, Constraints | section_reviewed | professional guidance based on Norman; not controlled comparison |
+| HF3-S06 | [NN/g Mistakes](https://www.nngroup.com/articles/user-mistakes/), Preventing Both, Undo, Warnings | section_reviewed | shares Norman basis with S05, not independent empirical replication |
+| R022 | [WCAG 2.2, 2024-12-12](https://www.w3.org/TR/2024/REC-WCAG22-20241212/), SC 3.3.1/3.3.3/3.3.4 with [Understanding 3.3.1](https://www.w3.org/WAI/WCAG22/Understanding/error-identification) and [3.3.4](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html) | section_reviewed | normative criteria separate from informative docs; not legal advice or compliance certification |
+| HF3-S07 | [Endsley 1995](https://doi.org/10.1518/001872095779049543), abstract | screened | theoretical model, access blocked; no full-text verification |
+| HF3-S08 | [Parasuraman et al. 2000](https://doi.org/10.1109/3468.844354), abstract/index | screened | framework, not validation of any specific automation level |
+| HF3-S09 | [Microsoft Research Human-AI guidelines](https://www.microsoft.com/en-us/research/articles/guidelines-for-human-ai-interaction-eighteen-best-practices-for-human-centered-ai-design/), When Wrong, Over Time | section_reviewed | expert-oriented summary, primary CHI paper not read; not proof of effectiveness in any specific UI |
+
+## Evidence records (draft, all in_review; local candidate IDs pending registry reconciliation)
+| Claim ID | Type / epistemic / confidence | Atomic claim and reference | Limitation |
+|---|---|---|---|
+| CL-HF-08-001 | empirical_finding / inferred / low | Large assortments do not uniformly produce choice overload (S01/S02 abstracts). | Different moderators, overlapping data; full methods required. |
+| CL-HF-08-002 | hypothesis / hypothesis / low | Grouping and filters may help when choices are hard to distinguish (S02/S04 indirect). | Test time, accuracy and task completion; not a universal menu size. |
+| CL-HF-08-003 | empirical_finding / inferred / low | Preselected options may influence choices (S03 abstract). | Do not treat default selection as informed preference. |
+| CL-HF-09-001 | professional_guidance / verified / moderate | Execution errors differ from errors of intention or understanding (S05 Two Types). | Categories may overlap; diagnose rather than blame. |
+| CL-HF-09-002 | professional_guidance / verified / moderate | Reversible actions can reduce the cost of accidental actions (S06 Support Undo). | Depends on actual restoration, scope, dependencies and latency. |
+| CL-HF-09-003 | professional_guidance / verified / moderate | Excessive confirmation dialogs can reduce their usefulness (S06 Preventing Both). | Guidance, not quantified effect; risk-based choice. |
+| CL-HF-09-004 | normative_requirement / verified / high | WCAG 2.2 SC 3.3.1 requires detected input errors to be identified and described in text. | Applies to automatically detected input errors; no guarantee of complete accessibility. |
+| CL-HF-09-005 | normative_requirement / verified / high | For transactions/submissions in SC 3.3.4 scope, at least one specified safeguard is required: reversibility, checking with correction, or review/confirmation/correction opportunity. | Scope includes legal/financial, user-controllable stored data modification/deletion, and test submission; not a blanket modal requirement. |
+| CL-HF-10-001 | context_pattern / hypothesis / low | A dynamic-system display could distinguish current state, interpretation and next possible state (S07 theoretical candidate). | Need full source and empirical task validation; projection should disclose uncertainty. |
+| CL-HF-10-002 | professional_guidance / verified / moderate | Users should be able to reject or correct unwanted AI output (S09 When Wrong). | Expert-derived guidance, not proof in target domain. |
+
+## Draft knowledge synthesis
+### KB-HF-08-01 — Decision making & biases (L2)
+Related: CL-HF-08-001–003, HF-04, PD-08, CX-04, X-01. Decision support means making meaningful differences visible, not blindly minimizing choices. A fictional library catalogue can keep complete filters available while showing useful categories and clear selected filters. Compare grouping versus hiding; evaluate findability, correct selection, perceived effort and time. Neutral default for consequential optional choices; disclose preselection and enable modification. No magic number of options, no misuse of Hick's law as evidence that every menu must be short. Evidence remains low for target adaptation; defaults/ethics and full primary articles pending.
+### KB-HF-09-01 — Error prevention & recovery (L2)
+Related: CL-HF-09-001–005, AX-03/05, CW-04/05, PD-09. Ask whether a user misunderstood the state or performed the wrong action; choose prevention, feedback, recovery in proportion to severity. Fictional library inventory: accidental archive can be undone if restoration truly works; removal of a record with dependencies may require review with scope and consequences. If invalid date detected, name field and describe problem in text, not color alone. Check recovery, keyboard/focus and status feedback; no blanket rule that every deletion needs a dialog or undo. Do not claim WCAG conformity from a single pattern. 
+### KB-HF-10-01 — Advanced human factors (L3)
+Related: CL-HF-10-001/002, CX-08/11, X-03. Distinguish observed state, inferred meaning, proposed next action. Fictional municipal service dashboard: show status freshness and source, separate system suggestion from user approval; allow correction/rejection of AI-generated classifications. Assess stale data, misleading forecasts, automation failure and ability to resume manual flow. This is an advanced candidate, not required beginner theory. No universal level of automation. Situation awareness and automation frameworks require full-text review before teaching as established evidence.
+
+## QA / handoff
+Gate A: source locations/depth and claim distinctions documented, two normative criteria cross-checked; no full systematic review, risk-of-bias, rights, retraction check or global YAML updates. Gate B: examples original civilian; no human review; HF-08/10 remain especially provisional. C not applicable; D limited planning only. No external Skill execution/adoption, no new purchases, no syllabus changes. Workstream 03 to reconcile HF3-S01–09 and LS-S01/02 with current registry; migrate claim/KB drafts into separate canonical files after review. Next: complete HF critical gaps and pilot HF-02/07/PD-01 validation, then UR/PD prioritized by pilot dependencies. Do not report complete or approved HF coverage.
