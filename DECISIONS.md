@@ -138,3 +138,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 06 proposal (2026-12-09): [self-assessment, deterministic checks and AI feedback v0.1](docs/assessment-feedback-model.md) operationalizes existing AS/SL, FR-22–33 and D24. Optional manual AI only; R1 single-select/true-false, no open semantic scoring or automatic competence. Candidate recognition ACH01–03, task-specific support conditions and feedback/reassessment rules for 04/07 review; no approved new decision, scope, threshold or technology.
+
+
+- Workstream 05 (2026-12-09): initial three-lesson M01-U02 draft with unit glossary/sequence and author review completed under existing D15/D22/D23; no new approved decision, source/assessment approval or release. [Unit](content/drafts/M01-U02/README.md).
