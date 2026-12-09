@@ -111,3 +111,5 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-FIG-01 (2026-12-09)
 - Registry v0.16: 223 R records at commit, 20 new screened and R039 revisited. [Review](sources/reviews/RB-FIG-01.md): official Figma beginner curriculum, layout, components, variables, prototype/handoff and Starter limitations; existing unit reference mapping, no new required hours or subscription. Documentation only, no account/course/feature tests. Next AI in design and source-alias reconciliation/registry QA.
+
+- Workstream 07 (2026-12-09): [Gamification & engagement v0.1](docs/product-gamification.md) proposed following owner interest. Seven candidate mechanisms; reuse existing FR and manual pedagogy, limited recognition/optional goal field require scope approval and feasibility. D21 unchanged; D22–D23 reflected. No pilot or new implementation.
