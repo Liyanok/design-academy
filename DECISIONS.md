@@ -108,3 +108,6 @@ D21 supersedes earlier pending-approval notes for these four product decisions o
 
 
 - Workstream 03 RB-AI-01 (2026-12-09): source intake under D03/D05/D13/D15/DA-006; AI remains cross-cutting with independent assessment unchanged. No new approved tool, AI feature integration, procurement, or syllabus decision. [Review](sources/reviews/RB-AI-01.md).
+
+
+- Workstream 06 proposal (2026-12-09): [M01-U02 assessment draft v0.1](docs/assessment-pilot.md), R01–04 core anchors and local ≥2 candidate for calibration, no new gate or curriculum change. Private diagnostic/post variants and mentor keys excluded from public Git history. Owner/mentor review pending; no new approved decision.
