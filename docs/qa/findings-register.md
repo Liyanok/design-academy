@@ -2,12 +2,12 @@
 2026-12-09 | Initial bounded review. See [QA-R01](review-reports/QA-R01.md).
 | ID | Type | Severity | Finding | Owner | Status |
 |---|---|---|---|---|---|
-| QA-0001 | Suspected | P1 | Diagnostic/post differences may undermine interpretation of gain | 06 + 04 | Planning mitigation found; verify actual tasks and calibration |
+| QA-0001 | Suspected | P1 | Diagnostic/post differences may undermine interpretation of gain | 06 + 04 | Planning mitigation verified v0.3; private tasks/calibration pending |
 | QA-0002 | Improvement | P2 | Current status summary contains historical statements without clear snapshot boundary | 00 | Open; reconcile current summary |
 | QA-0003 | Suspected | P1 | 300h plan has no external reserve; feasibility unmeasured | 02 + 04 | Open; pilot and early module timing |
-| QA-0004 | Suspected | P1 | Text-only representations may weaken interface analysis transfer | 05 + 06 | Open |
-| QA-0005 | Improvement | P2 | Consider earlier meaningful practice | 04 + 05 + 06 | Open |
-| QA-0006 | Confirmed | P1 | Clean learner package not yet assembled (known draft gap) | 05 + 09 | Open |
+| QA-0004 | Suspected | P1 | Text-only representations may weaken interface analysis transfer | 05 + 06 | Closed (scoped visual assets verified; P04 pending) |
+| QA-0005 | Improvement | P2 | Consider earlier meaningful practice | 04 + 05 + 06 | Rationale reviewed; timing/checks pending |
+| QA-0006 | Confirmed | P1 | Clean learner package not yet assembled (known draft gap) | 05 + 09 | Closed (scoped separation verified; final delivery P04/QA-0023 pending) |
 | QA-0007 | Improvement | P2 | Include opportunity framing at appropriate scope | 01 + 05 | Open |
 | QA-0008 | Suspected | P1 | Heterogeneous claim metadata and 91 null parsed confidence values | 01 | Open; inspect originals before normalization |
 | QA-0009 | Suspected | P2 | 22 claims lack lexical source references in index | 01 + 03 | Open; original-row locator check |
@@ -24,5 +24,6 @@
 | QA-0020 | Suspected | P1 | Local persistence recovery and backup freshness untested | 07 + 09 | Open |
 | QA-0021 | Improvement | P2 | Recognition identity across rule versions | 07 + 06 + 09 | Open |
 | QA-0022 | Suspected | P1 | MVP implementation effort and end-to-end slice unvalidated | 07 + 09 | Open |
+| QA-0023 | Suspected | P2 | Modular learner package delivery/navigation untested | 05 + 09 | Open |
 
-See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). No release approval. Findings recorded for owners, not automatically delivered.
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). No release approval. Findings recorded for owners, not automatically delivered.
