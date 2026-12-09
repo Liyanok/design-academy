@@ -241,3 +241,7 @@ Stages 1–6 planning approved; [longitudinal measurement and retrospective](doc
 
 ## Workstream 11 — planning closure (2026-12-09)
 All eight planning stages approved; toolkit, MEASURE-01, analysis/improvement and longitudinal/retrospective plans are the reference set. Actual analysis awaits evidence. P01–P05 must be resolved under LEARN-01 before P06; mentor calibration, private storage/access/retention approval and explicit run permission remain unverified. No new planning dependency on other workstreams; next action is final readiness review, not additional methodology. No measured outcomes.
+
+
+## Workstream 10 — current QA checkpoint (2026-12-09)
+[QA-R02–R08](docs/qa/review-reports/) and [register](docs/qa/findings-register.md): 28 total findings, 2 scoped closures (QA-0004/0006), 26 open. Initial content, knowledge, curriculum, product and technical reviews completed in bounded scope. [QA-R08](docs/qa/review-reports/QA-R08.md) consolidates P01–05 evidence requests; P06 not run. Prioritize final claim/rights approval, learner delivery package and human calibration in parallel; then actual package QA and owner run permission. Site CI initial success and later component bootstrap failure recorded in QA-R07; site not a pilot prerequisite. No new release approval.
