@@ -230,3 +230,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 QUAL-01 (2026-12-09): owner accepted proceeding with qualitative review after Cloud blocker. [Documentary walkthrough](evals/results/qualitative-pilot-walkthrough-01.md) and [fresh-chat protocol](evals/protocols/qualitative-chat-v0.1.md) distinguish manual application from independent qualitative samples and controlled/native Evals. No replacement of Gate C, change to approved lesson/assessment or Skill activation. Actual fresh-chat results pending.
+
+
+- Workstream 01 SKILL-REV-01 (2026-12-09): seven v0.1.1 draft revisions link proposed coordination contract and unify bounded retrieval and missing-repo fallback. [Revision evidence](docs/research/SKILL-REV-01.md). Original v0.1.0 experiment inputs preserved, no new approval, runtime adoption, behavioral verification or gate change; limited draft-use handoff proposed next.
