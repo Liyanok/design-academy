@@ -1,11 +1,10 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.18'
+version: '0.19'
 date: '2026-12-09'
 status: approved_inventory
-knowledge_map: DA-004 v0.1 approved
-note: screened = מקור אותר ונבדקה התאמה ראשונית על סמך דף או תוצאת חיפוש; לא אימות ברמת הטענה. אין אישור הפצה של
-  מקור.
+knowledge_map: DA-004 v0.2 approved
+note: Approved inventory structure, not approved individual sources or claims. Screened includes partial/abstract reviews; review_depth preserves actual extent. Missing metadata is explicitly unknown; reuse rights are separate.
 priorities:
   P0: נדרש לבניית סילבוס ותשתית
   P1: לסקירה לפני שימוש בנושא
@@ -181,10 +180,17 @@ sources:
   limitations: מסגרת בריטית מקצועית, לא רף חובה למתחיל בישראל
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: occupation_profile_KSBs_selected_duties
+  review_depth: "occupation_profile_KSBs_selected_duties; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R003
   parent_source: S04
   title: The Definition of User Experience (UX)
@@ -250,6 +256,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R006
   parent_source: S04
   title: When to Use Which User-Experience Research Methods
@@ -270,6 +283,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R007
   parent_source: S05
   title: Plan a round of user research
@@ -287,6 +307,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R008
   parent_source: S05
   title: Using in-depth interviews
@@ -303,6 +330,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R009
   parent_source: S05
   title: Getting informed consent for user research
@@ -320,6 +354,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R010
   parent_source: S05
   title: Using moderated usability testing
@@ -337,6 +378,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R011
   parent_source: S04
   title: 'Heuristic Evaluations: How to Conduct'
@@ -354,6 +402,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R012
   parent_source: S07
   title: Framework for Innovation
@@ -398,6 +453,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R014
   parent_source: S06
   title: How to set performance metrics for your service
@@ -416,6 +478,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R015
   parent_source: S04
   title: 5 Principles of Visual Design in UX
@@ -435,6 +504,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: selected_sections; hierarchy examples; not_full_text
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R016
   parent_source: S04
   title: 8 Design Guidelines for Complex Applications
@@ -454,6 +530,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: selected_sections; plateau and expert use, conclusion; not_full_text
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R017
   parent_source: S04
   title: 'Application Complexity: A 5-Layer Framework'
@@ -472,6 +555,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: selected_sections; five-layer framework and conclusion; not_full_text
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R018
   parent_source: S13
   title: Data table – Guidelines
@@ -490,6 +580,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: selected_sections; table density and placement, sorting and batch actions; not_full_text
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R019
   parent_source: S09
   title: Data visualization – Overview
@@ -506,6 +603,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R020
   parent_source: S08
   title: Table
@@ -525,6 +629,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R021
   parent_source: S08
   title: Form
@@ -543,6 +654,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R022
   parent_source: S14
   title: Web Content Accessibility Guidelines (WCAG) 2.2
@@ -566,6 +684,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: selected_WCAG_2_2_criteria_1_4_1_1_4_3_1_4_12_heading_previous_batch;_2_4_11_and_2_5_8_with_exceptions_current_batch;_not_full_standard
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R023
   parent_source: S15
   title: ARIA Authoring Practices Guide
@@ -585,6 +710,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: APG_intro_non_normative_status_and_linked_patterns_grid_dialog_readme;_not_full_guide
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R024
   parent_source: S14
   title: Evaluating Web Accessibility Overview
@@ -601,6 +733,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: indexed_excerpt_on_limits_of_automated_tools;_not_full_page
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R025
   parent_source: S16
   title: Structural markup and right-to-left text in HTML
@@ -618,6 +757,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: opened_page_intro_on_structural_direction;_not_full_article
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R026
   parent_source: S16
   title: Inline markup and bidirectional text in HTML
@@ -635,6 +781,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: opened_page_intro_on_mixed_direction_inline_text;_not_full_article
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R027
   parent_source: null
   title: המדריך לאפיון השפה הממשלתית
@@ -653,6 +806,13 @@ sources:
   review_date: '2026-12-09'
   review_depth: landing_page_opened; linked_pdf_candidate_separately_registered
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R028
   parent_source: null
   title: איך לכתוב שירות דיגיטלי ציבורי
@@ -672,6 +832,13 @@ sources:
   review_date: '2026-12-09'
   review_depth: indexed_course_description_only; direct_open_failed
   priority: P2
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R029
   parent_source: S06
   title: Use clear language
@@ -690,6 +857,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R030
   parent_source: S12
   title: Error message
@@ -708,6 +882,13 @@ sources:
   review_date: '2026-12-09'
   review_depth: selected_label_error_pair_examples; not_full_page
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R031
   parent_source: S20
   title: Learning Principles
@@ -728,6 +909,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: complete_public_summary_page
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R032
   parent_source: S21
   title: Learning Objectives
@@ -745,6 +933,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: complete_public_guidance_page
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R033
   parent_source: S21
   title: Align Assessments, Objectives, Instructional Strategies
@@ -762,6 +957,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: complete_public_guidance_page
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R034
   parent_source: S21
   title: Creating and Using Rubrics
@@ -775,10 +977,17 @@ sources:
   limitations: דורש תיקוף וכיול למטלות עיצוב
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: definition_benefits_and_example_index; linked_rubrics_not_reviewed
+  review_depth: "definition_benefits_and_example_index; linked_rubrics_not_reviewed; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R035
   parent_source: null
   title: Teaching the science of learning
@@ -793,10 +1002,17 @@ sources:
   limitations: לא כל אסטרטגיה יעילה באותה מידה בכל הקשר; לבחון העברה לעיצוב
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: spacing_interleaving_retrieval_sections
+  review_depth: "spacing_interleaving_retrieval_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R036
   parent_source: null
   title: A Meta-Analysis of Ten Learning Techniques
@@ -810,10 +1026,17 @@ sources:
   limitations: תוצאות משתנות לפי חומר ומשימת הערכה; אין להסיק לו״ז קבוע
   access: public_web; no_new_purchase_identified
   license: link_only; reuse_not_authorized
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: methods_results_discussion; critical_appraisal_partial
+  review_depth: "methods_results_discussion; critical_appraisal_partial; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R037
   parent_source: S22
   title: Organizing Instruction and Study to Improve Student Learning
@@ -832,6 +1055,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: official_recommendations_page_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R038
   parent_source: S23
   title: Universal Design for Learning Guidelines
@@ -845,10 +1075,17 @@ sources:
   limitations: לא הוכחה שכל בחירה משפרת למידה; לא תיאוריית סגנונות למידה
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: UDL_3_0_guideline_index_and_evidence_overview
+  review_depth: "UDL_3_0_guideline_index_and_evidence_overview; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R039
   parent_source: S17
   title: Guide to auto layout in Figma
@@ -867,6 +1104,13 @@ sources:
   review_date: '2026-12-09'
   review_depth: selected_Hug_Fill_Fixed_min_max_Ignore_auto_layout_nesting_sections; not_full_article
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R040
   parent_source: S04
   title: 'Card Sorting: Uncover Users’ Mental Models'
@@ -884,6 +1128,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R041
   parent_source: S05
   title: Managing user research data and participant privacy
@@ -901,6 +1152,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R042
   parent_source: S04
   title: 'Qualitative User-Research Methods: An Overview'
@@ -918,6 +1176,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R043
   parent_source: S04
   title: 'Quantitative User-Research Methodologies: An Overview'
@@ -935,6 +1200,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R044
   parent_source: S12
   title: Patterns
@@ -953,6 +1225,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_listing_or_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R045
   parent_source: S06
   title: Understand users and their needs
@@ -996,6 +1275,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R047
   parent_source: S06
   title: Using performance data to improve your service
@@ -1012,6 +1298,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R048
   parent_source: null
   title: Signifiers, not affordances
@@ -1024,10 +1317,17 @@ sources:
   limitations: מאמר מושגי, לא ניסוי מבוקר
   access: public_web; no_new_purchase_identified
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: "author essay lines 59–77; definition and limits of signals"
+  review_depth: "author essay lines 59–77; definition and limits of signals; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R049
   parent_source: S04
   title: UX Research Cheat Sheet
@@ -1045,6 +1345,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R050
   parent_source: S06
   title: Writing user stories
@@ -1063,6 +1370,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R051
   parent_source: S06
   title: Deciding on priorities
@@ -1079,6 +1393,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R052
   parent_source: S04
   title: Design Systems 101
@@ -1097,6 +1418,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R053
   parent_source: S08
   title: Icons
@@ -1113,6 +1441,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: page_opened; headings on sizing, stroke, corners, visual correction; body review pending
   priority: P1
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-03-09"
 - id: R054
   parent_source: null
   title: Guidance for generative AI in education and research
@@ -1130,6 +1465,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: UNESCO_publication_overview_only; full_guidance_pending
   priority: P2
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R055
   parent_source: null
   title: Evaluating Sources
@@ -1148,6 +1490,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: public_page_or_search_excerpt; claim_level_review_pending
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R056
   parent_source: null
   title: "Cognitive Architecture and Instructional Design: 20 Years Later"
@@ -1161,10 +1510,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
   access: open_access
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: relevant_sections_only
+  review_depth: "relevant_sections_only; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R057
   parent_source: null
   title: "Cognitive-Load Theory: Methods to Manage Working Memory Load in the Learning of Complex Tasks"
@@ -1178,10 +1534,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
   access: open_access
   license: not_checked
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: relevant_sections_only
+  review_depth: "relevant_sections_only; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R058
   parent_source: null
   title: "Improving Students’ Learning With Effective Learning Techniques"
@@ -1195,10 +1558,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
   access: public_abstract_or_text_observed
   license: link_only; reuse_not_authorized
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: sections_8_4_8_5_9_1_9_5; full_article_pending
+  review_depth: "sections_8_4_8_5_9_1_9_5; full_article_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R059
   parent_source: null
   title: "Test-Enhanced Learning"
@@ -1215,6 +1585,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_index_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R060
   parent_source: null
   title: "Spacing Effects in Learning"
@@ -1231,6 +1608,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_index_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R061
   parent_source: null
   title: "Transfer of test-enhanced learning"
@@ -1243,10 +1627,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבים; ראו סקירת האצווה
   access: author_hosted_text; link_only
   license: link_only; reuse_not_authorized
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: author_pdf_abstract_inclusion_bias_moderators; full_article_pending
+  review_depth: "author_pdf_abstract_inclusion_bias_moderators; full_article_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R062
   parent_source: null
   title: "Retrieval Practice Consistently Benefits Student Learning"
@@ -1259,10 +1650,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
   access: author_hosted_text; link_only
   license: link_only; reuse_not_authorized
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_sections_and_methods
+  review_depth: "selected_sections_and_methods; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R063
   parent_source: null
   title: "When Problem Solving Followed by Instruction Works: Evidence for Productive Failure"
@@ -1275,10 +1673,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת מעצבים בעברית; ראו סקירת RB-LS-01
   access: public_full_text_observed
   license: link_only; reuse_not_authorized
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_sections_and_methods
+  review_depth: "selected_sections_and_methods; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R064
   parent_source: null
   title: "Transfer of Training: A Meta-Analytic Review"
@@ -1296,6 +1701,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R065
   parent_source: null
   title: "Similarity matters: A meta-analysis of interleaved learning and its moderators"
@@ -1312,6 +1724,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R066
   parent_source: null
   title: "Distributed practice in verbal recall tasks: A review and quantitative synthesis"
@@ -1328,6 +1747,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R067
   parent_source: null
   title: "Formative vs Summative Assessment"
@@ -1340,10 +1766,17 @@ sources:
   limitations: "הנחיות מוסדיות, לא אומדן השפעה"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R068
   parent_source: null
   title: "The Power of Feedback Revisited"
@@ -1356,10 +1789,17 @@ sources:
   limitations: "מחקרים חינוכיים, לא ישירות UX; השוואות מודרטורים אינן סיבתיות"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R069
   parent_source: null
   title: "Effects of Rubrics on Academic Performance, Self-Regulated Learning, and Self-Efficacy"
@@ -1374,10 +1814,17 @@ sources:
   limitations: "שונות גדולה ומעט מחקרים על ויסות עצמי ומסוגלות; אין הכללה ישירה לעיצוב"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R070
   parent_source: null
   title: "Focus on Formative Feedback"
@@ -1390,10 +1837,17 @@ sources:
   limitations: "סקירה נרטיבית ותיקה; אין כלל זמן אוניברסלי"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R071
   parent_source: null
   title: "A Critical Review of Research on Student Self-Assessment"
@@ -1407,10 +1861,17 @@ sources:
   limitations: "מחקרים הטרוגניים; אינה מוכיחה דיוק של ציון עצמי"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R072
   parent_source: null
   title: "Designing for authentic assessment: a scoping review"
@@ -1423,10 +1884,17 @@ sources:
   limitations: "מיפוי עיצובים, לא הערכת אפקטיביות; ללא הערכת איכות שיטות"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R073
   parent_source: null
   title: "Assessing 21st Century Skills: Measurement Considerations"
@@ -1439,10 +1907,17 @@ sources:
   limitations: "סיכום סדנה על מדידה; לא תקן ולא אימות של מחוון מקומי"
   access: public_html_sections_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_text_review_pending
+  review_depth: "selected_relevant_sections; full_text_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R074
   parent_source: null
   title: "The use of scoring rubrics: Reliability, validity and educational consequences"
@@ -1460,6 +1935,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R075
   parent_source: null
   title: "Introduction to Human-Computer Interaction — Chapter 33: Design processes"
@@ -1667,6 +2149,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: complete_short_guidance_page
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R084
   parent_source: null
   title: "Prior Knowledge Self-Assessments"
@@ -1680,10 +2169,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R085
   parent_source: null
   title: "Domain-specific prior knowledge and learning: A meta-analysis"
@@ -1701,6 +2197,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R086
   parent_source: null
   title: "Toward an understanding of when prior knowledge helps or hinders learning"
@@ -1714,10 +2217,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R087
   parent_source: null
   title: "What is an occupational standard?"
@@ -1730,10 +2240,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R088
   parent_source: null
   title: "A Review of Self-regulated Learning: Six Models and Four Directions for Research"
@@ -1746,10 +2263,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R089
   parent_source: null
   title: "Supporting Self-Regulated Learning in Distance Learning Contexts at Higher Education Level"
@@ -1763,10 +2287,17 @@ sources:
   limitations: אין ראיה ישירה להכשרת UX בעברית; ראו סקירת RB-LS-03
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R090
   parent_source: null
   title: "Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation"
@@ -1783,6 +2314,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R091
   parent_source: null
   title: "Learning Styles: Concepts and Evidence"
@@ -1800,6 +2338,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R092
   parent_source: null
   title: "Unraveling Challenges with the Implementation of Universal Design for Learning"
@@ -1816,6 +2361,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R093
   parent_source: null
   title: "Multimedia learning principles in different learning environments: a systematic review"
@@ -1829,10 +2381,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
   access: public_html_sections
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_review_pending
+  review_depth: "selected_relevant_sections; full_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R094
   parent_source: null
   title: "Improving instructional video design: A systematic review"
@@ -1849,6 +2408,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R095
   parent_source: null
   title: "Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis"
@@ -1865,6 +2431,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R096
   parent_source: null
   title: "Evaluate Training: Measuring Effectiveness"
@@ -1877,10 +2450,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
   access: public_html_sections
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_review_pending
+  review_depth: "selected_relevant_sections; full_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R097
   parent_source: null
   title: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
@@ -1893,10 +2473,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
   access: public_html_sections
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_review_pending
+  review_depth: "selected_relevant_sections; full_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R098
   parent_source: null
   title: "AI tutoring outperforms in-class active learning"
@@ -1909,10 +2496,17 @@ sources:
   limitations: אין אימות ישיר להכשרת מעצבי UX בעברית; ראו RB-LS-04
   access: public_html_sections
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections; full_review_pending
+  review_depth: "selected_relevant_sections; full_review_pending; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R099
   parent_source: null
   title: "Generative AI in computing education: A systematic review and a framework for responsible integration"
@@ -1929,6 +2523,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-01-09"
 - id: R100
   parent_source: null
   title: "Can large language models reproduce higher education grade bands?"
@@ -1946,6 +2547,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: abstract_or_search_excerpt_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R101
   parent_source: null
   title: "Typography — Style strategies"
@@ -2275,10 +2883,17 @@ sources:
   limitations: "הגדרת ארבעה רכיבים; עמוד מידע, לא מחקר יעילות"
   access: public_html
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R115
   parent_source: null
   title: "Implementing the four-component instructional design model in professional development programs: a systematic review with a focus on teachers"
@@ -2293,10 +2908,17 @@ sources:
   limitations: "55 פריטים; אומדן לפני/אחרי ב-12 מחקרים בלבד, שונות גבוהה וללא בידוד סיבתיות"
   access: public_html
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R116
   parent_source: null
   title: "The Four-Component Instructional Design (4C/ID) Model in Higher Education: A Systematic Literature Review"
@@ -2315,6 +2937,13 @@ sources:
   review_date: '2026-12-08'
   review_depth: publisher_abstract_only
   priority: P0
+  language: "unknown_not_checked"
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  approval_status: "draft"
+  review_due: "2027-06-09"
 - id: R117
   parent_source: null
   title: "UX Strategies for Complex-Application Design"
@@ -3443,15 +4072,17 @@ sources:
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
   access: public_html_sections
   license: "link_only; reuse_not_cleared"
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   level: beginner
   learner_use: recommended_candidate
   ai_use: metadata_link_and_original_analysis; no source_text_copy
   approval_status: in_review
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R164
   parent_source: null
   title: "Human Centered Design (HCD)"
@@ -3465,15 +4096,17 @@ sources:
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
   access: public_html_sections
   license: "link_only; reuse_not_cleared"
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   level: beginner
   learner_use: recommended_candidate
   ai_use: metadata_link_and_original_analysis; no source_text_copy
   approval_status: in_review
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R165
   parent_source: null
   title: "Usability Testing"
@@ -3487,15 +4120,17 @@ sources:
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
   access: public_html_sections
   license: "link_only; reuse_not_cleared"
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   level: beginner
   learner_use: recommended_candidate
   ai_use: metadata_link_and_original_analysis; no source_text_copy
   approval_status: in_review
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R166
   parent_source: null
   title: "Reading 20: Heuristic Evaluation"
@@ -3509,15 +4144,17 @@ sources:
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
   access: public_html_sections
   license: "link_only; reuse_not_cleared"
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   level: beginner
   learner_use: recommended_candidate
   ai_use: metadata_link_and_original_analysis; no source_text_copy
   approval_status: in_review
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R167
   parent_source: null
   title: "Heuristic Evaluation"
@@ -3531,15 +4168,17 @@ sources:
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
   access: public_html_sections
   license: "link_only; reuse_not_cleared"
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   level: beginner
   learner_use: recommended_candidate
   ai_use: metadata_link_and_original_analysis; no source_text_copy
   approval_status: in_review
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R168
   parent_source: null
   title: "The Double Diamond"
@@ -3554,15 +4193,17 @@ sources:
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
   access: public_html_sections
   license: "Double Diamond diagram CC BY 4.0 per page; other material not cleared; link_only"
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: selected_relevant_sections
+  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   level: beginner
   learner_use: recommended_candidate
   ai_use: metadata_link_and_original_analysis; no source_text_copy
   approval_status: in_review
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R169
   parent_source: null
   title: "The Magical Mystery Four: How is Working Memory Capacity Limited, and Why?"
@@ -3581,6 +4222,11 @@ sources:
   priority: P0
   language: en
   approval_status: in_review
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R170
   parent_source: null
   title: "Design as Communication"
@@ -3594,12 +4240,17 @@ sources:
   limitations: "Conceptual guidance, not experiment; no direct validation of Design Academy training"
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: "lines 98–101, conceptual model and system image"
+  review_depth: "lines 98–101, conceptual model and system image; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   approval_status: in_review
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R171
   parent_source: null
   title: "Affordances and Design"
@@ -3613,12 +4264,17 @@ sources:
   limitations: "Terminology and conventions, not experimental validation; no direct validation of Design Academy training"
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: "lines 58–85, affordances and conventions"
+  review_depth: "lines 58–85, affordances and conventions; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   approval_status: in_review
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R172
   parent_source: null
   title: "Help Users Understand What Things are and How to Use Them"
@@ -3634,12 +4290,17 @@ sources:
   limitations: "Supplemental, not normative WCAG; no direct validation of Design Academy training"
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: full_text_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: "main objective description and pattern index only"
+  review_depth: "main objective description and pattern index only; prior_registry_status=full_text_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   approval_status: in_review
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R173
   parent_source: null
   title: "Ensure Processes Do Not Rely on Memory"
@@ -3653,12 +4314,17 @@ sources:
   limitations: "Supplemental; numeric illustration not used as empirical rule; no direct validation of Design Academy training"
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: full_text_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: "main objective description and pattern index only"
+  review_depth: "main objective description and pattern index only; prior_registry_status=full_text_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   approval_status: in_review
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  review_due: "2027-06-09"
 - id: R174
   parent_source: null
   title: "Understanding SC 4.1.3: Status Messages"
@@ -3673,12 +4339,17 @@ sources:
   limitations: "Informative explanation; scope limited to defined status messages; no direct validation of Design Academy training"
   access: public_html_observed
   license: link_only; reuse_not_cleared
-  review_status: section_reviewed
+  review_status: screened
   review_date: '2026-12-08'
-  review_depth: "lines 20–63, criterion, intent and examples"
+  review_depth: "lines 20–63, criterion, intent and examples; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
   priority: P0
   language: en
   approval_status: in_review
+  level: "unknown_not_assessed"
+  learner_use: "not_assessed"
+  ai_use: "metadata_and_link_only_pending_rights"
+  published: "unknown_not_checked"
+  review_due: "2027-03-09"
 - id: R175
   parent_source: null
   title: "Writing style — Windows apps"

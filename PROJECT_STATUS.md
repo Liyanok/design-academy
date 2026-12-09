@@ -135,3 +135,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-CX-KM-01 (2026-12-09)
 - [Batch](docs/research/RB-CX-KM-01.md): six of 12 KM-05 clusters now have draft KB entries, 18 unique CL, 15 source review rows (12 canonical + three candidates). 65/91 draft cluster coverage using prior 59/91 snapshot; not validated knowledge. Carbon re-open failed, rights/independent review and targeted empirical evidence remain. All in_review. Next CX-07–12 and KM-05 cross-review; pilot-specific evidence gates remain separate. No active Skills or curriculum change.
+
+## Workstream 03 — RB-QA-01 (2026-12-09)
+- Registry v0.19: 293 R records, 97 mapped clusters, no new sources. 39 legacy section statuses and two index-only full-text statuses normalized conservatively; 102 records gained explicit missing metadata values. Current Markdown view regenerated, prior history in Git. All R IDs/URLs, inverse links and 44 prior alias targets checked; no normalized URL/title duplicate. Full YAML parser blocked by container network; optional validator prepared, not executed on actual repo. [QA](sources/reviews/RB-QA-01.md). Source rights, claim approval, full link/correction checks and pilot P01 remain open. Next learner curation and handoff.
+- Owner confirmed existing paid Figma seat for designated learner; Starter fallback retained for other learners. Policy, curriculum and source docs updated; exact entitlements unverified, no added procurement or hours.

@@ -122,3 +122,7 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 RB-CX-KM-01 (2026-12-09): research organization only under DA-006; distinct batch name avoids 03's RB-CX-01 collision. Six draft clusters and 18 claim records, no new approved decision or claim promotion. [Batch](docs/research/RB-CX-KM-01.md).
+
+
+- Owner clarification (2026-12-09), approved exception within D05/D13: an existing paid Figma seat is available and authorized for the designated learner. Starter-only constraint superseded for this training; free alternative for future learners, no new purchase, exact entitlement/AI credits/Dev Mode unverified. Curriculum goals/hours unchanged. [Methodology](sources/source-methodology.md); [curriculum detail](docs/curriculum-detail.md).
+- Workstream 03 RB-QA-01: registry status normalization and metadata QA under DA-006, not new claim/source approval. [Report](sources/reviews/RB-QA-01.md).
