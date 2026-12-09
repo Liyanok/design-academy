@@ -91,3 +91,29 @@ input[type=search],select,input[type=file]{min-height:44px}
 .activity-completion{border-block-start:3px solid var(--primary)}
 .activity-completion h2{margin-block-end:.75rem}
 @media(min-width:900px){.journey-composition[data-view=home]{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.journey-composition[data-view=home] .journey-map{grid-column:1/-1}.journey-composition:not([data-view=unit]) .journey-activity-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* DESIGN-02: task evidence, local-data management, reference compositions. */
+.lesson-content[data-kind=practice] .lesson-objectives{background:var(--muted)}
+.evidence-panel>h2,.backup-panel>h2,.progress-storage>h2,.glossary-panel>h2{margin-block-end:.5rem}
+.evidence-summary{margin-block:1rem}
+.evidence-report{display:grid;gap:1rem}
+.evidence-report fieldset{min-inline-size:0;border:1px solid var(--border);border-radius:var(--radius);padding:1rem}
+.evidence-report legend{font-weight:600;padding-inline:.25rem}
+.evidence-report fieldset .actions{margin-block:.5rem 0}
+.evidence-report fieldset>p{margin-block-end:.75rem}
+.progress-storage,.backup-panel{background:var(--muted)}
+.backup-upload,.backup-preview{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;min-inline-size:0;margin-block:1rem}
+.backup-upload label{display:block;font-weight:600;margin-block-end:.5rem}
+.backup-preview h3{font-weight:700;margin-block-end:.75rem}
+.backup-preview .learning-table{margin-block:1rem}
+.glossary-filters{display:grid;gap:.75rem;align-items:end;margin-block:1rem 1.5rem}
+.glossary-field{display:grid;gap:.375rem;min-inline-size:0}
+.glossary-field label{font-size:.875rem;font-weight:600}
+.glossary-results{display:grid;gap:.75rem;margin-block:1rem}
+.glossary-term{height:100%}
+.glossary-term p{margin-block-start:.5rem}
+.glossary-empty{display:grid;justify-items:center;gap:.75rem;text-align:center;background:var(--muted);color:var(--muted-foreground);border-radius:var(--radius);padding:2rem 1rem}
+.glossary-definition{max-inline-size:var(--reading-width);margin-block:1.5rem;overflow-wrap:anywhere}
+.glossary-definition h3{font-size:1.5rem;margin-block-end:.75rem}
+.glossary-definition>p:not(.muted){font-size:1.125rem;line-height:1.8;margin-block-end:.75rem}
+@media(min-width:900px){.glossary-filters{grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto}.glossary-results{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-composition[data-view=progress]{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.journey-composition[data-view=progress] .journey-activity-list{grid-template-columns:minmax(0,1fr)}}
