@@ -1,6 +1,7 @@
 import {test,expect} from '@playwright/test'
 import {validateCatalog} from '../src/content/contract'
-import fixture from '../content-fixtures/demo.json'
+import {readFileSync} from 'node:fs'
+const fixture=JSON.parse(readFileSync(new URL('../content-fixtures/demo.json',import.meta.url),'utf8'))
 test('content contract rejects draft, unknown fields, duplicate ID and missing parent',()=>{
  expect(validateCatalog(fixture,'fixture').entries).toHaveLength(4)
  expect(()=>validateCatalog(fixture,'release')).toThrow()
