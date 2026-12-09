@@ -221,3 +221,7 @@ Stages 1–3 approved; [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md) 
 
 ## Workstream 09 — approved stack and foundation (2026-12-09)
 Owner approved TECH-06. Initial 12-file site scaffold plus CI created on dev/site-foundation, draft PR #3: https://github.com/Liyanok/design-academy/pull/3. Run https://github.com/Liyanok/design-academy/actions/runs/48380288270 initiated; result not yet verified at this record. Temporary Base UI adapter, shadcn source and Tabler pending, lockfile not committed, content ingestion and storage pending. No deployment or merge. Figma optional for website workflow; learning curriculum unchanged.
+
+
+## Workstream 11 — stages 5–6 preparation (2026-12-09)
+Stages 1–4 approved; [analysis and improvement workflow](docs/feedback-analysis-improvement.md) v0.1 proposed. Stage 5 analysis execution awaits real pilot; stage 6 process draft, no actual feedback backlog items. Existing QA references coordinated, no closure. P06 not_run.
