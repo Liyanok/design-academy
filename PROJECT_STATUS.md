@@ -317,3 +317,7 @@ Local progress CI 48398456212 passed 12/12. Demo JSON backup v1, size/version/sc
 
 ## Workstream 09 — learning evidence domain candidate (2026-12-09)
 Backup/recovery CI 48399239601 passed 16/16. Added independent feedback, reported external mentor competency and explicit demo artifact recognition domain functions and tests through ad40c1c. Not connected to UI/storage; v1 backup unchanged. Real rules, assessment calibration, goal persistence and schema migration/backup compatibility require coordination. New CI pending; no merge/deployment.
+
+
+## Workstream 09 — progress v2 migration candidate (2026-12-09)
+Learning evidence CI 48401358125 passed 19/19. Added isolated v2 progress schema, v1 in-memory conversion, versioned activity history, v1/v2 backup reader and per-domain replacement preview through 6a87c3e. Existing v1 app/storage unchanged; candidate tests pending. No real rules, live migration, goal persistence, or deployment. Next: integrate after candidate checks, protect original storage and expose all-domain backup preview; coordinate real criteria with 04/06 and UI with 08.
