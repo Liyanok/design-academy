@@ -369,3 +369,7 @@ CI 48419215162 passed 44/44. Downloaded actual artifact 16340458511 and inspecte
 
 ## Workstream 09 — visual review follow-up (2026-12-10)
 CI 48421278870: 44/45, transient CTA contrast 4.01:1 after theme toggle. Fixed atomic foreground/background transition at 1620825, unchanged threshold. Reviewed 20 screenshots from artifact 16342826455; localized backup file trigger and filename display, focus return on cancel, test through 7dfbf5c. CI 48422491716 pending. Original prototype found in Library but raw transfer blocked, no asset replacement/upload. TECH-07 updated; no deployment.
+
+
+## Workstream 09 — three-step brand/review/pilot readiness (2026-12-10)
+CI 48422491716 45/46; native localized file picker keyboard fixed, 48422953328 passed 46/46. Noto Sans Hebrew Variable 5.3.0 OFL trial 48423161563 passed 47/47; six actual trial captures reviewed, pinned dependency/lock, build license copy and permanent test integrated through b1c1d98; CI 48423662015 pending. Pilot plan/three-lesson adapter test CI 48423263972 passed 48/48, no actual draft import. TECH-08 handoff records logo/art raw transfer blocker, independent 08/10 review requests, P01–05 open, release blocked. No merge/deployment.
