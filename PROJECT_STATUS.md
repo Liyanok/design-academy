@@ -100,3 +100,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — RB-DS-01 (2026-12-09)
 - Registry v0.15: 203 R records at commit; 16 new screened. [Review](sources/reviews/RB-DS-01.md): DTCG, Ant, Carbon, PatternFly, Material, SAP, Radix, governance and Storybook. M3 canonical/SAP token detail inaccessible; fallback official pages used. No selection of library, purchases, syllabus change or claim approval. Next Figma source expansion and pending alias reconciliation with 01.
+
+## Workstream 01 — RB-PD-02 / KM-03 cross-review (2026-12-09)
+- [RB-PD-02](docs/research/RB-PD-02.md): 18 CL and six KB drafts; 39 unique PD claims across three evidence files, 13/13 PD clusters, 46/91 overall draft coverage at this batch. [KM-03 cross-review](docs/research/KM-03-cross-review.md) conceptual/structural, release blocked. Owner clarified designer belongs to product team and collaborates with development team, reflected in PD-12. No syllabus changes, implementation, Skill installation, or new paid tools. Local source aliases, full appraisal, rights and independent review remain. Next KM-04.
