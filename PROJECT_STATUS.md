@@ -145,3 +145,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 06 (2026-12-09): [v0.2 assessment](docs/assessment-pilot.md), [review and synthetic stress test](docs/assessment-pilot-review.md). A03–05 varied with structured screens; 10 fictional rating cases checked internally; private A01/A06 and mentor kit revised separately. CONTENT-01 v0.1 O→R map confirmed from 06 side; 05 can draft under P01 constraints. D24 recognition not competency score. Human calibration, integrated materials, rights/claim approval, actual accessibility/time, P04/P05 and pilot remain pending.
+
+
+## Workstream 01 — RB-CX-KM-02 / KM-05 cross-review (2026-12-09)
+- [Batch](docs/research/RB-CX-KM-02.md), [cross-review](docs/research/KM-05-cross-review.md): 20 new CL, six KB drafts, 15 review rows (12 canonical, three provisional). Across both CX batches 38 unique claims and 12/12 draft cluster headings verified after fetch; overall 71/91 draft coverage at this snapshot, not validated knowledge. Targeted empirical alert/interruption evidence with context limits; six total candidates await 03 reconciliation. All in_review; rights, independent review, additional research and actual QA open. Next KM-06, accessibility/RTL; pilot P01 remains separate. No installed Skills or new curriculum decisions.
