@@ -17,3 +17,7 @@ Owner confirmed retaining professional source selection regardless of English/He
 
 ## Figma paid-seat clarification — 2026-12-09
 Owner confirmed an existing paid Figma seat is available for the designated learner and authorized using its capabilities in training. This supersedes the earlier Starter-only planning constraint for that training, not the preference for free/public resources or the requirement to approve new purchases. Published libraries, multi-file workflows, variable modes and advanced prototypes may be planned where entitlement and pedagogical fit are verified. Exact plan/seat, AI credits, Dev Mode access, library permissions, and actual feature availability remain untested. Keep a local/free alternative for future public learners. Mobbin remains optional mentor access. No subscription or account settings changed, no new costs or hours approved.
+
+
+## Learner resource curation — 2026-12-09
+[Curated map](learner-resources.md) and [R ID overlay](learner-resource-map.yaml) v0.1 are a draft projection of 36 units. Canonical metadata remains in registry.yaml. Proposed default 1–3 optional learner links per unit, selected-section estimates only; mentor/AI references separate. Exact access, rights, claim support and fit checked before release. No new hours or mandatory reading. [Review](reviews/RB-CURATE-01.md).

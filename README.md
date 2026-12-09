@@ -26,7 +26,7 @@
 - [סילבוס ראשוני](docs/curriculum.md)
 - [מתודולוגיה — בסיס מאושר, שלבים 1–8](docs/learning-methodology.md)
 - [ערכת תבניות תוכן](templates/learning/README.md) · [בקרת איכות מתודולוגיה](docs/learning-methodology-qa.md) · [LEARN-01 — הכנת הפיילוט](docs/handoffs/LEARN-01-pilot.md)
-- [מקורות מקצועיים](docs/sources.md)
+- [מקורות מקצועיים](docs/sources.md) · [ספריית מקורות ללומד — טיוטה](sources/learner-resources.md)
 - [אפיון מוצר מרכזי — PRD (בסיס תכנון מאושר D21)](docs/product-prd.md)
 - [דרישות](docs/requirements.md)
 - [תעדוף MVP](docs/product-mvp.md)

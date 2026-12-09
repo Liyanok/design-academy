@@ -17,3 +17,7 @@
 
 ## Language support checkpoint — 2026-12-09
 Owner decision: retain quality-first source selection; decide whether additional Hebrew support or translation is needed after the pilot. Core teaching in Hebrew with English terms. Proposed formative check for 04/05/06: distinguish understanding of the professional concept from English reading difficulty; use a short optional source-based task and original Hebrew explanation as needed, within existing time. Record only aggregate/nonidentifying findings in public documentation. Translation scope and permissions remain open; no new graded language requirement.
+
+
+## Curation checkpoint — 2026-12-09
+[Curated map](../../sources/learner-resources.md), M01-U02: optional R045 (Why/What, lines 69–83), R135 (definition/examples, lines 49–65), R003 (definition/distinction, lines 49–55). R134 (needs/research, lines 71–104) and R004 (contents/status feedback, lines 51–79) reopened for authors. All five returned readable public text on 2026-12-09. Original Hebrew explanation sufficient; no required English reading, Figma or AI. No new time; full heuristics in M01-U04. Link-only, no copying/translation clearance. P01 remains open for claim review, exact reuse/access and approval. Registry statuses unchanged.

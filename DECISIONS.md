@@ -141,3 +141,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 05 (2026-12-09): initial three-lesson M01-U02 draft with unit glossary/sequence and author review completed under existing D15/D22/D23; no new approved decision, source/assessment approval or release. [Unit](content/drafts/M01-U02/README.md).
+
+
+- Workstream 03 RB-CURATE-01 (2026-12-09): proposed resource projection under D15/D23/DA-006 and Figma clarification. [Map](sources/learner-resources.md). 1–3 learner candidates per unit, optional by default. No new curriculum, reading requirement, hours, source approval or site schema. Review before use.

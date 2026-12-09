@@ -155,3 +155,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 05 (2026-12-09): [M01-U02 unit draft](content/drafts/M01-U02/README.md) now has all three lessons (L01 v0.2, L02/L03 v0.1), opening/summary, 17-term glossary and [author review](content/drafts/M01-U02/review.md). Structural checks: 12 slots, 120/120/60 minutes, O/R alignment, 10 relative link targets, 17 unique glossary IDs. Six professional source pages reopened for L02/03; evidence remains in_review. Original text/table illustrations, not polished graphical mockups. Next: 01/03 exact claim/rights review, 06 private overlap and calibration, clean learner assembly and independent QA; P01–05 not passed, no pilot or scaling yet.
+
+## Workstream 03 — RB-CURATE-01 (2026-12-09)
+- [Learner resources v0.1](sources/learner-resources.md), [overlay](sources/learner-resource-map.yaml), [review](sources/reviews/RB-CURATE-01.md): 36/36 units, 106 optional learner placements / 84 distinct IDs, 171 mentor placements / 119 distinct IDs, 175 combined. Verified at commit 83ac2630bddfb13e9d9aa653ff85e5b485ce61c0. No source or syllabus edit, added hours or purchase. Five pilot links reopened, SRC-01 updated; P01 and release remain open. Next summary handoff, targeted pilot readiness and outstanding aliases.
