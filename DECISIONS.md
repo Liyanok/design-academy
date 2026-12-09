@@ -233,3 +233,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 SKILL-REV-01 (2026-12-09): seven v0.1.1 draft revisions link proposed coordination contract and unify bounded retrieval and missing-repo fallback. [Revision evidence](docs/research/SKILL-REV-01.md). Original v0.1.0 experiment inputs preserved, no new approval, runtime adoption, behavioral verification or gate change; limited draft-use handoff proposed next.
+
+
+- Workstream 01 SKILL-01 (2026-12-09): [limited draft-use handoff](docs/handoffs/SKILL-01-draft-use.md) delivered under existing DA-006 boundaries, discoverable from AGENTS/README/manifest. Proposed transition from initial foundation to scoped manual authoring and targeted maintenance; owner said to proceed, not an approval of individual Skills/claims or Gate C. No native installation, new architecture, paid dependency, pilot release or change to P01–P06. Formal validation remains pending.
