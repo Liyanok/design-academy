@@ -51,3 +51,22 @@ input[type=search],select,input[type=file]{min-height:44px}
 .academy-header nav a:hover,.course-context nav a:hover{background:var(--muted)}
 .academy-header nav a[data-active=true]:hover,.course-context nav a[aria-current=page]:hover{background:var(--primary-subtle)}
 @media(max-width:767px){.academy-header{display:grid;grid-template-columns:minmax(0,1fr) auto}.academy-header>a{grid-column:1/-1}.academy-header nav{grid-column:1/-1;grid-row:3;flex-direction:column}.academy-header>.mobile-menu{justify-self:start}.academy-header>[aria-pressed]{justify-self:end}.course-context{padding:.75rem}}
+
+/* Shared learning compositions, mapped to the DESIGN-02 semantic roles. */
+.learning-card{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);padding:1rem;min-inline-size:0;overflow-wrap:anywhere}
+.learning-status{display:inline-flex;align-items:center;gap:.375rem;max-inline-size:100%;font-size:.875rem;line-height:1.5;padding:.25rem .5rem;border-radius:.5rem;overflow-wrap:anywhere}
+.learning-status svg,.activity-symbol{flex:none}
+.learning-status[data-tone=neutral]{background:var(--muted);color:var(--muted-foreground)}
+.learning-meta{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin-block-start:.5rem}
+.learning-notice{margin-block:.75rem;padding:.75rem;overflow-wrap:anywhere;min-inline-size:0}
+.learning-notice .learning-notice-description{color:inherit}
+.learning-action-link{white-space:normal;text-align:center;text-decoration:none;min-block-size:44px;max-inline-size:100%;height:auto;padding-block:.5rem;overflow-wrap:anywhere}
+.completion-meter{margin-block:1rem}
+.completion-meter progress{display:block;width:100%;height:.75rem;margin-block:.5rem;accent-color:var(--primary);border:1px solid var(--input);border-radius:999px;overflow:hidden}
+.completion-meter progress::-webkit-progress-bar{background:var(--muted)}
+.completion-meter progress::-webkit-progress-value{background:var(--primary)}
+.completion-meter progress::-moz-progress-bar{background:var(--primary)}
+.evidence-grid{display:grid;gap:1rem;margin:0}
+.evidence-grid dd{margin-block-start:.375rem}
+@media(min-width:900px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.recall-card{margin-block:1rem;background:var(--muted);min-block-size:10rem}
