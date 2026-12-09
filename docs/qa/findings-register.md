@@ -19,8 +19,10 @@
 | QA-0015 | Confirmed | P2 | Module versus unit prerequisite semantics ambiguous | 02 + 07 + 09 | Open |
 | QA-0016 | Improvement | P2 | Introduce relevant accessibility basics before component/form practice | 02 + 04 + 05 | Open |
 | QA-0017 | Suspected | P1 | Mentor workload estimate unvalidated | 04 + 06 + 11 | Open |
+| QA-0018 | Confirmed | P2 | No explicit zero-eligible-next-action acceptance case | 07 + 08 + 09 | Open |
+| QA-0019 | Suspected | P1 | Published progress denominator changes may mislead | 07 + 08 + 09 | Open |
+| QA-0020 | Suspected | P1 | Local persistence recovery and backup freshness untested | 07 + 09 | Open |
+| QA-0021 | Improvement | P2 | Recognition identity across rule versions | 07 + 06 + 09 | Open |
+| QA-0022 | Suspected | P1 | MVP implementation effort and end-to-end slice unvalidated | 07 + 09 | Open |
 
-
-
-
-See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). No release approval. Findings recorded for owners, not automatically delivered.
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). No release approval. Findings recorded for owners, not automatically delivered.
