@@ -321,3 +321,7 @@ Backup/recovery CI 48399239601 passed 16/16. Added independent feedback, reporte
 
 ## Workstream 09 — progress v2 migration candidate (2026-12-09)
 Learning evidence CI 48401358125 passed 19/19. Added isolated v2 progress schema, v1 in-memory conversion, versioned activity history, v1/v2 backup reader and per-domain replacement preview through 6a87c3e. Existing v1 app/storage unchanged; candidate tests pending. No real rules, live migration, goal persistence, or deployment. Next: integrate after candidate checks, protect original storage and expose all-domain backup preview; coordinate real criteria with 04/06 and UI with 08.
+
+
+## Workstream 09 — active demo v2 storage (2026-12-09)
+Migration candidate CI 48405419301 passed 24/24. Activated demo v2 storage under separate key, explicit legacy migration confirmation, original v1 bytes retained, versioned activity updates, v1/v2 backup reader and per-domain replacement preview through 3ee2b85. Added storage/legacy migration browser and failure tests; CI pending. Real feedback/assessment/recognition inputs, registry, final design, production data and deployment not enabled.
