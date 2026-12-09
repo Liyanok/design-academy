@@ -278,3 +278,7 @@ Expanded canonical [requirements.md](docs/requirements.md) v0.2, preserving prio
 
 ## 2026-12-08 — RB-HF-01/02
 Reconciled draft PR #1 with current main registry, reassigned unpublished IDs {"R148":"R163","R149":"R164","R150":"R165","R151":"R166","R152":"R167","R153":"R168"}, retained both source review texts at same path. Added 13 claims, four KB. Compared perception vs pixel rules, memory vs menu limits, model vs implementation, cues vs state. Selected Wondelai references reviewed; rigid claims rejected. Two empirical texts inaccessible in full. No private data, copying, installation or syllabus/site changes. [Batch](docs/research/RB-HF-02.md).
+
+## 2026-12-09 — Workstream 01: HF cross-review / UX Research foundation
+- Rechecked pilot-critical claims against GOV.UK and NIST sections; located author preprint of Hertzum & Jacobsen (2003), inspected sections and table, clarified reliability vs validity; not independent of R080 (2001). Preserved all earlier drafts and decisions. Added one supplemental HF claim and review taxonomy proposal; no active Skill.
+- RB-UR-01 adds 16 CL, six KB drafts; 12 source rows using existing IDs (10 section reviews, 2 indexed abstracts). No new R IDs, fixed sample rule, primary participant research or rights clearance. Academic sample-size full access failed; rights and human review pending. [Batch](docs/research/RB-UR-01.md), [audit](docs/research/KM-01-cross-review.md). Next: UR-02/05/07/08/11 and pilot-specific gaps. All in_review.
