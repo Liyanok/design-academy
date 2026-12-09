@@ -203,3 +203,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 11 owner approval (2026-12-09): stages 5 analysis preparation and 6 improvement workflow approved in chat ([v0.2](docs/feedback-analysis-improvement.md)); actual analysis remains pending. Stages 7–8 [longitudinal measurement and retrospective](docs/feedback-longitudinal-retrospective.md) proposed; reuse existing C/CF/S/G, no new thresholds, learner hours, telemetry or release authorization.
+
+
+- Workstream 01 SKILL-LCD-01 (2026-12-09): Learning Content Design v0.1.0 draft under DA-006, uses existing methodology and four approved lesson types, objective-driven media and separate author/learner views with protected assessment keys. [Structural review](docs/research/SKILL-LCD-01.md). No new curriculum, methodology, source approval, assessment, scope or release decision; actual Evals and human review pending.
