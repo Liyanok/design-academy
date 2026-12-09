@@ -119,3 +119,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 03 RB-SYNC-01 (2026-12-09): reconciled local source aliases under DA-006, not new knowledge approval. [Alias map](sources/alias-reconciliation.md), [review](sources/reviews/RB-SYNC-01.md). Preserve historical claim IDs and references, use canonical IDs in subsequent revisions. No syllabus change.
+
+
+- Workstream 01 RB-CX-KM-01 (2026-12-09): research organization only under DA-006; distinct batch name avoids 03's RB-CX-01 collision. Six draft clusters and 18 claim records, no new approved decision or claim promotion. [Batch](docs/research/RB-CX-KM-01.md).
