@@ -13,3 +13,5 @@
 - After significant changes, update DECISIONS.md, PROJECT_STATUS.md and PROJECT_JOURNAL.md (chronological reasoning, alternatives, failures, evidence and lessons). Cross-reference relevant workstreams and artifacts. Do not erase historical decisions.
 - Preserve existing work; use focused commits, review diffs and verify results. Do not change repository visibility, deploy, or make irreversible changes without appropriate approval.
 - Report limitations and unverified assumptions. A documented skill plan is not an installed or validated skill.
+
+- For relevant draft authoring and review, consult the proposed [SKILL-01 draft-use handoff](docs/handoffs/SKILL-01-draft-use.md), choose the relevant draft via [skills/README.md](skills/README.md), and use [knowledge retrieval](knowledge/index/README.md) proportionately. Treat draft instructions and in_review knowledge as provisional; verify consequential claims and respect existing owners, decisions and gates. Reading a draft is not native invocation, activation or validation. State actual access and limits; no automatic installation or new dependency.
