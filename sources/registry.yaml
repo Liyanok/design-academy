@@ -1,7 +1,7 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.13'
-date: '2026-12-08'
+version: '0.14'
+date: '2026-12-09'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
 note: screened = מקור אותר ונבדקה התאמה ראשונית על סמך דף או תוצאת חיפוש; לא אימות ברמת הטענה. אין אישור הפצה של
@@ -646,12 +646,12 @@ sources:
   - CW-06
   - CW-07
   scope: כתיבה דיגיטלית בהירה בעברית
-  limitations: נסקר דף הנחיתה בלבד; מדריך מלא דורש סקירה ורישיון
+  limitations: "דף נחיתה נפתח; מסמך נפרד R187 נבדק בטקסט מחולץ, צילום נכשל; זכויות טרם אומתו"
   access: public_web; no_new_purchase_identified
   license: not_checked
   review_status: screened
-  review_date: '2026-12-08'
-  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  review_date: '2026-12-09'
+  review_depth: landing_page_opened; linked_pdf_candidate_separately_registered
   priority: P1
 - id: R028
   parent_source: null
@@ -665,12 +665,12 @@ sources:
   - CW-04
   - CW-07
   scope: חומר למידה משלים בעברית
-  limitations: נסקרה תוכנית הקורס, לא תוכנו המלא; תנאי הרשמה והפצה לבדיקה
+  limitations: "דף קורס מאונדקס; גישה ישירה נכשלה ב-2026-12-09; תוכן, תנאי הרשמה וזכויות לא אומתו"
   access: public_course_listing; enrollment_terms_unchecked
   license: not_checked
   review_status: screened
-  review_date: '2026-12-08'
-  review_depth: public_listing_or_excerpt; claim_level_review_pending
+  review_date: '2026-12-09'
+  review_depth: indexed_course_description_only; direct_open_failed
   priority: P2
 - id: R029
   parent_source: S06
@@ -701,12 +701,12 @@ sources:
   - CW-04
   - PD-09
   scope: הודעות שגיאה על קלט משתמש
-  limitations: לא מיועד לכל שגיאת מערכת; דפוס תלוי הקשר
+  limitations: "הודעת שגיאה על קלט; לא לכל שגיאת מערכת; דפוס תלוי הקשר"
   access: public_web; no_new_purchase_identified
   license: not_checked
   review_status: screened
-  review_date: '2026-12-08'
-  review_depth: public_page_or_search_excerpt; claim_level_review_pending
+  review_date: '2026-12-09'
+  review_depth: selected_label_error_pair_examples; not_full_page
   priority: P1
 - id: R031
   parent_source: S20
@@ -3679,6 +3679,334 @@ sources:
   priority: P0
   language: en
   approval_status: in_review
+- id: R175
+  parent_source: null
+  title: "Writing style — Windows apps"
+  author: "Microsoft Learn"
+  url: https://learn.microsoft.com/en-us/windows/apps/design/style/writing-style
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CW-01
+  - CW-02
+  - CW-04
+  - CW-06
+  scope: "כתיבה לממשק, פעולות, הודעות שגיאה, קול וטון"
+  limitations: "הנחיות Windows באנגלית; מגבלות אורך, פיסוק ו-capitalization אינן כללים אוניברסליים"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "specific reuse and AI corpus rights not checked; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R176
+  parent_source: null
+  title: "Windows Admin Center UI text and design style guide"
+  author: "Microsoft Learn"
+  url: https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/ui-text-style-guide
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-02
+  - CW-04
+  - CW-06
+  - CW-08
+  - CX-01
+  scope: "כתיבה במערכת ניהול מקצועית; עזרה בהקשר; הודעות ופעולות"
+  limitations: "הנחיות מוצר; לא לאמץ סדר כפתורים או הומור אוטומטית בעברית"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "specific reuse and AI corpus rights not checked; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R177
+  parent_source: null
+  title: "Notifications — Patterns"
+  author: "IBM Carbon Design System"
+  url: https://www.carbondesignsystem.com/building-blocks/core/patterns/notifications
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-04
+  - CW-06
+  - CW-05
+  - PD-09
+  - CX-12
+  scope: "דחיפות, הפרעה, פעולה אופציונלית/נדרשת, הודעות יזומות"
+  limitations: "דפוס מערכת; הפניות ל-AAA אינן דרישות AA; לא הוכחת ספי דחיפות"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "Carbon repository license previously noted; individual site assets and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R178
+  parent_source: null
+  title: "Notification — Component guidelines"
+  author: "IBM Carbon Design System"
+  url: https://www.carbondesignsystem.com/building-blocks/core/components/notification/guidelines
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-02
+  - CW-04
+  - PD-09
+  scope: "מבנה הודעה, כותרת, גוף, פעולה והבדל inline/toast"
+  limitations: "אותה מערכת כמו Notifications; לא ראיה עצמאית; מגבלות שורות אינן אוניברסליות"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "Carbon repository license previously noted; individual site assets and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R179
+  parent_source: null
+  title: "Empty states"
+  author: "IBM Carbon Design System"
+  url: https://www.carbondesignsystem.com/building-blocks/core/patterns/empty-states
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-04
+  - CW-05
+  - PD-09
+  - CX-04
+  scope: "הבחנה בין אין נתונים, אין תוצאות, השלמה, בעיית הרשאה או מערכת"
+  limitations: "לא כל מצב דורש איור או CTA; שימור מסננים/כותרות תלוי הקשר; אין לחשוף מידע חסום"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "Carbon repository license previously noted; individual site assets and AI reuse not cleared"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R180
+  parent_source: null
+  title: "Button"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/components/button/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-02
+  - CW-05
+  - UI-07
+  scope: "תווית פעולה מפורשת, פעולות הרסניות ואישור"
+  limitations: "דפוס שירות ציבורי; לא להוסיף אישור לכל פעולה או להסתמך על צבע בלבד"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "GOV.UK OGL general terms; check specific exceptions/assets; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R181
+  parent_source: null
+  title: "Text input"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/components/text-input/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CW-03
+  - CW-02
+  - AX-05
+  scope: "תוויות, פורמט, רמזים ושגיאות ממוקדות"
+  limitations: "מיקום ותצורת תוויות הם הנחיות מערכת; לא תקן בפני עצמו"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "GOV.UK OGL general terms; check specific exceptions/assets; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R182
+  parent_source: null
+  title: "Create a clear structure for your content"
+  author: "GOV.UK content and publishing guidance"
+  url: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-08
+  - CW-01
+  - CW-02
+  scope: "הקדמת מידע חשוב, כותרות תיאוריות וארגון תוכן"
+  limitations: "טענות F-pattern ואחוזי קריאה מצטטות NN/g; לא הוערכו ולא להכליל ל-RTL"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "GOV.UK OGL general terms; check specific exceptions/assets; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R183
+  parent_source: null
+  title: "Understand content design"
+  author: "GOV.UK content and publishing guidance"
+  url: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/understand-content-design/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-01
+  - CW-08
+  scope: "תכנון תוכן ברור ונגיש"
+  limitations: "הנחיות לפרסום ממשלתי; לא כל עמוד צריך אותה היררכיה"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "GOV.UK OGL general terms; check specific exceptions/assets; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R184
+  parent_source: null
+  title: "Testing Content with Users"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/testing-content-websites/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - CW-09
+  - UR-09
+  scope: "בדיקת הבנה, משמעות מונחים, תרחיש אמיתי ויכולת להסביר"
+  limitations: "המלצה מקצועית לא כלי מדידה מתוקף; לא להסיק הבנה מחזרה מילולית בלבד"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "NN/g copyright; translation and AI reuse not cleared; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R185
+  parent_source: null
+  title: "Manage existing GOV.UK content"
+  author: "GOV.UK content and publishing guidance"
+  url: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/manage-existing-govuk-content/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-09
+  - CW-08
+  scope: "מיפוי תוכן, תחזוקה והסרת תוכן מיושן"
+  limitations: "כלי Govsearch ותהליך פרסום ספציפיים; לא לחייב כלי או מדדי אתר בלבד"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "GOV.UK OGL general terms; check specific exceptions/assets; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_guided
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R186
+  parent_source: null
+  title: "Use the right tone"
+  author: "GOV.UK content and publishing guidance"
+  url: https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/right-tone/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-06
+  - CW-07
+  scope: "פנייה ישירה והבהרת זהות הכותב"
+  limitations: "כינויי גוף באנגלית אינם פתרון ישיר למגדר בעברית"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "GOV.UK OGL general terms; check specific exceptions/assets; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_relevant_sections"
+  priority: P1
+  language: en
+  level: beginner
+  learner_use: recommended_comparison
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R187
+  parent_source: null
+  title: "מדריך אפיון השפה הממשלתית — מסמך PDF"
+  author: "מערך הדיגיטל הלאומי"
+  url: https://harhayeda.gov.il/media/hnuiplox/1757068613_%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%90%D7%A4%D7%99%D7%95%D7%9F_%D7%A9%D7%A4%D7%94_101124.pdf
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CW-01
+  - CW-06
+  - CW-07
+  - CX-01
+  scope: "שפה פשוטה במערכות מקצועיות ולשון פנייה בעברית"
+  limitations: "לא נבדק חזותית ולא נקרא במלואו; לא לאמץ איסוף מגדר או זיהוי אוטומטי; זכויות לא נבדקו"
+  access: public_web; no_purchase_required_for_reviewed_material
+  license: "specific reuse and AI corpus rights not checked; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_pdf_extracted_text; screenshot_failed"
+  priority: P1
+  language: he
+  level: beginner
+  learner_use: recommended_selected_sections_pending_review
+  ai_use: metadata_and_link_only_pending_rights
+  published: unknown
+  approval_status: in_review
+  review_due: '2027-06-09'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -3953,6 +4281,7 @@ coverage:
   - R146
   - R154
   - R165
+  - R184
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -4043,6 +4372,9 @@ coverage:
   - R004
   - R030
   - R174
+  - R177
+  - R178
+  - R179
   status: initial_match_not_full_coverage
 - knowledge_id: PD-10
   title: תעדוף ו-MVP
@@ -4127,6 +4459,7 @@ coverage:
   source_ids:
   - R018
   - R020
+  - R180
   status: initial_match_not_full_coverage
 - knowledge_id: UI-08
   title: מצבי רכיבים ואינטראקציות
@@ -4173,6 +4506,8 @@ coverage:
   - R117
   - R132
   - R139
+  - R176
+  - R187
   status: initial_match_not_full_coverage
 - knowledge_id: CX-02
   title: מודל נתונים למעצבים
@@ -4195,6 +4530,7 @@ coverage:
   source_ids:
   - R020
   - R119
+  - R179
   status: initial_match_not_full_coverage
 - knowledge_id: CX-05
   title: טפסים ותהליכים מורכבים
@@ -4259,6 +4595,7 @@ coverage:
   - R017
   - R117
   - R131
+  - R177
   status: initial_match_not_full_coverage
 - knowledge_id: AX-01
   title: יסודות הכלה
@@ -4302,6 +4639,7 @@ coverage:
   - R151
   - R152
   - R174
+  - R181
   status: initial_match_not_full_coverage
 - knowledge_id: AX-06
   title: תוכן ומדיה
@@ -4360,11 +4698,21 @@ coverage:
   - R027
   - R028
   - R029
+  - R175
+  - R182
+  - R183
+  - R187
   status: initial_match_not_full_coverage
 - knowledge_id: CW-02
   title: מינוח ושמות
   source_ids:
   - R029
+  - R175
+  - R176
+  - R178
+  - R180
+  - R181
+  - R182
   status: initial_match_not_full_coverage
 - knowledge_id: CW-03
   title: טפסים והנחיות
@@ -4373,22 +4721,36 @@ coverage:
   - R028
   - R030
   - R044
+  - R181
   status: initial_match_not_full_coverage
 - knowledge_id: CW-04
   title: משוב ומצבי מערכת
   source_ids:
   - R028
   - R030
+  - R175
+  - R176
+  - R177
+  - R178
+  - R179
   status: initial_match_not_full_coverage
 - knowledge_id: CW-05
   title: פעולות רגישות
-  source_ids: []
-  status: gap
+  source_ids:
+  - R177
+  - R179
+  - R180
+  status: initial_match_not_full_coverage
 - knowledge_id: CW-06
   title: Voice & Tone
   source_ids:
   - R027
   - R029
+  - R175
+  - R176
+  - R177
+  - R186
+  - R187
   status: initial_match_not_full_coverage
 - knowledge_id: CW-07
   title: כתיבה בעברית
@@ -4396,15 +4758,23 @@ coverage:
   - R026
   - R027
   - R028
+  - R186
+  - R187
   status: initial_match_not_full_coverage
 - knowledge_id: CW-08
   title: ארכיטקטורת תוכן
-  source_ids: []
-  status: gap
+  source_ids:
+  - R176
+  - R182
+  - R183
+  - R185
+  status: initial_match_not_full_coverage
 - knowledge_id: CW-09
   title: הערכת תוכן
-  source_ids: []
-  status: gap
+  source_ids:
+  - R184
+  - R185
+  status: initial_match_not_full_coverage
 - knowledge_id: LS-01
   title: ניתוח לומדים
   source_ids:

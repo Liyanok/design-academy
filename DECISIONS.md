@@ -79,3 +79,6 @@ No new approved methodology or license decision. Recommend limited planning only
 Continuation within approved map; no new curriculum, UX score, site requirement or external adoption. Knowledge remains in_review; planning only.
 
 - Workstream 07 proposal (2026-12-09): [MVP scope and roadmap v0.1](docs/product-mvp.md), 37 minimal product behaviors + 10 content/manual needs + 2 next-release enhancements; private local-state/backup feasibility candidate, release gates, progressive content delivery. No new approved decision ID, architecture or MVP approval. D19 respected; threshold calibration and stage 6 pending.
+
+
+- Workstream 03 RB-CW-01 (2026-12-09): owner clarification — English sources acceptable, quality and relevance first; primary teaching language Hebrew unchanged (D03). Learner English proficiency pending; no change to mandatory reading or syllabus. [Methodology](sources/source-methodology.md), [source review](sources/reviews/RB-CW-01.md).

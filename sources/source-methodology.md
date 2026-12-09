@@ -5,3 +5,7 @@
 סמכות 20%, ביסוס 20%, התאמה לפרויקט 20%, למידה ויישום 15%, עדכניות 10%, נגישות ועלות 10%, שקיפות 5%. ככל שנדרש ציון, דירוג 0–5 בכל קריטריון ונרמול משוקלל; זהו כלי מיון, לא מדד ראיות או אישור. אין לתת ציון כולל כשהמידע חסר; להשוות רק בתוך תפקיד וסוג. זכויות הן שער נפרד. דירוג אינו גובר על DA-006 או על צורך בהצלבה. סיווג תפקודי: תקן/מחקר, ידע יישומי, תיעוד מערכות עיצוב, חומר לימודי, מומחה עצמאי, השראה. סיווג אינו ציון.
 ## רישום
 שדות קיימים נשמרים. השלמה הדרגתית: language, level, published/updated, learner_use, ai_use, access (כולל תשלום והרשמה), license, review_date, review_due, review_depth, approval_status. שדה חסר = לא נבדק; אין להמציא. ברירת מחדל: קישור בלבד ללא העתקה או אחסון טקסט מלא; שימוש AI תלוי רישיון ותנאים. 01 אחראית לאימות טענות וכתיבת KB; 03 לסקירת מקורות ורישום; 02 לבחירת יחידות וקריאת חובה. המלצות ללומד אינן אישור סילבוס. סדר מחקר גמיש בהתאם למפת הידע ולתלויות הפיילוט.
+
+
+## Language clarification — 2026-12-09
+Owner accepts English professional sources; selection by quality, fit, access and rights rather than language alone. Hebrew remains primary instructional language with English terminology. Learner English reading level pending; owner will check. Required independent reading volume and supports remain open; do not publish individual learner information. Hebrew-specific sources still needed for language-dependent UX. No change to D03 or source rights policy.

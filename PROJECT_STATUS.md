@@ -86,3 +86,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-UR-02 / KM-02 cross-review (2026-12-09)
 - [RB-UR-02](docs/research/RB-UR-02.md) adds 17 claim records and five draft KB entries; 33 unique CL in both UR batches, 11/11 UR clusters represented. [KM-02 cross-review](docs/research/KM-02-cross-review.md): structural/conceptual review, release blocked. [E04 review](sources/external-reviews/E04-four-pillars-review.md): core files inspected, conditional Adapt recommendation; no installation, execution or copied assets. 34/91 clusters represented in drafts; all in_review. 12 local candidate source aliases await 03 reconciliation; no global registry edits. Next KM-03, with pilot release gaps tracked.
+
+## Workstream 03 — RB-CW-01 (2026-12-09)
+- Registry v0.14: 187 records at commit, 13 new screened, three prior depth updates. [Review](sources/reviews/RB-CW-01.md). 9/9 CW clusters initially mapped; sensitive actions, content structure/testing and Hebrew guide. English sources accepted; learner reading proficiency and support pending. Hebrew instruction unchanged. PDF screenshot and Campus IL direct access failed. No claim or syllabus approval.

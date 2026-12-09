@@ -631,3 +631,19 @@ UNESCO · policy_guidance · LS-12, X-03
 - R172 — [Help Users Understand What Things are and How to Use Them](https://www.w3.org/WAI/WCAG2/supplemental/objectives/o1-understandable/) — full_text_reviewed
 - R173 — [Ensure Processes Do Not Rely on Memory](https://www.w3.org/WAI/WCAG2/supplemental/objectives/o6-memory/) — full_text_reviewed
 - R174 — [Understanding SC 4.1.3: Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) — section_reviewed
+
+## v0.14 — RB-CW-01 (2026-12-09)
+187 R records; 13 new screened, three existing depth updates. 9/9 CW clusters initially mapped, not comprehensive. [Review](reviews/RB-CW-01.md).
+- R175 — [Writing style — Windows apps](https://learn.microsoft.com/en-us/windows/apps/design/style/writing-style) — כתיבה לממשק, פעולות, הודעות שגיאה, קול וטון; הנחיות Windows באנגלית; מגבלות אורך, פיסוק ו-capitalization אינן כללים אוניברסליים.
+- R176 — [Windows Admin Center UI text and design style guide](https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/extend/guides/ui-text-style-guide) — כתיבה במערכת ניהול מקצועית; עזרה בהקשר; הודעות ופעולות; הנחיות מוצר; לא לאמץ סדר כפתורים או הומור אוטומטית בעברית.
+- R177 — [Notifications — Patterns](https://www.carbondesignsystem.com/building-blocks/core/patterns/notifications) — דחיפות, הפרעה, פעולה אופציונלית/נדרשת, הודעות יזומות; דפוס מערכת; הפניות ל-AAA אינן דרישות AA; לא הוכחת ספי דחיפות.
+- R178 — [Notification — Component guidelines](https://www.carbondesignsystem.com/building-blocks/core/components/notification/guidelines) — מבנה הודעה, כותרת, גוף, פעולה והבדל inline/toast; אותה מערכת כמו Notifications; לא ראיה עצמאית; מגבלות שורות אינן אוניברסליות.
+- R179 — [Empty states](https://www.carbondesignsystem.com/building-blocks/core/patterns/empty-states) — הבחנה בין אין נתונים, אין תוצאות, השלמה, בעיית הרשאה או מערכת; לא כל מצב דורש איור או CTA; שימור מסננים/כותרות תלוי הקשר; אין לחשוף מידע חסום.
+- R180 — [Button](https://design-system.service.gov.uk/components/button/) — תווית פעולה מפורשת, פעולות הרסניות ואישור; דפוס שירות ציבורי; לא להוסיף אישור לכל פעולה או להסתמך על צבע בלבד.
+- R181 — [Text input](https://design-system.service.gov.uk/components/text-input/) — תוויות, פורמט, רמזים ושגיאות ממוקדות; מיקום ותצורת תוויות הם הנחיות מערכת; לא תקן בפני עצמו.
+- R182 — [Create a clear structure for your content](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/) — הקדמת מידע חשוב, כותרות תיאוריות וארגון תוכן; טענות F-pattern ואחוזי קריאה מצטטות NN/g; לא הוערכו ולא להכליל ל-RTL.
+- R183 — [Understand content design](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/understand-content-design/) — תכנון תוכן ברור ונגיש; הנחיות לפרסום ממשלתי; לא כל עמוד צריך אותה היררכיה.
+- R184 — [Testing Content with Users](https://www.nngroup.com/articles/testing-content-websites/) — בדיקת הבנה, משמעות מונחים, תרחיש אמיתי ויכולת להסביר; המלצה מקצועית לא כלי מדידה מתוקף; לא להסיק הבנה מחזרה מילולית בלבד.
+- R185 — [Manage existing GOV.UK content](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/manage-existing-govuk-content/) — מיפוי תוכן, תחזוקה והסרת תוכן מיושן; כלי Govsearch ותהליך פרסום ספציפיים; לא לחייב כלי או מדדי אתר בלבד.
+- R186 — [Use the right tone](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/right-tone/) — פנייה ישירה והבהרת זהות הכותב; כינויי גוף באנגלית אינם פתרון ישיר למגדר בעברית.
+- R187 — [מדריך אפיון השפה הממשלתית — מסמך PDF](https://harhayeda.gov.il/media/hnuiplox/1757068613_%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%90%D7%A4%D7%99%D7%95%D7%9F_%D7%A9%D7%A4%D7%94_101124.pdf) — שפה פשוטה במערכות מקצועיות ולשון פנייה בעברית; לא נבדק חזותית ולא נקרא במלואו; לא לאמץ איסוף מגדר או זיהוי אוטומטי; זכויות לא נבדקו.

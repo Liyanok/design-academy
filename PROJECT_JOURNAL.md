@@ -293,3 +293,8 @@ Created [product-mvp.md](docs/product-mvp.md) v0.1 against requirements v0.2 and
 
 ## 2026-12-09 — Workstream 01: RB-UR-02 and KM-02 cross-review
 - Reviewed selected public sections from GOV.UK, Pew, AAPOR, Christensen Institute, NN/g, Microsoft Research and Mobbin terms; Kohavi publisher abstract only. Reviewed E04 README, MIT license, plugin metadata and main SKILL.md (blob 9b2076a4bb19d8e25d9c0a88846b5934e359ba58). Recommended adapting the four research lenses and evidence labels, not assumptions of familiarity, fixed quotas or obligatory FigJam. No execution, external assets or new paid tools. Added 17 CL, five KB drafts and scoped KM-02 audit. Verified 33 unique UR IDs across both batches and five new KB headings. 34/91 draft clusters; no release/skill approval. Local aliases pending source reconciliation. [Batch](docs/research/RB-UR-02.md).
+
+
+## 2026-12-09 — Workstream 03: UX writing and content design
+- Preserved 174 previous R IDs; added R175–R187 and revisited R027/R028/R030. Mapped CW-05/08/09 gaps with GOV.UK, Carbon, Microsoft and NN/g; Hebrew government guide PDF extracted sections, screenshot failed. No claims from visual examples or inaccessible Campus IL course. Differentiated message severity, recovery, empty states and comprehension. Owner accepts English sources; quality-first selection, Hebrew instruction maintained, individual reading proficiency pending. No new mandatory reading or private data.
+- [RB-CW-01](sources/reviews/RB-CW-01.md); 187 unique IDs and new links verified structurally, 9/9 CW initial mapping. No full YAML parser, independent appraisal, empirical review, purchases or redistribution. Next: Design Systems sources and remaining domain/QA gaps.
