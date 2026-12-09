@@ -5,6 +5,7 @@ import {IconMoon} from '@tabler/icons-react'
 import {activities,getRoute,href,primary} from './navigation'
 import {getEntry,catalog} from './content/catalog'
 import {useProgress} from './progress/useProgress'
+import {BackupPanel} from './progress/BackupPanel'
 import {summarize} from './progress/model'
 import {ContentBody} from './content/ContentBody'
 export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gallery:ReactNode}){
@@ -14,7 +15,7 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  const heading=useRef<HTMLHeadingElement>(null)
  const route=getRoute(hash)
  const path=route?.path
- const {snapshot,error,mark}=useProgress()
+ const {snapshot,error,mark,restore}=useProgress()
  const writable=snapshot.status==='ready'||snapshot.status==='missing'
  const data=writable?snapshot.data:undefined
  const summary=data?summarize(data,catalog.entries.filter(e=>e.kind==='lesson'||e.kind==='practice')):undefined
@@ -32,5 +33,6 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  {course&&<aside className="course-context"><Button className="mobile-menu" variant="outline" aria-expanded={context} aria-controls="course-nav" onClick={()=>setContext(v=>!v)}>פעילויות ביחידה</Button><nav id="course-nav" aria-label="פעילויות ביחידה" data-open={context}>{activities.map(p=><a key={p.path} href={href(p.path)} aria-current={current(p.path)}>{p.label}</a>)}</nav></aside>}
  <main className="academy-main"><h1 id="main-heading" ref={heading} tabIndex={-1}>{route?.label??'עמוד לא נמצא'}</h1><p className="muted">סביבת פיתוח — תוכן דמיוני בלבד, לא שיעור מאושר.</p>
  {path==='/components'?gallery:!route?<section><p>הכתובת אינה זמינה.</p><a href={href('/')}>חזרה לראשי</a></section>:path==='/'?<section><h2>מסלול לדוגמה</h2><p>אין עדיין מידע על התקדמות.</p><a href={href('/path')}>למסלול ההכשרה</a></section>:path==='/path'?<section><h2>יחידה דמיונית</h2><a href={href('/path/demo')}>סקירת יחידה לדוגמה</a></section>:path==='/progress'?<section><h2>התקדמות מקומית בדוגמה</h2>{notice&&<p>{notice}</p>}{snapshot.status==='ready'&&summary&&<><p>{summary.completed} מתוך {summary.total} פעילויות דוגמה</p>{summary.historical>0&&<p>{summary.historical} רשומות מגרסאות קודמות או מפעילויות לא זמינות.</p>}</>}<p>השלמה בדיווח עצמי בלבד, לא הערכת כשירות. אין סנכרון בין מכשירים. מחיקת נתוני הדפדפן עלולה למחוק את ההתקדמות.</p><a href={href('/path')}>חזרה למסלול</a></section>:course?<section><a href={href('/path')}>חזרה למסלול</a>{entry?<><h2>מטרות הדוגמה</h2><ul className="list-disc ps-6">{entry.objectives.map(o=><li key={o}>{o}</li>)}</ul><ContentBody body={entry.body}/>{trackable&&<div className="my-4"><h2>התקדמות בדוגמה</h2>{notice&&<p>{notice}</p>}{error&&<p role="alert">השמירה לא אומתה. בדקו את המידע ונסו שוב.</p>}{completed?<p>הפעילות הושלמה בדיווח עצמי.</p>:<Button disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'completed'})}>סימון השלמת פעילות</Button>}<p className="muted">הדיווח נשמר בדפדפן בלבד ואינו מעיד על כשירות מקצועית.</p></div>}</>:<p>תוכן היחידה יתווסף רק לאחר אישור.</p>}{path==='/path/demo'?<a href={href('/path/demo/lesson')}>לשיעור לדוגמה</a>:path==='/path/demo/lesson'?<a href={href('/path/demo/task')}>לתרגיל לדוגמה</a>:<a href={href('/path/demo')}>חזרה ליחידה</a>}</section>:<section><p>התוכן טרם זמין. אין חשבון או נתוני לומד אמיתיים בסביבת הדוגמה.</p><a href={href('/')}>חזרה לראשי</a></section>}
+ {path==='/progress'&&<BackupPanel snapshot={snapshot} restore={restore}/>}
  <footer><a href={href('/help')}>עזרה</a> · <a href={href('/components')}>קטלוג רכיבים — פיתוח</a></footer></main></div></>
 }
