@@ -1,0 +1,2136 @@
+{
+  "schema_version": "0.1",
+  "status": "in_review",
+  "source_blobs": {
+    "knowledge/evidence/RB-HF-01.md": "414c3ffa008725a31f3bd782c39d057eef14979c",
+    "knowledge/evidence/RB-HF-02.md": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+    "knowledge/evidence/RB-UR-01.md": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+    "knowledge/evidence/RB-UR-02.md": "373ff2f0a7bb88fda948e73fd5a4a5565a9ed9fc",
+    "knowledge/evidence/RB-PD-01.md": "0fc4ae3b7f84b1039f59a1139d923f6439699e6e",
+    "knowledge/evidence/RB-PD-02.md": "dc249b014d9e05405abe100ac8ad08e9fc583c91",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/evidence/RB-UI-02.md": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+    "docs/research/RB-HF-03.md": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+    "docs/research/KM-01-cross-review.md": "707eeafd0f987eb9c568911264bcdb70250109c2"
+  },
+  "notes": "Metadata only; exact original row and review govern. Null confidence/type means not explicitly parsed; never infer approval. Source refs are partial lexical matches, not a replacement for full locator.",
+  "claims": [
+    {
+      "id": "CL-HF-01-001",
+      "cluster": "HF-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 5,
+      "selector": "CL-HF-01-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R163",
+        "R001"
+      ]
+    },
+    {
+      "id": "CL-HF-01-002",
+      "cluster": "HF-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 6,
+      "selector": "CL-HF-01-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R001",
+        "R164"
+      ]
+    },
+    {
+      "id": "CL-HF-01-003",
+      "cluster": "HF-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 7,
+      "selector": "CL-HF-01-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R001",
+        "R165",
+        "R014"
+      ]
+    },
+    {
+      "id": "CL-HF-02-001",
+      "cluster": "HF-02",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 8,
+      "selector": "CL-HF-02-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R164",
+        "R045"
+      ]
+    },
+    {
+      "id": "CL-HF-02-002",
+      "cluster": "HF-02",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 9,
+      "selector": "CL-HF-02-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R134",
+        "R001"
+      ]
+    },
+    {
+      "id": "CL-HF-02-003",
+      "cluster": "HF-02",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 10,
+      "selector": "CL-HF-02-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R168",
+        "R045"
+      ]
+    },
+    {
+      "id": "CL-HF-03-001",
+      "cluster": "HF-03",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 5,
+      "selector": "CL-HF-03-001",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "moderate",
+      "references": [
+        "R109"
+      ]
+    },
+    {
+      "id": "CL-HF-03-002",
+      "cluster": "HF-03",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 6,
+      "selector": "CL-HF-03-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "moderate",
+      "references": [
+        "R109"
+      ]
+    },
+    {
+      "id": "CL-HF-03-003",
+      "cluster": "HF-03",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 7,
+      "selector": "CL-HF-03-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R109",
+        "R172"
+      ]
+    },
+    {
+      "id": "CL-HF-04-001",
+      "cluster": "HF-04",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 8,
+      "selector": "CL-HF-04-001",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "moderate",
+      "references": [
+        "R169"
+      ]
+    },
+    {
+      "id": "CL-HF-04-002",
+      "cluster": "HF-04",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 9,
+      "selector": "CL-HF-04-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R173"
+      ]
+    },
+    {
+      "id": "CL-HF-04-003",
+      "cluster": "HF-04",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 10,
+      "selector": "CL-HF-04-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R172"
+      ]
+    },
+    {
+      "id": "CL-HF-05-001",
+      "cluster": "HF-05",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 11,
+      "selector": "CL-HF-05-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R170"
+      ]
+    },
+    {
+      "id": "CL-HF-05-002",
+      "cluster": "HF-05",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 12,
+      "selector": "CL-HF-05-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R171",
+        "R172"
+      ]
+    },
+    {
+      "id": "CL-HF-05-003",
+      "cluster": "HF-05",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 13,
+      "selector": "CL-HF-05-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R170",
+        "R171"
+      ]
+    },
+    {
+      "id": "CL-HF-06-001",
+      "cluster": "HF-06",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 14,
+      "selector": "CL-HF-06-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R048",
+        "R171"
+      ]
+    },
+    {
+      "id": "CL-HF-06-002",
+      "cluster": "HF-06",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 15,
+      "selector": "CL-HF-06-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R171",
+        "R172"
+      ]
+    },
+    {
+      "id": "CL-HF-06-003",
+      "cluster": "HF-06",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 16,
+      "selector": "CL-HF-06-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R048",
+        "R171",
+        "R174"
+      ]
+    },
+    {
+      "id": "CL-HF-06-004",
+      "cluster": "HF-06",
+      "path": "knowledge/evidence/RB-HF-02.md",
+      "line": 17,
+      "selector": "CL-HF-06-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "standard_requirement",
+      "confidence_raw": "moderate",
+      "references": [
+        "R174",
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-HF-07-001",
+      "cluster": "HF-07",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 11,
+      "selector": "CL-HF-07-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R165"
+      ]
+    },
+    {
+      "id": "CL-HF-07-002",
+      "cluster": "HF-07",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 12,
+      "selector": "CL-HF-07-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R166",
+        "R167"
+      ]
+    },
+    {
+      "id": "CL-HF-07-003",
+      "cluster": "HF-07",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 13,
+      "selector": "CL-HF-07-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R166",
+        "R167"
+      ]
+    },
+    {
+      "id": "CL-HF-07-004",
+      "cluster": "HF-07",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 14,
+      "selector": "CL-HF-07-004",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R166",
+        "R165",
+        "R167"
+      ]
+    },
+    {
+      "id": "CL-HF-07-005",
+      "cluster": "HF-07",
+      "path": "docs/research/KM-01-cross-review.md",
+      "line": 12,
+      "selector": "CL-HF-07-005 —",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "moderate",
+      "references": [
+        "R080"
+      ]
+    },
+    {
+      "id": "CL-HF-08-001",
+      "cluster": "HF-08",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 22,
+      "selector": "CL-HF-08-001",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "low",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-08-002",
+      "cluster": "HF-08",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 23,
+      "selector": "CL-HF-08-002",
+      "approval_status": "in_review",
+      "epistemic_status": "hypothesis",
+      "claim_type_raw": "hypothesis",
+      "confidence_raw": "low",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-08-003",
+      "cluster": "HF-08",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 24,
+      "selector": "CL-HF-08-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "low",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-09-001",
+      "cluster": "HF-09",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 25,
+      "selector": "CL-HF-09-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-09-002",
+      "cluster": "HF-09",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 26,
+      "selector": "CL-HF-09-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-09-003",
+      "cluster": "HF-09",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 27,
+      "selector": "CL-HF-09-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-09-004",
+      "cluster": "HF-09",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 28,
+      "selector": "CL-HF-09-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-09-005",
+      "cluster": "HF-09",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 29,
+      "selector": "CL-HF-09-005",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-10-001",
+      "cluster": "HF-10",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 30,
+      "selector": "CL-HF-10-001",
+      "approval_status": "in_review",
+      "epistemic_status": "hypothesis",
+      "claim_type_raw": "context_pattern",
+      "confidence_raw": "low",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-HF-10-002",
+      "cluster": "HF-10",
+      "path": "docs/research/RB-HF-03.md",
+      "line": 31,
+      "selector": "CL-HF-10-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [],
+      "locator_note": "local S01–S09 aliases resolved only against same report source table"
+    },
+    {
+      "id": "CL-PD-01-001",
+      "cluster": "PD-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 15,
+      "selector": "CL-PD-01-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R134",
+        "R045"
+      ]
+    },
+    {
+      "id": "CL-PD-01-002",
+      "cluster": "PD-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 16,
+      "selector": "CL-PD-01-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R045",
+        "R134",
+        "R168"
+      ]
+    },
+    {
+      "id": "CL-PD-01-003",
+      "cluster": "PD-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 17,
+      "selector": "CL-PD-01-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R014"
+      ]
+    },
+    {
+      "id": "CL-PD-01-004",
+      "cluster": "PD-01",
+      "path": "knowledge/evidence/RB-HF-01.md",
+      "line": 18,
+      "selector": "CL-PD-01-004",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R001",
+        "R014",
+        "R164"
+      ]
+    },
+    {
+      "id": "CL-PD-01-005",
+      "cluster": "PD-01",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 5,
+      "selector": "CL-PD-01-005",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R133"
+      ]
+    },
+    {
+      "id": "CL-PD-02-001",
+      "cluster": "PD-02",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 6,
+      "selector": "CL-PD-02-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R012"
+      ]
+    },
+    {
+      "id": "CL-PD-02-002",
+      "cluster": "PD-02",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 7,
+      "selector": "CL-PD-02-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD1-S01"
+      ]
+    },
+    {
+      "id": "CL-PD-02-003",
+      "cluster": "PD-02",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 8,
+      "selector": "CL-PD-02-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R137"
+      ]
+    },
+    {
+      "id": "CL-PD-02-004",
+      "cluster": "PD-02",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 9,
+      "selector": "CL-PD-02-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R133",
+        "R147",
+        "PD1-S01"
+      ]
+    },
+    {
+      "id": "CL-PD-03-001",
+      "cluster": "PD-03",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 10,
+      "selector": "CL-PD-03-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R134"
+      ]
+    },
+    {
+      "id": "CL-PD-03-002",
+      "cluster": "PD-03",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 11,
+      "selector": "CL-PD-03-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R050"
+      ]
+    },
+    {
+      "id": "CL-PD-03-003",
+      "cluster": "PD-03",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 12,
+      "selector": "CL-PD-03-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R133"
+      ]
+    },
+    {
+      "id": "CL-PD-04-001",
+      "cluster": "PD-04",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 13,
+      "selector": "CL-PD-04-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD1-S02"
+      ]
+    },
+    {
+      "id": "CL-PD-04-002",
+      "cluster": "PD-04",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 14,
+      "selector": "CL-PD-04-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD1-S02"
+      ]
+    },
+    {
+      "id": "CL-PD-05-001",
+      "cluster": "PD-05",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 15,
+      "selector": "CL-PD-05-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R013"
+      ]
+    },
+    {
+      "id": "CL-PD-05-002",
+      "cluster": "PD-05",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 16,
+      "selector": "CL-PD-05-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R013",
+        "PD1-S03"
+      ]
+    },
+    {
+      "id": "CL-PD-06-001",
+      "cluster": "PD-06",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 17,
+      "selector": "CL-PD-06-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "moderate in study",
+      "references": [
+        "PD1-S04"
+      ]
+    },
+    {
+      "id": "CL-PD-06-002",
+      "cluster": "PD-06",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 18,
+      "selector": "CL-PD-06-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R012",
+        "R147",
+        "PD1-S04"
+      ]
+    },
+    {
+      "id": "CL-PD-07-001",
+      "cluster": "PD-07",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 19,
+      "selector": "CL-PD-07-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD1-S05"
+      ]
+    },
+    {
+      "id": "CL-PD-07-002",
+      "cluster": "PD-07",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 20,
+      "selector": "CL-PD-07-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD1-S05"
+      ]
+    },
+    {
+      "id": "CL-PD-07-003",
+      "cluster": "PD-07",
+      "path": "knowledge/evidence/RB-PD-01.md",
+      "line": 21,
+      "selector": "CL-PD-07-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R146"
+      ]
+    },
+    {
+      "id": "CL-PD-08-001",
+      "cluster": "PD-08",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 5,
+      "selector": "CL-PD-08-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R023"
+      ]
+    },
+    {
+      "id": "CL-PD-08-002",
+      "cluster": "PD-08",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 6,
+      "selector": "CL-PD-08-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S01"
+      ]
+    },
+    {
+      "id": "CL-PD-08-003",
+      "cluster": "PD-08",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 7,
+      "selector": "CL-PD-08-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S02"
+      ]
+    },
+    {
+      "id": "CL-PD-09-001",
+      "cluster": "PD-09",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 8,
+      "selector": "CL-PD-09-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S03"
+      ]
+    },
+    {
+      "id": "CL-PD-09-002",
+      "cluster": "PD-09",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 9,
+      "selector": "CL-PD-09-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S04"
+      ]
+    },
+    {
+      "id": "CL-PD-09-003",
+      "cluster": "PD-09",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 10,
+      "selector": "CL-PD-09-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S05"
+      ]
+    },
+    {
+      "id": "CL-PD-09-004",
+      "cluster": "PD-09",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 11,
+      "selector": "CL-PD-09-004",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "context_pattern",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S03"
+      ]
+    },
+    {
+      "id": "CL-PD-10-001",
+      "cluster": "PD-10",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 12,
+      "selector": "CL-PD-10-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R051"
+      ]
+    },
+    {
+      "id": "CL-PD-10-002",
+      "cluster": "PD-10",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 13,
+      "selector": "CL-PD-10-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S07"
+      ]
+    },
+    {
+      "id": "CL-PD-10-003",
+      "cluster": "PD-10",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 14,
+      "selector": "CL-PD-10-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S06"
+      ]
+    },
+    {
+      "id": "CL-PD-11-001",
+      "cluster": "PD-11",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 15,
+      "selector": "CL-PD-11-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R014"
+      ]
+    },
+    {
+      "id": "CL-PD-11-002",
+      "cluster": "PD-11",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 16,
+      "selector": "CL-PD-11-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R014",
+        "PD2-S09"
+      ]
+    },
+    {
+      "id": "CL-PD-11-003",
+      "cluster": "PD-11",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 17,
+      "selector": "CL-PD-11-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S09"
+      ]
+    },
+    {
+      "id": "CL-PD-12-001",
+      "cluster": "PD-12",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 18,
+      "selector": "CL-PD-12-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S10"
+      ]
+    },
+    {
+      "id": "CL-PD-12-002",
+      "cluster": "PD-12",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 19,
+      "selector": "CL-PD-12-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S11"
+      ]
+    },
+    {
+      "id": "CL-PD-12-003",
+      "cluster": "PD-12",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 20,
+      "selector": "CL-PD-12-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S11"
+      ]
+    },
+    {
+      "id": "CL-PD-13-001",
+      "cluster": "PD-13",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 21,
+      "selector": "CL-PD-13-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S12"
+      ]
+    },
+    {
+      "id": "CL-PD-13-002",
+      "cluster": "PD-13",
+      "path": "knowledge/evidence/RB-PD-02.md",
+      "line": 22,
+      "selector": "CL-PD-13-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "PD2-S12"
+      ]
+    },
+    {
+      "id": "CL-UI-01-001",
+      "cluster": "UI-01",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 5,
+      "selector": "CL-UI-01-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R015"
+      ]
+    },
+    {
+      "id": "CL-UI-01-002",
+      "cluster": "UI-01",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 6,
+      "selector": "CL-UI-01-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R015"
+      ]
+    },
+    {
+      "id": "CL-UI-01-003",
+      "cluster": "UI-01",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 7,
+      "selector": "CL-UI-01-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R015"
+      ]
+    },
+    {
+      "id": "CL-UI-02-001",
+      "cluster": "UI-02",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 8,
+      "selector": "CL-UI-02-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R101"
+      ]
+    },
+    {
+      "id": "CL-UI-02-002",
+      "cluster": "UI-02",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 9,
+      "selector": "CL-UI-02-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "empirical_finding",
+      "confidence_raw": "moderate",
+      "references": [
+        "UI1-S01"
+      ]
+    },
+    {
+      "id": "CL-UI-02-003",
+      "cluster": "UI-02",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 10,
+      "selector": "CL-UI-02-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R108"
+      ]
+    },
+    {
+      "id": "CL-UI-02-004",
+      "cluster": "UI-02",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 11,
+      "selector": "CL-UI-02-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-UI-02-005",
+      "cluster": "UI-02",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 12,
+      "selector": "CL-UI-02-005",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-UI-03-001",
+      "cluster": "UI-03",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 13,
+      "selector": "CL-UI-03-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R104"
+      ]
+    },
+    {
+      "id": "CL-UI-03-002",
+      "cluster": "UI-03",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 14,
+      "selector": "CL-UI-03-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-UI-03-003",
+      "cluster": "UI-03",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 15,
+      "selector": "CL-UI-03-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022",
+        "R111"
+      ]
+    },
+    {
+      "id": "CL-UI-03-004",
+      "cluster": "UI-03",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 16,
+      "selector": "CL-UI-03-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-UI-04-001",
+      "cluster": "UI-04",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 17,
+      "selector": "CL-UI-04-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R102",
+        "R103"
+      ]
+    },
+    {
+      "id": "CL-UI-04-002",
+      "cluster": "UI-04",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 18,
+      "selector": "CL-UI-04-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R102"
+      ]
+    },
+    {
+      "id": "CL-UI-05-001",
+      "cluster": "UI-05",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 19,
+      "selector": "CL-UI-05-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R053",
+        "R105"
+      ]
+    },
+    {
+      "id": "CL-UI-05-002",
+      "cluster": "UI-05",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 20,
+      "selector": "CL-UI-05-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R106"
+      ]
+    },
+    {
+      "id": "CL-UI-05-003",
+      "cluster": "UI-05",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 21,
+      "selector": "CL-UI-05-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R105"
+      ]
+    },
+    {
+      "id": "CL-UI-05-004",
+      "cluster": "UI-05",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 22,
+      "selector": "CL-UI-05-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022",
+        "UI1-S02"
+      ]
+    },
+    {
+      "id": "CL-UI-05-005",
+      "cluster": "UI-05",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 23,
+      "selector": "CL-UI-05-005",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R155"
+      ]
+    },
+    {
+      "id": "CL-UI-06-001",
+      "cluster": "UI-06",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 24,
+      "selector": "CL-UI-06-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "UI1-S04"
+      ]
+    },
+    {
+      "id": "CL-UI-06-002",
+      "cluster": "UI-06",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 25,
+      "selector": "CL-UI-06-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022",
+        "UI1-S03"
+      ]
+    },
+    {
+      "id": "CL-UI-06-003",
+      "cluster": "UI-06",
+      "path": "knowledge/evidence/RB-UI-01.md",
+      "line": 26,
+      "selector": "CL-UI-06-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R025"
+      ]
+    },
+    {
+      "id": "CL-UI-07-001",
+      "cluster": "UI-07",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 5,
+      "selector": "CL-UI-07-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R023"
+      ]
+    },
+    {
+      "id": "CL-UI-07-002",
+      "cluster": "UI-07",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 6,
+      "selector": "CL-UI-07-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R023"
+      ]
+    },
+    {
+      "id": "CL-UI-07-003",
+      "cluster": "UI-07",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 7,
+      "selector": "CL-UI-07-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R023"
+      ]
+    },
+    {
+      "id": "CL-UI-08-001",
+      "cluster": "UI-08",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 8,
+      "selector": "CL-UI-08-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R198"
+      ]
+    },
+    {
+      "id": "CL-UI-08-002",
+      "cluster": "UI-08",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 9,
+      "selector": "CL-UI-08-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R023"
+      ]
+    },
+    {
+      "id": "CL-UI-08-003",
+      "cluster": "UI-08",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 10,
+      "selector": "CL-UI-08-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-UI-08-004",
+      "cluster": "UI-08",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 11,
+      "selector": "CL-UI-08-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "normative_requirement",
+      "confidence_raw": "high",
+      "references": [
+        "R022"
+      ]
+    },
+    {
+      "id": "CL-UI-09-001",
+      "cluster": "UI-09",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 12,
+      "selector": "CL-UI-09-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R190",
+        "R191"
+      ]
+    },
+    {
+      "id": "CL-UI-09-002",
+      "cluster": "UI-09",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 13,
+      "selector": "CL-UI-09-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R189",
+        "R191"
+      ]
+    },
+    {
+      "id": "CL-UI-09-003",
+      "cluster": "UI-09",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 14,
+      "selector": "CL-UI-09-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "high",
+      "references": [
+        "R188"
+      ]
+    },
+    {
+      "id": "CL-UI-09-004",
+      "cluster": "UI-09",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 15,
+      "selector": "CL-UI-09-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R214"
+      ]
+    },
+    {
+      "id": "CL-UI-10-001",
+      "cluster": "UI-10",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 16,
+      "selector": "CL-UI-10-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R196"
+      ]
+    },
+    {
+      "id": "CL-UI-10-002",
+      "cluster": "UI-10",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 17,
+      "selector": "CL-UI-10-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R212"
+      ]
+    },
+    {
+      "id": "CL-UI-10-003",
+      "cluster": "UI-10",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 18,
+      "selector": "CL-UI-10-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R195"
+      ]
+    },
+    {
+      "id": "CL-UI-11-001",
+      "cluster": "UI-11",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 19,
+      "selector": "CL-UI-11-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R039"
+      ]
+    },
+    {
+      "id": "CL-UI-11-002",
+      "cluster": "UI-11",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 20,
+      "selector": "CL-UI-11-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R213"
+      ]
+    },
+    {
+      "id": "CL-UI-11-003",
+      "cluster": "UI-11",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 21,
+      "selector": "CL-UI-11-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R214"
+      ]
+    },
+    {
+      "id": "CL-UI-12-001",
+      "cluster": "UI-12",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 22,
+      "selector": "CL-UI-12-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R198"
+      ]
+    },
+    {
+      "id": "CL-UI-12-002",
+      "cluster": "UI-12",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 23,
+      "selector": "CL-UI-12-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R199"
+      ]
+    },
+    {
+      "id": "CL-UI-12-003",
+      "cluster": "UI-12",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 24,
+      "selector": "CL-UI-12-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R200",
+        "CL-UI-08-003"
+      ]
+    },
+    {
+      "id": "CL-UI-13-001",
+      "cluster": "UI-13",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 25,
+      "selector": "CL-UI-13-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R196"
+      ]
+    },
+    {
+      "id": "CL-UI-13-002",
+      "cluster": "UI-13",
+      "path": "knowledge/evidence/RB-UI-02.md",
+      "line": 26,
+      "selector": "CL-UI-13-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R197",
+        "R196"
+      ]
+    },
+    {
+      "id": "CL-UR-01-001",
+      "cluster": "UR-01",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 5,
+      "selector": "CL-UR-01-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R007",
+        "R138"
+      ]
+    },
+    {
+      "id": "CL-UR-01-002",
+      "cluster": "UR-01",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 6,
+      "selector": "CL-UR-01-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R138"
+      ]
+    },
+    {
+      "id": "CL-UR-01-003",
+      "cluster": "UR-01",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 7,
+      "selector": "CL-UR-01-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R138",
+        "R142"
+      ]
+    },
+    {
+      "id": "CL-UR-02-001",
+      "cluster": "UR-02",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 5,
+      "selector": "CL-UR-02-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R134"
+      ]
+    },
+    {
+      "id": "CL-UR-02-002",
+      "cluster": "UR-02",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 6,
+      "selector": "CL-UR-02-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R134",
+        "E04",
+        "CL-HF-07-002"
+      ]
+    },
+    {
+      "id": "CL-UR-02-003",
+      "cluster": "UR-02",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 7,
+      "selector": "CL-UR-02-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "context_pattern",
+      "confidence_raw": "low",
+      "references": [
+        "E04"
+      ]
+    },
+    {
+      "id": "CL-UR-03-001",
+      "cluster": "UR-03",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 8,
+      "selector": "CL-UR-03-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R007",
+        "R138"
+      ]
+    },
+    {
+      "id": "CL-UR-03-002",
+      "cluster": "UR-03",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 9,
+      "selector": "CL-UR-03-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R009"
+      ]
+    },
+    {
+      "id": "CL-UR-03-003",
+      "cluster": "UR-03",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 10,
+      "selector": "CL-UR-03-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R009",
+        "R041"
+      ]
+    },
+    {
+      "id": "CL-UR-04-001",
+      "cluster": "UR-04",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 11,
+      "selector": "CL-UR-04-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R008"
+      ]
+    },
+    {
+      "id": "CL-UR-04-002",
+      "cluster": "UR-04",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 12,
+      "selector": "CL-UR-04-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R139"
+      ]
+    },
+    {
+      "id": "CL-UR-04-003",
+      "cluster": "UR-04",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 13,
+      "selector": "CL-UR-04-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R139"
+      ]
+    },
+    {
+      "id": "CL-UR-05-001",
+      "cluster": "UR-05",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 8,
+      "selector": "CL-UR-05-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R141"
+      ]
+    },
+    {
+      "id": "CL-UR-05-002",
+      "cluster": "UR-05",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 9,
+      "selector": "CL-UR-05-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-05-003",
+      "cluster": "UR-05",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 10,
+      "selector": "CL-UR-05-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R014"
+      ]
+    },
+    {
+      "id": "CL-UR-05-004",
+      "cluster": "UR-05",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 11,
+      "selector": "CL-UR-05-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-06-001",
+      "cluster": "UR-06",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 14,
+      "selector": "CL-UR-06-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R140"
+      ]
+    },
+    {
+      "id": "CL-UR-06-002",
+      "cluster": "UR-06",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 15,
+      "selector": "CL-UR-06-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R140",
+        "CL-HF-07-005"
+      ]
+    },
+    {
+      "id": "CL-UR-07-001",
+      "cluster": "UR-07",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 12,
+      "selector": "CL-UR-07-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R134"
+      ]
+    },
+    {
+      "id": "CL-UR-07-002",
+      "cluster": "UR-07",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 13,
+      "selector": "CL-UR-07-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-07-003",
+      "cluster": "UR-07",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 14,
+      "selector": "CL-UR-07-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-08-001",
+      "cluster": "UR-08",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 15,
+      "selector": "CL-UR-08-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-08-002",
+      "cluster": "UR-08",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 16,
+      "selector": "CL-UR-08-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-08-003",
+      "cluster": "UR-08",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 17,
+      "selector": "CL-UR-08-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-09-001",
+      "cluster": "UR-09",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 16,
+      "selector": "CL-UR-09-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R010"
+      ]
+    },
+    {
+      "id": "CL-UR-09-002",
+      "cluster": "UR-09",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 17,
+      "selector": "CL-UR-09-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R165"
+      ]
+    },
+    {
+      "id": "CL-UR-09-003",
+      "cluster": "UR-09",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 18,
+      "selector": "CL-UR-09-003",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R010",
+        "R165"
+      ]
+    },
+    {
+      "id": "CL-UR-10-001",
+      "cluster": "UR-10",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 19,
+      "selector": "CL-UR-10-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "R010",
+        "CL-HF-07-002"
+      ]
+    },
+    {
+      "id": "CL-UR-10-002",
+      "cluster": "UR-10",
+      "path": "knowledge/evidence/RB-UR-01.md",
+      "line": 20,
+      "selector": "CL-UR-10-002",
+      "approval_status": "in_review",
+      "epistemic_status": "inferred",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": [
+        "CL-HF-07-003",
+        "R140"
+      ]
+    },
+    {
+      "id": "CL-UR-11-001",
+      "cluster": "UR-11",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 18,
+      "selector": "CL-UR-11-001",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-11-002",
+      "cluster": "UR-11",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 19,
+      "selector": "CL-UR-11-002",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-11-003",
+      "cluster": "UR-11",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 20,
+      "selector": "CL-UR-11-003",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    },
+    {
+      "id": "CL-UR-11-004",
+      "cluster": "UR-11",
+      "path": "knowledge/evidence/RB-UR-02.md",
+      "line": 21,
+      "selector": "CL-UR-11-004",
+      "approval_status": "in_review",
+      "epistemic_status": "verified",
+      "claim_type_raw": "professional_guidance",
+      "confidence_raw": "moderate",
+      "references": []
+    }
+  ]
+}
