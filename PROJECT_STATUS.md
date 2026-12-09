@@ -116,3 +116,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-UI-02 / KM-04 cross-review (2026-12-09)
 - [RB-UI-02](docs/research/RB-UI-02.md): 22 new CL, seven KB drafts and 17 source review rows using existing registry IDs. 44 unique UI claims, 13/13 UI clusters, 59/91 overall draft coverage at this batch. [KM-04 cross-review](docs/research/KM-04-cross-review.md) structural/conceptual; release blocked. Compared Ant, PatternFly, Carbon, Material 3, DTCG, Figma and component QA guidance. No actual Figma library inspection, feature entitlement test, design, implementation, purchase or Skill installation. Rights, independent review and source reconciliation remain. Next KM-05.
+
+
+## Workstream 05 — pilot content preparation (2026-12-09)
+[CONTENT-01 v0.1](docs/handoffs/CONTENT-01-pilot.md) created (draft): three lesson outlines, objective-to-evidence/criterion proposal and time allocation matching LEARN-01. 06 agreement not verified; P01 remains blocked, P02 not complete. Next: 06 coordination before authoring, then original Hebrew content, glossary, accessible examples and review. No learner-ready unit or pilot result.
