@@ -3,6 +3,8 @@ import {KEY as LEGACY_KEY} from './storage'
 import {browserV2,KEY_V2,writeV2} from './storage-v2'
 import type {SnapshotV2} from './storage-v2'
 import {setVersionedActivity} from './model-v2'
+import {applyDemoReport} from './demo-evidence'
+import type {DemoReport} from './demo-evidence'
 import type {ProgressV2} from './model-v2'
 import type {ActivityRecord} from './model'
 export function useProgress(){
@@ -23,5 +25,9 @@ export function useProgress(){
  }
  function migrate(){if(snapshot.status==='legacy')return write(snapshot,snapshot.data,'migrate');return false}
  function restore(previous:SnapshotV2,data:ProgressV2){return write(previous,data,'restore')}
- return {snapshot,error,mark,restore,migrate}
+ function report(r:DemoReport){
+  if(snapshot.status!=='ready'&&snapshot.status!=='missing')return false
+  try{return write(snapshot,applyDemoReport(snapshot.data,r),'save')}catch{setError(true);return false}
+ }
+ return {snapshot,error,mark,restore,migrate,report}
 }
