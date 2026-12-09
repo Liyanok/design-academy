@@ -309,3 +309,7 @@ Markdown bootstrap 48397705651 passed 8/8; record pushed renderer and lock at 01
 
 ## Workstream 01 — stage 19 SKILL-01 draft-use handoff (2026-12-09)
 - [Draft-use handoff](docs/handoffs/SKILL-01-draft-use.md) delivered in_review, linked from README, AGENTS and Skill manifest. Seven v0.1.1 draft instructions, eight knowledge domains, 91 draft core clusters, 300 in_review claims available for scoped manual authoring with actual source verification and owner boundaries. Four files read back; 73 relative links verified, no missing targets; all 12 workstreams covered; no .agents/skills directory created. Initial foundation delivered; shift to targeted maintenance and actual evidence, not additional theoretical catalogs. Formal stage 18 behavioral Evals remain 0/95, Gate C not passed, no native installation or knowledge approval; QA-0008–0012 open. Prioritize actual pilot claims and 05/06/10 handoffs under P01–P05 separately. No new cost, release or automatic sync. Final approval/packaging remains deferred pending actual tests and human sample review.
+
+
+## Workstream 09 — backup and recovery candidate (2026-12-09)
+Local progress CI 48398456212 passed 12/12. Demo JSON backup v1, size/version/scope validation, preview counts, explicit replacement/cancel, export and corrupt-record recovery implemented through 8b650c9. Stale preview protection and negative/browser tests added. CI 48399239601 pending. Manual backup only; no encryption, atomic concurrency guarantee, real learner data or deployment. Feedback/competency/recognition/goals remain unimplemented.
