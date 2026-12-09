@@ -2,7 +2,7 @@
 name: ux-product-design
 description: "Frame product problems, understand users and constraints, plan UX research, compare design alternatives, define information architecture, user flows, interaction behavior, requirements and complex-system edge cases. Use for product discovery, feature specification, workflow redesign, UX benchmarks, prototypes and product-team handoffs; coordinate visual design, evidence and review with neighboring skills."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Reuse existing brief, artifact, decisions and supplied research. Establish user/
 - Extended: new product, uncertain high-impact behavior, permissions, irreversible actions, multi-user data, ethical or accessibility risks; include affected actors and systems, failure/recovery, counterevidence, feasibility and evaluation. Use KEM for consequential normative/empirical claims.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. For combined critique and redesign, review the existing evidence first, then propose behavior changes under this lead; delegate detailed visual design, and preserve unconfirmed system behavior as conditional.
+
 Read current [AGENTS](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md), [DA-006](../../../docs/decisions/DA-006-standards-and-research.md) and [retrieval contract](../../../knowledge/index/README.md). For academy tasks use [PRD](../../../docs/product-prd.md), [requirements](../../../docs/requirements.md), [IA/flows](../../../docs/product-ia-flows.md), [MVP](../../../docs/product-mvp.md) and applicable approved learning decisions, not an invented replacement. Use [routes](../../../knowledge/index/task-routes.json) RT-04/05/10, [map](../../../knowledge/knowledge-map.md), [cluster index](../../../knowledge/index/clusters.json) and relevant original CL records through claim shards. Primary domains HF, UR, PD, CX; add AX, UI, CW and X-01–06 by need. Read [KEM draft](../knowledge-evidence-management/SKILL.md) for evidence workflow, not as an active runtime dependency. All indexed knowledge remains in_review unless actual record and approval say otherwise. Do not present research plans, fictional scenarios or inferences as findings. Read [workflow reference](references/product-workflow.md) for extended work.
 
 ## Method
