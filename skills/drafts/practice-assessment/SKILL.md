@@ -2,7 +2,7 @@
 name: practice-assessment
 description: "Design and review UX/UI practice activities, authentic tasks, knowledge checks, transfer challenges, analytic rubrics, feedback and reassessment. Use for exercise design, diagnostic/formative/summative assessment, independent performance evidence, mentor calibration, permitted AI assistance and retention checks. Preserve approved curriculum, assessment conditions, privacy and human competency decisions."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -20,6 +20,8 @@ Read actual objective/competency, activity and version, CF/K/S, prerequisites, a
 - Extended: competency gate, capstone, parallel tests, AI scoring proposal or consequential decisions; check validity, fairness, comparable conditions, calibration, privacy and human judgment. Escalate contested claims to KEM.
 
 ## Project context & evidence
+Follow the proposed [cross-skill coordination contract](../../coordination-contract.md) when available, subject to current approved project decisions. Select a lead by deliverable, use bounded supporting input, and reuse verified context instead of recursive reloads. Read only relevant sections and original records needed for the task; do not load every linked document. If repository access is missing, state what cannot be verified, use supplied current excerpts or provide provisional general help, and block only the affected approval/release or consequential decision. Never claim a supporting Skill ran or a file was inspected without evidence. For a learner-facing feedback request retain this lead; audit existing feedback through Design & Content Review. If assessment status or allowed support is unknown, offer only neutral clarification until resolved; no independent competency decision from missing evidence.
+
 Read [AGENTS](../../../AGENTS.md), [decisions](../../../DECISIONS.md), [status](../../../PROJECT_STATUS.md), [workstreams](../../../docs/workstreams.md), [DA-006](../../../docs/decisions/DA-006-standards-and-research.md), [curriculum](../../../docs/curriculum.md), [unit details](../../../docs/curriculum-detail.md), [methodology](../../../docs/learning-methodology.md), [learning templates](../../../templates/learning/README.md), [retrieval contract](../../../knowledge/index/README.md) and [routes](../../../knowledge/index/task-routes.json) RT-03. Retrieve LS-02/03/05/06/07/08/09/11/12, applicable domain KB, AX/CW and X slices through [map](../../../knowledge/knowledge-map.md); inspect exact CL/source scope, in_review is provisional. Use [assessment pilot](../../../docs/assessment-pilot.md), [ASSESS-01](../../../docs/handoffs/ASSESS-01-pilot-readiness.md), [LEARN-01](../../../docs/handoffs/LEARN-01-pilot.md), [MEASURE-01](../../../docs/handoffs/MEASURE-01-pilot-protocol.md), [feedback model](../../../docs/assessment-feedback-model.md) and current decisions, not historical status claims. Feedback model is proposed implementation, not authority to deploy or grade automatically. [Curriculum](../curriculum-design/SKILL.md), [content](../learning-content-design/SKILL.md), [review](../design-content-review/SKILL.md) and [KEM](../knowledge-evidence-management/SKILL.md) are draft references. See [assessment workflow](references/assessment-workflow.md).
 
 ## Method
