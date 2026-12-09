@@ -345,3 +345,8 @@ Owner expressed interest and authorized research. Reviewed focused publisher res
 
 ## 2026-12-09 — Workstream 01: RB-UI-02 / KM-04
 - Reused prior source intake from 03 and reviewed selected APG, WCAG, DTCG, Ant, Carbon, PatternFly, Material codelab, Figma, Radix, GOV.UK, USWDS and Storybook sections. Added 22 CL and seven KB drafts. Verified 44 unique UI claim IDs across two evidence files and 13 cluster identifiers. Preserved product-team role and owner Ant/variable instruction for actual Figma design, general teaching remains transferable. No private Figma access, code, paid dependencies or active Skills. All in_review. [Batch](docs/research/RB-UI-02.md) and [audit](docs/research/KM-04-cross-review.md).
+
+
+## 2026-12-09 — Workstream 05: content preparation
+- Read approved curriculum, D22/D23, LEARN-01, SRC-01, HF evidence and authoring templates. Preserved M01-U02, three headings, 120/120/60 minutes and CF3; chose a proposed fictional community-center appointment example, not a live task. [CONTENT-01](docs/handoffs/CONTENT-01-pilot.md) maps O01–04 to observable evidence and descriptive criteria for 06 review; no new rubric IDs or thresholds.
+- No documented 06 agreement found; LEARN-01 requires it before lesson authoring. Source/claim/rights remain in_review; limited planning only. Prepared handoff rather than full lesson text or parallel curriculum. Structural timing/ID check only; content, rights, accessibility, calibration and actual pilot not tested. No private data, new paid tool, code or approved decision.
