@@ -1,0 +1,33 @@
+# Design Academy — Interface benchmark (08 / stage 2)
+2026-12-09 | v0.1 | Desk research and design hypotheses; not UI approval
+Stage 1 and proposed continuation approved by owner. See [readiness review](readiness-review.md), [07 benchmark](../product-research.md), [PRD](../product-prd.md), [handoff](../handoffs/PROD-01-design.md), [methodology](../learning-methodology.md).
+## Method and evidence
+Extend 07 benchmark rather than repeat product discovery. Review public pages/documentation for next action, hierarchy, long reading, exercise, feedback, progress and reference; distinguish documented behavior from proposed transfer. No authenticated walkthrough, keyboard test, measured comparative usability or effectiveness. Sources accessed 2026-12-09; no screenshot assets copied.
+| ID | Reference and observed/documented behavior | Transfer / limitation |
+|---|---|---|
+| DB01 | [Uxcel guide](https://help.uxcel.com/articles/9795632-how-to-use-the-uxcel-platform-complete-guide-for-individual), [lesson model](https://help.uxcel.com/en/help/articles/4990321-whats-different-about-uxcels-lessons), [course](https://help.uxcel.com/articles/4990318-what-can-i-expect-from-a-uxcel-course): resume, paths, interactive lesson questions and separate assessments described by vendor | Next action, interactive checks when pedagogically warranted; no proprietary score, certification, forced microlearning |
+| DB02 | [Odin lesson](https://www.theodinproject.com/lessons/foundations-how-this-course-will-work): overview, context, assignments, linked recall questions, next action, optional sources; public page inspected | Consistent content blocks, practical assignment, optional vs core; avoid dependency on English external reading and compulsory order for reference |
+| DB03 | [Microsoft Learn content types](https://learn.microsoft.com/en-us/training/support/learn-content-types), [module](https://learn.microsoft.com/en-us/training/modules/create-accessible-content/): path/module/unit, mixed lesson types, knowledge check | Clear nesting, mixed content; no broad catalog/account/enterprise reports |
+| DB04 | [web.dev course](https://web.dev/learn/accessibility), [lesson](https://web.dev/learn/design/accessibility): topic overview with article links and descriptions, explanatory lesson with interactive examples/check | One canonical content source usable as training/reference, inline illustrations; avoid assuming technical familiarity |
+| DB05 | [Figma Learn fundamentals](https://help.figma.com/hc/en-us/articles/31351261703063-FD4B-Auto-layout-fundamentals): goal, images, guidance, sandbox, check knowledge, update note | contextual procedural visuals, version awareness, hands-on practice; no sandbox requirement |
+| DB06 | [GOV.UK task list](https://design-system.service.gov.uk/components/task-list/), [layout](https://design-system.service.gov.uk/styles/layout/): linked tasks, explicit textual status and hints, bounded line length; component documentation notes open research questions | status clarity, readable measure; not government styling or blanket row-click behavior |
+| DB07 | prior 07: Designlab mentorship, Moodle assignment, Khan mastery | external review and revision, separate competency; not LMS submission/account or imported scoring |
+| DB08 | [W3C reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow), [RTL](https://www.w3.org/International/questions/qa-html-dir), [inline bidi](https://www.w3.org/International/articles/inline-bidi-markup/index) | 320 CSS px reflow except applicable exceptions, mixed direction tests, keyboard and focus; not verified conformance |
+Mobbin: standard web screen query for online learning lesson navigation returned Headspace, Microsoft Loop, Slite, Productboard; not a strong direct learner benchmark. Model received metadata rather than inspectable image previews; exclude these from visual conclusions. Earlier 07 flow query had irrelevant quiz-authoring results. Odin course index direct open failed, lesson accessible. No private assets, screenshots or subscriptions.
+## Proposed patterns
+| ID | Pattern | Rationale / trace |
+|---|---|---|
+| DP01 | Single recommended next action plus alternative path | FR03/04; resume without forced sequence or false save |
+| DP02 | Stable global navigation and contextual learning navigation | FR05–07/45; compare shell alternatives next stage; avoid multiple competing nav bars |
+| DP03 | Bounded reading column with optional in-page contents for long lessons; media can expand when useful | FR11–14, NFR01–03; trial 55–75 characters for prose, not a WCAG AA mandate or fixed Hebrew width |
+| DP04 | Reusable content blocks: objective, explanation, example, optional exercise and summary/source | FR08–15; align four approved lesson types; no mandatory block overload |
+| DP05 | Exercise brief: objective, deliverable, conditions, criteria, attempt, self-check | FR17–26; support per methodology, don't expose independent keys |
+| DP06 | Result with explanation, retry/next; open-ended work evaluated externally | FR27–32; no false mastery or transmitted feedback |
+| DP07 | Explicit text statuses for activity/feedback/competency; no aggregate competence percentage | FR33–39; unknown distinct from zero, 'טרם תועד' absent record not new pedagogical status |
+| DP08 | Context links to glossary and return path; topic index in R1 | FR42–45; full search FR44 deferred; no mandatory popover-only content |
+| DP09 | Hebrew-first RTL/bidi, responsive reading, keyboard order and visible focus | NFR01–03; no blanket mirroring of non-directional icons |
+| DP10 | No decorative competing cards, autoplay, gamification or commercial distractions by default | D21 scope, reading and focus hypothesis; no visual style decision |
+## Directions for stage 3
+Compare course-centric shell, documentation-centric shell and hybrid course/reference shell (the last is recommended for exploration, not chosen UI). Keep approved hybrid logical IA across alternatives. Test T01–07 with actual learner when available; no invented results. For vertical slice, use M01-U02 approved or visibly labeled fictional draft, after M01-U01. Criteria: independent next step, location awareness, readable content, clear task and review state, return from glossary, reflow and focus. No design library or tokens chosen. No new features beyond MVP.
+## QA
+All candidate patterns traced to requirements and constraints; no curriculum, assessment, scope or storage changes. Research is documentary, not a full visual comparison or empirical study. Public links recorded, no screenshot reuse. Stage 2 recommendations awaiting owner review; stage 3 may explore alternatives after approval. 
