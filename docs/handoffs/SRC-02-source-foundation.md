@@ -1,5 +1,5 @@
 # SRC-02 — Workstream 03 source foundation handoff
-2026-12-09 | v0.1 | Initial foundation delivered; proposed transition to maintenance; release gates open.
+2026-12-09 | v0.2 | Initial foundation delivered; maintenance transition approved by owner; release gates open.
 Scope under DA-006/D03/D05/D13/D15/D23: source discovery, review depth, access/rights, traceable intake and curation. 01 owns knowledge/claim validation, 02 curriculum, 04 pedagogy. This handoff is not approval of knowledge, lessons, AI skills, assessment or product release.
 
 ## What exists
@@ -41,4 +41,4 @@ Read [LEARN-01](LEARN-01-pilot.md), [CUR-01](CUR-01-pilot.md), [CONTENT-01](CONT
 - Figma existing paid seat approved for learner, no Starter-only constraint; exact feature/Dev Mode/AI credit and library permissions remain to verify; free fallback for future learners. Mobbin optional mentor reference, no scraping or unapproved reuse. No new purchases. English sources selected by quality; original Hebrew teaching, translation scope based on pilot and rights.
 
 ## QA and closeout boundary
-Initial foundation and handoff are prepared for owner review. Propose 03 transition to on-demand maintenance and release-focused work; not full validation or approval. No all-link refresh, exhaustive DOI deduplication, full text/rights/independent review, actual learner testing or site implementation. Full parser still open. No changes to curriculum, approved learning methodology, product features, or registry source statuses. Public-safe original examples only. Document evidence and decisions at each further change.
+Owner approved the initial-foundation closeout and 03 transition to on-demand maintenance and release-focused work on 2026-12-09. This is process approval, not full validation or approval of individual sources, claims or content. No all-link refresh, exhaustive DOI deduplication, full text/rights/independent review, actual learner testing or site implementation. Full parser still open. No changes to curriculum, approved learning methodology, product features, or registry source statuses. Public-safe original examples only. Document evidence and decisions at each further change.

@@ -165,3 +165,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 03 — SRC-02 source foundation handoff (2026-12-09)
 - [Handoff](docs/handoffs/SRC-02-source-foundation.md), [focused pilot source review](sources/reviews/RB-PILOT-SRC-01.md): initial foundation delivered for owner review; propose transition to targeted maintenance. Eight main pilot sources reopened; publisher rights checked for scoped link + original explanation; no new approval, P01 remains blocked/in_review pending exact 01/05 claim/wording and approval. Existing 36-unit curation, 293 R inventory snapshot unchanged. Six CX aliases and R080 related version queued, full parser and other source/rights checks remain open. No new curriculum, purchase, site, release or pilot results.
+
+## Workstream 03 — foundation closeout approved (2026-12-09)
+- Initial source foundation delivered and owner approved transition to targeted maintenance. [SRC-02 v0.2](docs/handoffs/SRC-02-source-foundation.md) is the cross-stream handoff. P01 remains blocked/in_review; pilot claim/rights review, newly pending aliases and related versions, full YAML validation and source-specific checks remain open. No release or claim status promotion. Prioritize actual pilot needs over broad source collection; no automatic background work or monitoring.

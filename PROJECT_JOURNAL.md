@@ -407,3 +407,7 @@ Owner explicitly approved the recommended lightweight GM01–06 and GM07 deferra
 
 ## 2026-12-09 — Workstream 03: foundation handoff and pilot source check
 Read authored M01-U02 drafts (L01 v0.2, L02/L03 v0.1), glossary and assessment/LEARN handoffs. Reopened eight main cited public pages; checked GOV.UK, NN/g and NIST rights terms and identified narrower link/original-explanation use, no third-party graphics or copied ISO text. NN/g notices differ in some wording; retain link-only conservative scope. Suggested L03 clarification of resources relative to outcome; 01/05 own final claim/content review. [Pilot review](sources/reviews/RB-PILOT-SRC-01.md); [SRC-02](docs/handoffs/SRC-02-source-foundation.md) provides roles, priorities, maintenance triggers and remaining CX/related-version reconciliation. P01 not passed; no actual learner, accessibility, full parser or independent rights/claim audit. Proposed maintenance mode rather than expanding for count. Registry/curriculum unchanged.
+
+
+## 2026-12-09 — Workstream 03 foundation closeout
+Owner accepted recommendation to conclude initial setup and move to on-demand research/maintenance. Preserved source inventory and draft curation, DA-006 evidence/rights rules, pilot gates and open maintenance tasks. No new source, curriculum, procurement or release decision. Updated SRC-02, decision log and status; future checks triggered by actual needs or explicit requests.
