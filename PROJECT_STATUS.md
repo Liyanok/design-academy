@@ -337,3 +337,7 @@ Demo evidence CI 48407256681 passed 28/28. Added separately validated synthetic 
 
 ## Workstream 09 — demo glossary and reference navigation (2026-12-09)
 Formative CI 48407879712 passed 30/30. Added validated demo glossary, Hebrew/English/known alias filter, subject filter, deep links by term ID, no-result/clear and in-session lesson reference return (scroll/focus) through 379b659. Three tests added; CI pending. No global search, real glossary/source import, final design or release. Unsubmitted formative interaction state not preserved across reference navigation.
+
+
+## Workstream 09 — demo journey and next-action candidate (2026-12-09)
+Glossary CI 48408573398 passed 33/33. Implemented home/path/unit/progress journey panels, explicit start/resume, recommendation rationale, missing/corrupt/legacy recovery, revision and pending-feedback alternatives, core-only counts through 39d8123. Two tests added; CI pending. Demo order and classification only; real prerequisites, curriculum map, goal persistence, final visual integration and release remain open.
