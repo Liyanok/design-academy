@@ -2,7 +2,8 @@ import {useEffect,useState} from 'react'
 import {KEY as LEGACY_KEY} from './storage'
 import {browserV2,KEY_V2,writeV2} from './storage-v2'
 import type {SnapshotV2} from './storage-v2'
-import {setVersionedActivity} from './model-v2'
+import {emptyProgress} from './model'
+import {migrateV1,setVersionedActivity} from './model-v2'
 import {applyDemoReport} from './demo-evidence'
 import type {DemoReport} from './demo-evidence'
 import type {ProgressV2} from './model-v2'
@@ -29,5 +30,6 @@ export function useProgress(){
   if(snapshot.status!=='ready'&&snapshot.status!=='missing')return false
   try{return write(snapshot,applyDemoReport(snapshot.data,r),'save')}catch{setError(true);return false}
  }
- return {snapshot,error,mark,restore,migrate,report}
+ function reset(previous:SnapshotV2){if(previous.status!=='ready')return false;return write(previous,migrateV1(emptyProgress()),'restore')}
+ return {snapshot,error,mark,restore,migrate,report,reset}
 }
