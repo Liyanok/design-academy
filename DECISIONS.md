@@ -156,3 +156,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Owner approval (2026-12-09), workstream 10: adopt QA workflow, eight domains, iterative gates and findings classification. [QA procedure](docs/qa/README.md). Existing canonical gates remain; no release approval or changes to reviewed deliverables.
+
+
+- Workstream 01 RB-CW-KM-01 (2026-12-09): completed KM-07 draft coverage under DA-006. No new approved decision, claim promotion, voice/gender policy, release or Skill installation. [Audit](docs/research/KM-07-cross-review.md).
