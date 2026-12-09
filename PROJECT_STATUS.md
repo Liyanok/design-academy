@@ -205,3 +205,7 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 11 — feedback and measurement (2026-12-09)
 Stages 1–2 approved in chat; [toolkit v0.1](docs/feedback-measurement-toolkit.md) stage 3 draft, 10 blank record specifications, mapped to existing M01-U02 activities and canonical assessment. Await owner/04/06 alignment review and readiness plan. P06 not run; no measured outcomes or telemetry. Completed records private only.
+
+
+## Workstream 01 — Stage 17.3 SKILL-UIDS-01 (2026-12-09)
+- [UI & Design Systems draft](skills/drafts/ui-design-systems/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/ui-design-systems/references/ui-workflow.md), [14 candidate Evals](evals/test-cases/ui-design-systems-v0.1.md), [structural review](docs/research/SKILL-UIDS-01.md). 48 lines, 8/8 sections, 30 relative link targets found, RT-06 aligned, 14 unique cases not_run. Three of seven Skills drafted, 36 candidate Evals. Actual Figma library/variables not inspected; runtime validation, behavior tests, human review and approval pending. Next Design & Content Review. No design/library/claim approval change; P01 separate.
