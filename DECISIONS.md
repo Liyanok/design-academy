@@ -23,8 +23,9 @@ Updated: 2026-12-09. Approved decisions are separate from proposals.
 | D17 | Approved | Stage 3 learning architecture (workstream 04): program/module/unit/lesson/activity, four lesson types, content classifications and separate progress/feedback/competency semantics | [Methodology v0.4](docs/learning-methodology.md); stage 4 practice methodology subsequently approved; no time validation or site decision |
 | D18 | Approved | Stage 4 practice methodology (workstream 04): PR-01–12, PT-01–16, complexity K1–4, support S1–5, focused and integrated tasks, visual craft and transfer | [Methodology v0.5](docs/learning-methodology.md); stage 5 assessment and feedback subsequently approved; no calibrated thresholds or measured outcomes |
 | D19 | Approved | Stage 5 assessment and feedback methodology (workstream 04): AS-01–10, criterion-based analytic rubrics, G0–G6, critical failures, reassessment, human gate decisions and formative AI | [Methodology v0.6](docs/learning-methodology.md); numerical thresholds still require calibration; stage 6 independent learning subsequently approved |
-| D20 | Approved | Stage 6 guided independent learning (workstream 04): SL-01–12, flexible pacing, retrieval, help-seeking, mentor allocation and minimal private tracking | [Methodology v0.7](docs/learning-methodology.md); time estimates remain untested; stage 7 templates proposed |
+| D20 | Approved | Stage 6 guided independent learning (workstream 04): SL-01–12, flexible pacing, retrieval, help-seeking, mentor allocation and minimal private tracking | [Methodology v0.7](docs/learning-methodology.md); time estimates remain untested; stage 7 templates subsequently approved |
 | D21 | Approved planning baseline (workstream 07) | Personal learning environment (not full LMS); hybrid IA with curriculum, progress and knowledge library; MVP allocation 37 product / 10 content-manual / 2 deferred; local progress plus manual backup as leading feasibility candidate | Owner explicitly approved four product decisions on 2026-12-09. [PRD](docs/product-prd.md), [MVP](docs/product-mvp.md), [PROD-01](docs/handoffs/PROD-01-design.md). Gate A passed; design may begin. Technical choice, detailed design, validation, release and implementation authorization remain open. |
+| D22 | Approved | Stage 7 learning authoring templates: 15 templates + guide, shared lesson base and four extensions, author/learner/evaluator separation | [Methodology v0.8](docs/learning-methodology.md); template kit structure approved; [QA and handoff](docs/learning-methodology-qa.md) stage 8 pending review; no course content approval |
 
 Management-level decision IDs are summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
 
@@ -33,7 +34,7 @@ Management-level decision IDs are summaries; detailed professional decisions ret
 - Six-week baseline superseded by approved 2–3 month duration; 300 hours and weekly schedule are approved planning targets; actual durations and grading weights remain unvalidated.
 - GitHub Pages/static site and local browser progress with import/export are candidates; hosting and technical stack remain open.
 - Interactive exercises, quizzes, glossary, search and progress tracking need MVP prioritization.
-- Visual identity, component library, lesson templates and evaluation rubric remain open.
+- Visual identity, component library, task-specific evaluation rubrics and actual content remain open; lesson template structure approved (D22).
 - Skill implementations and verified source catalog need separate review; architecture approval does not approve their contents.
 - Publication timing, pilot success thresholds and licensing of original project assets remain open.
 
