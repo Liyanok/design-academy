@@ -1,0 +1,5 @@
+# Workstream 10 — QA
+2026-12-09 | Approved workflow. Independent review, not independent human validation.
+Review domains: professional, research, pedagogy, content, assessment, UX/UI, technical, integration. Review planning, foundation, curriculum, materials, product, design, implementation, pilot, release and maintenance iteratively.
+Read current canonical artifacts and decisions; record exact version/blob, scope and evidence. Do not alter reviewed deliverables. Refer findings to responsible workstream; closure requires retest. No automatic cross-chat delivery. Public records must exclude learner identities, submissions, scores, private test keys and organizational information.
+See [standards](quality-standards.md), [gates](quality-gates.md), [register](findings-register.md), [initial review](review-reports/QA-R01.md), [template](templates/finding.md).
