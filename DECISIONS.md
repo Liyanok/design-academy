@@ -135,3 +135,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 RB-CX-KM-02 (2026-12-09): completed KM-05 draft coverage and structural cross-review under DA-006. Bounded empirical studies and original civilian examples, no new approved decision, claim promotion, implementation or curriculum change. [Audit](docs/research/KM-05-cross-review.md).
+
+
+- Workstream 06 proposal (2026-12-09): [self-assessment, deterministic checks and AI feedback v0.1](docs/assessment-feedback-model.md) operationalizes existing AS/SL, FR-22–33 and D24. Optional manual AI only; R1 single-select/true-false, no open semantic scoring or automatic competence. Candidate recognition ACH01–03, task-specific support conditions and feedback/reassessment rules for 04/07 review; no approved new decision, scope, threshold or technology.
