@@ -168,3 +168,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 06 proposal (2026-12-09): [ASSESS-01](docs/handoffs/ASSESS-01-pilot-readiness.md) documents integrated alignment, equivalent static public/private representations and matched comparison conditions; rubric v0.2 and 300 minutes unchanged. Separate private mentor calibration materials v0.3; human calibration and QA retest pending. No new decision or release approval.
+
+
+- Workstream 01 KB-INDEX-01 (2026-12-09): file-based retrieval index implementation proposal under DA-006; original knowledge and approvals unchanged. Seven proposed slugs and 12 routing profiles are draft implementation details, not new approved architecture, paid dependency or activated Skill. [Verification](docs/research/KB-INDEX-01.md).
