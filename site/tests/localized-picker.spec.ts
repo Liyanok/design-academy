@@ -6,10 +6,11 @@ import {KEY_V2} from '../src/progress/storage-v2'
 test('localized backup picker supports keyboard and cancellation without mutation',async({page})=>{
  await page.setViewportSize({width:320,height:800})
  await page.goto('/#/progress')
- const picker=page.getByRole('button',{name:'בחירת קובץ',exact:true})
+ const picker=page.getByLabel('בחירת קובץ גיבוי',{exact:true})
  await expect(page.getByText('לא נבחר קובץ')).toBeVisible()
  await picker.focus()
- const chooserPromise=page.waitForEvent('filechooser')
+ await expect(picker).toBeFocused()
+ const chooserPromise=page.waitForEvent('filechooser',{timeout:5000})
  await page.keyboard.press('Enter')
  const chooser=await chooserPromise
  const name='גיבוי-'+('long-file-name-'.repeat(12))+'.json'
