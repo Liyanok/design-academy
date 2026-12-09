@@ -2,7 +2,7 @@ import {test,expect} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 test('foundation RTL, keyboard, themes and reflow',async({page})=>{
  await page.setViewportSize({width:320,height:800})
- await page.goto('/')
+ await page.goto('/#/components')
  await expect(page.locator('html')).toHaveAttribute('dir','rtl')
  await expect(page.locator('html')).toHaveAttribute('lang','he')
  const action=page.getByRole('button',{name:'פעולת דוגמה'})
@@ -19,7 +19,7 @@ test('foundation RTL, keyboard, themes and reflow',async({page})=>{
  }
 })
 test('generated components: dialog focus and practice controls',async({page})=>{
-  await page.goto('/')
+  await page.goto('/#/components')
   const trigger=page.getByRole('button',{name:'פתיחת הסבר'})
   await trigger.focus()
   await page.keyboard.press('Enter')
@@ -34,4 +34,28 @@ test('generated components: dialog focus and practice controls',async({page})=>{
   await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow','100')
   await page.getByRole('radio',{name:'אפשרות שנייה'}).click()
   await expect(page.getByRole('radio',{name:'אפשרות שנייה'})).toBeChecked()
+})
+
+test('navigation: deep link, context, mobile menu, history and unknown route',async({page})=>{
+ await page.setViewportSize({width:320,height:800})
+ await page.goto('/#/path/demo/lesson')
+ await expect(page.getByRole('heading',{level:1})).toHaveText('שיעור לדוגמה')
+ await expect(page.getByRole('heading',{level:1})).toBeFocused()
+ await page.getByRole('button',{name:'פעילויות ביחידה'}).click()
+ await expect(page.getByRole('navigation',{name:'פעילויות ביחידה'}).getByRole('link',{name:'שיעור לדוגמה'})).toHaveAttribute('aria-current','page')
+ await page.getByRole('navigation',{name:'פעילויות ביחידה'}).getByRole('link',{name:'תרגיל לדוגמה'}).click()
+ await expect(page.getByRole('heading',{level:1})).toHaveText('תרגיל לדוגמה')
+ await page.goBack()
+ await expect(page.getByRole('heading',{level:1})).toHaveText('שיעור לדוגמה')
+ await page.reload()
+ await expect(page.getByRole('heading',{level:1})).toHaveText('שיעור לדוגמה')
+ await page.getByRole('button',{name:'תפריט ראשי'}).click()
+ await page.getByRole('navigation',{name:'ניווט ראשי'}).getByRole('link',{name:'ספריית ידע'}).click()
+ await expect(page.getByRole('heading',{level:1})).toHaveText('ספריית ידע')
+ await expect(page.getByRole('navigation',{name:'פעילויות ביחידה'})).toHaveCount(0)
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+ await page.goto('/#/unknown')
+ await expect(page.getByRole('heading',{level:1})).toHaveText('עמוד לא נמצא')
+ await page.getByRole('link',{name:'חזרה לראשי'}).click()
+ await expect(page.getByRole('heading',{level:1})).toHaveText('ראשי')
 })
