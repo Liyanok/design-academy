@@ -365,3 +365,7 @@ Screen composition CI 48418148845 passed 42/42. Refined task evidence grouping, 
 
 ## Workstream 09 — actual visual review (2026-12-10)
 CI 48419215162 passed 44/44. Downloaded actual artifact 16340458511 and inspected home light/dark desktop/mobile and lesson desktop both modes. Found invisible CTA text from CSS cascade, fixed at 6180502; added contrast regression and expanded screenshot capture through 621d600. CI pending. Handoff docs/handoffs/TECH-07-design-review.md. Original art/font, remaining visual review and independent QA pending; no deployment.
+
+
+## Workstream 09 — visual review follow-up (2026-12-10)
+CI 48421278870: 44/45, transient CTA contrast 4.01:1 after theme toggle. Fixed atomic foreground/background transition at 1620825, unchanged threshold. Reviewed 20 screenshots from artifact 16342826455; localized backup file trigger and filename display, focus return on cancel, test through 7dfbf5c. CI 48422491716 pending. Original prototype found in Library but raw transfer blocked, no asset replacement/upload. TECH-07 updated; no deployment.
