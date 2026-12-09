@@ -179,3 +179,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 06 (2026-12-09): [practice pattern library v0.1](docs/practice-pattern-library.md) covers 16/16 approved PT IDs, eight overlapping authoring families, 9 module mapping, nine candidate rubric dimensions; verified unique IDs, fields and gate references by internal structural check. Examples are design guidance, not authored full-course tasks. Three lesson drafts now exist in 05; next priority integrated pilot alignment and QA-0001 diagnostic/post comparison, then mentor calibration and P01–P05 readiness. No new hours, gates, site scope or actual learner results.
+
+
+- Workstream 05 (2026-12-09): [learner-facing draft](content/drafts/M01-U02/learner/README.md) and [five original visual mockups](content/drafts/M01-U02/illustrations.html) saved; L03 v0.2 wording refined per source review. Six learner Markdown files + static HTML companion; attempted single HTML assembly failed, modular fallback used. Mechanical check 19 relative links, 5 unique figure IDs/captions, no detected internal metadata; no live browser/RTL/accessibility or learner timing tests. [Review update](content/drafts/M01-U02/review.md). P01–05 remain open; next independent QA and source/assessment readiness; no release, no site implementation.
