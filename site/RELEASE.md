@@ -4,3 +4,6 @@ The current app is a development preview. Its bundle deliberately contains only 
 - The explicit Vite release mode is blocked until a separate release entry, approved content export, data-driven routes, bundle inspection and owner publication approval exist. No release build or deployment configured. Ordinary npm run build produces a development artifact only.
 - Never move private assessment keys, evaluator records or learner data into this public repository, even if excluded from site bundles.
 - Next: canonical Markdown adapter, full renderer, stable routes, approved-only build input and artifact inspection. Release enablement requires explicit owner approval.
+
+## Pilot readiness (2026-12-10)
+The LEARN-01 planning metadata and pure three-lesson adapter are tested, not imported by the runtime. Their proposed published-path and exact field checks are necessary but not sufficient; no approval string proves source review. Actual approved Markdown export, hashes, parent catalog, practice/glossary, private assessment boundaries, real routing and independently reviewed bundle remain pending. P01–P05 remain open per QA-R08. Font candidate is pinned and local, license copied on npm run build; verified trial and current integration tracked in TECH-08. No deployment authorization.
