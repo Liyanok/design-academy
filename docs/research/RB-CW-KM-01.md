@@ -1,0 +1,4 @@
+# RB-CW-KM-01 — UX Writing & Content Design
+2026-12-09 | Workstream 01 | targeted | in_review
+CW-01–09, 25 CL, nine KB drafts, 15 review rows (14 canonical incl. one failed PDF reopen, one candidate). [Source review](../../sources/reviews/RB-CW-KM-01.md) · [Evidence](../../knowledge/evidence/RB-CW-KM-01.md) · [Knowledge](../../knowledge/ux-writing/RB-CW-KM-01-knowledge.md) · [Cross-review](KM-07-cross-review.md).
+Choice: integrated nine-cluster batch, with system-truth and Hebrew-specific uncertainty cross-linked to AX and CX. No project tone decision, new requirements, syllabus, paid dependency or active skill. No PDF analysis in this batch: R187 could not be reopened; earlier selected extraction remains prior intake only. No empirical Hebrew comprehension study or rights clearance. All in_review; release blocked.
