@@ -361,3 +361,7 @@ Shared learning UI CI 48417012160 passed 40/40. Added responsive home orientatio
 
 ## Workstream 09 — remaining screen composition candidate (2026-12-10)
 Screen composition CI 48418148845 passed 42/42. Refined task evidence grouping, progress hierarchy (learning before local data management when ready; recovery first otherwise), backup warning/upload styling and responsive bilingual glossary filters/results through beab1df. Two new browser tests, CI pending. No real content, original artwork/font transfer, visual sign-off or release. Next: consolidate visual evidence and handoff to 08/10; authorized original assets and production content gates remain open.
+
+
+## Workstream 09 — actual visual review (2026-12-10)
+CI 48419215162 passed 44/44. Downloaded actual artifact 16340458511 and inspected home light/dark desktop/mobile and lesson desktop both modes. Found invisible CTA text from CSS cascade, fixed at 6180502; added contrast regression and expanded screenshot capture through 621d600. CI pending. Handoff docs/handoffs/TECH-07-design-review.md. Original art/font, remaining visual review and independent QA pending; no deployment.
