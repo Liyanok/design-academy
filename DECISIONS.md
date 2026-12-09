@@ -184,3 +184,6 @@ Owner approved the measurement approach and metrics planning in chat. Use mixed 
 
 
 - Workstream 01 SKILL-UIDS-01 (2026-12-09): UI & Design Systems v0.1.0 draft and visual/component workflow under DA-006. Existing owner Ant instruction for authorized Figma design and component decision order retained; academy library choice remains separate. [Structural review](docs/research/SKILL-UIDS-01.md). No new approved scope, library selection, external Skill adoption, claim promotion or activation; Evals and human review pending.
+
+
+- Workstream 11 owner approval (2026-12-09): stage 3 measurement toolkit approved in chat; [v0.2](docs/feedback-measurement-toolkit.md). Stage 4 [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md) proposed; existing P01–P06, CF/S and 300-minute budget unchanged. Separate learning, usability and integrated pilots proposed, not release authorization.
