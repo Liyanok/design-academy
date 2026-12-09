@@ -245,3 +245,7 @@ All eight planning stages approved; toolkit, MEASURE-01, analysis/improvement an
 
 ## Workstream 10 — current QA checkpoint (2026-12-09)
 [QA-R02–R08](docs/qa/review-reports/) and [register](docs/qa/findings-register.md): 28 total findings, 2 scoped closures (QA-0004/0006), 26 open. Initial content, knowledge, curriculum, product and technical reviews completed in bounded scope. [QA-R08](docs/qa/review-reports/QA-R08.md) consolidates P01–05 evidence requests; P06 not run. Prioritize final claim/rights approval, learner delivery package and human calibration in parallel; then actual package QA and owner run permission. Site CI initial success and later component bootstrap failure recorded in QA-R07; site not a pilot prerequisite. No new release approval.
+
+
+## Workstream 01 — Stage 17.7 SKILL-PA-01 (2026-12-09)
+- [Practice & Assessment draft](skills/drafts/practice-assessment/SKILL.md) v0.1.0 in_review, [workflow](skills/drafts/practice-assessment/references/assessment-workflow.md), [16 candidate Evals](evals/test-cases/practice-assessment-v0.1.md), [structural review](docs/research/SKILL-PA-01.md). 48 lines, 8/8 sections, 61 relative link occurrences, no missing targets; RT-03 aligned, 16 distinct cases not_run. Seven of seven draft Skills, 95 candidate Evals. Current assessment rules and pilot scope preserved; no human calibration or learner assessment. Stage 18 cross-skill consistency and controlled Evals; QA-0008–0012 risks open, official validation and packaging pending. Gate C and pilot gates incomplete and separate.
