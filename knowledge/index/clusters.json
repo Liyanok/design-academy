@@ -1,0 +1,1591 @@
+{
+  "schema_version": "0.1",
+  "status": "in_review",
+  "generated_on": "2026-12-09",
+  "map_blob": "de61b69557fb1098a3c588cd657fd77bb7a62147",
+  "tree_sha": "88e2cd23a2eec56d0cf9f98aeb96b34d3a94d8de",
+  "source_of_truth": "knowledge/knowledge-map.md",
+  "note": "Selectors are literal heading/ID search terms, not guessed URL anchors. Fetch current document; check status and scope. Draft coverage only.",
+  "clusters": [
+    {
+      "id": "HF-01",
+      "domain": "KM-01",
+      "title": "יסודות המקצוע",
+      "topics": "UX/UI/Product Design/HCI; שימושיות מול חוויה, שימושיות מול ערך; תפקיד המעצב",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-01-professional-foundations.md",
+        "selector": "KB-HF-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-02",
+      "domain": "KM-01",
+      "title": "עיצוב ממוקד אדם",
+      "topics": "צרכים, מטרות, הקשר שימוש, שונות בין משתמשים, איטרציה",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-02-human-centered-design.md",
+        "selector": "KB-HF-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-03",
+      "domain": "KM-01",
+      "title": "תפיסה חזותית",
+      "topics": "קשב, זיהוי דפוסים, גשטלט, הבחנה ועיבוד חזותי",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-03-visual-perception.md",
+        "selector": "KB-HF-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-04",
+      "domain": "KM-01",
+      "title": "זיכרון ולמידת ממשק",
+      "topics": "זיהוי מול זכירה, זיכרון עבודה, עומס קוגניטיבי, יכולת למידה",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-04-memory-attention.md",
+        "selector": "KB-HF-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-05",
+      "domain": "KM-01",
+      "title": "מודלים מנטליים",
+      "topics": "ציפיות, מוסכמות, העברת ידע בין מוצרים, פער מול מודל המערכת",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-05-mental-models.md",
+        "selector": "KB-HF-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-06",
+      "domain": "KM-01",
+      "title": "עקרונות אינטראקציה אנושית",
+      "topics": "affordances, signifiers, mapping, feedback, constraints",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-06-interaction-principles.md",
+        "selector": "KB-HF-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-07",
+      "domain": "KM-01",
+      "title": "שימושיות והיוריסטיקות",
+      "topics": "אפקטיביות, יעילות, שביעות רצון, Nielsen heuristics; חריגים ומגבלות",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-human-factors/HF-07-usability-heuristics.md",
+        "selector": "KB-HF-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-08",
+      "domain": "KM-01",
+      "title": "קבלת החלטות",
+      "topics": "בחירה, Hick-Hyman, Fitts, הטיות, משמעות הראיות והקשרן",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "docs/research/RB-HF-03.md",
+        "selector": "KB-HF-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [
+        "Fitts synthesis missing; R292/R293 candidates"
+      ],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-09",
+      "domain": "KM-01",
+      "title": "שגיאות אנוש",
+      "topics": "slips/mistakes, מניעה והתאוששות, שליטה ותחושת ביטחון",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "docs/research/RB-HF-03.md",
+        "selector": "KB-HF-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "HF-10",
+      "domain": "KM-01",
+      "title": "גורמי אנוש מתקדמים",
+      "topics": "קשב מתמשך, עומס עבודה, ארגונומיה, הפרעות, אמון באוטומציה",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "docs/research/RB-HF-03.md",
+        "selector": "KB-HF-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [
+        "advanced automation and situation-awareness evidence limited"
+      ],
+      "cross_review": "docs/research/KM-01-cross-review.md"
+    },
+    {
+      "id": "UR-01",
+      "domain": "KM-02",
+      "title": "תכנון מחקר",
+      "topics": "שאלות, מטרות, הנחות, בחירת שיטה, מגבלות",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "selector": "KB-UR-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-02",
+      "domain": "KM-02",
+      "title": "מחקר משני",
+      "topics": "Desk research, חיפוש והערכת מקורות, Benchmarking, ארבעת הפילרים, תיעוד מקור",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-02-knowledge.md",
+        "selector": "KB-UR-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-03",
+      "domain": "KM-02",
+      "title": "גיוס ואתיקה",
+      "topics": "דגימה, קריטריוני גיוס, הסכמה, פרטיות, הטיות ונגישות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "selector": "KB-UR-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-04",
+      "domain": "KM-02",
+      "title": "מחקר איכותני",
+      "topics": "ראיונות, תצפיות, contextual inquiry, שאלות לא מכוונות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "selector": "KB-UR-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-05",
+      "domain": "KM-02",
+      "title": "מחקר כמותי",
+      "topics": "סקרים, נתוני שימוש, דגימה, הטיות מדידה, סטטיסטיקה בסיסית",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-02-knowledge.md",
+        "selector": "KB-UR-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-06",
+      "domain": "KM-02",
+      "title": "סינתזה",
+      "topics": "קידוד, affinity mapping, תמות, דפוסים, הפרדת ממצא מפרשנות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "selector": "KB-UR-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-07",
+      "domain": "KM-02",
+      "title": "מודלים מבוססי מחקר",
+      "topics": "Personas, JTBD, empathy maps, journey maps; מגבלות והימנעות מהמצאה",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-02-knowledge.md",
+        "selector": "KB-UR-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-08",
+      "domain": "KM-02",
+      "title": "בדיקות ארכיטקטורת מידע",
+      "topics": "card sorting, tree testing, first-click testing",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-02-knowledge.md",
+        "selector": "KB-UR-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-09",
+      "domain": "KM-02",
+      "title": "בדיקות שימושיות",
+      "topics": "משימות, פרוטוקול, Think Aloud, מדדי הצלחה, תיעוד, איטרציה",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "selector": "KB-UR-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-10",
+      "domain": "KM-02",
+      "title": "ביקורת מומחים",
+      "topics": "heuristic evaluation, cognitive walkthrough, חומרה, ביקורת מול ראיות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "selector": "KB-UR-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "UR-11",
+      "domain": "KM-02",
+      "title": "ניסויים ומדידה מתקדמת",
+      "topics": "A/B, longitudinal, diary studies, תוקף, הסקה סיבתית",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-research/RB-UR-02-knowledge.md",
+        "selector": "KB-UR-11-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-02-cross-review.md"
+    },
+    {
+      "id": "PD-01",
+      "domain": "KM-03",
+      "title": "הגדרת בעיה וערך",
+      "topics": "Problem statements, משתמשים, יעדים, כאבים, מטרות מוצר, קריטריוני הצלחה",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-interaction-design/PD-01-problem-and-value.md",
+        "selector": "KB-PD-01-01"
+      },
+      "supplements": [
+        {
+          "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+          "selector": "PD-01 supplement"
+        }
+      ],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-02",
+      "domain": "KM-03",
+      "title": "תהליך עיצוב",
+      "topics": "Double Diamond, Discover/Define/Develop/Deliver, Lean UX, ניסוח הנחות, איטרציה",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+        "selector": "KB-PD-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-03",
+      "domain": "KM-03",
+      "title": "דרישות ואילוצים",
+      "topics": "צרכים מול דרישות, User stories, קבלה, היתכנות, פרטיות, תלויות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+        "selector": "KB-PD-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-04",
+      "domain": "KM-03",
+      "title": "ארכיטקטורת מידע",
+      "topics": "סיווג, היררכיה, מיון, naming, sitemap, ניווט וחיפוש",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+        "selector": "KB-PD-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-05",
+      "domain": "KM-03",
+      "title": "תהליכי משתמש",
+      "topics": "Task flows, user flows, הסתעפויות, מסלולים חלופיים, נקודות כניסה ויציאה",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+        "selector": "KB-PD-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-06",
+      "domain": "KM-03",
+      "title": "רעיונאות וחלופות",
+      "topics": "סקיצות, divergent/convergent thinking, בחירה מנומקת, trade-offs",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+        "selector": "KB-PD-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-07",
+      "domain": "KM-03",
+      "title": "Wireframes ופרוטוטייפ",
+      "topics": "fidelity, טווח אב-טיפוס, בדיקת הנחות, תרחישים אינטראקטיביים",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-01-knowledge.md",
+        "selector": "KB-PD-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-08",
+      "domain": "KM-03",
+      "title": "דפוסי אינטראקציה",
+      "topics": "בחירה, עריכה, ניווט, טפסים, אישור, ביטול, Undo, progressive disclosure",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-02-knowledge.md",
+        "selector": "KB-PD-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-09",
+      "domain": "KM-03",
+      "title": "מצבי מערכת",
+      "topics": "loading, empty, error, success, partial success, offline, disabled, recovery",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-02-knowledge.md",
+        "selector": "KB-PD-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-10",
+      "domain": "KM-03",
+      "title": "תעדוף ו-MVP",
+      "topics": "השפעה ומאמץ, סיכונים, scope, value/feasibility, גרסאות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-02-knowledge.md",
+        "selector": "KB-PD-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-11",
+      "domain": "KM-03",
+      "title": "מדדי מוצר ואיטרציה",
+      "topics": "הצלחת משימה, אימוץ, שימוש חוזר, איכות, KPI, למידה מנתונים",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-02-knowledge.md",
+        "selector": "KB-PD-11-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-12",
+      "domain": "KM-03",
+      "title": "שיתוף פעולה ומסירה",
+      "topics": "PM/development, מפרטים, design rationale, acceptance criteria, design QA",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-02-knowledge.md",
+        "selector": "KB-PD-12-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "PD-13",
+      "domain": "KM-03",
+      "title": "חשיבה מערכתית ושירותים",
+      "topics": "Service blueprint, ערוצים, מערכות אקולוגיות, בעלי עניין, מחזור חיי מוצר",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/product-design/RB-PD-02-knowledge.md",
+        "selector": "KB-PD-13-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-03-cross-review.md"
+    },
+    {
+      "id": "UI-01",
+      "domain": "KM-04",
+      "title": "קומפוזיציה והיררכיה",
+      "topics": "איזון, ניגודיות, יישור, קיבוץ, מיקוד, סדר קריאה, יישום גשטלט",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "selector": "KB-UI-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-02",
+      "domain": "KM-04",
+      "title": "טיפוגרפיה",
+      "topics": "משפחות גופנים, גדלים, משקל, line height, קריאות בעברית, צפיפות",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "selector": "KB-UI-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-03",
+      "domain": "KM-04",
+      "title": "צבע",
+      "topics": "תורת צבע, ניגודיות, צבע סמנטי, מצבי מערכת, themes, צבע שאינו ערוץ יחיד",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "selector": "KB-UI-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-04",
+      "domain": "KM-04",
+      "title": "Layout וריווח",
+      "topics": "גרידים, spacing, alignment, alignment אופטי, white space, density",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "selector": "KB-UI-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-05",
+      "domain": "KM-04",
+      "title": "איקונוגרפיה ודימויים",
+      "topics": "זיהוי, עקביות, אייקון מול טקסט, איורים ותמונות, שימוש מושכל",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "selector": "KB-UI-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-06",
+      "domain": "KM-04",
+      "title": "רספונסיביות",
+      "topics": "breakpoints, fluid layouts, min/max, overflow, reflow, touch/desktop",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "selector": "KB-UI-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-07",
+      "domain": "KM-04",
+      "title": "רכיבי ממשק",
+      "topics": "buttons, inputs, selects, menus, tabs, modal, drawer, toast, tooltip; מתי לבחור כל רכיב",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-08",
+      "domain": "KM-04",
+      "title": "מצבי רכיבים ואינטראקציות",
+      "topics": "hover, focus, pressed, selected, disabled, error, loading, keyboard, motion",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-09",
+      "domain": "KM-04",
+      "title": "יסודות Design System",
+      "topics": "foundations, tokens, semantic tokens, styles, components, patterns, תיעוד",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-10",
+      "domain": "KM-04",
+      "title": "בנייה ותחזוקת רכיבים",
+      "topics": "variants, properties, slots, composition, reuse/compose/extend/invent, ספריות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-11",
+      "domain": "KM-04",
+      "title": "Figma ככלי עבודה",
+      "topics": "frames, layers, auto layout, constraints, components, variables, prototype, handoff",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-11-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-12",
+      "domain": "KM-04",
+      "title": "ביקורת UI ואיכות",
+      "topics": "עקביות, קריאות, pixel-level QA, alignment, התאמה למסך, רגרסיות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-12-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "UI-13",
+      "domain": "KM-04",
+      "title": "Design Systems מתקדמים",
+      "topics": "governance, תרומה, versioning, themes/modes, קוד מול עיצוב, adoption",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "selector": "KB-UI-13-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-01.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-04-cross-review.md"
+    },
+    {
+      "id": "CX-01",
+      "domain": "KM-05",
+      "title": "הבנת סביבת עבודה",
+      "topics": "B2B/B2C, משתמשים מומחים, משימות חוזרות, תפקידים, הקשר ארגוני",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "selector": "KB-CX-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-02",
+      "domain": "KM-05",
+      "title": "מודל נתונים למעצבים",
+      "topics": "entities, attributes, relationships, CRUD, lifecycle, מקור אמת",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "selector": "KB-CX-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-03",
+      "domain": "KM-05",
+      "title": "טבלאות עתירות מידע",
+      "topics": "עמודות, sort, filter, pagination, virtualization, resize, pinning, density",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "selector": "KB-CX-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "density/virtualization empirical and actual accessibility tests"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-04",
+      "domain": "KM-05",
+      "title": "חיפוש וסינון",
+      "topics": "query, facets, multi-select, chips, reset, empty results, saved views",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "selector": "KB-CX-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "saved views and search semantics"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-05",
+      "domain": "KM-05",
+      "title": "טפסים ותהליכים מורכבים",
+      "topics": "תלות בין שדות, validation, autosave, drafts, wizard, עריכה מרובה",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "selector": "KB-CX-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-06",
+      "domain": "KM-05",
+      "title": "פעולות על רשומות",
+      "topics": "bulk actions, inline edit, selection scopes, undo, מחיקה, archive",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "selector": "KB-CX-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "undo and partial failures"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-07",
+      "domain": "KM-05",
+      "title": "תפקידים והרשאות",
+      "topics": "RBAC, הרשאות אפקטיביות, view/edit, מצבים חסומים, least privilege",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-02-knowledge.md",
+        "selector": "KB-CX-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "permission disclosure and policy tests"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-08",
+      "domain": "KM-05",
+      "title": "Dashboards וויזואליזציה",
+      "topics": "KPI, תרשימים, יחידות, בסיס השוואה, drill-down, data quality, freshness",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-02-knowledge.md",
+        "selector": "KB-CX-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "empirical perception and data QA"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-09",
+      "domain": "KM-05",
+      "title": "Workflows ותהליכי סטטוס",
+      "topics": "state machines, dependencies, handoffs, approval, התראות, חריגים",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-02-knowledge.md",
+        "selector": "KB-CX-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-10",
+      "domain": "KM-05",
+      "title": "התאמה למשתמשים מנוסים",
+      "topics": "shortcuts, saved filters, customization, density, onboarding, learnability",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-02-knowledge.md",
+        "selector": "KB-CX-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "expert performance/density evidence"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-11",
+      "domain": "KM-05",
+      "title": "זמן אמת ועבודה משותפת",
+      "topics": "concurrent edits, conflict resolution, offline, latency, audit history",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-02-knowledge.md",
+        "selector": "KB-CX-11-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "offline recovery and audit"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "CX-12",
+      "domain": "KM-05",
+      "title": "תכנון תפעולי מתקדם",
+      "topics": "multi-window, ריבוי משימות, alert fatigue, reliability, recovery",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/complex-systems/RB-CX-KM-02-knowledge.md",
+        "selector": "KB-CX-12-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "advanced multi-window and escalation"
+      ],
+      "cross_review": "docs/research/KM-05-cross-review.md"
+    },
+    {
+      "id": "AX-01",
+      "domain": "KM-06",
+      "title": "יסודות הכלה",
+      "topics": "סוגי חסמים, מוגבלות קבועה/זמנית/מצבית, עיצוב מכיל, POUR",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-02",
+      "domain": "KM-06",
+      "title": "WCAG",
+      "topics": "מבנה התקן, A/AA/AAA, קריטריונים, תחולה, הבחנה בין יעד מקצועי לחובה משפטית",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-03",
+      "domain": "KM-06",
+      "title": "נגישות חזותית",
+      "topics": "ניגודיות, אי הסתמכות על צבע, text resize, zoom/reflow, קריאות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-04",
+      "domain": "KM-06",
+      "title": "קלט וניווט",
+      "topics": "keyboard, focus order, visible focus, focus trapping, target size, touch",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-05",
+      "domain": "KM-06",
+      "title": "סמנטיקה וטכנולוגיות מסייעות",
+      "topics": "HTML semantic, labels, names/roles/states, screen reader, ARIA",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-06",
+      "domain": "KM-06",
+      "title": "תוכן ומדיה",
+      "topics": "alt text, כתוביות, תמלול, שפה פשוטה, כותרות, קישורים",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-07",
+      "domain": "KM-06",
+      "title": "נגישות קוגניטיבית",
+      "topics": "הוראות ברורות, עקביות, מניעת טעויות, זמן, תנועה, הפחתת עומס",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-08",
+      "domain": "KM-06",
+      "title": "RTL וטקסט דו-כיווני",
+      "topics": "direction, logical properties, mirroring לפי משמעות, עברית/אנגלית/מספרים",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "Hebrew/RTL empirical and mixed-direction rendering"
+      ],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-09",
+      "domain": "KM-06",
+      "title": "לוקליזציה",
+      "topics": "תאריכים, מספרים, מיון, יחידות, טקסט מתרחב, התאמה תרבותית",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "locale preference and rendering"
+      ],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-10",
+      "domain": "KM-06",
+      "title": "בדיקות נגישות",
+      "topics": "אוטומטיות וידניות, keyboard/screen reader, תיעוד כשל ותיקון; מגבלות כלי בדיקה",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "AX-11",
+      "domain": "KM-06",
+      "title": "נגישות מתקדמת",
+      "topics": "רכיבים מורכבים, data viz, הערכה עם אנשים עם מוגבלות, design system audits",
+      "level": "L3",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "selector": "KB-AX-11-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "actual AT and interactive grid/chart tests"
+      ],
+      "cross_review": "docs/research/KM-06-cross-review.md"
+    },
+    {
+      "id": "CW-01",
+      "domain": "KM-07",
+      "title": "יסודות כתיבה",
+      "topics": "מטרות משתמש, plain language, בהירות, עקביות, קצר כשמתאים",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-02",
+      "domain": "KM-07",
+      "title": "מינוח ושמות",
+      "topics": "labels, buttons, headings, navigation, verbs, מילון מונחים",
+      "level": "L1",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-03",
+      "domain": "KM-07",
+      "title": "טפסים והנחיות",
+      "topics": "labels, helper text, placeholder, שדות חובה, הוראות ופורמטים",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-03-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-04",
+      "domain": "KM-07",
+      "title": "משוב ומצבי מערכת",
+      "topics": "errors, success, loading, empty, no results, next action",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-05",
+      "domain": "KM-07",
+      "title": "פעולות רגישות",
+      "topics": "confirmation, irreversible actions, permission, privacy/consent, undo",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "privacy/consent and permission evidence"
+      ],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-06",
+      "domain": "KM-07",
+      "title": "Voice & Tone",
+      "topics": "התאמה להקשר, חומרה, אמפתיה בלי פטרונות, עקביות",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-07",
+      "domain": "KM-07",
+      "title": "כתיבה בעברית",
+      "topics": "מגדר, לשון פשוטה, מינוח אנגלית/עברית, פיסוק, טקסט מעורב",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "Hebrew empirical evidence and native review"
+      ],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-08",
+      "domain": "KM-07",
+      "title": "ארכיטקטורת תוכן",
+      "topics": "היררכיה, scanning, chunking, progressive disclosure, help content",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "CW-09",
+      "domain": "KM-07",
+      "title": "הערכת תוכן",
+      "topics": "comprehension tests, task completion, content audit, מדדים, תחזוקה",
+      "level": "L2",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/ux-writing/RB-CW-KM-01-knowledge.md",
+        "selector": "KB-CW-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-07-cross-review.md"
+    },
+    {
+      "id": "LS-01",
+      "domain": "KM-08",
+      "title": "ניתוח לומדים",
+      "topics": "ידע קודם, פערים, מטרות, הקשר, מוטיבציה, חסמים",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-01-learner-analysis.md",
+        "selector": "KB-LS-01-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-02",
+      "domain": "KM-08",
+      "title": "מיפוי מיומנויות",
+      "topics": "competency map, prerequisites, learning outcomes, רמות ביצוע",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-02-competency-mapping.md",
+        "selector": "KB-LS-02-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-03",
+      "domain": "KM-08",
+      "title": "תכנון הוראה",
+      "topics": "backward design, constructive alignment, Bloom כמסגרת, sequencing",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-03-instructional-alignment.md",
+        "selector": "KB-LS-03-01"
+      },
+      "supplements": [
+        {
+          "path": "knowledge/learning-science/LS-03-whole-task-design.md",
+          "selector": "KB-LS-03-02"
+        }
+      ],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-04",
+      "domain": "KM-08",
+      "title": "למידה וקוגניציה",
+      "topics": "עומס קוגניטיבי, זיכרון, ידע קודם, misconceptions",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-04-cognitive-load.md",
+        "selector": "KB-LS-04-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-05",
+      "domain": "KM-08",
+      "title": "הנגשת ידע למתחילים",
+      "topics": "scaffolding, worked examples, fading, דוגמאות וניגודים, dual coding בזהירות",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-05-novice-instruction.md",
+        "selector": "KB-LS-05-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-06",
+      "domain": "KM-08",
+      "title": "תרגול וזיכרון",
+      "topics": "retrieval practice, spacing, interleaving, elaboration, transfer",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-06-practice-retention-transfer.md",
+        "selector": "KB-LS-06-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-07",
+      "domain": "KM-08",
+      "title": "הערכה",
+      "topics": "formative/summative, diagnostics, authentic assessment, תוקף ומהימנות",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-07-assessment.md",
+        "selector": "KB-LS-07-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-08",
+      "domain": "KM-08",
+      "title": "מחוונים ומשוב",
+      "topics": "rubrics, משוב ממוקד, self-assessment, תיקון ואיטרציה, calibration",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-08-rubrics-feedback.md",
+        "selector": "KB-LS-08-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-09",
+      "domain": "KM-08",
+      "title": "למידה עצמאית",
+      "topics": "מטרות קצרות, self-regulation, metacognition, ניווט והתקדמות, מוטיבציה",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-09-self-regulated-learning.md",
+        "selector": "KB-LS-09-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-10",
+      "domain": "KM-08",
+      "title": "עיצוב חוויית למידה",
+      "topics": "UDL, נגישות, פורמט תוכן, media, pacing, תמיכה והכוונה",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-10-learning-experience.md",
+        "selector": "KB-LS-10-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-11",
+      "domain": "KM-08",
+      "title": "שיפור הכשרה",
+      "topics": "מדידת ביצועים והעברה, משוב לומדים, learning analytics, פרטיות",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-11-learning-evaluation.md",
+        "selector": "KB-LS-11-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    },
+    {
+      "id": "LS-12",
+      "domain": "KM-08",
+      "title": "שימוש ב-AI בהוראה",
+      "topics": "סיוע מדורג, מניעת תלות, אימות, תרגול עצמאי, הערכת אותנטיות",
+      "level": "EDU",
+      "approval_status": "in_review",
+      "primary": {
+        "path": "knowledge/learning-science/LS-12-ai-in-education.md",
+        "selector": "KB-LS-12-01"
+      },
+      "supplements": [],
+      "claim_shard": "knowledge/index/claims-02.json",
+      "gaps": [
+        "direct UX training/AI assessment transfer"
+      ],
+      "cross_review": "docs/research/KM-08-cross-review.md"
+    }
+  ],
+  "cross_cutting": [
+    {
+      "id": "X-01",
+      "title": "אתיקה, פרטיות, אבטחה ו-dark patterns",
+      "owner_text": "HF-02, UR-03, PD-03, CX-07, CW-05",
+      "clusters": [
+        "HF-02",
+        "UR-03",
+        "PD-03",
+        "CX-07",
+        "CW-05"
+      ],
+      "level": "L1–L2",
+      "status": "routing_only"
+    },
+    {
+      "id": "X-02",
+      "title": "עבודה מקצועית, ביקורת ותקשורת",
+      "owner_text": "PD-12, UI-12, UR-10",
+      "clusters": [
+        "PD-12",
+        "UI-12",
+        "UR-10"
+      ],
+      "level": "L2",
+      "status": "routing_only"
+    },
+    {
+      "id": "X-03",
+      "title": "AI literacy למעצבים ועיצוב מוצרי AI",
+      "owner_text": "PD-03, PD-08, HF-10, UR-02, LS-12",
+      "clusters": [
+        "PD-03",
+        "PD-08",
+        "HF-10",
+        "UR-02",
+        "LS-12"
+      ],
+      "level": "L2–L3",
+      "status": "routing_only"
+    },
+    {
+      "id": "X-04",
+      "title": "אוריינות טכנולוגית למעצבים",
+      "owner_text": "PD-03, PD-12, UI-06, AX-05, CX-02/CX-11; web, HTML/CSS, API, performance, מגבלות מימוש",
+      "clusters": [
+        "PD-03",
+        "PD-12",
+        "UI-06",
+        "AX-05",
+        "CX-02",
+        "CX-11"
+      ],
+      "level": "L2",
+      "status": "routing_only"
+    },
+    {
+      "id": "X-05",
+      "title": "ניהול ידע ומקורות",
+      "owner_text": "UR-02, UR-06, LS-11; verified/inferred/hypothesis, מקור, גרסה, רישיון",
+      "clusters": [
+        "UR-02",
+        "UR-06",
+        "LS-11"
+      ],
+      "level": "L2/EDU",
+      "status": "routing_only"
+    },
+    {
+      "id": "X-06",
+      "title": "חשיבה ביקורתית ותיעוד החלטות",
+      "owner_text": "PD-06, PD-12, UR-10, LS-08; נימוק, חלופות, מה ידוע ומה לא",
+      "clusters": [
+        "PD-06",
+        "PD-12",
+        "UR-10",
+        "LS-08"
+      ],
+      "level": "L1–L2",
+      "status": "routing_only"
+    }
+  ]
+}
