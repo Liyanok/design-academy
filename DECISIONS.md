@@ -76,3 +76,5 @@ No new approved methodology or license decision. Recommend limited planning only
 
 ## Workstream 01 — RB-HF-02 scope note
 Continuation within approved map; no new curriculum, UX score, site requirement or external adoption. Knowledge remains in_review; planning only.
+
+- Workstream 07 proposal (2026-12-09): [MVP scope and roadmap v0.1](docs/product-mvp.md), 37 minimal product behaviors + 10 content/manual needs + 2 next-release enhancements; private local-state/backup feasibility candidate, release gates, progressive content delivery. No new approved decision ID, architecture or MVP approval. D19 respected; threshold calibration and stage 6 pending.
