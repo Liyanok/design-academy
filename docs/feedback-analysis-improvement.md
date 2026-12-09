@@ -1,5 +1,5 @@
 # Workstream 11 — Analysis and continuous improvement
-2026-12-09 | v0.1 | Stages 5 (analysis preparation) and 6 proposed. Stage 4 approved in chat. P06 not_run.
+2026-12-09 | v0.2 | Stages 1–6 planning approved in chat. P06 not_run.
 Canonical: [MEASURE-01](handoffs/MEASURE-01-pilot-protocol.md), [toolkit](feedback-measurement-toolkit.md), [QA standards](qa/quality-standards.md), [QA register](qa/findings-register.md), [methodology](learning-methodology.md). No new release gates, rubric, telemetry or paid tools.
 ## Analysis
 PDSA: plan change/prediction and evidence, implement bounded test, study outcome and confounds, adopt/adapt/revert or defer with reason. Separate observation, measurement, self-report, interpretation and recommendation. Trace unit/activity/version and private evidence; seek counterexamples and alternative causes (content, prerequisite, instruction, language, tool, workload, assessment, UX, technical, AI). Never infer prevalence or causality from one learner. One reproducible critical problem may justify action. Confidence low (unconfirmed report/hypothesis), medium (direct but limited evidence), high (direct reproducible or convergent evidence); confidence in specific finding not population generalization; severity independent of confidence and effort.
@@ -13,4 +13,6 @@ Before change record current version, problem and evidence, proposed interventio
 ## Initial coordination (existing QA references, not new findings)
 QA-0001 diagnostic/post comparability -> matched evidence or separate reporting; QA-0003 timing -> actual net time and completion; QA-0013 early independent target -> criterion and actual support; QA-0017 mentor workload -> prep/review/contact minutes. Check current QA status before use. QA-0011/0012 AI baseline/cross-skill evaluation -> coordinate 01/10; do not duplicate evals or claim efficacy. No closure or new finding from these references.
 ## Privacy and status
-Only general approved process lessons and public-safe improvement descriptions in journal. No personal data, raw submissions, private keys or identifiable individual metrics in public Git. Private storage/retention still P05 decision. Stage 5 execution blocked until actual pilot; stage 6 process proposal pending owner review. No empirical results.
+Only general approved process lessons and public-safe improvement descriptions in journal. No personal data, raw submissions, private keys or identifiable individual metrics in public Git. Private storage/retention still P05 decision. Stage 5 execution blocked until actual pilot; stage 6 process approved in chat. No empirical results.
+
+See [longitudinal measurement and retrospective](feedback-longitudinal-retrospective.md) for proposed stages 7–8.
