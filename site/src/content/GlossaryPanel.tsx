@@ -4,7 +4,7 @@ import {IconSearch} from '@tabler/icons-react'
 import {Button} from '@/components/ui/button'
 import {filterGlossary,termPath} from './glossary'
 import type {GlossaryTerm} from './glossary'
-import {href} from '../navigation'
+import {href,learningIndex} from '../navigation'
 export function GlossaryPanel({terms,selected}:{terms:GlossaryTerm[];selected?:GlossaryTerm}){
  const [query,setQuery]=useState('')
  const [topic,setTopic]=useState('')
@@ -12,7 +12,7 @@ export function GlossaryPanel({terms,selected}:{terms:GlossaryTerm[];selected?:G
  const topics=[...new Set(terms.map(t=>t.topic))]
  const matches=filterGlossary(terms,query,topic)
  return <section className="glossary-panel" aria-labelledby="glossary-heading"><h2 id="glossary-heading">מילון מושגים לדוגמה</h2><p className="muted">מונחים לתרחיש דמיוני בלבד. הספרייה פתוחה ללא תלות בהתקדמות.</p>
- {selected?<><article className="glossary-definition"><h3 className="font-semibold">{selected.he} — <bdi lang="en" dir="ltr">{selected.en}</bdi></h3><p>{selected.definition}</p><p className="muted">נושא: {selected.topic}</p><div className="actions"><a href={href('/library')}>לכל המושגים</a><a href={href('/path/demo/lesson')}>חזרה לשיעור לדוגמה</a></div></article></>:<>
+ {selected?<><article className="glossary-definition"><h3 className="font-semibold">{selected.he} — <bdi lang="en" dir="ltr">{selected.en}</bdi></h3><p>{selected.definition}</p><p className="muted">נושא: {selected.topic}</p><div className="actions"><a href={href('/library')}>לכל המושגים</a>{selected.lessonIds.flatMap(id=>{const route=learningIndex.routeFor(id);return route?[<a key={id} href={href(route.path)}>חזרה ל{route.label}</a>]:[]})}</div></article></>:<>
  <div className="glossary-filters"><div className="glossary-field"><label htmlFor="glossary-search">חיפוש מונח בעברית או באנגלית</label><input id="glossary-search" ref={search} type="search" dir="auto" className="w-full min-w-0 rounded-lg border border-input bg-background p-2" value={query} onChange={e=>setQuery(e.target.value)} placeholder="למשל זמינות או Availability"/></div>
  <div className="glossary-field"><label htmlFor="glossary-topic">נושא</label><select id="glossary-topic" className="w-full min-w-0 rounded-lg border border-input bg-background p-2" value={topic} onChange={e=>setTopic(e.target.value)}><option value="">כל הנושאים</option>{topics.map(t=><option key={t} value={t}>{t}</option>)}</select></div>
  <div><Button variant="outline" disabled={!query&&!topic} onClick={()=>{setQuery('');setTopic('');search.current?.focus()}}>ניקוי חיפוש</Button></div></div>
