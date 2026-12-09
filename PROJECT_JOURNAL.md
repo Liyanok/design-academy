@@ -488,3 +488,7 @@ Stages 5–6 process approved. Proposed [stages 7–8](docs/feedback-longitudina
 
 ## 2026-12-09 — Workstream 11 planning closure
 Owner approved stages 7–8. All eight planning stages complete; stop expanding metrics before evidence to avoid unnecessary overhead. Use existing P01–P06 readiness, private records and human calibration; no pilot run or empirical results. [Longitudinal and retrospective plan](docs/feedback-longitudinal-retrospective.md) v0.2. Resume with readiness review and actual pilot evidence, then delayed retrieval and targeted improvements. No automatic cross-chat action or publication of individual evidence.
+
+
+## 2026-12-09 — QA review cycle and pilot readiness checkpoint
+Workstream 10 recorded QA-R02–R08 and 28 findings; scoped retests closed QA-0004/0006, not full pilot gates. Static verification 30/30 relative links, 8 illustrations/mockups; no actual accessibility or learner test. Independent inspection of GitHub CI distinguished initial successful foundation run from failed component bootstrap on later head. Lesson for process: distinguish documentary evidence, implementation evidence and learner outcome; review remediation rather than accumulating findings. [QA-R08](docs/qa/review-reports/QA-R08.md) prioritizes existing readiness gates, not new scope. No pilot, merge or publication approval.
