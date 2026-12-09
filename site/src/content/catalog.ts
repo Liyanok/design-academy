@@ -1,5 +1,11 @@
+import formativeRaw from '../../content-fixtures/formative.json'
+import {validateFormative} from './formative'
 import raw from '../../content-fixtures/demo.json'
 import {validateCatalog} from './contract'
 export const catalog=validateCatalog(raw,'fixture')
 export const getEntry=(id:string)=>catalog.entries.find(e=>e.id===id)
 export const children=(id:string)=>catalog.entries.filter(e=>e.parent===id)
+
+const formativeLesson=getEntry(formativeRaw.lessonId)
+if(!formativeLesson||formativeLesson.kind!=='lesson')throw Error('Missing formative lesson')
+export const formative=validateFormative(formativeRaw,formativeLesson)
