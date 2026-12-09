@@ -149,3 +149,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-CX-KM-02 / KM-05 cross-review (2026-12-09)
 - [Batch](docs/research/RB-CX-KM-02.md), [cross-review](docs/research/KM-05-cross-review.md): 20 new CL, six KB drafts, 15 review rows (12 canonical, three provisional). Across both CX batches 38 unique claims and 12/12 draft cluster headings verified after fetch; overall 71/91 draft coverage at this snapshot, not validated knowledge. Targeted empirical alert/interruption evidence with context limits; six total candidates await 03 reconciliation. All in_review; rights, independent review, additional research and actual QA open. Next KM-06, accessibility/RTL; pilot P01 remains separate. No installed Skills or new curriculum decisions.
+
+
+- Workstream 06 (2026-12-09): [feedback model v0.1](docs/assessment-feedback-model.md), [rule checks](docs/assessment-feedback-checks.md). Four-layer routing, learner checklist, three public formative candidate items, permitted manual AI prompt and support matrix, mentor prioritization, reassessment and three proposed D24 recognition rules. Isolated 18-case synthetic decision simulation matched expected outputs; no product/AI/learner tests. OPN-04/05 input for 04/07; actual calibration, approval and full P01–P05 readiness pending; no changed hours, implementation or pilot.
