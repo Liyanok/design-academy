@@ -3,3 +3,5 @@ dist/
 playwright-report/
 test-results/
 .env*
+
+/public/licenses/noto-sans-hebrew.txt
