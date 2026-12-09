@@ -78,3 +78,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 ## Workstream 01 — RB-HF-01/02 (2026-12-08)
 174 R records at commit; 27 HF/PD claims across both batches, eight draft KB (seven HF clusters and PD-01); all in_review. Prior PR research reconciled against current snapshot; parallel source review preserved. No Skill adoption. [Batch](docs/research/RB-HF-02.md).
+
+## Workstream 01 — HF cross-review and RB-UR-01 (2026-12-09)
+- HF-03 batch (HF-08–10) and LS supplement present in main; local source IDs await registry reconciliation. [KM-01 cross-review](docs/research/KM-01-cross-review.md) checks 37 prior HF/PD claim rows and adds one supplemental HF claim, rechecks pilot-critical subset. Ten HF clusters have draft coverage, not approval. [RB-UR-01](docs/research/RB-UR-01.md) adds 16 claim records and six draft KB entries using existing registry sources; 29/91 clusters represented including 12 LS, 10 HF, 1 PD, 6 UR. All in_review, release not approved, no skills installed. Rights, independent review, remaining UR clusters and pilot lesson/rubric validation pending. No new global R IDs or other workstream decisions changed.
