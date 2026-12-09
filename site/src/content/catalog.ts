@@ -1,3 +1,5 @@
+import planRaw from '../../content-fixtures/learning-plan.json'
+import {validateLearningPlan} from './learning-plan'
 import openRaw from '../../content-fixtures/open-check.json'
 import glossaryRaw from '../../content-fixtures/glossary.json'
 import {validateGlossary} from './glossary'
@@ -18,3 +20,6 @@ export const glossaryTerms=validateGlossary(glossaryRaw,catalog.entries.filter(e
 const openLesson=getEntry(openRaw.lessonId)
 if(!openLesson||openLesson.kind!=='lesson'||openLesson.version!==openRaw.lessonVersion||!openRaw.prompt.trim()||!openRaw.example.trim()||!openRaw.criteria.length||!openRaw.criteria.every(x=>typeof x==='string'&&x.trim()))throw Error('Invalid open self-check')
 export const openCheck=openRaw
+
+export const learningPlan=validateLearningPlan(planRaw,catalog)
+export const planFor=(id:string)=>learningPlan.find(i=>i.id===id)
