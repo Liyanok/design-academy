@@ -152,3 +152,6 @@ Registry 100 R records, 13 external candidates; 55 claim records across four lea
 
 
 - Workstream 06 (2026-12-09): [feedback model v0.1](docs/assessment-feedback-model.md), [rule checks](docs/assessment-feedback-checks.md). Four-layer routing, learner checklist, three public formative candidate items, permitted manual AI prompt and support matrix, mentor prioritization, reassessment and three proposed D24 recognition rules. Isolated 18-case synthetic decision simulation matched expected outputs; no product/AI/learner tests. OPN-04/05 input for 04/07; actual calibration, approval and full P01–P05 readiness pending; no changed hours, implementation or pilot.
+
+
+- Workstream 05 (2026-12-09): [M01-U02 unit draft](content/drafts/M01-U02/README.md) now has all three lessons (L01 v0.2, L02/L03 v0.1), opening/summary, 17-term glossary and [author review](content/drafts/M01-U02/review.md). Structural checks: 12 slots, 120/120/60 minutes, O/R alignment, 10 relative link targets, 17 unique glossary IDs. Six professional source pages reopened for L02/03; evidence remains in_review. Original text/table illustrations, not polished graphical mockups. Next: 01/03 exact claim/rights review, 06 private overlap and calibration, clean learner assembly and independent QA; P01–05 not passed, no pilot or scaling yet.
