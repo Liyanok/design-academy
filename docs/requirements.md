@@ -1,5 +1,5 @@
 # Design Academy — Product requirements
-2026-12-08 | v0.2 | Workstream 07 | Proposed requirements and acceptance criteria, not approved MVP.
+2026-12-09 | v0.3 | Workstream 07 | D21/D24 approved planning scope; detailed acceptance criteria subject to validation.
 Replaces the brief v0.1 draft as current working specification; previous version preserved in Git history. Inputs: [product definition](product-definition.md), [IA/flows](product-ia-flows.md), [curriculum](curriculum.md) v1.0, [methodology](learning-methodology.md) v0.5, [CUR-01](handoffs/CUR-01-pilot.md), [decisions](../DECISIONS.md) D01–D18. Methodology stages 1–4 approved; stage 5 assessment proposed. All FR acceptance criteria below are proposed testable behavior, not proof of implementation or priority. PG/UF identifiers trace to preceding docs. Existing project constraints remain approved. No new hosting, auth, data store, analytics or paid dependency.
 
 ## Functional requirements
@@ -54,6 +54,8 @@ Replaces the brief v0.1 draft as current working specification; previous version
 | FR-47 | Content publication | PG07 UF09 | Maintainer can update approved content independently of app logic; drafts excluded from public rendering and public repo must itself contain no confidential content. |
 | FR-48 | Stable identities/version | PG07 UF09/02 | Renaming/reordering stable ID preserves compatible progress; material change flags affected evidence for review rather than automatically passes/fails; removed item handled explicitly. |
 | FR-49 | Broken content recovery | PG01/07 UF02/08 | Invalid link, removed item or unavailable external source shows clear fallback path; no dead end or data reset. |
+| FR-50 | Meaningful achievement recognition | PG03/04 UF04/06/07 | Recognize explicitly defined completed artifacts or assessed accomplishments using stable rule IDs and provenance; distinguish self-report from actual professional assessment; no duplicate on retry/import, no award based on reading/time alone, no automatic CF, no reward lock; preserve historical recognition without misrepresenting current skill. See GM02 and GBR01–10. |
+| FR-51 | Flexible learning goals | PG01/02/05 UF02/07 | Provide next daily/weekly learning objective and ability to adjust or skip planning via authored guidance/manual review; missing a goal does not reduce progress or recognition. Reuse FR04/39; optional private saved goal field only after feasibility. No scheduler, notification or double reporting. |
 
 FR-41 portability, FR-44 search and richer automation candidates explicitly unprioritized; no implied MVP inclusion. Manual workflow can satisfy some needs without account-based features.
 
@@ -120,6 +122,15 @@ Availability separate from learner state: published available / planned unavaila
 | EC-25 | Multiple tabs conflicting changes | Detect/resolve without silent overwrite where persistence supports concurrency; specify storage contract at technical stage | FR40 NFR05 |
 | EC-26 | User with no saved history visits library | Reference works independently; no compulsory diagnostic | FR01/42 |
 | EC-27 | Assessment answer key in public bundle | Release blocked; remove key from public source, use mentor-held variant; not UI hide only | FR25 NFR06 |
+| EC-28 | Duplicate achievement trigger/retry/import | One recognition per stable rule ID; no duplicate reward | FR50 |
+| EC-29 | Self-reported artifact or revised assessment | Show source and historical vs current status; no automatic competence or silent deletion | FR33/50 |
+| EC-30 | Missed daily/weekly goal | Allow adjustment or continuation; no penalty, loss or lock | FR51 |
+| EC-31 | Reduced motion or no sound | Meaningful feedback remains readable and operable; no mandatory animation | FR28/50 NFR01 |
+| EC-32 | Missing recognition history or save failure | Explain unavailable/unsaved record; no fabricated recognition; use persistence fallback | FR40/41/50 |
 
 ## QA and open dependencies
 Trace all FR to PG/UF; 49 FR, 12 NFR, 9 business rules and 27 edge cases. Each criterion is draft, no tests performed. No final priority or estimate. W3C WCAG 2.2 checked against official standard, target AA proposed not legal claim. Performance target numbers proposed (source Google Web Vitals https://web.dev/articles/vitals, verify in technical planning); no telemetry. Pending: 04 stage 5/6, 06 exact assessment/rubric, content template/readiness, learner research/pilot and tree testing, scope/priority, persistence/portability and device matrix. Standalone pilot may proceed before site. No changes to curriculum, design, code, hosting or subscriptions. Next: MVP selection and traceability check, then handoff to design/development only after approval.
+
+
+## D24 addendum — 2026-12-09
+FR50 and FR51 extend original D21 allocation, with GM01/03/04/06 refinements to existing FR (see [gamification](product-gamification.md)). FR38 detailed skill map and FR44 full search remain deferred. Totals now 51 FR, 12 NFR, 9 original BR plus 10 engagement safeguards GBR01–10, 32 EC. Earlier QA totals refer to v0.2; no tests performed. Stage 1–8 methodology approved D23; numerical assessment calibration and pilot remain pending. D24 does not authorize technical stack, final visual design, code or release.
