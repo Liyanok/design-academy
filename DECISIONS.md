@@ -177,3 +177,7 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 01 SKILL-UXP-01 (2026-12-09): UX & Product Design v0.1.0 draft under DA-006, proportionate method with optional E04 research lenses and complex-system workflow reference. [Structural review](docs/research/SKILL-UXP-01.md). No new approved scope, library choice, external Skill adoption, knowledge promotion or activation; Evals and human review pending.
+
+
+## Workstream 11 — measurement stages 1–2 (2026-12-09)
+Owner approved the measurement approach and metrics planning in chat. Use mixed methods, baseline/post/delayed evidence, private manual records, no causal claims from one learner. Existing D23 CF1–4/S1–5 and calibrated 06 rubric prevail over proposed duplicate scales; no change to approved curriculum or gate. [Toolkit](docs/feedback-measurement-toolkit.md) stage 3 is proposed, not release approval. No new telemetry or time allocation.
