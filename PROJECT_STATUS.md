@@ -345,3 +345,7 @@ Glossary CI 48408573398 passed 33/33. Implemented home/path/unit/progress journe
 
 ## Workstream 09 — DESIGN-02 token integration candidate (2026-12-09)
 Journey CI 48413092849 passed 35/35. Read current DESIGN-02 and foundations v0.1. Reconciled candidate light/dark semantic role variables (decorative border vs input boundary, muted surface vs text, hover and status pairs), 44px default buttons, reading typography/width and responsive header; added status specimens and actual-app review screenshot/reflow tests through 90eccb7. CI pending. Arial fallback retained, no font/logo/photocollage asset transfer, no final visual approval or publication. 08 review and 10 independent QA required.
+
+
+## Workstream 09 — DESIGN-02 shell refinement (2026-12-09)
+Design integration CI 48414261445: 36/37 passed; all sampled reflow checks passed, token assertion failed on equivalent #FFF vs #FFFFFF minification. Fixed assertion normalization at 2fc433c (expected palette unchanged). Added separate mobile menu keyboard Escape/focus recovery, mutually exclusive disclosures, RTL breadcrumbs and header refinement through c5b8a3a; two additional tests, CI pending. Grouped full curriculum navigation, original assets/font, visual screenshot review and release remain pending.
