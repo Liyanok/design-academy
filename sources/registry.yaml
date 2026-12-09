@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.17'
+version: '0.18'
 date: '2026-12-09'
 status: approved_inventory
 knowledge_map: DA-004 v0.1 approved
@@ -5445,6 +5445,1149 @@ sources:
   published: "unknown_or_living_document"
   approval_status: in_review
   review_due: '2027-03-09'
+- id: R246
+  parent_source: null
+  title: "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload"
+  author: "Scheibehenne, Greifeneder & Todd"
+  url: https://doi.org/10.1086/651235
+  evidence_type: meta_analysis
+  knowledge_ids:
+  - HF-08
+  scope: "Source reconciliation / HF-08; Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload"
+  limitations: "2010 meta-analysis; 50 experiments, highly variable effects; consumer choice, not interface menu limits. Basel repository abstract reopened; DOI and repository version refer to same work."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "University of Basel repository copy marked IN_COPYRIGHT; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "abstract; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2010"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R247
+  parent_source: null
+  title: "Choice overload: A conceptual review and meta-analysis"
+  author: "Chernev, Böckenholt & Goodman"
+  url: https://doi.org/10.1016/j.jcps.2014.08.002
+  evidence_type: meta_analysis
+  knowledge_ids:
+  - HF-08
+  scope: "Source reconciliation / HF-08; Choice overload: A conceptual review and meta-analysis"
+  limitations: "Publisher abstract reopened; 99 observations, moderators, reanalysis of prior meta-analysis; overlapping evidence, not independent replication or UI-specific threshold."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "abstract; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2015"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R248
+  parent_source: null
+  title: "When and why defaults influence decisions: a meta-analysis of default effects"
+  author: "Jachimowicz et al."
+  url: https://doi.org/10.1017/bpp.2018.43
+  evidence_type: meta_analysis
+  knowledge_ids:
+  - HF-08
+  - X-01
+  scope: "Source reconciliation / HF-08, X-01; When and why defaults influence decisions: a meta-analysis of default effects"
+  limitations: "Publisher abstract and introduction checked; effects vary; preselection is not informed preference or consent."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "CC BY 4.0 article license reported by publisher; attribution and specific asset/AI conditions still to review"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_sections; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2019"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R249
+  parent_source: null
+  title: "How Relevant is Hick's Law for HCI?"
+  author: "Liu, Gori, Rioul, Beaudouin-Lafon & Guiard"
+  url: https://doi.org/10.1145/3313831.3376878
+  evidence_type: peer_reviewed_theoretical_review
+  knowledge_ids:
+  - HF-08
+  scope: "Source reconciliation / HF-08; How Relevant is Hick's Law for HCI?"
+  limitations: "Publisher DOI inaccessible; author-hosted PDF abstract, intro and summary/conclusion excerpts reopened; page 1 screenshot checked. Critiques misuse of choice reaction time; not a universal menu rule."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "ACM PDF first-page permission notice; server redistribution requires separate permission; link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_pdf_sections; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2020"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R250
+  parent_source: null
+  title: "Preventing User Errors: Slips"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/slips/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-09
+  - PD-09
+  scope: "Source reconciliation / HF-09, PD-09; Preventing User Errors: Slips"
+  limitations: "01 reviewed Two Types/General Guidelines/Constraints; categories and guidance not controlled causal evidence."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R251
+  parent_source: null
+  title: "Preventing User Errors: Mistakes"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/user-mistakes/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-09
+  - PD-09
+  - CW-05
+  scope: "Source reconciliation / HF-09, PD-09, CW-05; Preventing User Errors: Mistakes"
+  limitations: "01 reviewed Preventing Both/Undo/Warnings; related Norman framework; actual reversibility and risk depend on context."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R252
+  parent_source: null
+  title: "Toward a Theory of Situation Awareness in Dynamic Systems"
+  author: "Mica R. Endsley"
+  url: https://doi.org/10.1518/001872095779049543
+  evidence_type: theoretical_framework
+  knowledge_ids:
+  - HF-10
+  - CX-08
+  scope: "Source reconciliation / HF-10, CX-08; Toward a Theory of Situation Awareness in Dynamic Systems"
+  limitations: "01 abstract only; full access blocked; theoretical model, not direct validation of dashboard or forecast."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_abstract; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "1995"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R253
+  parent_source: null
+  title: "A model for types and levels of human interaction with automation"
+  author: "Parasuraman, Sheridan & Wickens"
+  url: https://doi.org/10.1109/3468.844354
+  evidence_type: theoretical_framework
+  knowledge_ids:
+  - HF-10
+  - X-03
+  scope: "Source reconciliation / HF-10, X-03; A model for types and levels of human interaction with automation"
+  limitations: "01 abstract/index only; not proof of best automation level."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_abstract; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2000"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R254
+  parent_source: null
+  title: "Guidelines for human-AI interaction: eighteen best practices for human-centered AI design"
+  author: "Microsoft Research"
+  url: https://www.microsoft.com/en-us/research/articles/guidelines-for-human-ai-interaction-eighteen-best-practices-for-human-centered-ai-design/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - HF-10
+  - PD-08
+  - X-03
+  scope: "Source reconciliation / HF-10, PD-08, X-03; Guidelines for human-AI interaction: eighteen best practices for human-centered AI design"
+  limitations: "01 reviewed When Wrong/Over Time; related to R238 and same underlying guidelines, not independent evidence."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: docs/research/RB-HF-03.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2019"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R255
+  parent_source: null
+  title: "Systematic review of distributed practice and retrieval practice in health professions education"
+  author: "Trumble, Lodge, Mandrusiak & Forbes"
+  url: https://doi.org/10.1007/s10459-023-10274-3
+  evidence_type: systematic_review
+  knowledge_ids:
+  - LS-06
+  scope: "Source reconciliation / LS-06; Systematic review of distributed practice and retrieval practice in health professions education"
+  limitations: "01 Methods and Discussion; publisher metadata independently checked 03. Higher education health professions, heterogeneous studies, not independent UX skill."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: docs/research/RB-LS-01-supplement-2026-12-09.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2024"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R256
+  parent_source: null
+  title: "A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms"
+  author: "Ruitenburg, Goos, Lambert, Kirschner, Jarodzka & Camp"
+  url: https://doi.org/10.1007/s10648-026-10225-5
+  evidence_type: meta_analysis
+  knowledge_ids:
+  - LS-06
+  scope: "Source reconciliation / LS-06; A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms"
+  limitations: "01 abstract/general discussion/boundary conditions; publisher author/date/abstract rechecked. School classrooms, not adults learning UX; effect sizes not head-to-head ranking."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "Publisher CC BY 4.0; attribution and specific exclusions/AI rights to review"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: docs/research/RB-LS-01-supplement-2026-12-09.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026-10-29"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R257
+  parent_source: null
+  title: "Best Practices for Survey Research"
+  author: "AAPOR"
+  url: https://aapor.org/standards-and-ethics/best-practices/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-03
+  - UR-05
+  scope: "Source reconciliation / UR-03, UR-05; Best Practices for Survey Research"
+  limitations: "Sampling, questions, pretesting and quality reporting; not sample-size calculator."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R258
+  parent_source: null
+  title: "Evaluating Online Nonprobability Surveys"
+  author: "Pew Research Center"
+  url: https://www.pewresearch.org/2016/05/02/evaluating-online-nonprobability-surveys/
+  evidence_type: applied_research_report
+  knowledge_ids:
+  - UR-05
+  scope: "Source reconciliation / UR-05; Evaluating Online Nonprobability Surveys"
+  limitations: "Nonresponse and weighting; public opinion context; not full appraisal."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2016"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R259
+  parent_source: null
+  title: "Creating an experience map"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/user-research/creating-an-experience-map
+  evidence_type: practice_guide
+  knowledge_ids:
+  - UR-06
+  - UR-07
+  scope: "Source reconciliation / UR-06, UR-07; Creating an experience map"
+  limitations: "Variations, building and review; map accuracy still requires validation."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R260
+  parent_source: null
+  title: "Jobs to Be Done Theory"
+  author: "Christensen Institute"
+  url: https://www.christenseninstitute.org/theory/jobs-to-be-done/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - UR-07
+  - PD-01
+  scope: "Source reconciliation / UR-07, PD-01; Jobs to Be Done Theory"
+  limitations: "Originator theory and dimensions; not comparative evidence."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R261
+  parent_source: null
+  title: "Card Sorting vs. Tree Testing"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/card-sorting-tree-testing-differences/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-08
+  scope: "Source reconciliation / UR-08; Card Sorting vs. Tree Testing"
+  limitations: "Method comparison; related R040/R144, not independent replication."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R262
+  parent_source: null
+  title: "Interpreting Tree Test Results"
+  author: "Nielsen Norman Group"
+  url: https://www.nngroup.com/articles/interpreting-tree-test-results/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-08
+  - UR-09
+  scope: "Source reconciliation / UR-08, UR-09; Interpreting Tree Test Results"
+  limitations: "Metrics, tasks, trees; benchmarks illustrative, original research not reviewed."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R263
+  parent_source: null
+  title: "Patterns of trustworthy experimentation: Pre-experiment stage"
+  author: "Microsoft Research"
+  url: https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-11
+  - PD-11
+  scope: "Source reconciliation / UR-11, PD-11; Patterns of trustworthy experimentation: Pre-experiment stage"
+  limitations: "Hypothesis, metrics, randomization; large product context."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R264
+  parent_source: null
+  title: "Patterns of trustworthy experimentation: During-experiment stage"
+  author: "Microsoft Research"
+  url: https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-during-experiment-stage/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-11
+  - PD-11
+  scope: "Source reconciliation / UR-11, PD-11; Patterns of trustworthy experimentation: During-experiment stage"
+  limitations: "Metric types and repeated testing; same series as preceding/following source."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R265
+  parent_source: null
+  title: "Patterns of trustworthy experimentation: Post-experiment stage"
+  author: "Microsoft Research"
+  url: https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-post-experiment-stage/
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - UR-11
+  - PD-11
+  scope: "Source reconciliation / UR-11, PD-11; Patterns of trustworthy experimentation: Post-experiment stage"
+  limitations: "Data reliability, imbalance and denominators; same series, not independent evidence."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R266
+  parent_source: null
+  title: "Controlled experiments on the web: survey and practical guide"
+  author: "Kohavi et al."
+  url: https://doi.org/10.1007/s10618-008-0114-1
+  evidence_type: peer_reviewed_survey
+  knowledge_ids:
+  - UR-11
+  scope: "Source reconciliation / UR-11; Controlled experiments on the web: survey and practical guide"
+  limitations: "Publisher abstract/index only; sample size and assignment not fully reviewed."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_abstract; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2009"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R267
+  parent_source: null
+  title: "Terms of Service"
+  author: "Mobbin"
+  url: https://mobbin.com/terms
+  evidence_type: product_policy_reference
+  knowledge_ids:
+  - X-01
+  - X-05
+  scope: "Source reconciliation / X-01, X-05; Terms of Service"
+  limitations: "01 reviewed third-party content, fair use and disclaimers; no blanket reuse permission or legal advice."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R268
+  parent_source: null
+  title: "Acceptable Use Policy"
+  author: "Mobbin"
+  url: https://mobbin.com/acceptable-use
+  evidence_type: product_policy_reference
+  knowledge_ids:
+  - X-01
+  - X-05
+  scope: "Source reconciliation / X-01, X-05; Acceptable Use Policy"
+  limitations: "01 reviewed anti-circumvention; no scraping, bypass or live search. Recheck terms before use."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UR-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2026-05-16"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R269
+  parent_source: null
+  title: "How to use the Lean UX Canvas"
+  author: "Jeff Gothelf"
+  url: https://jeffgothelf.com/blog/how-to-use-the-lean-ux-canvas/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - PD-01
+  - PD-02
+  - PD-03
+  scope: "Source reconciliation / PD-01, PD-02, PD-03; How to use the Lean UX Canvas"
+  limitations: "Author's method; no causal comparative effectiveness or fixed process."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-01.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R270
+  parent_source: null
+  title: "Organising your site"
+  author: "UK Ministry of Justice"
+  url: https://websitebuilder.service.justice.gov.uk/designing-your-site/site-structure/
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-04
+  scope: "Source reconciliation / PD-04; Organising your site"
+  limitations: "Users, content, grouping, navigation; website context."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-01.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R271
+  parent_source: null
+  title: "User Flows"
+  author: "Interaction Design Foundation"
+  url: https://ixdf.org/literature/topics/user-flows
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - PD-05
+  scope: "Source reconciliation / PD-05; User Flows"
+  limitations: "Terminology, entry points and refinement; no universal minimum clicks."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-01.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R272
+  parent_source: null
+  title: "Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self-Efficacy"
+  author: "Dow et al."
+  url: https://doi.org/10.1145/1879831.1879836
+  evidence_type: peer_reviewed_experiment
+  knowledge_ids:
+  - PD-06
+  - PD-07
+  scope: "Source reconciliation / PD-06, PD-07; Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self-Efficacy"
+  limitations: "01 author PDF selected pp 18:1–2,5–6,15–17; screenshot first page; 33 nonprofessional participants, ad design task; no direct UX transfer."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_pdf_sections; prior_workstream_01_review: sources/reviews/RB-PD-01.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2010"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R273
+  parent_source: null
+  title: "What do Prototypes Prototype?"
+  author: "Houde & Hill"
+  url: https://doi.org/10.1016/B978-044481862-1/50082-0
+  evidence_type: conceptual_framework
+  knowledge_ids:
+  - PD-07
+  scope: "Source reconciliation / PD-07; What do Prototypes Prototype?"
+  limitations: "01 Stanford-hosted chapter selected pp1–4,6 and screenshot; role/look/implementation dimensions; not comparative experiment."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_pdf_sections; prior_workstream_01_review: sources/reviews/RB-PD-01.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "1997"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R274
+  parent_source: null
+  title: "Disclosure (Show/Hide) Pattern"
+  author: "W3C WAI APG"
+  url: https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - PD-08
+  - UI-08
+  - AX-05
+  scope: "Source reconciliation / PD-08, UI-08, AX-05; Disclosure (Show/Hide) Pattern"
+  limitations: "Roles/state guidance, informative; not WCAG conformance. Modal portion maps to existing R152."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R275
+  parent_source: null
+  title: "Check answers"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/patterns/check-answers/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - PD-08
+  - PD-09
+  - CW-05
+  scope: "Source reconciliation / PD-08, PD-09, CW-05; Check answers"
+  limitations: "Transaction review/change answers; not mandate for every action."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R276
+  parent_source: null
+  title: "Confirmation pages"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/patterns/confirmation-pages/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - PD-09
+  - CW-04
+  scope: "Source reconciliation / PD-09, CW-04; Confirmation pages"
+  limitations: "Transactional context; not all actions require confirmation page."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R277
+  parent_source: null
+  title: "Problem with the service pages"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - PD-09
+  - CW-04
+  scope: "Source reconciliation / PD-09, CW-04; Problem with the service pages"
+  limitations: "Full-page error; recovery and retention subject to privacy/security."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R278
+  parent_source: null
+  title: "What is an MVP?"
+  author: "Eric Ries / Lean Startup"
+  url: https://leanstartup.co/resources/articles/what-is-an-mvp/
+  evidence_type: professional_framework
+  knowledge_ids:
+  - PD-10
+  scope: "Source reconciliation / PD-10; What is an MVP?"
+  limitations: "Originator explanation; not fixed scope or causal evidence."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R279
+  parent_source: null
+  title: "RICE: Simple prioritization for product managers"
+  author: "Intercom"
+  url: https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers
+  evidence_type: professional_framework
+  knowledge_ids:
+  - PD-10
+  scope: "Source reconciliation / PD-10; RICE: Simple prioritization for product managers"
+  limitations: "Factors and calculation; estimates not measured outcomes or calibrated probabilities."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R280
+  parent_source: null
+  title: "Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications"
+  author: "Rodden, Hutchinson & Fu / Google"
+  url: https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/
+  evidence_type: peer_reviewed_framework
+  knowledge_ids:
+  - PD-11
+  - UR-11
+  scope: "Source reconciliation / PD-11, UR-11; Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications"
+  limitations: "Abstract only; original full paper not appraised."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_abstract; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2010"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R281
+  parent_source: null
+  title: "Iterate and improve frequently"
+  author: "GOV.UK Service Standard"
+  url: https://www.gov.uk/service-manual/service-standard/point-8-iterate-and-improve-frequently
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-11
+  - PD-13
+  scope: "Source reconciliation / PD-11, PD-13; Iterate and improve frequently"
+  limitations: "Institutional guidance; no fixed cadence."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R282
+  parent_source: null
+  title: "Have a multidisciplinary team"
+  author: "GOV.UK Service Standard"
+  url: https://www.gov.uk/service-manual/service-standard/point-6-have-a-multidisciplinary-team
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-12
+  - X-02
+  scope: "Source reconciliation / PD-12, X-02; Have a multidisciplinary team"
+  limitations: "Team composition guidance, not mandated org structure."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R283
+  parent_source: null
+  title: "What each role does in a service team"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-12
+  - X-02
+  scope: "Source reconciliation / PD-12, X-02; What each role does in a service team"
+  limitations: "Role and PM descriptions; institutional context, not a universal hierarchy."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R284
+  parent_source: null
+  title: "Designer role standard"
+  author: "UK Home Office"
+  url: https://design.homeoffice.gov.uk/design-and-content/professional-standards/designer-role-standard
+  evidence_type: practice_guide
+  knowledge_ids:
+  - PD-12
+  - X-02
+  scope: "Source reconciliation / PD-12, X-02; Designer role standard"
+  limitations: "Design role collaboration; UK institutional context."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R285
+  parent_source: null
+  title: "Optimize design files for developer handoff"
+  author: "Figma Learn"
+  url: https://help.figma.com/hc/en-us/articles/360040521453-Optimize-design-files-for-developer-handoff
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - PD-12
+  - UI-11
+  scope: "Source reconciliation / PD-12, UI-11; Optimize design files for developer handoff"
+  limitations: "File organization, components and descriptions; no paid Dev Mode requirement."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R286
+  parent_source: null
+  title: "Service blueprinting"
+  author: "Local Government Association"
+  url: https://www2.local.gov.uk/our-support/transformation/transformation-capability-framework/design-blueprinting
+  evidence_type: professional_guidance
+  knowledge_ids:
+  - PD-13
+  scope: "Source reconciliation / PD-13; Service blueprinting"
+  limitations: "Skills guidance; not proof of method effectiveness."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R287
+  parent_source: null
+  title: "Building a service blueprint"
+  author: "UK Department for Education"
+  url: https://design-histories.education.gov.uk/communicating-funding-beta/building-a-service-blueprint
+  evidence_type: case_study
+  knowledge_ids:
+  - PD-13
+  scope: "Source reconciliation / PD-13; Building a service blueprint"
+  limitations: "Single self-reported case, no causal generalization."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-PD-02.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R288
+  parent_source: null
+  title: "Make It Big! The Effect of Font Size and Line Spacing on Online Readability"
+  author: "Rello, Pielot & Marcos"
+  url: https://doi.org/10.1145/2858036.2858204
+  evidence_type: peer_reviewed_experiment
+  knowledge_ids:
+  - UI-02
+  - AX-03
+  scope: "Source reconciliation / UI-02, AX-03; Make It Big! The Effect of Font Size and Line Spacing on Online Readability"
+  limitations: "01 selected PDF sections and first-page screenshot; desktop Wikipedia passages, Arial; not Hebrew or dense data UI; no universal font-size threshold."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_pdf_sections; prior_workstream_01_review: sources/reviews/RB-UI-01-claims.md"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2016"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R289
+  parent_source: null
+  title: "Understanding SC 2.5.8: Target Size (Minimum)"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html
+  evidence_type: informative_standard_guidance
+  knowledge_ids:
+  - AX-04
+  - UI-05
+  - HF-08
+  scope: "Source reconciliation / AX-04, UI-05, HF-08; Understanding SC 2.5.8: Target Size (Minimum)"
+  limitations: "Normative requirement in R022; informative intent/exceptions, not blanket 44px."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UI-01-claims.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R290
+  parent_source: null
+  title: "Understanding SC 1.4.10: Reflow"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+  evidence_type: informative_standard_guidance
+  knowledge_ids:
+  - AX-03
+  - UI-06
+  scope: "Source reconciliation / AX-03, UI-06; Understanding SC 1.4.10: Reflow"
+  limitations: "Two-dimensional exception applies to relevant parts; not blanket exemption."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UI-01-claims.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R291
+  parent_source: null
+  title: "Media queries"
+  author: "web.dev"
+  url: https://web.dev/learn/design/media-queries/
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - UI-06
+  - X-04
+  scope: "Source reconciliation / UI-06, X-04; Media queries"
+  limitations: "Content-dependent breakpoints, no universal optimum."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "inherited_sections; prior_workstream_01_review: sources/reviews/RB-UI-01-claims.md"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: candidate_guided_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown"
+  approval_status: in_review
+  review_due: '2027-03-09'
+- id: R292
+  parent_source: null
+  title: "Fitts' Law as a Research and Design Tool in Human-Computer Interaction"
+  author: "I. Scott MacKenzie"
+  url: https://www.yorku.ca/mack/hci1992.html
+  evidence_type: peer_reviewed_review
+  knowledge_ids:
+  - HF-08
+  - AX-04
+  scope: "Source reconciliation / HF-08, AX-04; Fitts' Law as a Research and Design Tool in Human-Computer Interaction"
+  limitations: "Author-hosted abstract and intro (lines 2–15,63–92), comparison caveats. Predicts target acquisition under specified conditions, not choice complexity, WCAG thresholds or total task time."
+  access: "public_material_at_documented_depth; access_not_guaranteed_at_all_locations"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "selected_sections; workstream_03_targeted_check"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "1992"
+  approval_status: in_review
+  review_due: '2027-06-09'
+- id: R293
+  parent_source: null
+  title: "The information capacity of the human motor system in controlling the amplitude of movement"
+  author: "Paul M. Fitts"
+  url: https://doi.org/10.1037/h0055392
+  evidence_type: peer_reviewed_experiment
+  knowledge_ids:
+  - HF-08
+  - AX-04
+  scope: "Source reconciliation / HF-08, AX-04; The information capacity of the human motor system in controlling the amplitude of movement"
+  limitations: "Publisher citation and PubMed metadata verified, original methods/results not read. Historical source candidate, not proof of interface performance."
+  access: "metadata_or_abstract; full_text_not_reviewed"
+  license: "specific reuse and AI corpus rights not cleared; metadata and link only"
+  review_status: screened
+  review_date: '2026-12-09'
+  review_depth: "metadata_only; workstream_03_targeted_check"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "1954"
+  approval_status: in_review
+  review_due: '2027-06-09'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -5633,18 +6776,30 @@ coverage:
   status: initial_match_not_full_coverage
 - knowledge_id: HF-08
   title: קבלת החלטות
-  source_ids: []
-  status: gap
+  source_ids:
+  - R246
+  - R247
+  - R248
+  - R249
+  - R289
+  - R292
+  - R293
+  status: initial_match_not_full_coverage
 - knowledge_id: HF-09
   title: שגיאות אנוש
   source_ids:
   - R004
+  - R250
+  - R251
   status: initial_match_not_full_coverage
 - knowledge_id: HF-10
   title: גורמי אנוש מתקדמים
   source_ids:
   - R017
   - R238
+  - R252
+  - R253
+  - R254
   status: initial_match_not_full_coverage
 - knowledge_id: UR-01
   title: תכנון מחקר
@@ -5675,6 +6830,7 @@ coverage:
   - R142
   - R143
   - R228
+  - R257
   status: initial_match_not_full_coverage
 - knowledge_id: UR-04
   title: מחקר איכותני
@@ -5695,6 +6851,8 @@ coverage:
   - R043
   - R141
   - R229
+  - R257
+  - R258
   status: initial_match_not_full_coverage
 - knowledge_id: UR-06
   title: סינתזה
@@ -5704,6 +6862,7 @@ coverage:
   - R230
   - R233
   - R234
+  - R259
   status: initial_match_not_full_coverage
 - knowledge_id: UR-07
   title: מודלים מבוססי מחקר
@@ -5713,6 +6872,8 @@ coverage:
   - R145
   - R228
   - R229
+  - R259
+  - R260
   status: initial_match_not_full_coverage
 - knowledge_id: UR-08
   title: בדיקות ארכיטקטורת מידע
@@ -5720,6 +6881,8 @@ coverage:
   - R006
   - R040
   - R144
+  - R261
+  - R262
   status: initial_match_not_full_coverage
 - knowledge_id: UR-09
   title: בדיקות שימושיות
@@ -5733,6 +6896,7 @@ coverage:
   - R165
   - R184
   - R230
+  - R262
   status: initial_match_not_full_coverage
 - knowledge_id: UR-10
   title: ביקורת מומחים
@@ -5749,6 +6913,11 @@ coverage:
   - R006
   - R043
   - R141
+  - R263
+  - R264
+  - R265
+  - R266
+  - R280
   status: initial_match_not_full_coverage
 - knowledge_id: PD-01
   title: הגדרת בעיה וערך
@@ -5764,6 +6933,8 @@ coverage:
   - R140
   - R168
   - R236
+  - R260
+  - R269
   status: initial_match_not_full_coverage
 - knowledge_id: PD-02
   title: תהליך עיצוב
@@ -5777,6 +6948,7 @@ coverage:
   - R147
   - R164
   - R168
+  - R269
   status: initial_match_not_full_coverage
 - knowledge_id: PD-03
   title: דרישות ואילוצים
@@ -5785,17 +6957,20 @@ coverage:
   - R133
   - R134
   - R236
+  - R269
   status: initial_match_not_full_coverage
 - knowledge_id: PD-04
   title: ארכיטקטורת מידע
   source_ids:
   - R040
   - R144
+  - R270
   status: initial_match_not_full_coverage
 - knowledge_id: PD-05
   title: תהליכי משתמש
   source_ids:
   - R013
+  - R271
   status: initial_match_not_full_coverage
 - knowledge_id: PD-06
   title: רעיונאות וחלופות
@@ -5807,6 +6982,7 @@ coverage:
   - R147
   - R225
   - R227
+  - R272
   status: initial_match_not_full_coverage
 - knowledge_id: PD-07
   title: Wireframes ופרוטוטייפ
@@ -5821,6 +6997,8 @@ coverage:
   - R235
   - R241
   - R242
+  - R272
+  - R273
   status: initial_match_not_full_coverage
 - knowledge_id: PD-08
   title: דפוסי אינטראקציה
@@ -5829,6 +7007,9 @@ coverage:
   - R044
   - R237
   - R238
+  - R254
+  - R274
+  - R275
   status: initial_match_not_full_coverage
 - knowledge_id: PD-09
   title: מצבי מערכת
@@ -5840,6 +7021,11 @@ coverage:
   - R178
   - R179
   - R237
+  - R250
+  - R251
+  - R275
+  - R276
+  - R277
   status: initial_match_not_full_coverage
 - knowledge_id: PD-10
   title: תעדוף ו-MVP
@@ -5848,12 +7034,19 @@ coverage:
   - R136
   - R137
   - R147
+  - R278
+  - R279
   status: initial_match_not_full_coverage
 - knowledge_id: PD-11
   title: מדדי מוצר ואיטרציה
   source_ids:
   - R014
   - R047
+  - R263
+  - R264
+  - R265
+  - R280
+  - R281
   status: initial_match_not_full_coverage
 - knowledge_id: PD-12
   title: שיתוף פעולה ומסירה
@@ -5864,6 +7057,10 @@ coverage:
   - R219
   - R220
   - R245
+  - R282
+  - R283
+  - R284
+  - R285
   status: initial_match_not_full_coverage
 - knowledge_id: PD-13
   title: חשיבה מערכתית ושירותים
@@ -5871,6 +7068,9 @@ coverage:
   - R013
   - R133
   - R145
+  - R281
+  - R286
+  - R287
   status: initial_match_not_full_coverage
 - knowledge_id: UI-01
   title: קומפוזיציה והיררכיה
@@ -5888,6 +7088,7 @@ coverage:
   - R108
   - R111
   - R113
+  - R288
   status: initial_match_not_full_coverage
 - knowledge_id: UI-03
   title: צבע
@@ -5918,6 +7119,7 @@ coverage:
   - R106
   - R112
   - R160
+  - R289
   status: initial_match_not_full_coverage
 - knowledge_id: UI-06
   title: רספונסיביות
@@ -5928,6 +7130,8 @@ coverage:
   - R206
   - R209
   - R210
+  - R290
+  - R291
   status: initial_match_not_full_coverage
 - knowledge_id: UI-07
   title: רכיבי ממשק
@@ -5949,6 +7153,7 @@ coverage:
   - R212
   - R213
   - R217
+  - R274
   status: initial_match_not_full_coverage
 - knowledge_id: UI-09
   title: יסודות Design System
@@ -6015,6 +7220,7 @@ coverage:
   - R242
   - R243
   - R244
+  - R285
   status: initial_match_not_full_coverage
 - knowledge_id: UI-12
   title: ביקורת UI ואיכות
@@ -6123,6 +7329,7 @@ coverage:
   - R019
   - R129
   - R130
+  - R252
   status: initial_match_not_full_coverage
 - knowledge_id: CX-09
   title: Workflows ותהליכי סטטוס
@@ -6180,6 +7387,8 @@ coverage:
   - R111
   - R112
   - R113
+  - R288
+  - R290
   status: initial_match_not_full_coverage
 - knowledge_id: AX-04
   title: קלט וניווט
@@ -6188,6 +7397,9 @@ coverage:
   - R023
   - R151
   - R152
+  - R289
+  - R292
+  - R293
   status: initial_match_not_full_coverage
 - knowledge_id: AX-05
   title: סמנטיקה וטכנולוגיות מסייעות
@@ -6200,6 +7412,7 @@ coverage:
   - R174
   - R181
   - R195
+  - R274
   status: initial_match_not_full_coverage
 - knowledge_id: AX-06
   title: תוכן ומדיה
@@ -6298,6 +7511,8 @@ coverage:
   - R178
   - R179
   - R237
+  - R276
+  - R277
   status: initial_match_not_full_coverage
 - knowledge_id: CW-05
   title: פעולות רגישות
@@ -6305,6 +7520,8 @@ coverage:
   - R177
   - R179
   - R180
+  - R251
+  - R275
   status: initial_match_not_full_coverage
 - knowledge_id: CW-06
   title: Voice & Tone
@@ -6408,6 +7625,8 @@ coverage:
   - R064
   - R065
   - R066
+  - R255
+  - R256
   status: initial_match_not_full_coverage
 - knowledge_id: LS-07
   title: הערכה
@@ -6484,6 +7703,9 @@ coverage:
   - R224
   - R240
   - R243
+  - R248
+  - R267
+  - R268
   status: initial_match_not_full_coverage
 - knowledge_id: X-02
   title: עבודה מקצועית, ביקורת ותקשורת
@@ -6491,6 +7713,9 @@ coverage:
   - R002
   - R050
   - R232
+  - R282
+  - R283
+  - R284
   status: initial_match_not_full_coverage
 - knowledge_id: X-03
   title: AI literacy למעצבים ועיצוב מוצרי AI
@@ -6518,11 +7743,14 @@ coverage:
   - R242
   - R243
   - R244
+  - R253
+  - R254
   status: initial_match_not_full_coverage
 - knowledge_id: X-04
   title: אוריינות טכנולוגית למעצבים
   source_ids:
   - R245
+  - R291
   status: initial_match_not_full_coverage
 - knowledge_id: X-05
   title: ניהול ידע ומקורות
@@ -6531,6 +7759,8 @@ coverage:
   - R224
   - R234
   - R239
+  - R267
+  - R268
   status: initial_match_not_full_coverage
 - knowledge_id: X-06
   title: חשיבה ביקורתית ותיעוד החלטות

@@ -116,3 +116,6 @@ D21 supersedes earlier pending-approval notes for these four product decisions o
 
 ## Workstream 07 — engagement approval (2026-12-09)
 D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allocations are unchanged; 51 total = 38 minimal product / 11 content-manual / 2 deferred. No change to approved curriculum, CF, G0–G6, hours or assessment thresholds. Recognition is not competence verification; no new paid service or telemetry. Coordinate 04/06 criteria, 05 content, 08 design, 09 feasibility, 10/11 validation.
+
+
+- Workstream 03 RB-SYNC-01 (2026-12-09): reconciled local source aliases under DA-006, not new knowledge approval. [Alias map](sources/alias-reconciliation.md), [review](sources/reviews/RB-SYNC-01.md). Preserve historical claim IDs and references, use canonical IDs in subsequent revisions. No syllabus change.

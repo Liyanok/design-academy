@@ -1,5 +1,7 @@
 # Design Academy — Source Registry
 
+> Current canonical inventory: [registry.yaml](registry.yaml), v0.18 at 2026-12-09 reconciliation. The sections below preserve historical snapshots, not current per-source status. Consult YAML for current metadata and [alias reconciliation](alias-reconciliation.md) for local IDs.
+
 **DA-005 | v0.2 | 2026-12-08 | Approved inventory (not claim verification)**
 
 גרסה ראשונה: 55 פריטי מקור בסקירה ראשונית, 25 נקודות כניסה מהמפה, 9 מועמדים לתהליכי עבודה. יש חפיפה בין הקבוצות; אין לסכום אותם כמקורות ייחודיים.
@@ -714,3 +716,54 @@ UNESCO · policy_guidance · LS-12, X-03
 - R243 — [Manage AI settings and content training for your team or organization](https://help.figma.com/hc/en-us/articles/17725942479127-Manage-AI-settings-and-content-training-for-your-team-or-organization) — הפרדת זמינות AI ואימון על תוכן; לא נבדקו/שונו הגדרות חשבון; מדיניות משתנה; אין היתר לשימוש במידע רגיש.
 - R244 — [How Figma AI credits work](https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work) — צריכת credits ותלות במשימה; הערכות ספק, לא מדידת שימוש או מחיר; אין צורך במנוי/credits נוספים.
 - R245 — [How the web works](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works) — אוריינות בסיסית: דפדפן, שרת, בקשה ותגובה; מודל אינטרנט בסיסי; לא קורס פיתוח ולא כיסוי מלא של APIs, performance or security.
+
+## v0.18 — RB-SYNC-01 (2026-12-09)
+293 R records; 48 new, 44 provisional aliases mapped. [Review](reviews/RB-SYNC-01.md) · [alias map](alias-reconciliation.md). 97/97 initial cluster mapping; no full validation.
+- R246 — [Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload](https://doi.org/10.1086/651235) — HF3-S01; abstract.
+- R247 — [Choice overload: A conceptual review and meta-analysis](https://doi.org/10.1016/j.jcps.2014.08.002) — HF3-S02; abstract.
+- R248 — [When and why defaults influence decisions: a meta-analysis of default effects](https://doi.org/10.1017/bpp.2018.43) — HF3-S03; selected_sections.
+- R249 — [How Relevant is Hick's Law for HCI?](https://doi.org/10.1145/3313831.3376878) — HF3-S04; selected_pdf_sections.
+- R250 — [Preventing User Errors: Slips](https://www.nngroup.com/articles/slips/) — HF3-S05; inherited_sections.
+- R251 — [Preventing User Errors: Mistakes](https://www.nngroup.com/articles/user-mistakes/) — HF3-S06; inherited_sections.
+- R252 — [Toward a Theory of Situation Awareness in Dynamic Systems](https://doi.org/10.1518/001872095779049543) — HF3-S07; inherited_abstract.
+- R253 — [A model for types and levels of human interaction with automation](https://doi.org/10.1109/3468.844354) — HF3-S08; inherited_abstract.
+- R254 — [Guidelines for human-AI interaction: eighteen best practices for human-centered AI design](https://www.microsoft.com/en-us/research/articles/guidelines-for-human-ai-interaction-eighteen-best-practices-for-human-centered-ai-design/) — HF3-S09; inherited_sections.
+- R255 — [Systematic review of distributed practice and retrieval practice in health professions education](https://doi.org/10.1007/s10459-023-10274-3) — LS-S01; inherited_sections.
+- R256 — [A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms](https://doi.org/10.1007/s10648-026-10225-5) — LS-S02; inherited_sections.
+- R257 — [Best Practices for Survey Research](https://aapor.org/standards-and-ethics/best-practices/) — UR2-S01; inherited_sections.
+- R258 — [Evaluating Online Nonprobability Surveys](https://www.pewresearch.org/2016/05/02/evaluating-online-nonprobability-surveys/) — UR2-S02; inherited_sections.
+- R259 — [Creating an experience map](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) — UR2-S03; inherited_sections.
+- R260 — [Jobs to Be Done Theory](https://www.christenseninstitute.org/theory/jobs-to-be-done/) — UR2-S04; inherited_sections.
+- R261 — [Card Sorting vs. Tree Testing](https://www.nngroup.com/articles/card-sorting-tree-testing-differences/) — UR2-S05; inherited_sections.
+- R262 — [Interpreting Tree Test Results](https://www.nngroup.com/articles/interpreting-tree-test-results/) — UR2-S06; inherited_sections.
+- R263 — [Patterns of trustworthy experimentation: Pre-experiment stage](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/) — UR2-S07; inherited_sections.
+- R264 — [Patterns of trustworthy experimentation: During-experiment stage](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-during-experiment-stage/) — UR2-S08; inherited_sections.
+- R265 — [Patterns of trustworthy experimentation: Post-experiment stage](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-post-experiment-stage/) — UR2-S09; inherited_sections.
+- R266 — [Controlled experiments on the web: survey and practical guide](https://doi.org/10.1007/s10618-008-0114-1) — UR2-S10; inherited_abstract.
+- R267 — [Terms of Service](https://mobbin.com/terms) — UR2-S11; inherited_sections.
+- R268 — [Acceptable Use Policy](https://mobbin.com/acceptable-use) — UR2-S12; inherited_sections.
+- R269 — [How to use the Lean UX Canvas](https://jeffgothelf.com/blog/how-to-use-the-lean-ux-canvas/) — PD1-S01; inherited_sections.
+- R270 — [Organising your site](https://websitebuilder.service.justice.gov.uk/designing-your-site/site-structure/) — PD1-S02; inherited_sections.
+- R271 — [User Flows](https://ixdf.org/literature/topics/user-flows) — PD1-S03; inherited_sections.
+- R272 — [Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self-Efficacy](https://doi.org/10.1145/1879831.1879836) — PD1-S04; inherited_pdf_sections.
+- R273 — [What do Prototypes Prototype?](https://doi.org/10.1016/B978-044481862-1/50082-0) — PD1-S05; inherited_pdf_sections.
+- R274 — [Disclosure (Show/Hide) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) — PD2-S01; inherited_sections.
+- R275 — [Check answers](https://design-system.service.gov.uk/patterns/check-answers/) — PD2-S02; inherited_sections.
+- R276 — [Confirmation pages](https://design-system.service.gov.uk/patterns/confirmation-pages/) — PD2-S04; inherited_sections.
+- R277 — [Problem with the service pages](https://design-system.service.gov.uk/patterns/problem-with-the-service-pages/) — PD2-S05; inherited_sections.
+- R278 — [What is an MVP?](https://leanstartup.co/resources/articles/what-is-an-mvp/) — PD2-S06; inherited_sections.
+- R279 — [RICE: Simple prioritization for product managers](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers) — PD2-S07; inherited_sections.
+- R280 — [Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/) — PD2-S08; inherited_abstract.
+- R281 — [Iterate and improve frequently](https://www.gov.uk/service-manual/service-standard/point-8-iterate-and-improve-frequently) — PD2-S09; inherited_sections.
+- R282 — [Have a multidisciplinary team](https://www.gov.uk/service-manual/service-standard/point-6-have-a-multidisciplinary-team) — PD2-S10; inherited_sections.
+- R283 — [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) — PD2-S10; inherited_sections.
+- R284 — [Designer role standard](https://design.homeoffice.gov.uk/design-and-content/professional-standards/designer-role-standard) — PD2-S10; inherited_sections.
+- R285 — [Optimize design files for developer handoff](https://help.figma.com/hc/en-us/articles/360040521453-Optimize-design-files-for-developer-handoff) — PD2-S11; inherited_sections.
+- R286 — [Service blueprinting](https://www2.local.gov.uk/our-support/transformation/transformation-capability-framework/design-blueprinting) — PD2-S12; inherited_sections.
+- R287 — [Building a service blueprint](https://design-histories.education.gov.uk/communicating-funding-beta/building-a-service-blueprint) — PD2-S12; inherited_sections.
+- R288 — [Make It Big! The Effect of Font Size and Line Spacing on Online Readability](https://doi.org/10.1145/2858036.2858204) — UI1-S01; inherited_pdf_sections.
+- R289 — [Understanding SC 2.5.8: Target Size (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html) — UI1-S02; inherited_sections.
+- R290 — [Understanding SC 1.4.10: Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) — UI1-S03; inherited_sections.
+- R291 — [Media queries](https://web.dev/learn/design/media-queries/) — UI1-S04; inherited_sections.
+- R292 — [Fitts' Law as a Research and Design Tool in Human-Computer Interaction](https://www.yorku.ca/mack/hci1992.html) — new HF-08 reference; selected_sections.
+- R293 — [The information capacity of the human motor system in controlling the amplitude of movement](https://doi.org/10.1037/h0055392) — new HF-08 reference; metadata_only.
