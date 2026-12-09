@@ -21,7 +21,7 @@ test('library independent of progress, search and deep link',async({page})=>{
  const search=page.getByRole('searchbox',{name:'חיפוש מונח בעברית או באנגלית'})
  await expect(page.getByRole('status')).toHaveText('3 מושגים נמצאו')
  await search.fill('availability')
- await expect(page.getByRole('status')).toHaveText('1 מושגים נמצאו')
+ await expect(page.getByRole('status')).toHaveText('נמצא מושג אחד')
  await search.fill('unknown')
  await expect(page.getByRole('status')).toContainText('לא נמצאו מושגים')
  await page.getByRole('button',{name:'ניקוי חיפוש'}).click()
