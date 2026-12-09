@@ -1,6 +1,6 @@
 # Decision log
 
-Updated: 2026-12-08. Approved decisions are separate from proposals.
+Updated: 2026-12-09. Approved decisions are separate from proposals.
 
 | ID | Status | Decision | Rationale |
 |---|---|---|---|
@@ -22,7 +22,8 @@ Updated: 2026-12-08. Approved decisions are separate from proposals.
 | D16 | Approved | Stage 2 implementation principles (workstream 04): LP-01–15, four axes, CF alignment, adaptive scaffolding, Visual QA and AI boundaries | [Methodology v0.3](docs/learning-methodology.md); stage 3 learning architecture subsequently approved, timings and pilot outcomes not validated |
 | D17 | Approved | Stage 3 learning architecture (workstream 04): program/module/unit/lesson/activity, four lesson types, content classifications and separate progress/feedback/competency semantics | [Methodology v0.4](docs/learning-methodology.md); stage 4 practice methodology subsequently approved; no time validation or site decision |
 | D18 | Approved | Stage 4 practice methodology (workstream 04): PR-01–12, PT-01–16, complexity K1–4, support S1–5, focused and integrated tasks, visual craft and transfer | [Methodology v0.5](docs/learning-methodology.md); stage 5 assessment and feedback subsequently approved; no calibrated thresholds or measured outcomes |
-| D19 | Approved | Stage 5 assessment and feedback methodology (workstream 04): AS-01–10, criterion-based analytic rubrics, G0–G6, critical failures, reassessment, human gate decisions and formative AI | [Methodology v0.6](docs/learning-methodology.md); numerical thresholds still require calibration; stage 6 independent learning proposed |
+| D19 | Approved | Stage 5 assessment and feedback methodology (workstream 04): AS-01–10, criterion-based analytic rubrics, G0–G6, critical failures, reassessment, human gate decisions and formative AI | [Methodology v0.6](docs/learning-methodology.md); numerical thresholds still require calibration; stage 6 independent learning subsequently approved |
+| D20 | Approved | Stage 6 guided independent learning (workstream 04): SL-01–12, flexible pacing, retrieval, help-seeking, mentor allocation and minimal private tracking | [Methodology v0.7](docs/learning-methodology.md); time estimates remain untested; stage 7 templates proposed |
 
 Management-level decision IDs are summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
 

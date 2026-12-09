@@ -1,6 +1,6 @@
 # Project status
 
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 ## Current phase
 Discovery and professional foundation; parallel curriculum, source research, learning methodology and product discovery.
@@ -21,7 +21,7 @@ Discovery and professional foundation; parallel curriculum, source research, lea
 - [Curriculum v1.0](docs/curriculum.md) and [unit detail](docs/curriculum-detail.md): owner approved v0.3; v1.0 preserves 9 modules, 36 units, 108 topic headings and 300-hour target (75 instruction, 164 practice, 61 feedback/assessment), adds review clarifications on whole tasks, retrieval, cross-cutting accessibility and realistic CF levels. [Pilot handoff CUR-01](docs/handoffs/CUR-01-pilot.md), M01-U02 selected for planning (5-hour estimate). Implementation, source claims, time, rubrics and availability still unvalidated. No lessons or site design produced.
 
 ## Learning methodology (workstream 04)
-- [Methodology v0.6](docs/learning-methodology.md): stages 1–5 approved; stage 6 proposed guided independent learning, SL-01–12, daily/weekly routines, flexible spacing and help escalation, mentor allocation and minimal private tracking. Assessment anchors and numerical thresholds still require calibration. No full lessons, assessments or final templates.
+- [Methodology v0.7](docs/learning-methodology.md): stages 1–6 approved; stage 7 proposed [15 fillable learning templates and guide](templates/learning/README.md), separate author/learner/evaluator layers, four lesson extensions, assessment/feedback/retrieval and QA. No authored pilot lessons, tests, calibrated thresholds or active Skills.
 - Research batches RB-LS-01/02 remain in_review; framework approval does not promote evidence status. Timing, thresholds, mentor capacity and implementation remain open; pilot M01-U02 selected in D15.
 
 ## Next steps
