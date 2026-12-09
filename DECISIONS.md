@@ -132,3 +132,6 @@ D24 supersedes pending scope approval of GM01–06 only. The original 49 FR allo
 
 
 - Workstream 06 proposal (2026-12-09): [assessment v0.2](docs/assessment-pilot.md) and [internal review](docs/assessment-pilot-review.md) refine practice representations, R03/R04 distinction, incomplete evidence and neutral matched task conditions. Existing D15/D23/D24 retained; local target remains proposed pending mentor calibration. No approved new decision.
+
+
+- Workstream 01 RB-CX-KM-02 (2026-12-09): completed KM-05 draft coverage and structural cross-review under DA-006. Bounded empirical studies and original civilian examples, no new approved decision, claim promotion, implementation or curriculum change. [Audit](docs/research/KM-05-cross-review.md).
