@@ -209,3 +209,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 11 owner approval (2026-12-09): stages 7–8 [longitudinal measurement and retrospective v0.2](docs/feedback-longitudinal-retrospective.md) approved in chat. All eight measurement planning stages complete; transition to readiness and evidence-driven maintenance. No pilot authorization, new gates, personal-data publication, telemetry or empirical efficacy claim.
+
+
+- Workstream 01 SKILL-PA-01 (2026-12-09): Practice & Assessment v0.1.0 draft under DA-006, reuses approved methodology and existing assessment artifacts; evidence-specific tasks, protected live keys, support boundaries, proposed anchors subject to human calibration. [Structural review](docs/research/SKILL-PA-01.md). All seven Skills drafted, not approved or active; no new gate, scoring threshold, scope, automation or release decision. Next stage 18 cross-skill evaluation and dependency review.
