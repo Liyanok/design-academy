@@ -255,3 +255,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Stage 18.4 (2026-12-10). Owner authorized one Skill-only and one Knowledge-only transfer run under the existing protocol, using a supplemental manifest. Both completed. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)
 
 - Stage 18.4 (2026-12-10). Owner authorized C2 followed by B2 with the existing inputs and controls. The eight-run comparison is recorded for review. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+- Workstream 01 (2026-12-10). Owner authorized the first KEM and LCD v0.1.1 pairs with separately frozen criteria. The UX candidate remains on its separate branch for review. [EV-KEM-07 and EV-LCD-02 results](evals/results/kem-lcd-0.1.1-windows.md)

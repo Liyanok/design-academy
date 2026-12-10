@@ -657,3 +657,7 @@ Prepared B1 and C1 using a separate manifest with the original pinned input blob
 ## 2026-12-10 — TR-UXP-01 reverse B/C pair
 
 Raised the supplemental repeat count to two and verified that prompts and pinned files matched the first B/C pair. Checked isolation and included usage, preserved both answers and summarized all eight runs using the frozen rubric. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+## 2026-12-10 — KEM and LCD first pairs
+
+Pinned the current drafts and froze both rubrics before running. Executed KEM A/D and LCD D/A under the verified Windows profile. Kept original responses and recorded command evidence, limitations and preliminary criteria. Prepared separate neutral-label UX review copies while preserving its candidate branch. [EV-KEM-07 and EV-LCD-02 results](evals/results/kem-lcd-0.1.1-windows.md)

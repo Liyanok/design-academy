@@ -24,9 +24,9 @@
   },
   "notes": [
     "All conditions see identical task and shared project policy. This tests added instruction and selected repository-knowledge access, not presence/absence of all prior model knowledge.",
-    "No network, external sources, personal context, tools or actual Figma/browser tests. For seed text-only comparison acknowledge missing external access; not an official full case pass.",
+    "Text-only comparison with local read tools and no network, external sources, personal context or Figma/browser tests.",
     "Common files are project policy not an unrestricted checkout. Knowledge files may contain other nearby claims; record actual reads. No evaluator catalog or rubric in run workspace.",
-    "Explicit skill-file loading tests instructions, not native discovery. Separate native-discovery check required. Repeats=2; first wave 40 runs maximum, stop after a small smoke set and check budget before continuing."
+    "Explicit draft-file loading. One run per case and condition. See the frozen protocol for the four-run order and included-usage check."
   ],
   "cases": [
     {
