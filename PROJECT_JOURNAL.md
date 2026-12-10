@@ -657,3 +657,7 @@ Prepared B1 and C1 using a separate manifest with the original pinned input blob
 ## 2026-12-10 — TR-UXP-01 reverse B/C pair
 
 Raised the supplemental repeat count to two and verified that prompts and pinned files matched the first B/C pair. Checked isolation and included usage, preserved both answers and summarized all eight runs using the frozen rubric. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+## 2026-12-10 — UX Product Design candidate regression
+
+Used the eight-run transfer findings to add three general output checks for traceability, missing prerequisites and focus destinations. Held the shared and knowledge files fixed within each D pair, froze the RTL case rubric before running and reversed version order across cases. Recorded the four original answers and the scope of the comparison. [UX Product Design candidate regression](evals/results/uxp-0.1.2-regression.md)

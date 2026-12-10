@@ -255,3 +255,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Stage 18.4 (2026-12-10). Owner authorized one Skill-only and one Knowledge-only transfer run under the existing protocol, using a supplemental manifest. Both completed. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)
 
 - Stage 18.4 (2026-12-10). Owner authorized C2 followed by B2 with the existing inputs and controls. The eight-run comparison is recorded for review. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+- Workstream 01 (2026-12-10). Owner authorized an isolated UX Product Design 0.1.2 candidate and four regression runs. Candidate remains in review on its separate branch. [UX Product Design candidate regression](evals/results/uxp-0.1.2-regression.md)
