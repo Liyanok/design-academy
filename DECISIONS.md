@@ -239,3 +239,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 05 (2026-12-10): candidate 0.2 single-file offline HTML now exists for M01-U02 under D15/D22/D23; scoped KB-01 edits and v0.3 public practice mockups included. Temporary delivery choice, not site schema or new approved decision. [Frozen handoff](content/drafts/M01-U02/delivery-candidate.md); release gates remain open.
+
+
+- Workstream 03 RB-PILOT-SRC-02 (2026-12-10): exact-use source verification for frozen M01-U02 candidate 0.2 under DA-006/D23. [Review](sources/reviews/RB-PILOT-SRC-02.md). Scoped use recommendation only; NIST optional link access exception and 01/05/owner approval remain. No new approved source/claim status, curriculum or release decision.
