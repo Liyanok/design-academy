@@ -392,3 +392,7 @@ Integrated font CI 48423662015 passed 49/49. Implemented catalog-derived route/u
 ## Stage 18.4 — Windows smoke pair (2026-12-10)
 
 Replacement A1 and D1 completed with observed fixture reads. Independent human review and transfer testing remain open. [EV-UXP-04 Windows smoke pair](evals/results/EV-UXP-04-windows-pair.md)
+
+## Stage 18.4 — TR-UXP-01 transfer probe (2026-12-10)
+
+A1 and D1 completed with verified fixture access. The preliminary rubric review found gaps in acceptance coverage for unsupported recovery in both answers. Independent human review and repeatability remain open. [TR-UXP-01 Windows transfer probe](evals/results/TR-UXP-01-windows-pair.md)

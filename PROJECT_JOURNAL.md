@@ -641,3 +641,7 @@ Manually consulted KEM v0.1.1 draft and DA-006; matched nine frozen Git blobs, r
 ## 2026-12-10 — Stage 18.4 Windows smoke pair
 
 Enabling the bundled Code Mode host restored model-side fixture reads. The operator preserved the initial A1 access failure, checked both boundaries before running the authorized pair and recorded the actual commands, outputs and usage. D1 read the draft and its overlapping worked example. [EV-UXP-04 Windows smoke pair](evals/results/EV-UXP-04-windows-pair.md)
+
+## 2026-12-10 — Stage 18.4 transfer probe
+
+Reused the Windows smoke configuration for one A1/D1 pair. Checked usage and boundaries before the runs and confirmed fixture reads in the event traces. Preserved both answers and recorded command failures, usage and preliminary rubric checks. [TR-UXP-01 Windows transfer probe](evals/results/TR-UXP-01-windows-pair.md)

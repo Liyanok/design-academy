@@ -247,3 +247,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 KB-PILOT-02 (2026-12-10): [exact-use candidate 0.2 professional/source review](docs/research/KB-PILOT-02-final-source-review.md) completed within scoped review, recommendation for P01 approval subject to 03 final rights/access and owner/human sample review; no approved status change, no global source/claim promotion, no release or new decision. All eight optional links accessed in review environment; P02–P05 independent.
 
 - Stage 18.4 (2026-12-10). The owner authorized one replacement A1 and the first D1 under identical verified conditions. The earlier A1 remains a separate access-failure record. Skill promotion and Gate C remain pending. [EV-UXP-04 Windows smoke pair](evals/results/EV-UXP-04-windows-pair.md)
+
+- Stage 18.4 (2026-12-10). Owner authorized the first A1/D1 transfer pair with pinned inputs and the existing rubric. Both runs completed. Independent review and Gate C remain open. [TR-UXP-01 Windows transfer probe](evals/results/TR-UXP-01-windows-pair.md)
