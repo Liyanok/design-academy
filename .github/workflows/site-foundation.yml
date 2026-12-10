@@ -3,6 +3,9 @@ on:
   push:
     branches: [dev/site-foundation]
     paths: ['site/**', '.github/workflows/site-foundation.yml']
+concurrency:
+  group: design-academy-development-pages
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -30,6 +33,10 @@ jobs:
           test ! -d release-check
       - run: npx playwright install --with-deps chromium
       - run: npm test
+      - run: node scripts/preview-smoke.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -40,3 +47,21 @@ jobs:
             site/test-results/
             site/release-check.log
           retention-days: 7
+  deploy-preview:
+    needs: check
+    if: github.ref == 'refs/heads/dev/site-foundation'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check Pages configuration
+        uses: actions/configure-pages@v5
+      - name: Deploy checked development build
+        id: deployment
+        uses: actions/deploy-pages@v4
