@@ -7,7 +7,8 @@ for(const dark of [false,true])for(const width of [320,1440]){
   test.setTimeout(120000)
   for(const [path,title] of routes){
    console.log('A11Y_CASE '+browserName+' '+width+' '+dark+' '+path)
-   const page=await browser.newPage({viewport:{width,height:900},baseURL})
+   const context=await browser.newContext({viewport:{width,height:900},baseURL})
+   const page=await context.newPage()
    const errors:string[]=[]
    page.on('pageerror',e=>errors.push(e.message))
    try{
@@ -22,7 +23,7 @@ for(const dark of [false,true])for(const width of [320,1440]){
     const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()
     expect(a.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})),path+' '+width+' dark='+dark).toEqual([])
     expect(errors).toEqual([])
-   }finally{await page.close()}
+   }finally{await context.close()}
   }
  })
 }
