@@ -400,3 +400,7 @@ A1 and D1 completed with verified fixture access. The preliminary rubric review 
 ## Stage 18.4 — TR-UXP-01 round two (2026-12-10)
 
 D2 followed by A2. Preliminary scores repeated across rounds. Acceptance coverage for unsupported recovery remains incomplete in all four answers. Independent human review and Gate C remain open. [TR-UXP-01 round two and comparison](evals/results/TR-UXP-01-windows-round-2.md)
+
+## Stage 18.4 — TR-UXP-01 B/C supplement (2026-12-10)
+
+B1 and C1 completed. C1 added an acceptance check for unavailable recovery. Both left focus recovery underspecified. Independent human review and Gate C remain open. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)

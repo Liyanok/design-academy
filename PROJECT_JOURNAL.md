@@ -649,3 +649,7 @@ Reused the Windows smoke configuration for one A1/D1 pair. Checked usage and bou
 ## 2026-12-10 — Stage 18.4 transfer repeat
 
 Reversed the run order and verified fresh fixtures, included allowance and blocked access to previous answers and scores. Preserved both original outputs and compared all four using the existing rubric. [TR-UXP-01 round two and comparison](evals/results/TR-UXP-01-windows-round-2.md)
+
+## 2026-12-10 — TR-UXP-01 B/C supplement
+
+Prepared B1 and C1 using a separate manifest with the original pinned input blobs. Verified quota and isolation for both runs. Compared original answers against the frozen transfer rubric and earlier A/D runs. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)
