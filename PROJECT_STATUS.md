@@ -452,3 +452,7 @@ Run 48590503997 at 12689dbe: both jobs success; logs verified 11/11 reference, 6
 
 ## Workstream 09 — accessibility and performance (2026-12-10)
 Baseline contextual navigation run 48563113339 verified 67/67 and deploy. Added lazy reader/recovery, accessibility wrapping/forced-colors refinements, focused 3-engine matrix and 200% root text-resize proxy. First expanded Chromium suite 72/72 passed; Firefox scan crashed. Second run 48591687651 measured 3 cold loads per route (1.6Mbps/150ms/4x CPU), performance passed; static main JS gzip-9 187053→137765 bytes (-26.35%), full dist 1010898→1014166 raw. Median home FCP/LCP/ready 1336/2360/1835ms, lesson 1324/2216/2684ms. 71 Chromium plus 2 Firefox +2 WebKit tests passed; isolated matrix failed due to test harness requiring browser.newContext. Fixed in 1e8f75e, CI 48592209411 pending; no candidate deploy yet. TECH-15 documents scope, no field metrics, real device/AT/native zoom independent QA open.
+
+
+## Workstream 09 — browser results follow-up (2026-12-10)
+Run 48592209411: Chromium 75/75, WebKit 6/6, 32 matrix cases each; Firefox 2/6, four axe partial-run crashes reproducible at demo unit overview, no full compatibility approval. Performance passed again, unchanged 337300/301726 encoded bytes home/lesson. 93c1c04 independent per-case tests and documented single-document legacy axe fallback for Firefox with no-frame guard; CI 48593260551 pending. No release/deployment of new candidate until all checks pass. TECH-15.
