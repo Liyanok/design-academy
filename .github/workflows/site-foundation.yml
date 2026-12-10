@@ -38,6 +38,8 @@ jobs:
           npx playwright test tests/browser-accessibility.spec.ts --browser=firefox
           npx playwright test tests/browser-accessibility.spec.ts --browser=webkit
       - run: node scripts/preview-smoke.mjs
+      - name: Cold-cache mobile performance and size budget
+        run: node scripts/performance-check.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist
@@ -50,6 +52,7 @@ jobs:
             site/dist/
             site/test-results/
             site/release-check.log
+            site/performance-report.json
           retention-days: 7
   deploy-preview:
     needs: check
