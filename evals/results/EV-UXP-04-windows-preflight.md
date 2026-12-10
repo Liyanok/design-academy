@@ -62,3 +62,21 @@ Both prepared workspaces were then probed using MXC with a custom profile. The f
 The shell probes exited successfully. A separate model-input diagnostic used a neutral marker in each workspace, without an evaluation prompt or a model call. With host skill discovery skipped, apps/plugins/browser use disabled and an empty MCP table requested, both rendered inputs still contained an available-Skills catalog, global Skill name matches and MCP tool-name references. A name in the input does not establish tool callability. It does establish that a clean input was not demonstrated. A separate attempt to disable an individual MCP entry failed configuration validation before prompt rendering.
 
 The legacy service error no longer blocks shell diagnostics through MXC. The environment still lacks a verified clean model context for the evaluation. Both runs remain blocked, all criteria remain unchecked, and there are no experimental answers, execution times or token counts. The account's remaining included allowance was not verified.
+
+## Fresh Codex profiles for A1 and D1
+
+On 2026-12-10 each condition received its own initially empty temporary Codex home. No login files were copied. The child process omitted OpenAI and Codex API key environment variables. All checks used a neutral marker and the prepared workspace. The operator ran the diagnostic from the host with MXC after nested MXC startup failed.
+
+With an empty MCP table, host Skill discovery skipped, and apps, plugins, browser use and multi-agent disabled, each preview still listed four bundled system Skills. A second configuration explicitly disabled the four SKILL.md entries under both the temporary and normal Codex homes. The separate catalog message disappeared in both previews. A generic developer instruction block still mentioned ImageGen and available skills. The marker appeared in both previews.
+
+| Observation with explicit exclusions | A1 | D1 |
+|---|---|---|
+| Configured servers reported by `codex mcp list --json` | 0 | 0 |
+| Named MCP tool references matching `mcp__...` in rendered message text | 0 | 0 |
+| Known global Skill paths in rendered message text | 0 | 0 |
+| MXC read of own AGENTS.md | Readable | Readable |
+| MXC reads of sibling AGENTS.md, parent manifest, evaluator rubric and sampled global Skill | All unavailable | All unavailable |
+| External TCP probe | No connection | No connection |
+| ChatGPT login confirmed by `codex login status` | No | No |
+
+The preview inspects messages. It does not attest the tool schemas attached to an authenticated model request. No authenticated tool inventory or included allowance was verified for these clean profiles. Both experimental runs remain **blocked / not_run**, with no model outputs, elapsed model time, token measurements or scores.
