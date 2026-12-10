@@ -709,3 +709,7 @@ Audited actual baseline artifact 16414415117, added lazy lesson reader with erro
 
 ## 2026-12-10 — supplemental preflight and recovery
 Prior Firefox legacy mode did not resolve 12 course-route scan crashes; added regional diagnostic and plain functional flow without relaxing full matrix. Added synthetic package v2 supplemental manifest/asset bytes, source and glossary validation, route allowlist, unavailable-link text, inline image alt fallback and unknown-route recovery preserving local state. Atomic ae7ca94, CI 48595204442 build passed and browser checks pending. No actual content, new dependencies, cloud changes or release. TECH-16.
+
+
+## 2026-12-10 — shared catalog and pilot QA preparation
+Verified supplemental and recovery regressions (107 Chromium passes; 34 WebKit; 22 Firefox with 12 crashes). Firefox diagnostics narrowed to main region while ordinary navigation passed. Added real shared component examples with static states and no progress mutation, updated maintenance README and stale release wording, scoped prior tests to original gallery samples and added gallery regression. Extended diagnostic rule scan. TECH-17 includes PI-01–10 readiness checklist for real approved export; not run. Candidate a4a2f85 CI 48598226279 pending. No new design/content approval or deployment; cloud workstream 12 separate.
