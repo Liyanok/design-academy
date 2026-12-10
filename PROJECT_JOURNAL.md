@@ -701,3 +701,7 @@ Run 48590503997 at 12689dbe: both jobs success; logs verified 11/11 reference, 6
 
 ## 2026-12-10 — accessibility and performance
 Audited actual baseline artifact 16414415117, added lazy lesson reader with error recovery and original asset preservation. Measured initial candidate artifact 16424608682: main JS gzip-9 −26.35%; total raw dist slightly larger. Added focused browser matrix, keyboard and text-resize proxy; 72/72 initial Chromium passed, Firefox crash. Fresh-context harness first failed because AxeBuilder required explicit browser.newContext; corrected 1e8f75e. Independent performance step in 48591687651 passed, report read back from artifact 16427315561; actual medians and limitations in TECH-15. Current run 48592209411 pending, deployment remains gated. No new content, dependencies, paid services, or visual sign-off.
+
+
+## 2026-12-10 — cross-browser isolation results
+75/75 Chromium and all six WebKit focused tests passed, Firefox keyboard and text resize passed but axe partial-run crashed on demo unit in all four groups. Performance repeated successfully. Added per-case isolation and Firefox-only documented legacy scanner with explicit no-frame assertion (deprecated; track future upgrade). No rule exclusions. CI 48593260551 pending; candidate not live yet. TECH-15 records results and limitations.
