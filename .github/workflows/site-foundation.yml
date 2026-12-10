@@ -37,6 +37,9 @@ jobs:
       - name: Firefox focused accessibility checks
         if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
         run: npx playwright test tests/browser-accessibility.spec.ts --browser=firefox --output=test-results/firefox --workers=1
+      - name: Firefox regional diagnostic (not a substitute for full scan)
+        if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
+        run: npx playwright test tests/firefox-diagnostic.spec.ts --browser=firefox --output=test-results/firefox-diagnostic --workers=1
       - name: WebKit focused accessibility checks
         if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
         run: npx playwright test tests/browser-accessibility.spec.ts --browser=webkit --output=test-results/webkit --workers=1
