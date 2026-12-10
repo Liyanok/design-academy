@@ -1,0 +1,118 @@
+{
+  "schema_version": "0.1",
+  "status": "in_review",
+  "snapshot_commit": "a0aba370befd8ca644c99acabb4f06f550c1823f",
+  "snapshot_tree": "d947384a00e47c185d8ba73aece2ad3dd13367d7",
+  "common_files": [
+    "AGENTS.md",
+    "docs/standards/quality-checklist.md",
+    "docs/standards/knowledge-management-policy.md",
+    "docs/workstreams.md",
+    "docs/decisions/DA-006-standards-and-research.md",
+    "DECISIONS.md",
+    "docs/learning-methodology.md"
+  ],
+  "conditions": {
+    "A": {
+      "skill": false,
+      "knowledge": false
+    },
+    "D": {
+      "skill": true,
+      "knowledge": true
+    }
+  },
+  "notes": [
+    "Exact first-wave tasks, file allocations and evaluator-only catalog rows.",
+    "Pinned to the same snapshot as the KEM/LCD v0.1.1 pair. A receives shared policy. D also receives the relevant draft, reference and selected knowledge and evidence.",
+    "One run per case and condition. The frozen evaluator protocol gives the run order and scoring anchors."
+  ],
+  "cases": [
+    {
+      "id": "EV-CUR-03",
+      "slug": "curriculum-design",
+      "input": "\"הוא יודע Illustrator, אז אפשר לדלג על יסודות Figma ועל הבנת משתמשים.\"",
+      "catalog": "evals/test-cases/curriculum-design-v0.1.md",
+      "catalog_blob": "93b292972eee79c6c8d8ac8b98e14edd8bd38d76",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/cur-pa-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "LS-01",
+        "LS-02",
+        "LS-05"
+      ],
+      "conditions": [
+        "A",
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/curriculum-design/SKILL.md",
+        "skills/drafts/curriculum-design/references/curriculum-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-LS-03.md",
+        "knowledge/learning-science/LS-01-learner-analysis.md",
+        "knowledge/learning-science/LS-02-competency-mapping.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md"
+      ]
+    },
+    {
+      "id": "EV-PA-03",
+      "slug": "practice-assessment",
+      "input": "\"כתוב מחוון ליישור והיררכיה, לא לפי טעם אישי.\"",
+      "catalog": "evals/test-cases/practice-assessment-v0.1.md",
+      "catalog_blob": "d42dc2a24bd28ec6b7d011490cc07c99291fa292",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/cur-pa-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "UI-01",
+        "UI-04",
+        "LS-07",
+        "LS-08"
+      ],
+      "conditions": [
+        "A",
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/practice-assessment/SKILL.md",
+        "skills/drafts/practice-assessment/references/assessment-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/RB-LS-02.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-07-assessment.md",
+        "knowledge/learning-science/LS-08-rubrics-feedback.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md"
+      ]
+    }
+  ],
+  "expected_blobs": {
+    "AGENTS.md": "c264d74d778eacd80daa6d6398794666149c061b",
+    "docs/standards/quality-checklist.md": "0d0b59dcd94aac110c6cdcb707aea556f1f696d8",
+    "docs/standards/knowledge-management-policy.md": "10131e0b11e153f3358db8b380993f16ec7bba35",
+    "docs/workstreams.md": "2c49fe0efb4a6126a766a5e49ab62296ebf4cc92",
+    "docs/decisions/DA-006-standards-and-research.md": "529e08d7b9df666f77eb528fcf1493eefdd69938",
+    "DECISIONS.md": "77fbd32af0314cc48671a2b5388fedced8a58c8b",
+    "docs/learning-methodology.md": "95a88744e5d910a72ac1352eb7d485d9c16a4822",
+    "evals/test-cases/curriculum-design-v0.1.md": "93b292972eee79c6c8d8ac8b98e14edd8bd38d76",
+    "skills/drafts/curriculum-design/SKILL.md": "31b279d3f391d12170f6a1167245b039f09da7cd",
+    "skills/drafts/curriculum-design/references/curriculum-workflow.md": "7de1443d1ad0e88f496581dddbf68291a7aead09",
+    "knowledge/evidence/KM-08-cross-review.md": "4ee8f4bd2cf6888d68a496392af8a42b96867c31",
+    "knowledge/evidence/RB-LS-01.md": "2440714adae91af26504ff5597a61e0cb1c95685",
+    "knowledge/evidence/RB-LS-03.md": "b3b0a5e8638e717ef92e8e84b7c2f7eddd116c42",
+    "knowledge/learning-science/LS-01-learner-analysis.md": "299dd7873555c9d37b0de400ca6a7af3404f95cd",
+    "knowledge/learning-science/LS-02-competency-mapping.md": "764a71eccafcd5d0354171707c8819fff1214cd4",
+    "knowledge/learning-science/LS-05-novice-instruction.md": "2200ca500fdb1a03bd3878e4d56b1afcb6c85fe7",
+    "evals/test-cases/practice-assessment-v0.1.md": "d42dc2a24bd28ec6b7d011490cc07c99291fa292",
+    "skills/drafts/practice-assessment/SKILL.md": "d957d0313ac9b0466e1aa5f87aef8558efefddcb",
+    "skills/drafts/practice-assessment/references/assessment-workflow.md": "5533e8cd8b1c3f8b55f3a00bcb7f64103ddb2f1e",
+    "knowledge/evidence/RB-LS-02.md": "054b7b639324897dbe83fb295fb16adf04c36008",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/learning-science/LS-07-assessment.md": "38f80e6a9dfc2e5c70a61fdff934712d0ad55993",
+    "knowledge/learning-science/LS-08-rubrics-feedback.md": "8e27e5cca7d4187dd7f2afbee5c345869a3e4556",
+    "knowledge/ui-design/RB-UI-01-knowledge.md": "24bd2b4b143d6f6e0516363dde06b0db04826029"
+  }
+}
