@@ -14,6 +14,7 @@ test('mobile disclosures close with Escape and return focus to the relevant trig
  await expect(global).toHaveAttribute('aria-expanded','false')
  await expect(nav).toBeHidden()
  await local.focus();await page.keyboard.press('Enter')
+ await unit.locator('summary').filter({hasText:'תרגול'}).click()
  await unit.getByRole('link',{name:'תרגיל לדוגמה'}).focus()
  await page.keyboard.press('Escape')
  await expect(local).toBeFocused()

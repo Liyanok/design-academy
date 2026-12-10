@@ -43,6 +43,7 @@ test('navigation: deep link, context, mobile menu, history and unknown route',as
  await expect(page.getByRole('heading',{level:1})).toBeFocused()
  await page.getByRole('button',{name:'פעילויות ביחידה'}).click()
  await expect(page.getByRole('navigation',{name:'פעילויות ביחידה'}).getByRole('link',{name:'שיעור לדוגמה'})).toHaveAttribute('aria-current','page')
+ await page.getByRole('navigation',{name:'פעילויות ביחידה'}).locator('summary').filter({hasText:'תרגול'}).click()
  await page.getByRole('navigation',{name:'פעילויות ביחידה'}).getByRole('link',{name:'תרגיל לדוגמה'}).click()
  await expect(page.getByRole('heading',{level:1})).toHaveText('תרגיל לדוגמה')
  await page.goBack()
