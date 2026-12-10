@@ -23,7 +23,7 @@
     }
   },
   "notes": [
-    "Supplement to uxp-transfer.json for the authorized first B/C pair. Shared policy is included in both conditions. B adds the draft Skill and its reference. C adds the topic-scoped knowledge and evidence files.",
+    "Supplement to uxp-transfer.json for the authorized B/C pairs. Shared policy is included in both conditions. B adds the draft Skill and its reference. C adds the topic-scoped knowledge and evidence files.",
     "Same pinned input files, Hebrew task and evaluator-only transfer rubric as the A/D runs."
   ],
   "cases": [
@@ -45,7 +45,7 @@
         "B",
         "C"
       ],
-      "repeats": 1,
+      "repeats": 2,
       "skill_files": [
         "skills/drafts/ux-product-design/SKILL.md",
         "skills/drafts/ux-product-design/references/product-workflow.md"

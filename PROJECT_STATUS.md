@@ -404,3 +404,7 @@ D2 followed by A2. Preliminary scores repeated across rounds. Acceptance coverag
 ## Stage 18.4 — TR-UXP-01 B/C supplement (2026-12-10)
 
 B1 and C1 completed. C1 added an acceptance check for unavailable recovery. Both left focus recovery underspecified. Independent human review and Gate C remain open. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)
+
+## Stage 18.4 — TR-UXP-01 eight-run comparison (2026-12-10)
+
+C2 followed by B2. Two runs per condition are complete. All eight met the first four critical criteria in preliminary review. Seven lacked an acceptance check for unsupported recovery. Independent human review and Gate C remain open. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)

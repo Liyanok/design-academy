@@ -653,3 +653,7 @@ Reversed the run order and verified fresh fixtures, included allowance and block
 ## 2026-12-10 — TR-UXP-01 B/C supplement
 
 Prepared B1 and C1 using a separate manifest with the original pinned input blobs. Verified quota and isolation for both runs. Compared original answers against the frozen transfer rubric and earlier A/D runs. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)
+
+## 2026-12-10 — TR-UXP-01 reverse B/C pair
+
+Raised the supplemental repeat count to two and verified that prompts and pinned files matched the first B/C pair. Checked isolation and included usage, preserved both answers and summarized all eight runs using the frozen rubric. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
