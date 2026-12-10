@@ -412,3 +412,7 @@ C2 followed by B2. Two runs per condition are complete. All eight met the first 
 
 ## Workstream 09 — live development publication (2026-12-10)
 CI 48430110663 passed 55/55. Owner approved ongoing live development site, public-safe synthetic fixtures only. Added noindex and static subdirectory smoke/allowlist, gated Pages deployment from dev/site-foundation (b6ac8ad); CI 48546617892 pending. Repository Pages not enabled at last metadata check; owner must enable GitHub Actions source. Official release still blocked. TECH-10 handoff.
+
+
+## 2026-12-10 — Live development deployment verified
+Owner enabled GitHub Pages (GitHub Actions) and allowed dev/site-foundation in github-pages environment. Run 48546617892 attempt 3 deployed b6ac8ad9f82fce2b9fb53f9b4f2ca8abf2450ccf successfully (job 149158431798, reported success at 12:42:45 UTC), URL https://liyanok.github.io/design-academy/. Prior check passed 55/55 and subdirectory smoke. GitHub confirmed deployment; independent direct public HTTP/browser check not verified (web access unavailable). Public development site only; official course release remains blocked. Future passing development builds publish automatically.
