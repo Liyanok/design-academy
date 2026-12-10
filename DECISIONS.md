@@ -236,3 +236,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 01 SKILL-01 (2026-12-09): [limited draft-use handoff](docs/handoffs/SKILL-01-draft-use.md) delivered under existing DA-006 boundaries, discoverable from AGENTS/README/manifest. Proposed transition from initial foundation to scoped manual authoring and targeted maintenance; owner said to proceed, not an approval of individual Skills/claims or Gate C. No native installation, new architecture, paid dependency, pilot release or change to P01–P06. Formal validation remains pending.
+
+
+- Workstream 05 (2026-12-10): candidate 0.2 single-file offline HTML now exists for M01-U02 under D15/D22/D23; scoped KB-01 edits and v0.3 public practice mockups included. Temporary delivery choice, not site schema or new approved decision. [Frozen handoff](content/drafts/M01-U02/delivery-candidate.md); release gates remain open.
