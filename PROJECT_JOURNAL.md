@@ -713,3 +713,7 @@ Prior Firefox legacy mode did not resolve 12 course-route scan crashes; added re
 
 ## 2026-12-10 — shared catalog and pilot QA preparation
 Verified supplemental and recovery regressions (107 Chromium passes; 34 WebKit; 22 Firefox with 12 crashes). Firefox diagnostics narrowed to main region while ordinary navigation passed. Added real shared component examples with static states and no progress mutation, updated maintenance README and stale release wording, scoped prior tests to original gallery samples and added gallery regression. Extended diagnostic rule scan. TECH-17 includes PI-01–10 readiness checklist for real approved export; not run. Candidate a4a2f85 CI 48598226279 pending. No new design/content approval or deployment; cloud workstream 12 separate.
+
+
+## 2026-12-10 — pilot rendering preflight and Firefox rule bisection
+Verified prior catalog tests (108 Chromium, 34 WebKit, 22 Firefox) and performance; full scanner crash persists despite six individual rule scans passing. Candidate render plan uses same Markdown parser to verify reviewed page-associated assets/alt, links and raw HTML rejection, projects 9 public records and 12 ordered slots with external slots metadata only. Synthetic tests, no actual content/runtime import; candidate conventions require handoff review. Added bounded rule registry bisection and independent smoke execution while keeping all checks as deployment gates. 4fc06bb CI 48600173485 build passed, browser tests pending. TECH-18 records scope and no release authorization.
