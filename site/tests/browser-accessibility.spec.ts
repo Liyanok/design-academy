@@ -1,29 +1,31 @@
 import {test,expect} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 const routes=[['/','ראשי'],['/path','מסלול ההכשרה'],['/path/outline/m01-u02','מגרפיקה לחשיבה מוצרית (פיילוט)'],['/path/demo','סקירת יחידה'],['/path/demo/lesson','שיעור לדוגמה'],['/path/demo/task','תרגיל לדוגמה'],['/progress','ההתקדמות שלי'],['/library','ספריית ידע']]
-test('representative route accessibility, RTL, reflow and both themes',async({page})=>{
- test.setTimeout(120000)
- const errors:string[]=[]
- page.on('pageerror',e=>errors.push(e.message))
- await page.goto('/#/')
- for(const dark of [false,true]){
-  if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
-  for(const width of [320,1440]){
-   await page.setViewportSize({width,height:900})
-   for(const [path,title] of routes){
+// Fresh page/context per route prevents repeated axe injections into one long-lived document.
+for(const dark of [false,true])for(const width of [320,1440]){
+ test('route accessibility matrix: '+width+'px '+(dark?'dark':'light'),async({browser,browserName,baseURL})=>{
+  test.setTimeout(120000)
+  for(const [path,title] of routes){
+   console.log('A11Y_CASE '+browserName+' '+width+' '+dark+' '+path)
+   const page=await browser.newPage({viewport:{width,height:900},baseURL})
+   const errors:string[]=[]
+   page.on('pageerror',e=>errors.push(e.message))
+   try{
     await page.goto('/#'+path)
     await expect(page.getByRole('heading',{level:1})).toHaveText(title)
     if(path.startsWith('/path/demo'))await expect(page.locator('.learning-prose')).toBeVisible()
+    if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
+    await page.evaluate(()=>document.fonts.ready)
     await expect(page.locator('html')).toHaveAttribute('dir','rtl')
     await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(dark))
     expect(await page.evaluate(()=>document.documentElement.scrollWidth),path+' '+width+' dark='+dark).toBeLessThanOrEqual(width+1)
     const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()
     expect(a.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})),path+' '+width+' dark='+dark).toEqual([])
-   }
+    expect(errors).toEqual([])
+   }finally{await page.close()}
   }
- }
- expect(errors).toEqual([])
-})
+ })
+}
 test('keyboard skip link, mobile disclosure and dialog cancellation',async({page})=>{
  await page.setViewportSize({width:320,height:850})
  await page.goto('/')
