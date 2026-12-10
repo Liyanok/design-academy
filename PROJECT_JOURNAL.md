@@ -637,3 +637,7 @@ Manually consulted KEM v0.1.1 draft and DA-006; matched nine frozen Git blobs, r
 
 ## 2026-12-10 — Workstream 01: KB-PILOT-02
 - Owner requested pilot source verification and asked whether Skills need explicit invocation. Read KEM v0.1.1 draft and actual 05 candidate 0.2, author lessons, glossary/practice, handoffs and relevant original HF/UR/LS claims. Reopened all eight optional learner URLs: R165 initial failure then successful trailing-slash retry; checked supplemental source sections, scoped pedagogical recommendations, current ISO catalogue and publisher rights notices. No full ISO or underlying empirical study reappraisal, actual learner-device access, browser rendering, private variants or calibration. Prior speed/satisfaction refinements incorporated. Created [exact-use review](docs/research/KB-PILOT-02-final-source-review.md), updated KB-01; no material contradiction identified. Recommend bounded approval pending 03 final rights/access and human/owner review, not P01 pass. Frozen HTML unchanged, no claim/source promotion, cost, native Skill activation, learner release or changed curriculum.
+
+## 2026-12-10 — Stage 18.4 Windows smoke pair
+
+Enabling the bundled Code Mode host restored model-side fixture reads. The operator preserved the initial A1 access failure, checked both boundaries before running the authorized pair and recorded the actual commands, outputs and usage. D1 read the draft and its overlapping worked example. [EV-UXP-04 Windows smoke pair](evals/results/EV-UXP-04-windows-pair.md)

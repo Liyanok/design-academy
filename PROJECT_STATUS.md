@@ -388,3 +388,7 @@ Integrated font CI 48423662015 passed 49/49. Implemented catalog-derived route/u
 
 ## Workstream 01 — KB-PILOT-02 exact-use P01 review (2026-12-10)
 - [Scoped source/claim review](docs/research/KB-PILOT-02-final-source-review.md) of 05 frozen candidate 0.2 HTML blob 39dcecc8cbcbe918e0120718bb1d4bcc3ef77b48, using KEM v0.1.1 draft manually. All 8 optional learner source URLs returned readable HTML; NIST R165 initially failed, retry successful. Supplemental R014/R166/R167/HCD/state feedback/learning principles sections inspected; ISO catalogue only, no full standard; prior wording refinements present. No material professional contradiction found in inspected scope. Scoped approval recommended pending 03 final exact-use rights/access confirmation and human/owner review. P01 in_review, not passed; P02–P05 separate; no release, no global CL/R promotion or new costs. KB-01 handoff updated; frozen candidate unchanged.
+
+## Stage 18.4 — Windows smoke pair (2026-12-10)
+
+Replacement A1 and D1 completed with observed fixture reads. Independent human review and transfer testing remain open. [EV-UXP-04 Windows smoke pair](evals/results/EV-UXP-04-windows-pair.md)
