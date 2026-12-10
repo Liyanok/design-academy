@@ -432,3 +432,7 @@ Brand run 48559115423 attempt 2 verified 62/62 and deployed. Added version-bound
 
 ## Workstream 09 — contextual navigation (2026-12-10)
 Route-isolation CI 48561327171 passed 65/65 and deployed. Added grouped unit learning/practice disclosures, current route and version-aware status, previous activity, planned adjacent unit navigation across module boundaries, grouped glossary links and keyed article through 6a8a0eb. CI 48563113339 pending (67 expected); TECH-14. No new gates, approved content import or final design approval.
+
+
+## Workstream 12 — requirements and POC preparation (2026-12-10)
+Workplan approved; stages 2–3 draft documented in [CLOUD-01](docs/cloud/CLOUD-01-requirements.md) and [CLOUD-02](docs/cloud/CLOUD-02-poc.md). Official pricing/security/offline documentation reviewed; 14 test cases all not_run. Next: isolated local test harness and provider preflight, then owner free sandbox setup if needed. No site change, new service, account or spend. 07/09/10 coordination needed; standalone pilot unchanged.

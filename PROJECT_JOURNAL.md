@@ -681,3 +681,7 @@ Verified prior 62/62 brand deploy. Added typed synthetic blocks, explicit local 
 
 ## 2026-12-10 — route correction verified and contextual navigation
 Verified 65/65 and deployment after formative route isolation fix. Read current design handoffs; integrated native contextual learning/practice groups with current group open, state labels, previous activity and planned unit adjacency. Related glossary links grouped, keyed article; no changed reference return policy. Updated keyboard tests for actual disclosure interaction, added group/current/completion and planned cross-module tests. CI 48563113339 pending. TECH-14 records scope; P01–P05 and independent review unchanged.
+
+
+## 2026-12-10 — Workstream 12 opened
+Owner requested no manual backup transfer and approved ten-stage workplan. Compared managed providers; current documentation supports Firebase Spark and Neon free managed Auth/Data API as candidates, Supabase remains reserve because free pause and fixed Pro minimum. Reduced POC to portable minimal progress and authorization data, not full LMS, no raw personal data. Identified conflict, shared-device cache, revocation and role escalation risks; test before choosing. [Requirements](docs/cloud/CLOUD-01-requirements.md), [experiment](docs/cloud/CLOUD-02-poc.md). Documentary check only; no runtime result, real-data approval, billing or site change.

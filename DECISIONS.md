@@ -258,3 +258,7 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 09 implementation (2026-12-10): owner authorized ongoing live development publication in chat, not official course release; existing GitHub Pages passing-check deployment retains this scope. DESIGN-03 original display assets integrated as development comparison candidate (TECH-12); no new logo or functional palette approval, exact header sizing/placement await 08 review. No change to P01–P05, content approval or recognition rules.
+
+
+## Workstream 12 — cloud accounts and persistence (2026-12-10)
+Owner approved the ten-stage workplan in chat and requested account-based continuity. [CLOUD-01 proposed requirements](docs/cloud/CLOUD-01-requirements.md) and [CLOUD-02 proposed experiment](docs/cloud/CLOUD-02-poc.md) record the planning scope; Firebase and Neon are trial candidates, Supabase reserve. No final provider, production scope, real-data processing, billing, account creation, implementation, deployment or pilot release approved. D21 and existing learning gates unchanged until explicit scope revision.
