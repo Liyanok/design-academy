@@ -132,3 +132,20 @@ a.learning-action-link{transition-property:box-shadow,transform!important}
 
 /* Approved curriculum outline, separate from available demo activities. */
 .curriculum-modules{display:grid;gap:.75rem;margin-block:1rem}.curriculum-module{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);overflow-wrap:anywhere;min-inline-size:0}.curriculum-module summary{display:flex;align-items:center;gap:.75rem;padding:1rem;cursor:pointer;min-block-size:44px;list-style:none}.curriculum-module summary::-webkit-details-marker{display:none}.curriculum-module summary::after{content:'+';font-size:1.25rem;color:var(--primary)}.curriculum-module[open] summary::after{content:'−'}.curriculum-number{flex:none;color:var(--primary);font-size:1.25rem;font-weight:700}.curriculum-module-title{min-inline-size:0;flex:1;font-weight:600}.curriculum-module-title small{display:block;font-size:.875rem;color:var(--muted-foreground);font-weight:400}.curriculum-module-state{font-size:.75rem}.curriculum-module ul{display:grid;gap:.5rem;padding:.75rem;list-style:none;border-block-start:1px solid var(--border)}.curriculum-module li{min-inline-size:0}.curriculum-module li a{display:inline-flex;min-block-size:44px;align-items:center}.curriculum-module li p{font-size:.875rem}@media(min-width:900px){.curriculum-module ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* DESIGN-03 original lockups: retain their exact image backgrounds and aspect ratio. Header field is a display treatment, not a new functional token. */
+.academy-header{background:#fafafa}.dark .academy-header{background:#191128}
+.academy-header>.brand-home-link{display:inline-flex;align-items:center;justify-content:flex-start;min-block-size:44px;flex:none;width:max-content;max-inline-size:100%}
+.brand-lockup-image{display:block;inline-size:156px;max-inline-size:100%;block-size:auto;object-fit:contain}
+.brand-art{position:relative;isolation:isolate;min-inline-size:0;display:grid;place-items:center;overflow:hidden}
+.brand-art::before{content:'';position:absolute;z-index:-1;inset:16% 12%;border-radius:40% 60% 56% 44%;background:#DBB6D9}
+.brand-art img{display:block;max-inline-size:100%;inline-size:100%;block-size:100%;object-fit:contain;position:relative}
+.brand-art-hero{inline-size:100%;block-size:clamp(132px,16vw,225px)}
+.brand-art-hero::before{background:#C2D9D0}
+.journey-orientation-copy{display:flex;flex-direction:column;gap:.75rem;min-inline-size:0}
+.outline-unit-intro{display:grid;grid-template-columns:minmax(0,1fr) 110px;align-items:center;gap:1rem;margin-block-end:1rem}
+.brand-art-module{block-size:100px}.brand-art-module::before{background:#F4C878}
+.recognition-summary .brand-art-recognition{block-size:88px;inline-size:96px;margin-block-end:.5rem}.brand-art-recognition::before{background:#DBB6D9}
+@media(min-width:1150px){.journey-orientation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:center;gap:1rem}}
+@media(max-width:767px){.brand-lockup-image{inline-size:140px}.academy-header>.brand-home-link{grid-column:1/-1}.outline-unit-intro{grid-template-columns:minmax(0,1fr) 72px;gap:.5rem}.brand-art-module{block-size:76px}}
+@media(max-width:360px){.brand-art-hero{block-size:124px}}

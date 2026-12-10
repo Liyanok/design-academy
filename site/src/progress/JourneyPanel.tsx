@@ -1,3 +1,4 @@
+import {BrandArt} from '@/components/BrandAssets'
 import {IconArrowLeft} from '@tabler/icons-react'
 import type {UnitGroup} from '../content/learning-index'
 import {href} from '../navigation'
@@ -10,7 +11,7 @@ export function JourneyPanel({items,snapshot,view,groups}:{items:JourneyItem[];s
  const counts=journeySummary(items,data)
  const next=recommend(items,snapshot)
  return <div className="journey-composition" data-view={view}>
- {view==='home'&&<section className="journey-orientation" aria-labelledby="orientation-title"><p className="learning-eyebrow" lang="en" dir="ltr">Design Academy</p><h2 id="orientation-title">לומדים עיצוב מוצר, צעד אחר צעד</h2><p>סביבת הדגמה להכשרה עצמאית בעברית, המשלבת קריאה, תרגול ומשוב. החומר המקצועי המלא עדיין אינו זמין.</p><p className="muted">מסלול ההכשרה המתוכנן: 2–3 חודשים. דרישות כלים וזמנים מפורטים יופיעו בתוכן המאושר.</p></section>}
+ {view==='home'&&<section className="journey-orientation" aria-labelledby="orientation-title"><div className="journey-orientation-copy"><p className="learning-eyebrow" lang="en" dir="ltr">Design Academy</p><h2 id="orientation-title">לומדים עיצוב מוצר, צעד אחר צעד</h2><p>סביבת הדגמה להכשרה עצמאית בעברית, המשלבת קריאה, תרגול ומשוב. החומר המקצועי המלא עדיין אינו זמין.</p><p className="muted">מסלול ההכשרה המתוכנן: 2–3 חודשים. דרישות כלים וזמנים מפורטים יופיעו בתוכן המאושר.</p></div><BrandArt kind="hero"/></section>}
  {(view==='home'||view==='progress')&&<section className="journey-next" aria-labelledby="next-title"><p className="learning-eyebrow">הצעד הבא המומלץ</p><h2 id="next-title">{next.title}</h2><p>{next.reason}</p><div className="actions"><ActionLink path={next.path}>{next.action}<IconArrowLeft size={16} aria-hidden="true"/></ActionLink>{next.path!=='/path'&&<a href={href('/path')}>בחירת פעילות אחרת</a>}</div><p className="muted">אפשר לבחור יעד אישי לפי הזמן הזמין, לשנות אותו או לדלג. אין קנס על שינוי תכנית.</p></section>}
  <section className="journey-map" aria-labelledby="journey-title"><h2 id="journey-title">{view==='progress'?'פירוט פעילויות':view==='unit'?'פעילויות ביחידה':groups.length===1?groups[0].moduleTitle:'מסלול ההכשרה'}</h2>
  <CompletionMeter completed={counts.completed} total={counts.total}/>

@@ -1,3 +1,4 @@
+import {BrandArt} from '@/components/BrandAssets'
 import {LearningCard,LearningNotice} from '@/components/LearningUI'
 import {href} from '../navigation'
 import {outlinePath} from './curriculum-outline'
@@ -7,7 +8,7 @@ export function CurriculumPanel({outline,selected}:{outline:CurriculumOutline;se
  const allUnits=modules.flatMap(m=>m.units)
  if(selected){
   const module=modules.find(m=>m.units.some(u=>u.id===selected.id))!
-  return <section aria-labelledby="outline-unit-title"><p className="muted">{module.title} · <bdi>{selected.id}</bdi></p><h2 id="outline-unit-title">{selected.title}</h2>
+  return <section aria-labelledby="outline-unit-title"><div className="outline-unit-intro"><div><p className="muted">{module.title} · <bdi>{selected.id}</bdi></p><h2 id="outline-unit-title">{selected.title}</h2></div><BrandArt kind="module"/></div>
   <LearningNotice tone="info" title="היחידה עדיין בהכנה">זהו מבנה מתוכנן מתוך הסילבוס, ולא תוכן לימוד זמין. הפעילות אינה נספרת בהתקדמות.</LearningNotice>
   <p>{selected.hours} שעות משוערות · {selected.allocation.instruction} לימוד, {selected.allocation.practice} תרגול, {selected.allocation.assessment} משוב והערכה</p>
   <h3 className="font-semibold mt-4">נושאי הלימוד המתוכננים</h3><ul className="list-disc ps-6 my-3">{selected.topics.map(t=><li key={t.id}>{t.title}</li>)}</ul>

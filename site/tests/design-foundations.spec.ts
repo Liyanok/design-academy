@@ -25,7 +25,7 @@ test('review screenshots and actual app reflow across representative routes and 
   if(mode==='dark')await page.getByRole('button',{name:'מצב כהה'}).click()
   for(const width of [320,768,1440]){
    await page.setViewportSize({width,height:900})
-   for(const [name,path] of [['home','/'],['lesson','/path/demo/lesson'],['task','/path/demo/task'],['progress','/progress'],['library','/library']]){
+   for(const [name,path] of [['home','/'],['path','/path'],['planned-unit','/path/outline/m01-u02'],['lesson','/path/demo/lesson'],['task','/path/demo/task'],['progress','/progress'],['library','/library']]){
     await page.goto('/#'+path)
     // Theme state is session-memory only; hash navigation preserves it.
     await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(mode==='dark'))
