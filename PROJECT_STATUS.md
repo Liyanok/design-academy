@@ -428,3 +428,7 @@ Previous CI 48550751852 passed 60/60, subdirectory smoke and deploy. DESIGN-03 t
 
 ## Workstream 09 — structured learning display (2026-12-10)
 Brand run 48559115423 attempt 2 verified 62/62 and deployed. Added version-bound synthetic lesson/practice block contract, comparison, criteria, callouts, local figure with equivalent description and retry, optional resource renderer. CI 48560295071 passed 64/64, subdirectory smoke and deployed. Actual screenshot artifact 16413210291 revealed repeated formative sections in nonlesson captures; source/compiled route conditions appear correct, root cause unverified. Added route-isolation regression fd54428, run 48560902176 pending. TECH-13 records evidence and limits. No real lesson/assessment import or final design approval.
+
+
+## Workstream 09 — contextual navigation (2026-12-10)
+Route-isolation CI 48561327171 passed 65/65 and deployed. Added grouped unit learning/practice disclosures, current route and version-aware status, previous activity, planned adjacent unit navigation across module boundaries, grouped glossary links and keyed article through 6a8a0eb. CI 48563113339 pending (67 expected); TECH-14. No new gates, approved content import or final design approval.
