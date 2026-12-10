@@ -464,3 +464,7 @@ Run 48593260551 verified Chromium 103/103, WebKit 34/34, Firefox 22/34 (12 repro
 
 ## Workstream 09 — catalog and maintenance (2026-12-10)
 48595204442: Chromium 107 passed, WebKit 34/34, Firefox 22/34 with 12 scanner crashes. Regional diagnosis: six regions scanned successfully, main region crashed; plain Firefox lesson-to-task passed. Performance passed. Expanded shared gallery (activity status, notice, progress, card/action, original brand assets), maintenance README and release wording, added gallery tests and Firefox rule diagnostics; final candidate a4a2f85, run 48598226279 pending. TECH-17 includes 10 real-pilot verification scenarios, not run and no new learning gates. Last live version remains 6a8a0eb; no new deploy or approval.
+
+
+## Workstream 09 — pilot render preflight (2026-12-10)
+48598226279 verified 108 Chromium passes, 34 WebKit, 22/34 Firefox (12 scanner crashes); six individual rule checks clean, no deployment. Added offline candidate render plan with exact approved bundle checks, Markdown parser-based link/asset/alt validation, 9 public page records and 12 ordered slots (4 external without route/body), no actual content/runtime import. Added bounded rule bisection for Firefox and independent subdirectory smoke evidence; full deployment gate retained. 4fc06bb, CI 48600173485 build passed, browser checks pending. TECH-18 and site/PILOT-IMPORT.md. P01–P05 and 08/10 independent review remain open.
