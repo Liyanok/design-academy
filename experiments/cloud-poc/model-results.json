@@ -1,0 +1,49 @@
+{
+  "environment": "JS isolate; not Node or provider",
+  "results": [
+    {
+      "id": "M01 initial save and second client",
+      "status": "passed"
+    },
+    {
+      "id": "M02 independent writes",
+      "status": "passed"
+    },
+    {
+      "id": "M03 conflicting revision",
+      "status": "passed"
+    },
+    {
+      "id": "M04 duplicate retry",
+      "status": "passed"
+    },
+    {
+      "id": "M05 cross-user and guest denial",
+      "status": "passed"
+    },
+    {
+      "id": "M06 scoped mentor and revoke",
+      "status": "passed"
+    },
+    {
+      "id": "M07 offline pending and replay",
+      "status": "passed"
+    },
+    {
+      "id": "M08 account switch with pending",
+      "status": "passed"
+    },
+    {
+      "id": "M09 invalid version and injected fields",
+      "status": "passed"
+    },
+    {
+      "id": "M10 conflict retains queued operation",
+      "status": "passed"
+    },
+    {
+      "id": "M11 old retry cannot move resume",
+      "status": "passed"
+    }
+  ]
+}
