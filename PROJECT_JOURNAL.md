@@ -677,3 +677,7 @@ Read 08 handoff; branch design/verified-brand-assets now holds original files, r
 
 ## 2026-12-10 — structured lesson rendering
 Verified prior 62/62 brand deploy. Added typed synthetic blocks, explicit local asset registry, accessible caption/description, image-error fallback and retry, comparison and self-check criteria, HTTPS-only optional source renderer. No new grading/pedagogical rule, actual content or approved resource import. Simulated error event tested; not a failed network request. CI 48560295071 verified 64/64 and deployed. Reviewed desktop contact sheet from 16413210291; repeated formative panels appear in nonlesson screenshots despite source and bundle route guard; added explicit route isolation test, final CI pending. No visual sign-off, actual P01–P05 closure or official release. TECH-13.
+
+
+## 2026-12-10 — route correction verified and contextual navigation
+Verified 65/65 and deployment after formative route isolation fix. Read current design handoffs; integrated native contextual learning/practice groups with current group open, state labels, previous activity and planned unit adjacency. Related glossary links grouped, keyed article; no changed reference return policy. Updated keyboard tests for actual disclosure interaction, added group/current/completion and planned cross-module tests. CI 48563113339 pending. TECH-14 records scope; P01–P05 and independent review unchanged.
