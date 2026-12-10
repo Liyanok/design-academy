@@ -665,3 +665,7 @@ Owner asked to view actual evolving app at stable URL and explicitly accepted pu
 
 ## 2026-12-10 — Live development deployment verified
 Owner enabled GitHub Pages (GitHub Actions) and allowed dev/site-foundation in github-pages environment. Run 48546617892 attempt 3 deployed b6ac8ad9f82fce2b9fb53f9b4f2ca8abf2450ccf successfully (job 149158431798, reported success at 12:42:45 UTC), URL https://liyanok.github.io/design-academy/. Prior check passed 55/55 and subdirectory smoke. GitHub confirmed deployment; independent direct public HTTP/browser check not verified (web access unavailable). Public development site only; official course release remains blocked. Future passing development builds publish automatically.
+
+
+## 2026-12-10 — Workstream 09 curriculum and flow
+Owner confirmed first live site works. Derived public planning projection from canonical curriculum-detail v1.0 exact blob, verified 9/36/108/300 and 75/164/61 hours, rendered planned unit pages independently of synthetic demo progress. 57/57 + subdirectory smoke verified; older deployment cancelled by concurrency. Built strict hashed pilot package candidate (eight learner blocks plus unit, four external slot IDs only), no actual content/private exam keys. Resume now latest explicit current in-progress report, not precise scroll; added end-to-end revision/persistence test. CI 48550751852 pending; TECH-11 documents scope and open gates. No new pedagogical decision or official course publication.
