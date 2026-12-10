@@ -31,7 +31,7 @@ test('generated components: dialog focus and practice controls',async({page})=>{
   await check.focus()
   await page.keyboard.press('Space')
   await expect(check).toBeChecked()
-  await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow','100')
+  await expect(page.getByRole('region',{name:'תרגול דמיוני'}).getByRole('progressbar')).toHaveAttribute('aria-valuenow','100')
   await page.getByRole('radio',{name:'אפשרות שנייה'}).click()
   await expect(page.getByRole('radio',{name:'אפשרות שנייה'})).toBeChecked()
 })
