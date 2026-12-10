@@ -2,7 +2,7 @@
 name: ux-product-design
 description: "Frame product problems, understand users and constraints, plan UX research, compare design alternatives, define information architecture, user flows, interaction behavior, requirements and complex-system edge cases. Use for product discovery, feature specification, workflow redesign, UX benchmarks, prototypes and product-team handoffs; coordinate visual design, evidence and review with neighboring skills."
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -38,6 +38,10 @@ Use authorized repo/source tools and actual available Figma/Mobbin only when nee
 
 ## Output contract
 Match task size and use Hebrew with professional English terms for project learning. Targeted: recommendation, reason, alternatives if meaningful, unknowns and check. Standard/extended: problem/goal/context and evidence status; scope and constraints; relevant research/benchmark; alternatives and tradeoffs; flows/rules/state matrix, acceptance criteria; validation, open decisions and handoff. Use evidence IDs and exact locators for consequential claims per DA-006; distinguish required/project-approved from proposed. Include what was actually inspected/tested. No fabricated screen design, research findings, metrics, permissions or implementation.
+
+- Map every critical requirement to at least one observable acceptance check. Use a short requirement label or ID, the starting state or trigger, the action, and the expected result. Include checks for critical constraints and failure paths described in the specification.
+- For a capability that depends on support, permission, data or another prerequisite, specify the behavior and test what happens when that prerequisite is missing, unmet or unverified. State what action is unavailable, what the interface communicates, and any safe fallback that applies.
+- When an interface change can affect keyboard focus, specify the trigger and where focus stays or moves. Name the specific control or region, including a fallback if the original target disappears or becomes unavailable. Add a keyboard acceptance check for that transition.
 
 ## Quality gates & validation
 Check traceability from user goal to solution/requirement/criterion; evidence vs assumption; accessibility, Hebrew/RTL, keyboard/focus and relevant state/error paths; data scope, permissions, reversibility and actual system truth; user and operational impact; realistic feasibility/ownership and test plan. Review source rights and A/B/D gates as applicable via [checklist](../../../docs/standards/quality-checklist.md). Unchecked critical conditions block release readiness. No total UX score or conformance declaration. Gate C requires actual behavioral Evals, human sample review and approval; see [candidate Evals](../../../evals/test-cases/ux-product-design-v0.1.md).
