@@ -6,3 +6,6 @@ Verified previous run 48550751852: 60/60 and subdirectory smoke, successful depl
 - SHA-256 regression against DESIGN-03 five display digests, decode and accessible link, both theme/320 and 1440 reflow/axe, no automatic art on completion, subdirectory actual decode smoke. Expanded review screenshots to home/path/planned-unit/lesson/task/progress/library in both modes at 320/1440; actual review pending.
 - Atomic commit 9ee5b5cef118db30287dcaef33832fd388b18f24 on dev/site-foundation, main unchanged except docs. CI not yet observed at initial check. Existing passing-build auto-publish policy applies, no official release. P01–05 remain open; content not imported. 
 08: inspect actual header field/lockup legibility, hero/art integration, unit and recognition treatment in screenshots/live app; do not infer final design approval. 10: independent keyboard/reflow/contrast review, no release sign-off inferred.
+
+## Deployment verification follow-up
+95f6742 triggered run 48559115423. Initial attempt cancelled during npm ci (no test result), although the branch head remained unchanged. Re-ran cancelled check job 149196325302; new job 149197320161 in progress. All five target Git blob IDs read back and match the source asset branch exactly. No claim of new deployment or visual verification until successful completion.
