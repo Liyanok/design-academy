@@ -80,3 +80,20 @@ With an empty MCP table, host Skill discovery skipped, and apps, plugins, browse
 | ChatGPT login confirmed by `codex login status` | No | No |
 
 The preview inspects messages. It does not attest the tool schemas attached to an authenticated model request. No authenticated tool inventory or included allowance was verified for these clean profiles. Both experimental runs remain **blocked / not_run**, with no model outputs, elapsed model time, token measurements or scores.
+
+## Authenticated smoke attempt, 2026-12-10
+
+**A1 generated an original answer with a fixture-access failure. D1 was withheld. The pair cannot be compared.** Earlier entries above record preflight states before this attempt.
+
+The dedicated profile used ChatGPT sign-in and reported ordinary included usage available, neither a reached limit nor a spend-control block, and no available credits. The operator checked the account again immediately before A1. Personal balances, identity and login files are excluded from this record.
+
+In separate ephemeral preflight sessions for both workspaces, the authenticated runtime reported zero MCP servers, zero MCP tools and zero enabled Skills after two additional bundled system Skills were explicitly disabled. A single MCP name in the rendered schema was an example in a tool description. MXC opened each workspace's own policy and could not open the sibling policy, parent manifest, rubric, sampled system Skill or profile config. The outbound TCP probe did not connect. Those probes executed independently of the model-facing tool.
+
+| Run | Conditions and outcome | Measurement |
+|---|---|---|
+| EV-UXP-04-A-1 | Codex CLI 0.174.0-alpha.17, gpt-6.2-sol, medium effort, ephemeral exec, MXC eval profile, no approvals. Input file blobs and prompt digest verified. Turn completed with exit 0. | 10:21:09.926–10:21:44.751 UTC, 34.825 s CLI wall time. Reported 37,798 input tokens including 24,832 cached, 1,074 output tokens including 84 reasoning tokens, 0 cache-write input tokens. |
+| EV-UXP-04-D-1 | Withheld before model invocation. The draft Skill and its reference require working model-side file reads. | No answer, time, usage or score. |
+
+The A1 invocation set the agent thread limit to one and depth to zero and disabled multi-agent v2, Code Mode and its host. Disabling the host was an operator configuration error. The CLI reported that Code Mode failed closed. The model reported that it received the task and project policy but could not access workspace files. The events contained no file-read action. The standalone MXC read probe had therefore established an OS permission without verifying the complete model-side read path.
+
+The [original A1 answer](EV-UXP-04-A-1-windows-answer.md) was reviewed for publication and copied byte-for-byte (SHA-256 `36ccc9592d6104a0a8e0d917231c6ae9b1c633fed17a3fc7679770effb49e6af`). Raw events remain local. All six rubric checks remain unscored for the comparison. No experimental retry, transfer probe or other case ran. A future comparable pair requires a verified model-facing read path under identical controls and separate authorization for a replacement A run.
