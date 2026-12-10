@@ -7,3 +7,6 @@ The current app is a development preview. Its bundle deliberately contains only 
 
 ## Pilot readiness (2026-12-10)
 The LEARN-01 planning metadata and pure three-lesson adapter are tested, not imported by the runtime. Their proposed published-path and exact field checks are necessary but not sufficient; no approval string proves source review. Actual approved Markdown export, hashes, parent catalog, practice/glossary, private assessment boundaries, real routing and independently reviewed bundle remain pending. P01–P05 remain open per QA-R08. Font candidate is pinned and local, license copied on npm run build; verified trial and current integration tracked in TECH-08. No deployment authorization.
+
+## Live development brand candidate
+The owner-authorized development deployment continues after passing checks; the official course release remains blocked. DESIGN-03 original display assets are copied unchanged, verified by SHA-256 tests and browser decode. The master remains on the design asset branch. Header and decorative placement remain review candidates, not a final design approval. See TECH-12.
