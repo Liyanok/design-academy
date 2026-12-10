@@ -19,3 +19,7 @@ Snapshot 0a2ccf48d9660be6e8624e7af67859a76c68cb2d; read authored L01–03, modul
 - 03 source rights recommendation limited to linked sources/original explanations; confirm final version and any added asset/excerpt. No new rights blanket approval, no full ISO text or full empirical methods appraisal. Link-only policy remains.
 - P01 still in_review: check final amended wording/traceability and source scope with 03/05, human sample review and applicable owner approval; do not mark gate passed or promote 300 claims. P02 integrated package, P03 human rubric calibration, P04 independent actual content/accessibility QA, P05 readiness approval separate. No pilot delivered or learner outcome.
 - Use this review for focused pilot work before full corpus/Skill approval; retain earlier source/claim status and historical evidence records.
+
+
+## 2026-12-10 — exact candidate 0.2 review
+[KB-PILOT-02](../research/KB-PILOT-02-final-source-review.md) records the actual frozen HTML blob 39dcecc8cbcbe918e0120718bb1d4bcc3ef77b48, amended L01–03, selected glossary/practice and exact source/claim locators. All eight learner links returned readable public HTML (R165 after retry); supplemental professional and pedagogical sections rechecked. Prior speed and satisfaction recommendations implemented. No material professional contradiction identified within reviewed scope; recommend scoped approval of this use only, pending final 03 rights/access confirmation and human/owner review. P01 remains in_review; not a global knowledge or learner release approval. P02–P05 separate.
