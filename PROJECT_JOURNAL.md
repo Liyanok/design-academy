@@ -697,3 +697,7 @@ Isolated branch [experiment/cloud-poc-local](https://github.com/Liyanok/design-a
 
 ## Workstream 12 — CLOUD-05 local engine verification (2026-12-10)
 Run 48590503997 at 12689dbe: both jobs success; logs verified 11/11 reference, 6/6 Firestore groups and PostgreSQL P01–P08 assertions completed. Prior run cancelled. Both candidates advance; no hosted C01–C14 passed. [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md) records evidence, limits and owner setup checkpoint for two separate free projects. No billing, private data, provider selection or site change. Hosted execution needs owner projects and secure vendor-specific harness.
+
+
+## 2026-12-10 — accessibility and performance
+Audited actual baseline artifact 16414415117, added lazy lesson reader with error recovery and original asset preservation. Measured initial candidate artifact 16424608682: main JS gzip-9 −26.35%; total raw dist slightly larger. Added focused browser matrix, keyboard and text-resize proxy; 72/72 initial Chromium passed, Firefox crash. Fresh-context harness first failed because AxeBuilder required explicit browser.newContext; corrected 1e8f75e. Independent performance step in 48591687651 passed, report read back from artifact 16427315561; actual medians and limitations in TECH-15. Current run 48592209411 pending, deployment remains gated. No new content, dependencies, paid services, or visual sign-off.
