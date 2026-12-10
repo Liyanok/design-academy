@@ -657,3 +657,7 @@ Prepared B1 and C1 using a separate manifest with the original pinned input blob
 ## 2026-12-10 — TR-UXP-01 reverse B/C pair
 
 Raised the supplemental repeat count to two and verified that prompts and pinned files matched the first B/C pair. Checked isolation and included usage, preserved both answers and summarized all eight runs using the frozen rubric. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+
+## 2026-12-10 — owner authorization: live development
+Owner asked to view actual evolving app at stable URL and explicitly accepted public visibility without sharing link. Verified prior 55/55. Chose GitHub Pages automatic deployment only from passing dev/site-foundation checks, output dist only, subdirectory smoke and noindex/nofollow. Noindex is not access control. Scoped deploy permissions, no main merge, no draft/private data or official course release. Run 48546617892 pending; Pages settings disabled, owner needs one-time activation. TECH-10 records configuration and boundaries.
