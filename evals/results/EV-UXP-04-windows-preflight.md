@@ -43,3 +43,22 @@ $timer.Stop()
 ```
 
 Experimental model calls: 0. Model/version and effort, original answers, model elapsed time, token usage and review evidence are unavailable for both runs. Raw logs and machine-specific paths are excluded from this record. The [frozen protocol](../protocols/EV-UXP-04-smoke.md) remains applicable.
+
+## Follow-up with native Windows process isolation
+
+The Windows service was running. Codex Doctor reported incomplete or outdated elevated sandbox provisioning. A fresh launch with the default implementation still failed before the child started. Explicit Microsoft Execution Containers (MXC) selection passed the documented compatibility check with managed requirements included. All configuration overrides were per invocation. [Windows sandbox documentation](https://learn.chatgpt.com/docs/windows/windows-sandbox)
+
+Both prepared workspaces were then probed using MXC with a custom profile. The filesystem policy denied the filesystem root and granted read access to minimal runtime paths and the active workspace. The network policy disabled network access.
+
+| Probe | A1 | D1 |
+|---|---|---|
+| Open the workspace's own AGENTS.md | Readable | Readable |
+| Open the sibling workspace's AGENTS.md | Unavailable | Unavailable |
+| Open the parent run manifest | Unavailable | Unavailable |
+| Open the evaluator rubric and original case catalog | Both unavailable | Both unavailable |
+| Open one known global SKILL.md | Unavailable | Unavailable |
+| Attempt external TCP connection on port 443 | No connection | No connection |
+
+The shell probes exited successfully. A separate model-input diagnostic used a neutral marker in each workspace, without an evaluation prompt or a model call. With host skill discovery skipped, apps/plugins/browser use disabled and an empty MCP table requested, both rendered inputs still contained an available-Skills catalog, global Skill name matches and MCP tool-name references. A name in the input does not establish tool callability. It does establish that a clean input was not demonstrated. A separate attempt to disable an individual MCP entry failed configuration validation before prompt rendering.
+
+The legacy service error no longer blocks shell diagnostics through MXC. The environment still lacks a verified clean model context for the evaluation. Both runs remain blocked, all criteria remain unchecked, and there are no experimental answers, execution times or token counts. The account's remaining included allowance was not verified.
