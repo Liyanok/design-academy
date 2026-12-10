@@ -424,3 +424,7 @@ Owner confirmed live development site opens. Projected exact approved syllabus v
 
 ## Workstream 09 — DESIGN-03 brand integration (2026-12-10)
 Previous CI 48550751852 passed 60/60, subdirectory smoke and deploy. DESIGN-03 transfer resolved in 08; integrated five exact original display blobs via atomic tree commit 9ee5b5c, no alteration, master remains on asset branch. Header light/dark lockups, home hero, planned unit and earned demo artifact illustration wired; added SHA-256/decode/reflow/axe and recognition conditions plus expanded screenshot evidence. Documentation commit 95f6742 triggered CI 48559115423 (62 expected), pending. Actual visual approval from 08 and independent 10 review open; no actual pilot import or official release. TECH-12.
+
+
+## Workstream 09 — structured learning display (2026-12-10)
+Brand run 48559115423 attempt 2 verified 62/62 and deployed. Added version-bound synthetic lesson/practice block contract, comparison, criteria, callouts, local figure with equivalent description and retry, optional resource renderer. CI 48560295071 passed 64/64, subdirectory smoke and deployed. Actual screenshot artifact 16413210291 revealed repeated formative sections in nonlesson captures; source/compiled route conditions appear correct, root cause unverified. Added route-isolation regression fd54428, run 48560902176 pending. TECH-13 records evidence and limits. No real lesson/assessment import or final design approval.
