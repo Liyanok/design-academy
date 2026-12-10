@@ -456,3 +456,7 @@ Baseline contextual navigation run 48563113339 verified 67/67 and deploy. Added 
 
 ## Workstream 09 — browser results follow-up (2026-12-10)
 Run 48592209411: Chromium 75/75, WebKit 6/6, 32 matrix cases each; Firefox 2/6, four axe partial-run crashes reproducible at demo unit overview, no full compatibility approval. Performance passed again, unchanged 337300/301726 encoded bytes home/lesson. 93c1c04 independent per-case tests and documented single-document legacy axe fallback for Firefox with no-frame guard; CI 48593260551 pending. No release/deployment of new candidate until all checks pass. TECH-15.
+
+
+## Workstream 09 — supplemental content and recovery (2026-12-10)
+Run 48593260551 verified Chromium 103/103, WebKit 34/34, Firefox 22/34 (12 reproducible axe crashes on course routes), performance passed, deployment skipped. Added exact supplemental manifest/asset-byte validation, registered link policy, inline image fallback and unknown-route recovery, plus independent Firefox regional diagnostic; commit ae7ca94. CI 48595204442 build passed, browser tests pending at check. Full Firefox gate retained. No real content import or official release. TECH-16 records limitations and next checks.
