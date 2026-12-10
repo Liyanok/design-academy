@@ -242,3 +242,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 
 
 - Workstream 03 RB-PILOT-SRC-02 (2026-12-10): exact-use source verification for frozen M01-U02 candidate 0.2 under DA-006/D23. [Review](sources/reviews/RB-PILOT-SRC-02.md). Scoped use recommendation only; NIST optional link access exception and 01/05/owner approval remain. No new approved source/claim status, curriculum or release decision.
+
+
+- Workstream 01 KB-PILOT-02 (2026-12-10): [exact-use candidate 0.2 professional/source review](docs/research/KB-PILOT-02-final-source-review.md) completed within scoped review, recommendation for P01 approval subject to 03 final rights/access and owner/human sample review; no approved status change, no global source/claim promotion, no release or new decision. All eight optional links accessed in review environment; P02–P05 independent.
