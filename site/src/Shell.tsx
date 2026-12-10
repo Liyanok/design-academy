@@ -56,7 +56,7 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  const nextRoute=entry?learningIndex.nextFor(entry.id):undefined
  const unavailable=!!entry&&planFor(entry.id)?.available===false
  const relatedTerms=glossaryTerms.filter(t=>entry&&t.lessonIds.includes(entry.id))
- const lessonFormative=!unavailable&&entry?.id===formative.lessonId&&entry.version===formative.lessonVersion?formative:undefined
+ const lessonFormative=route?.kind==='lesson'&&entry?.kind==='lesson'&&!unavailable&&entry.id===formative.lessonId&&entry.version===formative.lessonVersion?formative:undefined
  const trackable=entry&&!unavailable&&(entry.kind==='lesson'||entry.kind==='practice')?entry:undefined
  const completed=trackable&&data?.activities.some(a=>a.id===trackable.id&&a.contentVersion===trackable.version&&a.state==='completed')
  const started=trackable&&data?.activities.some(a=>a.id===trackable.id&&a.contentVersion===trackable.version&&a.state==='in_progress')
@@ -77,8 +77,7 @@ export function Shell({dark,onTheme,gallery}:{dark:boolean;onTheme:()=>void;gall
  {entry?.kind==='unit'&&group&&<JourneyPanel {...journeyProps} items={unitItems} groups={[group]} view="unit"/>}
  {path==='/progress'&&snapshot.status!=='ready'&&storagePanel}
  {path==='/progress'&&<JourneyPanel {...journeyProps} view="progress"/>}
- {lessonFormative&&<FormativePanel key={entry?.id} content={lessonFormative}/>}
- {!unavailable&&entry?.id===openCheck.lessonId&&entry.version===openCheck.lessonVersion&&<OpenCheck key={entry.id} content={openCheck}/>}
+ {route?.kind==='lesson'&&entry?.kind==='lesson'&&!unavailable&&<div key={'lesson-interactions:'+path} className="lesson-interactions">{lessonFormative&&<FormativePanel content={lessonFormative}/>} {entry.id===openCheck.lessonId&&entry.version===openCheck.lessonVersion&&<OpenCheck content={openCheck}/>}</div>}
  
  {trackable&&<section className="activity-completion" aria-labelledby="completion-title"><h2 id="completion-title">התקדמות בדוגמה</h2>{notice&&<p>{notice}</p>}{snapshot.status==='legacy'&&<a href={href('/progress')}>לשדרוג ההתקדמות</a>}{error&&<LearningNotice tone="error" title="השמירה לא אומתה." announce>בדקו את המידע ונסו שוב.</LearningNotice>}{completed?<p>הפעילות הושלמה בדיווח עצמי.</p>:<div className="actions">{started?<p>הפעילות בתהליך.</p>:<Button variant="outline" disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'in_progress'})}>סימון התחלת פעילות</Button>}<Button disabled={!writable} onClick={()=>mark({id:trackable.id,contentVersion:trackable.version,state:'completed'})}>סימון השלמת פעילות</Button></div>}<p className="muted">הדיווח נשמר בדפדפן בלבד ואינו מעיד על כשירות מקצועית.</p></section>}
  {data&&(!unavailable&&entry?.id===DEMO_TASK.id||path==='/progress')&&<DemoEvidencePanel data={data} writable={writable} report={report} readOnly={path==='/progress'}/>}
