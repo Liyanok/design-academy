@@ -420,3 +420,7 @@ Owner enabled GitHub Pages (GitHub Actions) and allowed dev/site-foundation in g
 
 ## Workstream 09 — curriculum and learner flow (2026-12-10)
 Owner confirmed live development site opens. Projected exact approved syllabus v1.0 blob 501c038d (9 modules, 36 units, 108 topics, 300 estimated hours) into separate planned outline; no actual lessons or progress writes. CI 48550388583 check passed 57/57 and subdirectory smoke, deployment superseded. Added exact hash/version pilot package candidate (unit +8 public blocks, four external slot IDs), latest explicit in-progress report resume and end-to-end demo test through da2fb81. Final CI 48550751852 pending (60 expected), automatically deploys if successful. TECH-11 records limitations; original brand assets, real approved pilot export/illustrations/references/rubrics and independent QA pending. Official release remains blocked.
+
+
+## Workstream 09 — DESIGN-03 brand integration (2026-12-10)
+Previous CI 48550751852 passed 60/60, subdirectory smoke and deploy. DESIGN-03 transfer resolved in 08; integrated five exact original display blobs via atomic tree commit 9ee5b5c, no alteration, master remains on asset branch. Header light/dark lockups, home hero, planned unit and earned demo artifact illustration wired; added SHA-256/decode/reflow/axe and recognition conditions plus expanded screenshot evidence. Documentation commit 95f6742 triggered CI 48559115423 (62 expected), pending. Actual visual approval from 08 and independent 10 review open; no actual pilot import or official release. TECH-12.
