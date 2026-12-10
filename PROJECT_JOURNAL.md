@@ -705,3 +705,7 @@ Audited actual baseline artifact 16414415117, added lazy lesson reader with erro
 
 ## 2026-12-10 — cross-browser isolation results
 75/75 Chromium and all six WebKit focused tests passed, Firefox keyboard and text resize passed but axe partial-run crashed on demo unit in all four groups. Performance repeated successfully. Added per-case isolation and Firefox-only documented legacy scanner with explicit no-frame assertion (deprecated; track future upgrade). No rule exclusions. CI 48593260551 pending; candidate not live yet. TECH-15 records results and limitations.
+
+
+## 2026-12-10 — supplemental preflight and recovery
+Prior Firefox legacy mode did not resolve 12 course-route scan crashes; added regional diagnostic and plain functional flow without relaxing full matrix. Added synthetic package v2 supplemental manifest/asset bytes, source and glossary validation, route allowlist, unavailable-link text, inline image alt fallback and unknown-route recovery preserving local state. Atomic ae7ca94, CI 48595204442 build passed and browser checks pending. No actual content, new dependencies, cloud changes or release. TECH-16.
