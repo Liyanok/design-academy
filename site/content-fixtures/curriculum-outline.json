@@ -1,0 +1,1058 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "path": "docs/curriculum-detail.md",
+    "blob": "501c038d23f29928277cf2aef90fd67c6c5ec27c",
+    "version": "1.0"
+  },
+  "modules": [
+    {
+      "id": "M01",
+      "title": "יסודות המקצוע והכלי",
+      "hours": 20,
+      "units": [
+        {
+          "id": "M01-U01",
+          "title": "אבחון וכניסה להכשרה",
+          "prerequisites": [],
+          "topics": [
+            {
+              "id": "M01-U01-L01",
+              "title": "תפקידים ותהליך מוצר"
+            },
+            {
+              "id": "M01-U01-L02",
+              "title": "אבחון ידע גרפי"
+            },
+            {
+              "id": "M01-U01-L03",
+              "title": "הקמת סביבת Figma"
+            }
+          ],
+          "hours": 4,
+          "allocation": {
+            "instruction": 1,
+            "practice": 2,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M01-U02",
+          "title": "מגרפיקה לחשיבה מוצרית (פיילוט)",
+          "prerequisites": [
+            "M01-U01"
+          ],
+          "topics": [
+            {
+              "id": "M01-U02-L01",
+              "title": "משתמש, מטרה והקשר"
+            },
+            {
+              "id": "M01-U02-L02",
+              "title": "הבדל בין בעיה לפתרון"
+            },
+            {
+              "id": "M01-U02-L03",
+              "title": "ניתוח ממשק מול תוצר סטטי"
+            }
+          ],
+          "hours": 5,
+          "allocation": {
+            "instruction": 2,
+            "practice": 2,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M01-U03",
+          "title": "Figma מהבסיס",
+          "prerequisites": [
+            "M01-U01"
+          ],
+          "topics": [
+            {
+              "id": "M01-U03-L01",
+              "title": "ממשק, ניווט וקבצים"
+            },
+            {
+              "id": "M01-U03-L02",
+              "title": "Shapes/Text/Frames ולשוניות"
+            },
+            {
+              "id": "M01-U03-L03",
+              "title": "שכבות, בחירה, גדלים וייצוא"
+            }
+          ],
+          "hours": 6,
+          "allocation": {
+            "instruction": 2,
+            "practice": 3,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M01-U04",
+          "title": "תפיסה ושימושיות",
+          "prerequisites": [
+            "M01-U02"
+          ],
+          "topics": [
+            {
+              "id": "M01-U04-L01",
+              "title": "גשטאלט ותפיסה"
+            },
+            {
+              "id": "M01-U04-L02",
+              "title": "מודלים מנטליים וסימנים לפעולה"
+            },
+            {
+              "id": "M01-U04-L03",
+              "title": "משוב, עקביות והיוריסטיקות; הכוונה ביעילות בחירה ומטרות לחיצה לפי הקשר (Fitts/Hick ברמת היכרות)"
+            }
+          ],
+          "hours": 5,
+          "allocation": {
+            "instruction": 2,
+            "practice": 2,
+            "assessment": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Visual Design Craft",
+      "hours": 45,
+      "units": [
+        {
+          "id": "M02-U01",
+          "title": "קומפוזיציה ופריסה",
+          "prerequisites": [
+            "M01-U03",
+            "M01-U04"
+          ],
+          "topics": [
+            {
+              "id": "M02-U01-L01",
+              "title": "היררכיה, קרבה ואיזון"
+            },
+            {
+              "id": "M02-U01-L02",
+              "title": "גרידים, ריווחים ויישור אופטי"
+            },
+            {
+              "id": "M02-U01-L03",
+              "title": "Padding/Gap ויישום בפריים"
+            }
+          ],
+          "hours": 10,
+          "allocation": {
+            "instruction": 3,
+            "practice": 5,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M02-U02",
+          "title": "טיפוגרפיה, צבע ואייקונים",
+          "prerequisites": [
+            "M02-U01"
+          ],
+          "topics": [
+            {
+              "id": "M02-U02-L01",
+              "title": "סולם טיפוגרפי וקריאות בעברית, כולל גובה שורה"
+            },
+            {
+              "id": "M02-U02-L02",
+              "title": "פלטה, צבע סמנטי וניגודיות"
+            },
+            {
+              "id": "M02-U02-L03",
+              "title": "אייקונים, דימויים, רדיוסים, מסגרות, שכבות ושפה אחידה"
+            }
+          ],
+          "hours": 10,
+          "allocation": {
+            "instruction": 3,
+            "practice": 5,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M02-U03",
+          "title": "Figma לפריסה גמישה",
+          "prerequisites": [
+            "M02-U01"
+          ],
+          "topics": [
+            {
+              "id": "M02-U03-L01",
+              "title": "Auto Layout ו-nesting"
+            },
+            {
+              "id": "M02-U03-L02",
+              "title": "Hug/Fill/Fixed ו-constraints"
+            },
+            {
+              "id": "M02-U03-L03",
+              "title": "שינוי רוחב, תוכן ארוך ו-overflow"
+            }
+          ],
+          "hours": 12,
+          "allocation": {
+            "instruction": 3,
+            "practice": 7,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M02-U04",
+          "title": "Reverse Engineering והעברת ידע",
+          "prerequisites": [
+            "M02-U02",
+            "M02-U03"
+          ],
+          "topics": [
+            {
+              "id": "M02-U04-L01",
+              "title": "פירוק מסך ציבורי והסקת כללים"
+            },
+            {
+              "id": "M02-U04-L02",
+              "title": "שחזור מדויק וביקורת"
+            },
+            {
+              "id": "M02-U04-L03",
+              "title": "יישום עצמאי בתרחיש אחר"
+            }
+          ],
+          "hours": 13,
+          "allocation": {
+            "instruction": 2,
+            "practice": 8,
+            "assessment": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "UI & Interaction Design",
+      "hours": 35,
+      "units": [
+        {
+          "id": "M03-U01",
+          "title": "רכיבים ופעולות",
+          "prerequisites": [
+            "M02-U03"
+          ],
+          "topics": [
+            {
+              "id": "M03-U01-L01",
+              "title": "כפתורים והיררכיית פעולות"
+            },
+            {
+              "id": "M03-U01-L02",
+              "title": "בחירה וקלט"
+            },
+            {
+              "id": "M03-U01-L03",
+              "title": "Components/Instances ומצבי רכיב"
+            }
+          ],
+          "hours": 9,
+          "allocation": {
+            "instruction": 3,
+            "practice": 4,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M03-U02",
+          "title": "טפסים, כתיבה ומניעת שגיאות",
+          "prerequisites": [
+            "M03-U01"
+          ],
+          "topics": [
+            {
+              "id": "M03-U02-L01",
+              "title": "Labels, helper text, פורמטים ושפה עקבית לפי הקשר"
+            },
+            {
+              "id": "M03-U02-L02",
+              "title": "Validation ותלות בשדות"
+            },
+            {
+              "id": "M03-U02-L03",
+              "title": "הודעות שגיאה, אישור וביטול"
+            }
+          ],
+          "hours": 10,
+          "allocation": {
+            "instruction": 3,
+            "practice": 5,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M03-U03",
+          "title": "ניווט ודפוסי משוב",
+          "prerequisites": [
+            "M03-U01"
+          ],
+          "topics": [
+            {
+              "id": "M03-U03-L01",
+              "title": "Tabs, תפריטים וניווט"
+            },
+            {
+              "id": "M03-U03-L02",
+              "title": "Modal/Drawer/Popover ומתי להשתמש"
+            },
+            {
+              "id": "M03-U03-L03",
+              "title": "Loading/Empty/Error/Success"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M03-U04",
+          "title": "נגישות ו-RTL בפועל",
+          "prerequisites": [
+            "M03-U02",
+            "M03-U03"
+          ],
+          "topics": [
+            {
+              "id": "M03-U04-L01",
+              "title": "WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות טקסט וגבולות בדיקה"
+            },
+            {
+              "id": "M03-U04-L02",
+              "title": "מקלדת, focus, מטרות לחיצה וסמנטיקה"
+            },
+            {
+              "id": "M03-U04-L03",
+              "title": "RTL/LTR, טקסט מעורב ו-reflow"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Research & Problem Definition",
+      "hours": 30,
+      "units": [
+        {
+          "id": "M04-U01",
+          "title": "שאלת מחקר, הנחות ומקורות",
+          "prerequisites": [
+            "M01-U02",
+            "M01-U04"
+          ],
+          "topics": [
+            {
+              "id": "M04-U01-L01",
+              "title": "מטרות מחקר ושיטות"
+            },
+            {
+              "id": "M04-U01-L02",
+              "title": "desk research ו-benchmark"
+            },
+            {
+              "id": "M04-U01-L03",
+              "title": "אמינות, AI ואימות, פרטיות"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M04-U02",
+          "title": "מחקר איכותני בסיסי",
+          "prerequisites": [
+            "M04-U01"
+          ],
+          "topics": [
+            {
+              "id": "M04-U02-L01",
+              "title": "גיוס והסכמה"
+            },
+            {
+              "id": "M04-U02-L02",
+              "title": "ריאיון לא מנחה"
+            },
+            {
+              "id": "M04-U02-L03",
+              "title": "תצפית ותיעוד ללא מידע מזהה"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M04-U03",
+          "title": "סינתזה וצרכי משתמש",
+          "prerequisites": [
+            "M04-U02"
+          ],
+          "topics": [
+            {
+              "id": "M04-U03-L01",
+              "title": "קיבוץ ממצאים ותמות"
+            },
+            {
+              "id": "M04-U03-L02",
+              "title": "סוגי משתמשים/JTBD"
+            },
+            {
+              "id": "M04-U03-L03",
+              "title": "Journey וגבולות ההסקה"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M04-U04",
+          "title": "הגדרת בעיה, דרישות ותעדוף",
+          "prerequisites": [
+            "M04-U03"
+          ],
+          "topics": [
+            {
+              "id": "M04-U04-L01",
+              "title": "Problem Statement"
+            },
+            {
+              "id": "M04-U04-L02",
+              "title": "דרישות ואילוצים, User Stories"
+            },
+            {
+              "id": "M04-U04-L03",
+              "title": "מדדי הצלחה ותעדוף"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Product Design Process",
+      "hours": 30,
+      "units": [
+        {
+          "id": "M05-U01",
+          "title": "ארכיטקטורת מידע ותהליכים",
+          "prerequisites": [
+            "M04-U04",
+            "M03-U03"
+          ],
+          "topics": [
+            {
+              "id": "M05-U01-L01",
+              "title": "סיווג והיררכיה, ארכיטקטורת תוכן ותרגיל בדיקת ניווט קצר"
+            },
+            {
+              "id": "M05-U01-L02",
+              "title": "Task Flow/User Flow וענפים"
+            },
+            {
+              "id": "M05-U01-L03",
+              "title": "ניווט ודרכי כניסה"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M05-U02",
+          "title": "חלופות ו-Wireframes",
+          "prerequisites": [
+            "M05-U01"
+          ],
+          "topics": [
+            {
+              "id": "M05-U02-L01",
+              "title": "סקיצה ו-divergence"
+            },
+            {
+              "id": "M05-U02-L02",
+              "title": "wireframes לפי תרחיש"
+            },
+            {
+              "id": "M05-U02-L03",
+              "title": "השוואה לפי ערך, שימושיות ואילוצים"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M05-U03",
+          "title": "עיצוב מפורט ואבטיפוס",
+          "prerequisites": [
+            "M05-U02",
+            "M03-U04"
+          ],
+          "topics": [
+            {
+              "id": "M05-U03-L01",
+              "title": "תרגום wireframe ל-UI"
+            },
+            {
+              "id": "M05-U03-L02",
+              "title": "Prototyping ואינטראקציות"
+            },
+            {
+              "id": "M05-U03-L03",
+              "title": "תרחישי הצלחה וכשל"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 5,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M05-U04",
+          "title": "בדיקת שמישות ואיטרציה",
+          "prerequisites": [
+            "M05-U03"
+          ],
+          "topics": [
+            {
+              "id": "M05-U04-L01",
+              "title": "תכנון משימות ותצפית"
+            },
+            {
+              "id": "M05-U04-L02",
+              "title": "ביצוע בדיקה והערכת חומרה, כולל הבנת תוויות ותוכן"
+            },
+            {
+              "id": "M05-U04-L03",
+              "title": "שיפור ובדיקה חוזרת"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Design Systems",
+      "hours": 25,
+      "units": [
+        {
+          "id": "M06-U01",
+          "title": "עקרונות והשוואת מערכות",
+          "prerequisites": [
+            "M03-U01",
+            "M02-U02"
+          ],
+          "topics": [
+            {
+              "id": "M06-U01-L01",
+              "title": "UI Kit מול Design System"
+            },
+            {
+              "id": "M06-U01-L02",
+              "title": "foundations, patterns ותיעוד"
+            },
+            {
+              "id": "M06-U01-L03",
+              "title": "השוואת Carbon/Ant ועוד מערכת ציבורית"
+            }
+          ],
+          "hours": 5,
+          "allocation": {
+            "instruction": 2,
+            "practice": 2,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M06-U02",
+          "title": "רכיבים גמישים ומצבים",
+          "prerequisites": [
+            "M06-U01",
+            "M02-U03"
+          ],
+          "topics": [
+            {
+              "id": "M06-U02-L01",
+              "title": "Variants ו-Component Properties"
+            },
+            {
+              "id": "M06-U02-L02",
+              "title": "reuse/compose/extend"
+            },
+            {
+              "id": "M06-U02-L03",
+              "title": "מבנה שכבות ושמות"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 5,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M06-U03",
+          "title": "טוקנים וספריות",
+          "prerequisites": [
+            "M06-U02"
+          ],
+          "topics": [
+            {
+              "id": "M06-U03-L01",
+              "title": "Styles ו-Variables מקומיים"
+            },
+            {
+              "id": "M06-U03-L02",
+              "title": "primitive מול semantic tokens"
+            },
+            {
+              "id": "M06-U03-L03",
+              "title": "שימוש בספרייה ובדיקת השפעת שינוי"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M06-U04",
+          "title": "עבודה עם מערכת קיימת",
+          "prerequisites": [
+            "M06-U03"
+          ],
+          "topics": [
+            {
+              "id": "M06-U04-L01",
+              "title": "קריאת תיעוד ורכיבים"
+            },
+            {
+              "id": "M06-U04-L02",
+              "title": "בחירת דפוס מתאים"
+            },
+            {
+              "id": "M06-U04-L03",
+              "title": "השוואה ותרגום פתרון לספרייה אחרת"
+            }
+          ],
+          "hours": 5,
+          "allocation": {
+            "instruction": 1,
+            "practice": 3,
+            "assessment": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "Systems Thinking",
+      "hours": 30,
+      "units": [
+        {
+          "id": "M07-U01",
+          "title": "סביבת עבודה ומודל ישויות",
+          "prerequisites": [
+            "M05-U04",
+            "M06-U04"
+          ],
+          "topics": [
+            {
+              "id": "M07-U01-L01",
+              "title": "משתמשים מומחים ותהליכים ארגוניים"
+            },
+            {
+              "id": "M07-U01-L02",
+              "title": "entities/attributes/relationships ו-CRUD"
+            },
+            {
+              "id": "M07-U01-L03",
+              "title": "lifecycle ומקור אמת"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M07-U02",
+          "title": "סטטוסים וכללים עסקיים",
+          "prerequisites": [
+            "M07-U01"
+          ],
+          "topics": [
+            {
+              "id": "M07-U02-L01",
+              "title": "מצבים ומעברים"
+            },
+            {
+              "id": "M07-U02-L02",
+              "title": "workflow ואישורים"
+            },
+            {
+              "id": "M07-U02-L03",
+              "title": "תלויות וחריגים"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M07-U03",
+          "title": "משתמשים והרשאות",
+          "prerequisites": [
+            "M07-U01"
+          ],
+          "topics": [
+            {
+              "id": "M07-U03-L01",
+              "title": "Roles ו-RBAC ברמת מוצר"
+            },
+            {
+              "id": "M07-U03-L02",
+              "title": "הרשאות צפייה/עריכה"
+            },
+            {
+              "id": "M07-U03-L03",
+              "title": "מצבים חסומים ושקיפות"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M07-U04",
+          "title": "תהליכים מורכבים ומקרי קצה",
+          "prerequisites": [
+            "M07-U02",
+            "M07-U03"
+          ],
+          "topics": [
+            {
+              "id": "M07-U04-L01",
+              "title": "תלות בשדות, טיוטה ושמירה"
+            },
+            {
+              "id": "M07-U04-L02",
+              "title": "פעולות מרובות ו-Undo"
+            },
+            {
+              "id": "M07-U04-L03",
+              "title": "תרחישי התנגשות, offline והיסטוריה ברמת היכרות"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Complex UI & Data UX",
+      "hours": 30,
+      "units": [
+        {
+          "id": "M08-U01",
+          "title": "טבלאות ומידע רב",
+          "prerequisites": [
+            "M07-U04"
+          ],
+          "topics": [
+            {
+              "id": "M08-U01-L01",
+              "title": "עמודות ושורות לפי משימה"
+            },
+            {
+              "id": "M08-U01-L02",
+              "title": "sort/pagination/selection"
+            },
+            {
+              "id": "M08-U01-L03",
+              "title": "density, overflow, resize ו-pin לפי צורך"
+            }
+          ],
+          "hours": 10,
+          "allocation": {
+            "instruction": 3,
+            "practice": 5,
+            "assessment": 2
+          }
+        },
+        {
+          "id": "M08-U02",
+          "title": "חיפוש, סינון ותצוגות",
+          "prerequisites": [
+            "M08-U01"
+          ],
+          "topics": [
+            {
+              "id": "M08-U02-L01",
+              "title": "חיפוש ו-facets"
+            },
+            {
+              "id": "M08-U02-L02",
+              "title": "multi-select, chips ו-reset"
+            },
+            {
+              "id": "M08-U02-L03",
+              "title": "empty results ו-saved views"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M08-U03",
+          "title": "דשבורדים וויזואליזציה",
+          "prerequisites": [
+            "M07-U01"
+          ],
+          "topics": [
+            {
+              "id": "M08-U03-L01",
+              "title": "מטרת דשבורד ו-KPI"
+            },
+            {
+              "id": "M08-U03-L02",
+              "title": "בחירת גרף, יחידות ובסיס השוואה"
+            },
+            {
+              "id": "M08-U03-L03",
+              "title": "drill-down, רעננות ואי הסתמכות על צבע"
+            }
+          ],
+          "hours": 7,
+          "allocation": {
+            "instruction": 2,
+            "practice": 4,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M08-U04",
+          "title": "אינטגרציה ו-Visual QA",
+          "prerequisites": [
+            "M08-U01",
+            "M08-U02",
+            "M08-U03"
+          ],
+          "topics": [
+            {
+              "id": "M08-U04-L01",
+              "title": "מסך סקירה מול פרטים"
+            },
+            {
+              "id": "M08-U04-L02",
+              "title": "צפיפות ורוחבים"
+            },
+            {
+              "id": "M08-U04-L03",
+              "title": "ביקורת רוחבית, נגישות וטקסט דינמי"
+            }
+          ],
+          "hours": 6,
+          "allocation": {
+            "instruction": 1,
+            "practice": 3,
+            "assessment": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Professional Practice & Capstone",
+      "hours": 55,
+      "units": [
+        {
+          "id": "M09-U01",
+          "title": "קבלת משימה והגדרת היקף",
+          "prerequisites": [
+            "M05-U04",
+            "M06-U04",
+            "M07-U04",
+            "M08-U04"
+          ],
+          "topics": [
+            {
+              "id": "M09-U01-L01",
+              "title": "עבודה עם PM ומפתחים"
+            },
+            {
+              "id": "M09-U01-L02",
+              "title": "תיחום, שאלות, acceptance criteria"
+            },
+            {
+              "id": "M09-U01-L03",
+              "title": "אוריינות פיתוח, AI ופרטיות"
+            }
+          ],
+          "hours": 8,
+          "allocation": {
+            "instruction": 2,
+            "practice": 5,
+            "assessment": 1
+          }
+        },
+        {
+          "id": "M09-U02",
+          "title": "אפיון ועיצוב עצמאי",
+          "prerequisites": [
+            "M09-U01"
+          ],
+          "topics": [
+            {
+              "id": "M09-U02-L01",
+              "title": "תכנון ישויות וזרימות"
+            },
+            {
+              "id": "M09-U02-L02",
+              "title": "חלופות ונימוק"
+            },
+            {
+              "id": "M09-U02-L03",
+              "title": "UI גמיש מבוסס רכיבים ומצבים"
+            }
+          ],
+          "hours": 17,
+          "allocation": {
+            "instruction": 2,
+            "practice": 12,
+            "assessment": 3
+          }
+        },
+        {
+          "id": "M09-U03",
+          "title": "בדיקות, משוב ותיקון",
+          "prerequisites": [
+            "M09-U02"
+          ],
+          "topics": [
+            {
+              "id": "M09-U03-L01",
+              "title": "הכנת בדיקות"
+            },
+            {
+              "id": "M09-U03-L02",
+              "title": "תצפיות ותעדוף"
+            },
+            {
+              "id": "M09-U03-L03",
+              "title": "איטרציה ובדיקה חוזרת"
+            }
+          ],
+          "hours": 12,
+          "allocation": {
+            "instruction": 2,
+            "practice": 7,
+            "assessment": 3
+          }
+        },
+        {
+          "id": "M09-U04",
+          "title": "מסירה, הגנה מקצועית ומבחן העברה",
+          "prerequisites": [
+            "M09-U03"
+          ],
+          "topics": [
+            {
+              "id": "M09-U04-L01",
+              "title": "Handoff ומפרט התנהגות"
+            },
+            {
+              "id": "M09-U04-L02",
+              "title": "Design QA ותיעוד החלטות"
+            },
+            {
+              "id": "M09-U04-L03",
+              "title": "הצגה מקצועית ומשימת העברה ללא AI"
+            }
+          ],
+          "hours": 18,
+          "allocation": {
+            "instruction": 2,
+            "practice": 10,
+            "assessment": 6
+          }
+        }
+      ]
+    }
+  ]
+}
