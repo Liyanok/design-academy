@@ -19,8 +19,9 @@ export function recommend(items:readonly JourneyItem[],snapshot:SnapshotV2):Reco
  if(snapshot.status!=='ready')return {kind:'recovery',title:'בדיקת נתוני ההתקדמות',reason:snapshot.status==='legacy'?'נמצאו נתונים מגרסה קודמת. אפשר לשדרג אותם במפורש.':'לא ניתן להסתמך על נתוני ההתקדמות כעת. אפשר לעיין בחומר או לבדוק אפשרויות התאוששות.',path:'/progress',action:'בדיקת התקדמות וגיבוי'}
  const data=snapshot.data
  const core=items.filter(i=>i.available&&i.classification==='core')
- const active=core.find(i=>activityView(i,data)==='in_progress')
- if(active)return {kind:'resume',title:active.title,reason:'נשמר דיווח על התחלת הפעילות.',path:active.path,action:'המשך פעילות'}
+ // setVersionedActivity appends the latest explicit report; ignore unavailable/historical records.
+ const active=[...data.activities].reverse().flatMap(r=>{const item=core.find(i=>i.id===r.id&&i.version===r.contentVersion);return item&&r.state==='in_progress'?[item]:[]})[0]
+ if(active)return {kind:'resume',title:active.title,reason:'זהו דיווח ההתחלה האחרון שנשמר לפעילות ליבה זמינה. לא נשמר מיקום הקריאה המדויק.',path:active.path,action:'המשך פעילות'}
  const revise=core.find(i=>i.feedbackRequired&&activityView(i,data)==='completed'&&data.feedback.some(f=>f.activityId===i.id&&f.contentVersion===i.version&&f.state==='revision_required'))
  if(revise)return {kind:'revision',title:revise.title,reason:'תועד צורך בתיקון בעקבות משוב. אפשר לחזור לתוצר ולבחון מה לשפר.',path:revise.path,action:'חזרה לתרגיל'}
  const next=core.find(i=>activityView(i,data)!=='completed')
