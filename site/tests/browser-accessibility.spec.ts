@@ -1,30 +1,31 @@
 import {test,expect} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 const routes=[['/','ראשי'],['/path','מסלול ההכשרה'],['/path/outline/m01-u02','מגרפיקה לחשיבה מוצרית (פיילוט)'],['/path/demo','סקירת יחידה'],['/path/demo/lesson','שיעור לדוגמה'],['/path/demo/task','תרגיל לדוגמה'],['/progress','ההתקדמות שלי'],['/library','ספריית ידע']]
-// Fresh page/context per route prevents repeated axe injections into one long-lived document.
-for(const dark of [false,true])for(const width of [320,1440]){
- test('route accessibility matrix: '+width+'px '+(dark?'dark':'light'),async({browser,browserName,baseURL})=>{
-  test.setTimeout(120000)
-  for(const [path,title] of routes){
-   console.log('A11Y_CASE '+browserName+' '+width+' '+dark+' '+path)
-   const context=await browser.newContext({viewport:{width,height:900},baseURL})
-   const page=await context.newPage()
-   const errors:string[]=[]
-   page.on('pageerror',e=>errors.push(e.message))
-   try{
-    await page.goto('/#'+path)
-    await expect(page.getByRole('heading',{level:1})).toHaveText(title)
-    if(path.startsWith('/path/demo'))await expect(page.locator('.learning-prose')).toBeVisible()
-    if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
-    await page.evaluate(()=>document.fonts.ready)
-    await expect(page.locator('html')).toHaveAttribute('dir','rtl')
-    await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(dark))
-    expect(await page.evaluate(()=>document.documentElement.scrollWidth),path+' '+width+' dark='+dark).toBeLessThanOrEqual(width+1)
-    const a=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()
-    expect(a.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})),path+' '+width+' dark='+dark).toEqual([])
-    expect(errors).toEqual([])
-   }finally{await context.close()}
+// One independent test per route/width/theme: failures do not hide later cases.
+for(const dark of [false,true])for(const width of [320,1440])for(const [path,title] of routes){
+ test('route accessibility: '+width+'px '+(dark?'dark':'light')+' '+path,async({page,browserName})=>{
+  const errors:string[]=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  await page.setViewportSize({width,height:900})
+  await page.goto('/#'+path)
+  await expect(page.getByRole('heading',{level:1})).toHaveText(title)
+  if(path.startsWith('/path/demo'))await expect(page.locator('.learning-prose')).toBeVisible()
+  if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
+  await page.evaluate(()=>document.fonts.ready)
+  await expect(page.locator('html')).toHaveAttribute('dir','rtl')
+  await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(dark))
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1)
+  // The newer partial-run API repeatedly crashes Firefox on the unit overview.
+  // Documented legacy axe.run fallback; fail closed if any frame is introduced.
+  const builder=new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa'])
+  if(browserName==='firefox'){
+   await expect(page.locator('iframe,frame')).toHaveCount(0)
+   expect(page.frames()).toHaveLength(1)
+   builder.setLegacyMode(true)
   }
+  const result=await builder.analyze()
+  expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([])
+  expect(errors).toEqual([])
  })
 }
 test('keyboard skip link, mobile disclosure and dialog cancellation',async({page})=>{
