@@ -27,6 +27,8 @@ test('review screenshots and actual app reflow across representative routes and 
    await page.setViewportSize({width,height:900})
    for(const [name,path] of [['home','/'],['path','/path'],['planned-unit','/path/outline/m01-u02'],['lesson','/path/demo/lesson'],['task','/path/demo/task'],['progress','/progress'],['library','/library']]){
     await page.goto('/#'+path)
+    if(path.startsWith('/path/demo'))await expect(page.locator('.learning-prose')).toBeVisible()
+    await page.evaluate(()=>document.fonts.ready)
     // Theme state is session-memory only; hash navigation preserves it.
     await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(mode==='dark'))
     expect(await page.evaluate(()=>document.documentElement.scrollWidth),mode+' '+width+' '+name).toBeLessThanOrEqual(width)

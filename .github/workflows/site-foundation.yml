@@ -31,8 +31,12 @@ jobs:
           cat release-check.log
           grep -F 'RELEASE_BLOCKED: approved export and release entry not implemented' release-check.log
           test ! -d release-check
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm test
+      - name: Firefox and WebKit focused accessibility checks
+        run: |
+          npx playwright test tests/browser-accessibility.spec.ts --browser=firefox
+          npx playwright test tests/browser-accessibility.spec.ts --browser=webkit
       - run: node scripts/preview-smoke.mjs
       - uses: actions/upload-pages-artifact@v3
         with:

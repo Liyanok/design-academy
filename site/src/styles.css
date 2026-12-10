@@ -177,3 +177,13 @@ a.learning-action-link{transition-property:box-shadow,transform!important}
 .lesson-reference-list ul{display:grid;gap:.25rem;list-style:disc;padding-inline-start:1.5rem;margin-block:.5rem}
 .lesson-reference-list a{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.25em;min-block-size:44px}
 .lesson-next a{max-inline-size:100%;overflow-wrap:anywhere}
+
+/* Accessible text resizing and keyboard visibility. Preserve original semantic palette. */
+.academy-header,.academy-main,.course-context,.academy-layout{min-inline-size:0}
+.academy-header nav a,.course-context nav a,.context-group summary{overflow-wrap:anywhere;white-space:normal}
+.academy-header button,.course-context button{max-inline-size:100%;white-space:normal;height:auto;min-block-size:44px}
+.academy-main h1,.academy-main h2,.academy-main h3{overflow-wrap:anywhere}
+.academy-main input:not([type=file]),.academy-main select,.academy-main textarea{max-inline-size:100%;min-inline-size:0}
+.academy-main [role=dialog]{max-inline-size:calc(100% - 2rem)}
+.academy-main :is(a,button,input,select,textarea,summary):focus-visible{scroll-margin-block:1rem}
+@media(forced-colors:active){:focus-visible{outline:3px solid Highlight!important;outline-offset:3px}.learning-status{border:1px solid CanvasText}.completion-meter progress{forced-color-adjust:auto}}
