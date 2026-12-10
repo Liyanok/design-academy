@@ -13,7 +13,7 @@ test('DESIGN-02 candidate semantic roles and control geometry in both themes',as
   await expect.poll(()=>page.locator('html').evaluate((el,keys)=>Object.fromEntries(keys.map(k=>[k,getComputedStyle(el).getPropertyValue('--'+k).trim().toUpperCase().replace(/^#([0-9A-F])([0-9A-F])([0-9A-F])$/,'#$1$1$2$2$3$3')])),Object.keys(tokens[mode]))).toEqual(tokens[mode])
   const button=page.getByRole('button',{name:'פעולת דוגמה'})
   expect((await button.boundingBox())!.height).toBeGreaterThanOrEqual(44)
-  for(const tone of ['success','warning','info','error'])await expect(page.locator('[data-tone="'+tone+'"]')).toBeVisible()
+  for(const tone of ['success','warning','info','error'])await expect(page.locator('#tokens').locator('..').locator('[data-tone="'+tone+'"]')).toBeVisible()
   const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()
   expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.failureSummary)}))).toEqual([])
  }
