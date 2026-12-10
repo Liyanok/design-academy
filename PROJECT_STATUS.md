@@ -412,3 +412,7 @@ C2 followed by B2. Two runs per condition are complete. All eight met the first 
 ## Stage 18.4 — KEM and LCD v0.1.1 (2026-12-10)
 
 Four first-pair runs completed. Both KEM answers met the preliminary written criteria. Both LCD answers lack a concrete KEM review path and leave part of the convention/evidence/standard distinction implicit. The UX 0.1.2 regression run phase is complete on its unmerged candidate branch, with reviewer copies prepared. Independent review and Gate C remain open. [EV-KEM-07 and EV-LCD-02 results](evals/results/kem-lcd-0.1.1-windows.md)
+
+## Stage 18.4 — CUR and PA v0.1.1 (2026-12-10)
+
+Four first-pair runs completed. Both CUR answers proposed practical diagnostics. PA answers used observable anchors. Approval roles and operational follow-through were uneven. Independent review and Gate C remain open. [EV-CUR-03 and EV-PA-03 results](evals/results/cur-pa-0.1.1-windows.md)

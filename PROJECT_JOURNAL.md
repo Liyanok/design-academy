@@ -661,3 +661,7 @@ Raised the supplemental repeat count to two and verified that prompts and pinned
 ## 2026-12-10 — KEM and LCD first pairs
 
 Pinned the current drafts and froze both rubrics before running. Executed KEM A/D and LCD D/A under the verified Windows profile. Kept original responses and recorded command evidence, limitations and preliminary criteria. Prepared separate neutral-label UX review copies while preserving its candidate branch. [EV-KEM-07 and EV-LCD-02 results](evals/results/kem-lcd-0.1.1-windows.md)
+
+## 2026-12-10 — CUR and PA first pairs
+
+Reused the KEM/LCD snapshot, froze catalog-derived rubrics and executed CUR A/D followed by PA D/A. Verified fixture access and included allowance and recorded the review of authority boundaries and workflow. Verified anonymous download of the UX reviewer archive with neutral copies and no mapping. [EV-CUR-03 and EV-PA-03 results](evals/results/cur-pa-0.1.1-windows.md)
