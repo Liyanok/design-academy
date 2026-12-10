@@ -408,3 +408,7 @@ B1 and C1 completed. C1 added an acceptance check for unavailable recovery. Both
 ## Stage 18.4 — TR-UXP-01 eight-run comparison (2026-12-10)
 
 C2 followed by B2. Two runs per condition are complete. All eight met the first four critical criteria in preliminary review. Seven lacked an acceptance check for unsupported recovery. Independent human review and Gate C remain open. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+
+## Workstream 09 — live development publication (2026-12-10)
+CI 48430110663 passed 55/55. Owner approved ongoing live development site, public-safe synthetic fixtures only. Added noindex and static subdirectory smoke/allowlist, gated Pages deployment from dev/site-foundation (b6ac8ad); CI 48546617892 pending. Repository Pages not enabled at last metadata check; owner must enable GitHub Actions source. Official release still blocked. TECH-10 handoff.
