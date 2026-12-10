@@ -1,0 +1,14 @@
+# DESIGN-03 — Verified brand asset transfer candidate
+2026-12-10 | Workstream 08 → 09
+Owner authorized starting brand transfer and actual-app design review. Exact approved master recovered in current conversation, SHA-256 11664d031da65734483c54d6722d9eaaab8dd4653248f77af2afa5ef963153d0, 37714 bytes, 1167 × 557. Inspected original board. Existing V2 prototype SHA-256 616423bfadee986d91ab27fb5dcd430e171a243f46e8d1d5416db496994ea86e. Extracted original embedded bytes without image modification; decoded pixel comparisons confirm light crop at (45,43), dark crop at (625,43), 521 × 191 each, exactly match approved master (zero pixel differences). No new crop, recolor, tracing or regeneration. These existing raster lockups are for development comparison; owner review of header display treatment required before final production use. Keep master immutable.
+| Asset filename | SHA-256 |
+|---|---|
+| approved-master.webp | 11664d031da65734483c54d6722d9eaaab8dd4653248f77af2afa5ef963153d0 |
+| prototype-lockup-light.png | b7b025405ca28c345c83fb971d2a0d9c21a7b288dac510cfd161673212408346 |
+| prototype-lockup-dark.png | e0c3831a215a81ab82edcf6f9421082c99ce6d7b3da6a38c7f2fa98c8be883db |
+| hero-frame.webp | 639d5ee0841ba5542e29b01c7049520ed31efab5810994c45892987326d1f4d1 |
+| module-paper.webp | d5690c41075f51e7269344b0a77a91f3d96c11d437e9c8e43cf63738a76e9886 |
+| recognition-lens.webp | a872090e366da247ee536a3b1ea6c4758f9934c94f4ce2cdcb90ca91d3b81a36 |
+Three original AI-generated photo-like cutouts, RGBA alpha retained; not third-party photography. Existing art placements from V2; native text, decorative alt empty, no new achievement rules. Prototype header field #fafafa light / #191128 dark; these are original display backgrounds, not new functional UI token replacements. Review edge matching and sizing in actual app, no background removal.
+## Transfer status
+Prepared local design-academy-brand-handoff.zip (344267 bytes), six assets plus README and manifest.json; ZIP integrity and all six SHA256 values checked after writing. Available as downloadable conversation attachment, not in repository. Direct git connection attempted and failed DNS (could not resolve github.com). GitHub connector supports text/base64 inputs but no direct container attachment upload action identified. Do not claim binary files committed. Work handoff declined. Practical fallback: owner attaches ZIP directly to workstream 09 or supplies extracted files via authorized repo upload; verify manifest before integration. Do not assume other chat can read local paths or Library attachments. Keep real release blocked, no production files changed or new scope. After actual asset transfer, 09 integrates into existing dev branch, 08 inspects actual app, 10 independently tests. Latest observed run 48550751852 check and deploy-preview succeeded; no visual review of current live build performed here.
