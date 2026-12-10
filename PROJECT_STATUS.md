@@ -460,3 +460,7 @@ Run 48592209411: Chromium 75/75, WebKit 6/6, 32 matrix cases each; Firefox 2/6, 
 
 ## Workstream 09 — supplemental content and recovery (2026-12-10)
 Run 48593260551 verified Chromium 103/103, WebKit 34/34, Firefox 22/34 (12 reproducible axe crashes on course routes), performance passed, deployment skipped. Added exact supplemental manifest/asset-byte validation, registered link policy, inline image fallback and unknown-route recovery, plus independent Firefox regional diagnostic; commit ae7ca94. CI 48595204442 build passed, browser tests pending at check. Full Firefox gate retained. No real content import or official release. TECH-16 records limitations and next checks.
+
+
+## Workstream 09 — catalog and maintenance (2026-12-10)
+48595204442: Chromium 107 passed, WebKit 34/34, Firefox 22/34 with 12 scanner crashes. Regional diagnosis: six regions scanned successfully, main region crashed; plain Firefox lesson-to-task passed. Performance passed. Expanded shared gallery (activity status, notice, progress, card/action, original brand assets), maintenance README and release wording, added gallery tests and Firefox rule diagnostics; final candidate a4a2f85, run 48598226279 pending. TECH-17 includes 10 real-pilot verification scenarios, not run and no new learning gates. Last live version remains 6a8a0eb; no new deploy or approval.
