@@ -249,3 +249,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Stage 18.4 (2026-12-10). The owner authorized one replacement A1 and the first D1 under identical verified conditions. The earlier A1 remains a separate access-failure record. Skill promotion and Gate C remain pending. [EV-UXP-04 Windows smoke pair](evals/results/EV-UXP-04-windows-pair.md)
 
 - Stage 18.4 (2026-12-10). Owner authorized the first A1/D1 transfer pair with pinned inputs and the existing rubric. Both runs completed. Independent review and Gate C remain open. [TR-UXP-01 Windows transfer probe](evals/results/TR-UXP-01-windows-pair.md)
+
+- Stage 18.4 (2026-12-10). Owner authorized D2 followed by A2 with the existing isolation, inputs and rubric. Both completed. The results do not close Gate C. [TR-UXP-01 round two and comparison](evals/results/TR-UXP-01-windows-round-2.md)

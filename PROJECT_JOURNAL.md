@@ -645,3 +645,7 @@ Enabling the bundled Code Mode host restored model-side fixture reads. The opera
 ## 2026-12-10 — Stage 18.4 transfer probe
 
 Reused the Windows smoke configuration for one A1/D1 pair. Checked usage and boundaries before the runs and confirmed fixture reads in the event traces. Preserved both answers and recorded command failures, usage and preliminary rubric checks. [TR-UXP-01 Windows transfer probe](evals/results/TR-UXP-01-windows-pair.md)
+
+## 2026-12-10 — Stage 18.4 transfer repeat
+
+Reversed the run order and verified fresh fixtures, included allowance and blocked access to previous answers and scores. Preserved both original outputs and compared all four using the existing rubric. [TR-UXP-01 round two and comparison](evals/results/TR-UXP-01-windows-round-2.md)

@@ -396,3 +396,7 @@ Replacement A1 and D1 completed with observed fixture reads. Independent human r
 ## Stage 18.4 — TR-UXP-01 transfer probe (2026-12-10)
 
 A1 and D1 completed with verified fixture access. The preliminary rubric review found gaps in acceptance coverage for unsupported recovery in both answers. Independent human review and repeatability remain open. [TR-UXP-01 Windows transfer probe](evals/results/TR-UXP-01-windows-pair.md)
+
+## Stage 18.4 — TR-UXP-01 round two (2026-12-10)
+
+D2 followed by A2. Preliminary scores repeated across rounds. Acceptance coverage for unsupported recovery remains incomplete in all four answers. Independent human review and Gate C remain open. [TR-UXP-01 round two and comparison](evals/results/TR-UXP-01-windows-round-2.md)
