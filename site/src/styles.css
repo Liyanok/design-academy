@@ -149,3 +149,17 @@ a.learning-action-link{transition-property:box-shadow,transform!important}
 @media(min-width:1150px){.journey-orientation{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:center;gap:1rem}}
 @media(max-width:767px){.brand-lockup-image{inline-size:140px}.academy-header>.brand-home-link{grid-column:1/-1}.outline-unit-intro{grid-template-columns:minmax(0,1fr) 72px;gap:.5rem}.brand-art-module{block-size:76px}}
 @media(max-width:360px){.brand-art-hero{block-size:124px}}
+
+/* Reusable lesson blocks: semantic prose, native figure and comparison, no new visual tokens. */
+.learning-blocks{display:grid;gap:1.25rem;margin-block:1.5rem;min-inline-size:0;overflow-wrap:anywhere}
+.learning-figure{margin:0;padding:1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+.learning-figure img{display:block;max-inline-size:100%;height:auto;margin-inline:auto}
+.learning-figure figcaption{font-size:.875rem;color:var(--muted-foreground);margin-block:.75rem}
+.learning-figure-description{font-size:.9375rem;line-height:1.7}
+.learning-figure-fallback{background:var(--muted);padding:1rem;border-radius:var(--radius);display:grid;gap:.75rem;justify-items:start}
+.learning-comparison-grid{display:grid;gap:.75rem;margin-block:.75rem}
+.learning-comparison-grid>div{padding:1rem;border:1px solid var(--border);border-radius:var(--radius);min-inline-size:0}
+.learning-comparison h3{font-weight:600;margin-block-end:.5rem}
+.learning-criteria,.learning-resources{border-block-start:1px solid var(--border);padding-block:1rem}
+.learning-criteria ul,.learning-resources ul{list-style:disc;padding-inline-start:1.5rem;margin-block:.75rem}
+@media(min-width:650px){.learning-comparison-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

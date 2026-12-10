@@ -1,3 +1,6 @@
+import blockRaw from '../../content-fixtures/learning-blocks.json'
+import {validateBlockPages} from './learning-blocks'
+import {learningAssets} from './learning-assets'
 import planRaw from '../../content-fixtures/learning-plan.json'
 import {validateLearningPlan} from './learning-plan'
 import openRaw from '../../content-fixtures/open-check.json'
@@ -23,3 +26,5 @@ export const openCheck=openRaw
 
 export const learningPlan=validateLearningPlan(planRaw,catalog)
 export const planFor=(id:string)=>learningPlan.find(i=>i.id===id)
+
+export const blockPages=validateBlockPages(blockRaw,catalog.entries,Object.keys(learningAssets))
