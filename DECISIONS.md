@@ -255,3 +255,6 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Stage 18.4 (2026-12-10). Owner authorized one Skill-only and one Knowledge-only transfer run under the existing protocol, using a supplemental manifest. Both completed. [TR-UXP-01 B/C supplement](evals/results/TR-UXP-01-windows-bc.md)
 
 - Stage 18.4 (2026-12-10). Owner authorized C2 followed by B2 with the existing inputs and controls. The eight-run comparison is recorded for review. [TR-UXP-01 eight-run summary](evals/results/TR-UXP-01-windows-summary.md)
+
+
+- Workstream 09 implementation (2026-12-10): owner authorized ongoing live development publication in chat, not official course release; existing GitHub Pages passing-check deployment retains this scope. DESIGN-03 original display assets integrated as development comparison candidate (TECH-12); no new logo or functional palette approval, exact header sizing/placement await 08 review. No change to P01–P05, content approval or recognition rules.
