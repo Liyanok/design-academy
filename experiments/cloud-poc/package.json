@@ -1,0 +1,10 @@
+{
+  "name": "design-academy-cloud-poc",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "firebase": "12.19.0",
+    "@firebase/rules-unit-testing": "5.0.0",
+    "firebase-tools": "15.38.1"
+  }
+}

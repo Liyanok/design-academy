@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{db}/documents {
+  function member(uid) { return get(/databases/$(db)/documents/members/$(uid)).data; }
+  function learner(uid) { return member(uid).active == true && member(uid).role == 'learner'; }
+  function own(uid) { return request.auth != null && request.auth.uid == uid && learner(uid); }
+  function readable(uid) {
+   return request.auth != null && learner(uid) && (own(uid) ||
+    (member(request.auth.uid).active == true && member(request.auth.uid).role == 'mentor' && uid in member(request.auth.uid).assigned));
+  }
+  function validActivity(a) { return a in ['L1','L2']; }
+  function validState(s) { return s in ['in_progress','completed']; }
+  function recPath(u,a) { return /databases/$(db)/documents/learners/$(u)/progress/$(a); }
+  function opPath(u,o) { return /databases/$(db)/documents/learners/$(u)/ops/$(o); }
+  function oldRevision(u,a) { return exists(recPath(u,a)) ? get(recPath(u,a)).data.revision : 0; }
+  function validRecord(u,a) {
+   let d = request.resource.data;
+   let o = getAfter(opPath(u,d.operationId)).data;
+   return own(u) && validActivity(a) && d.keys().hasOnly(['version','state','revision','operationId','updatedAt']) &&
+    d.version == 1 && validState(d.state) && d.revision is int && d.revision == oldRevision(u,a)+1 &&
+    d.operationId is string && d.operationId.matches('^[A-Za-z0-9_-]{1,64}$') &&
+    d.updatedAt == request.time && !exists(opPath(u,d.operationId)) &&
+    o.activity == a && o.version == d.version && o.state == d.state && o.baseRevision == d.revision-1 && o.updatedAt == request.time;
+  }
+  match /members/{uid} { allow read, write: if false; }
+  match /learners/{u}/progress/{a} {
+   allow get, list: if readable(u);
+   allow create, update: if validRecord(u,a);
+   allow delete: if false;
+  }
+  match /learners/{u}/ops/{o} {
+   allow get: if own(u);
+   allow list: if false;
+   allow create: if own(u) && o.matches('^[A-Za-z0-9_-]{1,64}$') &&
+    request.resource.data.keys().hasOnly(['activity','version','state','baseRevision','updatedAt']) &&
+    validActivity(request.resource.data.activity) && request.resource.data.version == 1 &&
+    validState(request.resource.data.state) && request.resource.data.baseRevision is int &&
+    request.resource.data.baseRevision == oldRevision(u,request.resource.data.activity) &&
+    request.resource.data.updatedAt == request.time &&
+    getAfter(recPath(u,request.resource.data.activity)).data.operationId == o &&
+    getAfter(recPath(u,request.resource.data.activity)).data.revision == request.resource.data.baseRevision+1 &&
+    getAfter(recPath(u,request.resource.data.activity)).data.updatedAt == request.time;
+   allow update, delete: if false;
+  }
+ }
+}
