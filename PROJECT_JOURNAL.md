@@ -661,3 +661,7 @@ Raised the supplemental repeat count to two and verified that prompts and pinned
 
 ## 2026-12-10 — owner authorization: live development
 Owner asked to view actual evolving app at stable URL and explicitly accepted public visibility without sharing link. Verified prior 55/55. Chose GitHub Pages automatic deployment only from passing dev/site-foundation checks, output dist only, subdirectory smoke and noindex/nofollow. Noindex is not access control. Scoped deploy permissions, no main merge, no draft/private data or official course release. Run 48546617892 pending; Pages settings disabled, owner needs one-time activation. TECH-10 records configuration and boundaries.
+
+
+## 2026-12-10 — Live development deployment verified
+Owner enabled GitHub Pages (GitHub Actions) and allowed dev/site-foundation in github-pages environment. Run 48546617892 attempt 3 deployed b6ac8ad9f82fce2b9fb53f9b4f2ca8abf2450ccf successfully (job 149158431798, reported success at 12:42:45 UTC), URL https://liyanok.github.io/design-academy/. Prior check passed 55/55 and subdirectory smoke. GitHub confirmed deployment; independent direct public HTTP/browser check not verified (web access unavailable). Public development site only; official course release remains blocked. Future passing development builds publish automatically.
