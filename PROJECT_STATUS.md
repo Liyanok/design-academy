@@ -436,3 +436,7 @@ Route-isolation CI 48561327171 passed 65/65 and deployed. Added grouped unit lea
 
 ## Workstream 12 — requirements and POC preparation (2026-12-10)
 Workplan approved; stages 2–3 draft documented in [CLOUD-01](docs/cloud/CLOUD-01-requirements.md) and [CLOUD-02](docs/cloud/CLOUD-02-poc.md). Official pricing/security/offline documentation reviewed; 14 test cases all not_run. Next: isolated local test harness and provider preflight, then owner free sandbox setup if needed. No site change, new service, account or spend. 07/09/10 coordination needed; standalone pilot unchanged.
+
+
+## Workstream 12 — CLOUD-03 reference harness (2026-12-10)
+Isolated branch [experiment/cloud-poc-local](https://github.com/Liyanok/design-academy/tree/experiment/cloud-poc-local/experiments/cloud-poc) at 99a334a82e0842a87c5a41393a4c1b1c3334d632, pinned site baseline 6a8a0eb. Synthetic in-memory model + reproducible Node test script; identical function bodies executed in JS isolate: 11/11 passed (readback verified). Model evidence only; no C01–C14 provider pass, real auth, browser, durable queue, export/migration or cloud tests. Node 22 and Java 21 present in local container; no Firebase CLI/PostgreSQL, DNS to GitHub unavailable. Next prepare actual vendor-specific prototypes and use isolated CI/local execution if possible. No account, billing, site merge, live deploy, learner data or provider selection. No owner action required for reference preparation.
