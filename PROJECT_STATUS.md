@@ -448,3 +448,7 @@ Isolated branch [experiment/cloud-poc-local](https://github.com/Liyanok/design-a
 
 ## Workstream 12 — CLOUD-05 local engine verification (2026-12-10)
 Run 48590503997 at 12689dbe: both jobs success; logs verified 11/11 reference, 6/6 Firestore groups and PostgreSQL P01–P08 assertions completed. Prior run cancelled. Both candidates advance; no hosted C01–C14 passed. [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md) records evidence, limits and owner setup checkpoint for two separate free projects. No billing, private data, provider selection or site change. Hosted execution needs owner projects and secure vendor-specific harness.
+
+
+## Workstream 09 — accessibility and performance (2026-12-10)
+Baseline contextual navigation run 48563113339 verified 67/67 and deploy. Added lazy reader/recovery, accessibility wrapping/forced-colors refinements, focused 3-engine matrix and 200% root text-resize proxy. First expanded Chromium suite 72/72 passed; Firefox scan crashed. Second run 48591687651 measured 3 cold loads per route (1.6Mbps/150ms/4x CPU), performance passed; static main JS gzip-9 187053→137765 bytes (-26.35%), full dist 1010898→1014166 raw. Median home FCP/LCP/ready 1336/2360/1835ms, lesson 1324/2216/2684ms. 71 Chromium plus 2 Firefox +2 WebKit tests passed; isolated matrix failed due to test harness requiring browser.newContext. Fixed in 1e8f75e, CI 48592209411 pending; no candidate deploy yet. TECH-15 documents scope, no field metrics, real device/AT/native zoom independent QA open.
