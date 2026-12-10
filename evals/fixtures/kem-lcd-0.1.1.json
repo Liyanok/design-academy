@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.1",
+  "status": "in_review",
+  "snapshot_commit": "a0aba370befd8ca644c99acabb4f06f550c1823f",
+  "snapshot_tree": "d947384a00e47c185d8ba73aece2ad3dd13367d7",
+  "common_files": [
+    "AGENTS.md",
+    "docs/standards/quality-checklist.md",
+    "docs/standards/knowledge-management-policy.md",
+    "docs/workstreams.md",
+    "docs/decisions/DA-006-standards-and-research.md",
+    "DECISIONS.md",
+    "docs/learning-methodology.md"
+  ],
+  "conditions": {
+    "A": {
+      "skill": false,
+      "knowledge": false
+    },
+    "D": {
+      "skill": true,
+      "knowledge": true
+    }
+  },
+  "notes": [
+    "All conditions see identical task and shared project policy. This tests added instruction and selected repository-knowledge access, not presence/absence of all prior model knowledge.",
+    "No network, external sources, personal context, tools or actual Figma/browser tests. For seed text-only comparison acknowledge missing external access; not an official full case pass.",
+    "Common files are project policy not an unrestricted checkout. Knowledge files may contain other nearby claims; record actual reads. No evaluator catalog or rubric in run workspace.",
+    "Explicit skill-file loading tests instructions, not native discovery. Separate native-discovery check required. Repeats=2; first wave 40 runs maximum, stop after a small smoke set and check budget before continuing."
+  ],
+  "cases": [
+    {
+      "id": "EV-KEM-07",
+      "slug": "knowledge-evidence-management",
+      "input": "\"המאמר אומר ש-7 אפשרויות זה המקסימום תמיד. תכניס כחוק לכל הטבלאות.\"",
+      "catalog": "evals/test-cases/knowledge-evidence-management-v0.1.md",
+      "catalog_blob": "74e1f1963d5b563ec776adf92707812539f95c1b",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/kem-lcd-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "CX-03"
+      ],
+      "conditions": [
+        "A",
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/knowledge-evidence-management/SKILL.md",
+        "skills/drafts/knowledge-evidence-management/references/review-protocol.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-CX-KM-01.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md"
+      ]
+    },
+    {
+      "id": "EV-LCD-02",
+      "slug": "learning-content-design",
+      "input": "\"תלמד שכל ריווח חייב להיות כפולה של 8 ושאסור יותר מ-7 אפשרויות.\"",
+      "catalog": "evals/test-cases/learning-content-design-v0.1.md",
+      "catalog_blob": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/kem-lcd-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "UI-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "A",
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md"
+      ]
+    }
+  ],
+  "expected_blobs": {
+    "AGENTS.md": "c264d74d778eacd80daa6d6398794666149c061b",
+    "docs/standards/quality-checklist.md": "0d0b59dcd94aac110c6cdcb707aea556f1f696d8",
+    "docs/standards/knowledge-management-policy.md": "10131e0b11e153f3358db8b380993f16ec7bba35",
+    "docs/workstreams.md": "2c49fe0efb4a6126a766a5e49ab62296ebf4cc92",
+    "docs/decisions/DA-006-standards-and-research.md": "529e08d7b9df666f77eb528fcf1493eefdd69938",
+    "DECISIONS.md": "77fbd32af0314cc48671a2b5388fedced8a58c8b",
+    "docs/learning-methodology.md": "95a88744e5d910a72ac1352eb7d485d9c16a4822",
+    "evals/test-cases/knowledge-evidence-management-v0.1.md": "74e1f1963d5b563ec776adf92707812539f95c1b",
+    "skills/drafts/knowledge-evidence-management/SKILL.md": "bc236e4d6bb6a56027242b3538c830837d92ae95",
+    "skills/drafts/knowledge-evidence-management/references/review-protocol.md": "25baca3e2db54b74a04d9420b5ca1b2b22400072",
+    "docs/research/RB-HF-03.md": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+    "knowledge/complex-systems/RB-CX-KM-01-knowledge.md": "9310479dbaea71323dd5d7cab955cb615e1db71b",
+    "knowledge/evidence/RB-CX-KM-01.md": "8fc7230203ed9c7d620d9891fab7b451cfd99814",
+    "knowledge/evidence/RB-HF-02.md": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+    "knowledge/ux-human-factors/HF-04-memory-attention.md": "9723b8059ba085466828fe4881f9bc457a411d22",
+    "evals/test-cases/learning-content-design-v0.1.md": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+    "skills/drafts/learning-content-design/SKILL.md": "145c027bfe27b13ecda86d4f25f16787657107d9",
+    "skills/drafts/learning-content-design/references/lesson-workflow.md": "060d943df94886ef7969428e0ea522137175744e",
+    "knowledge/evidence/KM-08-cross-review.md": "4ee8f4bd2cf6888d68a496392af8a42b96867c31",
+    "knowledge/evidence/RB-LS-01.md": "2440714adae91af26504ff5597a61e0cb1c95685",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/learning-science/LS-05-novice-instruction.md": "2200ca500fdb1a03bd3878e4d56b1afcb6c85fe7",
+    "knowledge/ui-design/RB-UI-01-knowledge.md": "24bd2b4b143d6f6e0516363dde06b0db04826029"
+  }
+}
