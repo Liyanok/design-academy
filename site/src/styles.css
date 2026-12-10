@@ -187,3 +187,6 @@ a.learning-action-link{transition-property:box-shadow,transform!important}
 .academy-main [role=dialog]{max-inline-size:calc(100% - 2rem)}
 .academy-main :is(a,button,input,select,textarea,summary):focus-visible{scroll-margin-block:1rem}
 @media(forced-colors:active){:focus-visible{outline:3px solid Highlight!important;outline-offset:3px}.learning-status{border:1px solid CanvasText}.completion-meter progress{forced-color-adjust:auto}}
+
+/* Development catalog: same production components and tokens, no duplicated states. */
+.gallery-samples{display:grid;gap:.75rem;margin-block:1rem;min-inline-size:0}.gallery-lockup{display:grid;place-items:center;padding:1rem;border-radius:var(--radius);min-block-size:90px}.gallery-lockup-light{background:#fafafa}.gallery-lockup-dark{background:#191128}.gallery-samples .learning-notice{margin:0}.gallery-samples .brand-art{min-block-size:100px}@media(min-width:768px){.gallery-samples{grid-template-columns:repeat(2,minmax(0,1fr))}}
