@@ -1,0 +1,101 @@
+name: Technology browser spike
+on:
+  push:
+    branches: [docs/tech-feasibility-2026-12-09]
+    paths: ['.github/workflows/tech-browser-spike.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and test synthetic lesson
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          npx --yes shadcn@4.24.1 init --template vite --base base --rtl --defaults --name demo
+          cd demo
+          npx --yes shadcn@4.24.1 add button dialog radio-group checkbox progress alert --yes
+          npm install -D @playwright/test @axe-core/playwright
+          npx playwright install --with-deps chromium
+          cat > src/App.tsx <<'EOF'
+          import {useState, useEffect} from 'react'
+          import {DirectionProvider} from '@base-ui/react/direction-provider'
+          import {Button} from '@/components/ui/button'
+          import {Dialog,DialogTrigger,DialogContent,DialogTitle,DialogDescription} from '@/components/ui/dialog'
+          import {RadioGroup,RadioGroupItem} from '@/components/ui/radio-group'
+          import {Checkbox} from '@/components/ui/checkbox'
+          import {Progress} from '@/components/ui/progress'
+          import {Alert} from '@/components/ui/alert'
+          export default function App(){
+            const [dark,setDark]=useState(false)
+            const [answer,setAnswer]=useState('a')
+            const [done,setDone]=useState(false)
+            useEffect(()=>{document.documentElement.dir='rtl';document.documentElement.lang='he';document.documentElement.classList.toggle('light',!dark);document.documentElement.classList.toggle('dark',dark)},[dark])
+            return <DirectionProvider direction="rtl"><div className="min-h-screen bg-background text-foreground p-4">
+            <header className="flex flex-wrap items-center justify-between gap-3"><span>Design Academy — הדגמה</span><Button onClick={()=>setDark(!dark)}>שינוי מצב תצוגה</Button></header>
+            <div className="mx-auto mt-6 grid max-w-5xl gap-6 md:grid-cols-[14rem_minmax(0,1fr)]">
+            <nav aria-label="יחידות לימוד" className="rounded-lg border p-4"><a href="#lesson" className="underline">יחידת דוגמה</a></nav>
+            <main id="lesson" className="min-w-0 space-y-5"><h1 className="text-2xl font-bold">עיצוב ממשקים — <bdi>UX / UI</bdi></h1><p>תרגיל דמיוני לבדיקת רכיבי ממשק בלבד.</p>
+            <Progress value={done?100:40} aria-label="התקדמות בדוגמה"/>
+            <RadioGroup aria-label="בחירת תשובה" value={answer} onValueChange={setAnswer}>
+            <div className="flex items-center gap-2"><RadioGroupItem id="a" value="a"/><label htmlFor="a">בדיקת משתמשים</label></div>
+            <div className="flex items-center gap-2"><RadioGroupItem id="b" value="b"/><label htmlFor="b">בחירת צבע</label></div>
+            </RadioGroup><div className="flex items-center gap-2"><Checkbox id="done" checked={done} onCheckedChange={(v)=>setDone(v===true)}/><label htmlFor="done">סיימתי את הדוגמה</label></div>
+            <Alert><p>{done?'השלמה בדיווח עצמי בלבד':'טרם הושלם'}</p></Alert>
+            <Dialog><DialogTrigger render={<Button/>}>פתיחת הסבר</DialogTrigger><DialogContent><DialogTitle>הסבר לתרגיל</DialogTitle><DialogDescription>זהו תוכן דמיוני בלבד.</DialogDescription></DialogContent></Dialog>
+            </main></div></div></DirectionProvider>
+          }
+          EOF
+          cat > playwright.config.ts <<'EOF'
+          import {defineConfig} from '@playwright/test'
+          export default defineConfig({testDir:'./tests',use:{baseURL:'http://127.0.0.1:4173',browserName:'chromium'},webServer:{command:'npm run preview -- --host 127.0.0.1',url:'http://127.0.0.1:4173',reuseExistingServer:false}})
+          EOF
+          mkdir -p tests
+          cat > tests/lesson.spec.ts <<'EOF'
+          import {test,expect} from '@playwright/test'
+          import AxeBuilder from '@axe-core/playwright'
+          test('RTL, theme and reflow',async({page})=>{
+            await page.setViewportSize({width:320,height:800})
+            await page.goto('/')
+            await expect(page.locator('html')).toHaveAttribute('dir','rtl')
+            await expect(page.locator('html')).toHaveAttribute('lang','he')
+            for(const dark of [false,true,false]){
+              if(dark !== await page.locator('html').evaluate(el=>el.classList.contains('dark'))) await page.getByRole('button',{name:'שינוי מצב תצוגה'}).click()
+              await expect(page.locator('html')).toHaveClass(dark?/\bdark\b/:/\blight\b/)
+              expect(await page.locator('html').evaluate(el=>el.classList.contains('dark'))).toBe(dark)
+              expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(320)
+            }
+          })
+          test('keyboard controls and dialog focus',async({page})=>{
+            await page.goto('/')
+            const trigger=page.getByRole('button',{name:'פתיחת הסבר'})
+            await trigger.focus()
+            await page.keyboard.press('Enter')
+            await expect(page.getByRole('dialog',{name:'הסבר לתרגיל'})).toBeVisible()
+            await page.keyboard.press('Escape')
+            await expect(page.getByRole('dialog')).toHaveCount(0)
+            await expect(trigger).toBeFocused()
+            const check=page.getByRole('checkbox',{name:'סיימתי את הדוגמה'})
+            await check.focus()
+            await page.keyboard.press('Space')
+            await expect(check).toBeChecked()
+            await expect(page.getByText('השלמה בדיווח עצמי בלבד')).toBeVisible()
+            await page.getByRole('radio',{name:'בחירת צבע'}).click()
+            await expect(page.getByRole('radio',{name:'בחירת צבע'})).toBeChecked()
+          })
+          test('automated accessibility sample',async({page})=>{
+            await page.goto('/')
+            const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze()
+            console.log(JSON.stringify(result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))))
+            expect(result.violations).toEqual([])
+          })
+          EOF
+          npm run build
+          npx playwright test --reporter=list
+          npm ls --depth=0

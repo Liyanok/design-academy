@@ -1,0 +1,67 @@
+name: Technology spike smoke check
+on:
+  push:
+    branches: [docs/tech-feasibility-2026-12-09]
+    paths: ['.github/workflows/tech-spike.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        library: [shadcn, mantine, antd]
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install and compile synthetic slice
+        env:
+          LIBRARY: ${{ matrix.library }}
+          CI: 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          if [ "$LIBRARY" = shadcn ]; then
+            npx --yes shadcn@latest init --template vite --base base --rtl --defaults --name demo
+            cd demo
+            npx --yes shadcn@latest add button progress alert --yes
+            cat > src/App.tsx <<'EOF'
+          import { Button } from '@/components/ui/button'
+          import { Progress } from '@/components/ui/progress'
+          import { Alert } from '@/components/ui/alert'
+          export default function App(){return <main dir="rtl" lang="he"><h1>תרגיל דמיוני — UX</h1><Progress value={40}/><Alert>דוגמה בלבד</Alert><Button>המשך</Button></main>}
+          EOF
+            npm install
+            npm run build
+          else
+            mkdir demo
+            cd demo
+            npm init -y
+            npm install react react-dom vite
+            printf '<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><div id="root"></div><script type="module" src="/src.jsx"></script></html>' > index.html
+            if [ "$LIBRARY" = mantine ]; then
+              npm install @mantine/core @mantine/hooks
+              cat > src.jsx <<'EOF'
+          import React from 'react'
+          import {createRoot} from 'react-dom/client'
+          import '@mantine/core/styles.css'
+          import {MantineProvider, DirectionProvider, Button, Progress, Alert} from '@mantine/core'
+          createRoot(document.getElementById('root')).render(<DirectionProvider initialDirection="rtl"><MantineProvider><main><h1>תרגיל דמיוני — UX</h1><Progress value={40}/><Alert>דוגמה בלבד</Alert><Button>המשך</Button></main></MantineProvider></DirectionProvider>)
+          EOF
+            else
+              npm install antd
+              cat > src.jsx <<'EOF'
+          import React from 'react'
+          import {createRoot} from 'react-dom/client'
+          import {ConfigProvider, Button, Progress, Alert} from 'antd'
+          createRoot(document.getElementById('root')).render(<ConfigProvider direction="rtl"><main><h1>תרגיל דמיוני — UX</h1><Progress percent={40}/><Alert message="דוגמה בלבד"/><Button>המשך</Button></main></ConfigProvider>)
+          EOF
+            fi
+            npx vite build
+          fi
+          npm ls --depth=0
+          find dist -type f -printf '%p %s bytes\n'
