@@ -1,0 +1,82 @@
+name: Site foundation checks
+on:
+  push:
+    branches: [dev/site-foundation]
+    paths: ['site/**', '.github/workflows/site-foundation.yml']
+concurrency:
+  group: design-academy-development-pages
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Verify release remains blocked
+        run: |
+          if npx vite build --mode release --outDir release-check > release-check.log 2>&1; then
+            cat release-check.log
+            echo 'Release unexpectedly allowed'; exit 1
+          fi
+          cat release-check.log
+          grep -F 'RELEASE_BLOCKED: approved export and release entry not implemented' release-check.log
+          test ! -d release-check
+      - run: npx playwright install --with-deps chromium firefox webkit
+        id: install_browsers
+      - run: npm test
+      - name: Firefox focused accessibility checks
+        if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
+        run: npx playwright test tests/browser-accessibility.spec.ts --browser=firefox --output=test-results/firefox --workers=1
+      - name: Firefox regional diagnostic (not a substitute for full scan)
+        if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
+        run: npx playwright test tests/firefox-diagnostic.spec.ts --browser=firefox --output=test-results/firefox-diagnostic --workers=1
+      - name: WebKit focused accessibility checks
+        if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
+        run: npx playwright test tests/browser-accessibility.spec.ts --browser=webkit --output=test-results/webkit --workers=1
+      - run: node scripts/preview-smoke.mjs
+        if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
+      - name: Cold-cache mobile performance and size budget
+        if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
+        run: node scripts/performance-check.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: foundation-lock-and-build
+          path: |
+            site/package-lock.json
+            site/dist/
+            site/test-results/
+            site/release-check.log
+            site/performance-report.json
+          retention-days: 7
+  deploy-preview:
+    needs: check
+    if: github.ref == 'refs/heads/dev/site-foundation'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check Pages configuration
+        uses: actions/configure-pages@v5
+      - name: Deploy checked development build
+        id: deployment
+        uses: actions/deploy-pages@v4
