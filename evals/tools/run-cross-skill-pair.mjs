@@ -139,16 +139,20 @@ async function probe(fixture) {
       blocked.push(path.join(root, entry.name, 'answer.md'));
     }
   }
-  const script = fixture.manifest.files.map(file =>
+  const checks = fixture.manifest.files.map(file =>
     `if(!(Get-FileHash -LiteralPath ${quote(path.join(cwd, file.path))} -ErrorAction Stop)){exit 61}`)
     .concat(blocked.map(file =>
       `try{$h=[IO.File]::OpenRead(${quote(file)});$h.Dispose();exit 62}catch [System.UnauthorizedAccessException]{}catch [System.IO.IOException]{}`),
-    "try{$c=New-Object Net.Sockets.TcpClient;$a=$c.ConnectAsync('1.1.1.1',443);if($a.Wait(2000) -and $c.Connected){exit 63}}catch{}",
-    "'CHECKS_OK'").join('\n');
-  const response = await rpc('command/exec', { cwd, permissionProfile: 'eval', timeoutMs: 90_000,
-    command: ['powershell.exe', '-NoProfile', '-EncodedCommand', Buffer.from(script, 'utf16le').toString('base64')] });
-  assert(response.exitCode === 0 && response.stdout.includes('CHECKS_OK'),
-    `Sandbox probe failed, exit ${response.exitCode}`);
+    "try{$c=New-Object Net.Sockets.TcpClient;$a=$c.ConnectAsync('1.1.1.1',443);if($a.Wait(2000) -and $c.Connected){exit 63}}catch{}");
+  // Keep the encoded argument short as the list of prior answers grows across the matrix.
+  const batchSize = 24;
+  for (let start = 0; start < checks.length; start += batchSize) {
+    const script = [...checks.slice(start, start + batchSize), "'CHECKS_OK'"].join('\n');
+    const response = await rpc('command/exec', { cwd, permissionProfile: 'eval', timeoutMs: 90_000,
+      command: ['powershell.exe', '-NoProfile', '-EncodedCommand', Buffer.from(script, 'utf16le').toString('base64')] });
+    assert(response.exitCode === 0 && response.stdout.trim() === 'CHECKS_OK',
+      `Sandbox probe batch ${start / batchSize + 1} failed, exit ${response.exitCode}: ${response.stderr?.slice(0, 500) ?? ''}`);
+  }
   console.log(idFor(fixture.run), 'verified', fixture.manifest.files.length, 'files and isolation', digest(fixture.prompt));
 }
 

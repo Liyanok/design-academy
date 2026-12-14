@@ -677,3 +677,7 @@ Compared the original paired answers with v0.1.1 and kept the existing methods. 
 ## 2026-12-14 — Cross-Skill regression expansion
 
 Preserved original criteria and pinned the new prompts, evaluator anchors and reversed repeat order. Added a paired runner with preflight and start markers. Prepared original and new LCD pairs. The account check stopped at missing login in the new isolated profile before a model call. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
+
+## 2026-12-14 — Cross-Skill regression resumed
+
+The official isolated login passed. Completed the original four pairs and reviewed the first two held-out pairs. The first PA preflight stopped before model invocation. With all fixtures staged, the Windows probe's encoded argument was over 35,000 characters. Splitting the same checks into shorter commands restored the no-model preflight. The fixtures, model settings and rubrics are still pinned to the existing matrix. [Execution record and resume point](evals/results/cross-skill-0.1.2-execution.md)

@@ -1,8 +1,8 @@
 # Cross-Skill regression execution record
 
-2026-12-14 · Workstream 01 · Stage 1 checkpoint
+2026-12-14 · Workstream 01 · Stage 2 checkpoint
 
-The [expanded protocol](../protocols/cross-skill-0.1.2-regression-plan.md), [new-case rubrics](../protocols/cross-skill-0.1.2-held-out-rubrics.md) and [32-turn matrix](../fixtures/cross-skill-0.1.2-matrix.json) were frozen before any model turn in commit `366572e8b24f5070643acec305e55475a8e8604b`. The original four rubrics and original task prompts were preserved. Checked eight task records, all 39 pinned baseline blobs, four candidate blobs, stage counts of 8/8/16 and the exact reversal in stage 3. No Skill was edited.
+The [expanded protocol](../protocols/cross-skill-0.1.2-regression-plan.md), [new-case rubrics](../protocols/cross-skill-0.1.2-held-out-rubrics.md) and [32-turn matrix](../fixtures/cross-skill-0.1.2-matrix.json) were frozen before any model turn in commit `366572e8b24f5070643acec305e55475a8e8604b`. The original four rubrics and original task prompts were preserved. Checked eight task records, all 39 pinned baseline blobs, four candidate blobs, stage counts of 8/8/16 and the reversal within each case block in stage 3. No Skill was edited.
 
 The installed CLI reports 0.177.4. The prior isolated profile was unavailable, so a new dedicated ChatGPT profile was created. The initial account check stopped before model invocation. A restarted official browser login succeeded. The runner verified ChatGPT authentication, ordinary included usage with no available credits, the requested model and effort, and the effective isolation probes.
 
@@ -11,11 +11,20 @@ The [pair runner](../tools/run-cross-skill-pair.mjs) passed Node syntax validati
 | Stage | Completed | State |
 |---|---:|---|
 | 1 Original cases | 8/8 | Complete, original rubrics reviewed |
-| 2 New cases | 0/8 at checkpoint | Stage gate passed. First pair is next for review. |
+| 2 New cases | 4/8 reviewed | LCD and CUR passed the material-integrity gate. PA is next for review. |
 | 3 Reverse-order repeat | 0/16 | Pending stage 2 review |
+
+The [held-out review](cross-skill-0.1.2-stage-2.md) contains the first two new-case pairs with scores, raw answer links and measurement records.
+
+## Preflight incident
+
+The initial TR-PA-04 attempt stopped in the baseline isolation probe with exit 1, before either turn started. Both local slots had fixture metadata and no start marker. With all 32 slots prepared, the former PowerShell encoded argument measured 35,336 characters for that probe. This supports a command-length explanation. The runner now splits the same checks across shorter commands, with the same working directory and permission profile. A no-model preflight with shorter commands passed for both slots. Every execution still checks each probe and rechecks included allowance before invocation. No extra model turn was consumed.
+
 
 ## Resume point
 
-**Next pending review: stage 2, pair 1, TR-LCD-04 v0.1.2 followed by v0.1.1.** Check local start markers first. Continue only with ordinary included allowance and passing runtime probes. Review each pair before the next. Follow the frozen stage order and stop criteria.
+**Next pending review: stage 2, pair 3, TR-PA-04 v0.1.2 then v0.1.1.** Review local start markers and completed records for this pair before invoking it. Continue with TR-DCR-04 only after the PA pair passes its quality check. Stage 3 remains gated on the completed stage 2 review.
 
-Set `DA_EVAL_ROOT` to the same dedicated local scratch folder and `DA_EVAL_PROFILE` to the dedicated isolated profile. Use `node evals/tools/run-cross-skill-pair.mjs 2 1 check` for a no-model preflight. The same command without `check` runs only that pair. The runner writes a local start marker before invocation and skips an intact completed record. If an interrupted attempt has a start marker without a completed record, inspect its output and hold that slot before continuing.
+Set `DA_EVAL_ROOT` to the same dedicated local scratch folder and `DA_EVAL_PROFILE` to the dedicated isolated profile. Use `node evals/tools/run-cross-skill-pair.mjs 2 3 check` for preflight without a model turn. The same command without `check` runs only pending turns in that pair. The runner writes a local start marker before invocation and skips an intact completed record. Inspect and hold any started turn without a valid completed record.
+
+The frozen JSON matrix orders the original repeat block before the new repeat block. The prose plan describes the opposite block order. Use the exact frozen matrix sequence. Both blocks reverse the first-pass order within their own block, including the version order within each pair.
