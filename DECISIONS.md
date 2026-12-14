@@ -279,3 +279,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 06 proposal (2026-12-14): [calibration refinement](docs/assessment-calibration-refinement.md) follows actual first human rating round. Proposed simpler anchor descriptions and neutral separate response areas, unchanged objectives, hours, criteria and candidate threshold. Human retest and confirmation pending; P03 not passed; no new approved decision, release or site scope change.
+
+
+- Workstream 06 proposal (2026-12-14): second human calibration completed with full alignment in three synthetic cases. [Scale decision proposal](docs/assessment-calibration-refinement.md): simplify introductory M01-U02 to 0–2 attainment, preserve above-target reasoning in qualitative feedback; alternative retain 0–3 for meaningful diagnostic differentiation. Owner decision pending; no change to active scale, target semantics, hours, objectives or gates. P03 open.
