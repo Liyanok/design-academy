@@ -293,3 +293,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 06 (2026-12-14): independent follow-up revealed remaining duplicate-observation and target-decision discrepancy. Clarified existing distinctness rule and proposed manual decision aid; focused human calibration reopened. No change to owner-approved 0–2 scale, target, time, objectives or gates. [Refinement](docs/assessment-calibration-refinement.md); P03 open, no GO.
+
+
+- Workstream 06 (2026-12-14): aided R03 confirmation aligned 2/2; owner-recommended adjacent evidence and removal of redundant target question incorporated in private mentor guide r1. Proposed reviewer UI/derived conclusion handoff for 07/08/09/10; no site feature approval, no automatic semantic scoring or change to target/scale/gates. Human scoring calibration complete in bounded aided scope; P03 open for target-device/coordination/QA. [Refinement](docs/assessment-calibration-refinement.md).
