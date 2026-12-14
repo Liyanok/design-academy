@@ -35,3 +35,7 @@ Actual Chromium/Playwright local render on HTML bytes read from the two private 
 
 ## 2026-12-14 — R03 first human calibration round
 All eight synthetic cases rated in chat; compared to pre-existing private anchors only after completion. Differences in level boundaries, handling incomplete evidence and distinction between observation/proposal/fabrication identified; mentor requested clearer rubric and three separate answer areas. [Refinement proposal](../assessment-calibration-refinement.md) records sanitized findings and revised anchor wording/response layout, not individual scores or live keys. P03 remains open pending independent fresh-case retest and mentor confirmation. No change to rubric authority, 300 minutes, O/R IDs, gates or release. 05/04/10 coordinate and retest any adopted format on both private variants.
+
+
+## 2026-12-14 — R03 second human calibration
+Fresh three-case independent retest completed against pre-existing private anchors: all criterion decisions and flags aligned in this small synthetic sample, including unavailable evidence. Mentor found clearer wording but questioned utility of level 3. [Scale decision proposal](../assessment-calibration-refinement.md) recommends 0–2 attainment for introductory pilot, above-target reasoning as qualitative feedback; pending owner decision, no change to active scale. Final private layout and scoring materials not yet revised/retested. P03 open; no learner result, reliability claim or other gate closure.
