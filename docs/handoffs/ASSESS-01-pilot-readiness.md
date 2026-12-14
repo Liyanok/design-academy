@@ -47,3 +47,5 @@ Owner approved 0–2 for M01-U02; [assessment v0.4](../assessment-pilot.md) supe
 
 ## 2026-12-14 — final focused mentor check
 One fresh synthetic case rated using v0.4: all criterion and flag decisions aligned, scale reported clearer. Overall local target decision differed because required evidence was incomplete. Existing all-core/three-pair/completeness/S4/flag rule clarified in [assessment](../assessment-pilot.md) and [calibration](../assessment-calibration-refinement.md). Focused mentor confirmation of target decision remains pending, not another full scoring calibration. Propose visible human decision checklist, not automatic grade or new scope. P03 remains open with target-device and 05/04/10 coordination checks. No real learner outcome, gate closure, reliability claim or GO.
+
+Mentor explicitly acknowledged the target-decision error after clarification on 2026-12-14. Human calibration complete in the bounded scope; no independent blind retest of the corrected target decision. Remaining P03 checks: target-device local opening/export and coordination with 05/04/10, empirical difficulty equivalence unverified. No GO or gate closure.
