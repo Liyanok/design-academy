@@ -41,3 +41,7 @@ C. Cloud and AI validation: isolated experiments advance under existing scope; n
 
 ## 4. Coordination contract
 Report DEP ID, owner, exact artifact/commit, status (ready/blocked/in_review/not_checked), remaining evidence and receiving workstream. A reported handoff is not automatic execution in another chat. Keep QA finding IDs and LEARN-01 gates canonical; DEP IDs are references only. The mentor/owner remains responsible for human calibration and approvals; preparation can be delegated, not the actual human judgment. Prefer pilot-critical resolution and targeted maintenance over more general research or feature expansion. This is a dependency map, not a weekly plan, risk register or new pilot protocol.
+
+
+## Execution follow-up
+[PILOT-READY-01](pilot-readiness-plan.md) translates DEP01–05 and DEP11 into a concrete pilot-readiness action plan. No change to dependencies or gates.

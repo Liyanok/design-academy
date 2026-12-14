@@ -27,6 +27,9 @@ Standalone pilot preparation and validation; public development preview and isol
 ## Dependencies
 [DEP-01 — dependency and blocker map](docs/dependencies.md) separates standalone pilot, website and isolated cloud/Skill validation tracks. It maps 11 dependency relationships and all 13 workstreams; no new gate or change of approval.
 
+## Pilot preparation plan
+[PILOT-READY-01](docs/pilot-readiness-plan.md) maps the six existing gates to owner actions, required evidence, parallel preparation, human calibration and GO/NO-GO. Frozen candidate 0.2 blob verified; no gate passed or run permission granted.
+
 ## Readiness (existing LEARN-01 gates)
 - P01: in_review; exact candidate review by 01 and 03 recommends scoped use, not joint approval. Confirm rights, access, original assets and human sample.
 - P02: frozen candidate delivered and structural assessment alignment recorded; integrated acceptance not yet independently verified.
