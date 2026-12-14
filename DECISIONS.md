@@ -273,3 +273,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 06 (2026-12-14): owner authorizes autonomous continuation within previously approved decisions, with explicit stops for material new decisions/scope/budget, inaccessible account/device action, required human review or real blocker. [ASSESS-01 R02/R03 recheck](docs/handoffs/ASSESS-01-pilot-readiness.md) records current candidate 0.3 alignment and bounded actual private browser tests. Human calibration required; P03 not passed, no new rubric threshold, content approval, release or GO decision. Existing D15/D23/P01–P06 unchanged.
+
+
+- Workstream 03 (2026-12-14): owner authorized independent maintenance within existing approved scope. [R01](docs/handoffs/R01-pilot-source-recommendation.md) and [RB-SYNC-02](sources/reviews/RB-SYNC-02.md) preserve scoped recommendations, reconcile source IDs and no claim/approval promotion. P01 remains in_review.

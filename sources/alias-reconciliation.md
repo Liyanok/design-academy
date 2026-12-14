@@ -52,3 +52,18 @@ Snapshot parent 5532de31db6eb7bd1451db94800d3da5a4128fb0. Mapping preserves work
 ## Notes
 - PD2-S01 includes existing R152 (modal) plus new disclosure record; its original R023 umbrella remains unchanged. PD2-S03 reuses R179. PD2-S10 and PD2-S12 are composite sources, not duplicate evidence. HF3-S09 and R238 are related Microsoft HAX guidance, not independent studies. HF3-S01 repository DOI and publisher DOI identify one work; PD1-S04/05 and UI1-S01 author-hosted PDFs identify same works as DOIs, not additional records. No replacement of original source/claim files. 01 should use mapping for subsequent claim revisions, checking exact section and preserving original alias provenance.
 - Fitts-related new records R292, R293 are 03 additions, not aliases. No assertion of comprehensive HF coverage.
+
+
+## Supplement — 2026-12-14
+| Local alias | Canonical R ID | Original review |
+|---|---|---|
+| CX-KM1-S01 | R294 | [RB-CX-KM-01](reviews/RB-CX-KM-01.md) |
+| CX-KM1-S02 | R295 | [RB-CX-KM-01](reviews/RB-CX-KM-01.md) |
+| CX-KM1-S03 | R296 | [RB-CX-KM-01](reviews/RB-CX-KM-01.md) |
+| CX-KM2-S01 | R297 | [RB-CX-KM-02](reviews/RB-CX-KM-02.md) |
+| CX-KM2-S02 | R298 | [RB-CX-KM-02](reviews/RB-CX-KM-02.md) |
+| CX-KM2-S03 | R299 | [RB-CX-KM-02](reviews/RB-CX-KM-02.md) |
+| AX-KM1-S01 | R300 | [RB-AX-KM-01](reviews/RB-AX-KM-01.md) |
+| CW-KM1-S01 | R301 | [RB-CW-KM-01](reviews/RB-CW-KM-01.md) |
+
+R080 2003 DOI 10.1207/S15327590IJHC1501_14: [author bibliography](https://mortenhertzum.dk/publ.html) identifies corrected-typesetting reprint of 2001 original, not independent evidence.

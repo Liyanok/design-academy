@@ -1,7 +1,7 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.19'
-date: '2026-12-09'
+version: '0.20'
+date: '2026-12-14'
 status: approved_inventory
 knowledge_map: DA-004 v0.2 approved
 note: Approved inventory structure, not approved individual sources or claims. Screened includes partial/abstract reviews; review_depth preserves actual extent. Missing metadata is explicitly unknown; reuse rights are separate.
@@ -426,7 +426,7 @@ sources:
   license: "CC BY 4.0 notice on framework work; scope_check_before_asset_reuse"
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: framework_process_and_principles; not_full_site
+  review_depth: "Process and principles; 2026-12-14 slash request challenge, no-slash official page readable; indexed text corroborates nonlinear process; no full-site review"
   priority: P0
   language: en
   level: beginner
@@ -2070,7 +2070,7 @@ sources:
   - UR-10
   - UR-09
   scope: "מקור מסייג בנוגע לשונות בין מעריכים"
-  limitations: "תקציר בלבד; לא נבדקו שיטות ומדדים; קיימת גם גרסת פרסום 2003, לא ראיה עצמאית"
+  limitations: "2003 DOI 10.1207/S15327590IJHC1501_14 is corrected-typesetting reprint of 2001 original per https://mortenhertzum.dk/publ.html, checked 2026-12-14; same evidence; abstract/metadata only, methods not appraised."
   access: "public_abstract"
   license: "reuse_not_cleared"
   review_status: screened
@@ -4118,11 +4118,11 @@ sources:
   - UR-09
   scope: "אפקטיביות, יעילות ושביעות רצון; דוגמאות מדידה, לא אימות תקן מלא"
   limitations: מקור מקצועי או לימודי; אין אומדן סיבתי ישיר להכשרה או אימות תקן מלא
-  access: public_html_sections
+  access: "public_html_sections; current retry readable; target network unverified"
   license: "link_only; reuse_not_cleared"
   review_status: screened
   review_date: '2026-12-08'
-  review_depth: "selected_relevant_sections; prior_registry_status=section_reviewed; normalized_to_DA-006_2026-12-09"
+  review_depth: "Description 126–131 readable after trailing slash redirect on 2026-12-14; earlier intermittent failure retained; no full standard verification"
   priority: P0
   language: en
   level: beginner
@@ -7259,6 +7259,197 @@ sources:
   published: "1954"
   approval_status: in_review
   review_due: '2027-06-09'
+- id: R294
+  parent_source: null
+  title: "Database design basics"
+  author: "Microsoft Support"
+  url: https://support.microsoft.com/en-us/access/database-design-basics
+  evidence_type: tool_documentation
+  knowledge_ids:
+  - CX-02
+  scope: "Reconciled CX-KM1-S01 — Database design basics"
+  limitations: "Access-specific example, not mandated database schema or paid tool."
+  access: "public_html_sections"
+  license: "link_only; reuse_not_cleared"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "188–205; relational many-to-many example"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_not_checked"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R295
+  parent_source: null
+  title: "Structuring forms"
+  author: "GOV.UK Service Manual"
+  url: https://www.gov.uk/service-manual/design/form-structure
+  evidence_type: practice_guide
+  knowledge_ids:
+  - CX-05
+  - CW-03
+  scope: "Reconciled CX-KM1-S02 — Structuring forms"
+  limitations: "Transaction guidance, not universal wizard rule."
+  access: "public_html_sections"
+  license: "OGL general notice; verify exceptions before reuse"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "103–129; one thing per page and exception for repeat users"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_candidate
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_not_checked"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R296
+  parent_source: null
+  title: "Recover from validation errors"
+  author: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk/patterns/validation/
+  evidence_type: design_system_documentation
+  knowledge_ids:
+  - CX-05
+  - CW-04
+  - PD-09
+  scope: "Reconciled CX-KM1-S03 — Recover from validation errors"
+  limitations: "Contextual pattern; privacy-safe retention and research-based timing exceptions."
+  access: "public_html_sections"
+  license: "link_only; asset-specific rights pending"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "88–110; error recovery and timing"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_candidate
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_not_checked"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R297
+  parent_source: null
+  title: "Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system"
+  author: "Jessica S. Ancker et al."
+  url: https://link.springer.com/article/10.1186/s12911-017-0430-8
+  evidence_type: peer_reviewed_observational_study
+  knowledge_ids:
+  - CX-12
+  scope: "Reconciled CX-KM2-S01 — Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system"
+  limitations: "112 primary-care clinicians, retrospective cohort; association not causality, no universal alert limit."
+  access: "public_html_sections"
+  license: "CC BY 4.0 article notice; attribution and specific asset/AI scope pending"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "abstract 50–63 and rights 347–363; DOI 10.1186/s12911-017-0430-8"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2017-04-10"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R298
+  parent_source: null
+  title: "The effects of cues on task interruption recovery in a concurrent multitasking environment"
+  author: "Yueyuan Chen et al."
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12271330/
+  evidence_type: peer_reviewed_experiment
+  knowledge_ids:
+  - CX-12
+  scope: "Reconciled CX-KM2-S02 — The effects of cues on task interruption recovery in a concurrent multitasking environment"
+  limitations: "Small simulated task study per 01; current body retry failed; no full appraisal or generalization."
+  access: "public_metadata_observed; prior_selected_html_sections; body_retry_challenged"
+  license: "link_only; license not reverified"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "PMC title/date/DOI 10.1038/s41598-025-09358-4; 01 prior sections 177–181,252–256,439–443"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2025-07-17"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R299
+  parent_source: null
+  title: "Contextual cues aid recovery from interruption: the role of associative activation"
+  author: "Helen M. Hodgetts and Dylan M. Jones"
+  url: https://pubmed.ncbi.nlm.nih.gov/16938050/
+  evidence_type: peer_reviewed_experiment
+  knowledge_ids:
+  - CX-12
+  scope: "Reconciled CX-KM2-S03 — Contextual cues aid recovery from interruption: the role of associative activation"
+  limitations: "Tower of London tasks; abstract only, contextual source, no standalone claim."
+  access: "public_abstract"
+  license: "APA copyright notice; link only"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "PubMed 218–246; DOI 10.1037/0278-7393.32.5.1120"
+  priority: P1
+  language: en
+  level: advanced
+  learner_use: mentor_reference
+  ai_use: metadata_and_link_only_pending_rights
+  published: "2006-09"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R300
+  parent_source: null
+  title: "Complex Images"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/tutorials/images/complex/
+  evidence_type: implementation_guide
+  knowledge_ids:
+  - AX-06
+  - AX-11
+  - CX-08
+  scope: "Reconciled AX-KM1-S01 — Complex Images"
+  limitations: "Static complex image guidance, not interactive chart or WCAG conformance audit."
+  access: "public_html_sections"
+  license: "link_only; document-specific reuse pending"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "87–103; essential information and long descriptions"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_candidate
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_not_checked"
+  approval_status: in_review
+  review_due: '2027-03-14'
+- id: R301
+  parent_source: null
+  title: "Understanding SC 3.3.2: Labels or Instructions"
+  author: "W3C WAI"
+  url: https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html
+  evidence_type: informative_standard_guidance
+  knowledge_ids:
+  - CW-03
+  - AX-05
+  - AX-07
+  scope: "Reconciled CW-KM1-S01 — Understanding SC 3.3.2: Labels or Instructions"
+  limitations: "Informative; R022 normative, not accessible-name or full conformance proof."
+  access: "public_html_sections"
+  license: "link_only; document-specific reuse pending"
+  review_status: screened
+  review_date: '2026-12-14'
+  review_depth: "21–37; Level A and intent"
+  priority: P1
+  language: en
+  level: intermediate
+  learner_use: recommended_candidate
+  ai_use: metadata_and_link_only_pending_rights
+  published: "unknown_not_checked"
+  approval_status: in_review
+  review_due: '2027-03-14'
 external_workflow_candidates:
 - id: E01
   parent_source: S18
@@ -7697,6 +7888,7 @@ coverage:
   - R275
   - R276
   - R277
+  - R296
   status: initial_match_not_full_coverage
 - knowledge_id: PD-10
   title: תעדוף ו-MVP
@@ -7950,6 +8142,7 @@ coverage:
   source_ids:
   - R122
   - R132
+  - R294
   status: initial_match_not_full_coverage
 - knowledge_id: CX-03
   title: טבלאות עתירות מידע
@@ -7977,6 +8170,8 @@ coverage:
   - R125
   - R126
   - R132
+  - R295
+  - R296
   status: initial_match_not_full_coverage
 - knowledge_id: CX-06
   title: פעולות על רשומות
@@ -8001,6 +8196,7 @@ coverage:
   - R129
   - R130
   - R252
+  - R300
   status: initial_match_not_full_coverage
 - knowledge_id: CX-09
   title: Workflows ותהליכי סטטוס
@@ -8033,6 +8229,9 @@ coverage:
   - R117
   - R131
   - R177
+  - R297
+  - R298
+  - R299
   status: initial_match_not_full_coverage
 - knowledge_id: AX-01
   title: יסודות הכלה
@@ -8084,6 +8283,7 @@ coverage:
   - R181
   - R195
   - R274
+  - R301
   status: initial_match_not_full_coverage
 - knowledge_id: AX-06
   title: תוכן ומדיה
@@ -8091,6 +8291,7 @@ coverage:
   - R022
   - R155
   - R156
+  - R300
   status: initial_match_not_full_coverage
 - knowledge_id: AX-07
   title: נגישות קוגניטיבית
@@ -8099,6 +8300,7 @@ coverage:
   - R157
   - R172
   - R173
+  - R301
   status: initial_match_not_full_coverage
 - knowledge_id: AX-08
   title: RTL וטקסט דו-כיווני
@@ -8137,6 +8339,7 @@ coverage:
   - R154
   - R157
   - R200
+  - R300
   status: initial_match_not_full_coverage
 - knowledge_id: CW-01
   title: יסודות כתיבה
@@ -8170,6 +8373,8 @@ coverage:
   - R030
   - R044
   - R181
+  - R295
+  - R301
   status: initial_match_not_full_coverage
 - knowledge_id: CW-04
   title: משוב ומצבי מערכת
@@ -8184,6 +8389,7 @@ coverage:
   - R237
   - R276
   - R277
+  - R296
   status: initial_match_not_full_coverage
 - knowledge_id: CW-05
   title: פעולות רגישות

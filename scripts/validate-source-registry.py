@@ -76,7 +76,7 @@ def check():
                 errors.append(f"normalized duplicate {label}: {value}")
     aliases = (ROOT / "sources/alias-reconciliation.md").read_text(encoding="utf-8")
     for line in aliases.splitlines():
-        if re.match(r"^\| (?:HF3|UR2|PD1|PD2|UI1|LS)-S\d+", line):
+        if re.match(r"^\| (?:HF3|UR2|PD1|PD2|UI1|LS|CX-KM[12]|AX-KM1|CW-KM1)-S\d+", line):
             refs = re.findall(r"R\d+", line.split("|")[2])
             if not refs or any(r not in known for r in refs):
                 errors.append(f"unresolved alias: {line}")

@@ -1,12 +1,12 @@
 # Design Academy — Source Registry
-DA-005 | v0.19 | 2026-12-09 | current derived index, not claim approval
+DA-005 | v0.20 | 2026-12-14 | current derived index, not claim approval
 
 מקור אמת: [registry.yaml](registry.yaml). תצוגה זו משקפת את תמונת המצב בעת ה-commit. כל פרטי עומק סקירה, רישיונות, שימושי AI, גישה והגבלות נמצאים ברשומת המקור הקנונית. [היסטוריית תצוגה לפני QA](https://github.com/Liyanok/design-academy/blob/526da83f401cce470ff9fba74c55d55bae79bb04/sources/registry.md) · [מיפוי מזהים זמניים](alias-reconciliation.md) · [דוח QA](reviews/RB-QA-01.md).
 
 ## סטטוס
-- 293 רשומות, 97/97 אשכולות וחתכים עם שיוך ראשוני; לא כיסוי מלא ברמת תת-נושא.
-- 286 screened (כולל סקירת סעיפים/תקצירים), 7 full_text_reviewed. קריאה אינה אישור.
-- 90 draft, 203 in_review, 0 approved. אין אישור אוטומטי להפצה, תרגום או מאגר AI.
+- 301 רשומות, 97/97 אשכולות וחתכים עם שיוך ראשוני; לא כיסוי מלא ברמת תת-נושא.
+- 294 screened (כולל סקירת סעיפים/תקצירים), 7 full_text_reviewed. קריאה אינה אישור.
+- 90 draft, 211 in_review, 0 approved. אין אישור אוטומטי להפצה, תרגום או מאגר AI.
 - 53 רשומות עם license: not_checked; גם בשאר הרשומות יש לבדוק זכויות לפי שימוש. תאריך review_due הוא מועד תחזוקה מתוכנן, לא בדיקה שבוצעה.
 - P0: יסודות ותשתית; P1: לפני שימוש בנושא; P2: משלים. Unknown/not_assessed הוא פער, לא ערך מאומת.
 - מקורות באנגלית נבחרים לפי איכות; חומרי הלימוד בעברית עם מינוח באנגלית. Figma בתשלום זמין במסגרת מושב קיים שאושר ללומד; מסלול Starter חלופה, לא מגבלה להכשרה הנוכחית. אין רכישות חדשות ללא אישור.
@@ -308,6 +308,15 @@ DA-005 | v0.19 | 2026-12-09 | current derived index, not claim approval
 | R292 | [Fitts' Law as a Research and Design Tool in Human-Computer Interaction](https://www.yorku.ca/mack/hci1992.html) | I. Scott MacKenzie | P1 | HF-08, AX-04 | screened | in_review | en | 2027-06-09 |
 | R293 | [The information capacity of the human motor system in controlling the amplitude of movement](https://doi.org/10.1037/h0055392) | Paul M. Fitts | P1 | HF-08, AX-04 | screened | in_review | en | 2027-06-09 |
 
+| R294 | [Database design basics](https://support.microsoft.com/en-us/access/database-design-basics) | Microsoft Support | P1 | CX-02 | screened | in_review | en | 2027-03-14 |
+| R295 | [Structuring forms](https://www.gov.uk/service-manual/design/form-structure) | GOV.UK Service Manual | P1 | CX-05, CW-03 | screened | in_review | en | 2027-03-14 |
+| R296 | [Recover from validation errors](https://design-system.service.gov.uk/patterns/validation/) | GOV.UK Design System | P1 | CX-05, CW-04, PD-09 | screened | in_review | en | 2027-03-14 |
+| R297 | [Effects of workload, work complexity, and repeated alerts on alert fatigue in a clinical decision support system](https://link.springer.com/article/10.1186/s12911-017-0430-8) | Jessica S. Ancker et al. | P1 | CX-12 | screened | in_review | en | 2027-03-14 |
+| R298 | [The effects of cues on task interruption recovery in a concurrent multitasking environment](https://pmc.ncbi.nlm.nih.gov/articles/PMC12271330/) | Yueyuan Chen et al. | P1 | CX-12 | screened | in_review | en | 2027-03-14 |
+| R299 | [Contextual cues aid recovery from interruption: the role of associative activation](https://pubmed.ncbi.nlm.nih.gov/16938050/) | Helen M. Hodgetts and Dylan M. Jones | P1 | CX-12 | screened | in_review | en | 2027-03-14 |
+| R300 | [Complex Images](https://www.w3.org/WAI/tutorials/images/complex/) | W3C WAI | P1 | AX-06, AX-11, CX-08 | screened | in_review | en | 2027-03-14 |
+| R301 | [Understanding SC 3.3.2: Labels or Instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html) | W3C WAI | P1 | CW-03, AX-05, AX-07 | screened | in_review | en | 2027-03-14 |
+
 ## כיסוי לפי אשכול
 | אשכול | כמות רשומות | מקור |
 |---|---:|---|
@@ -340,7 +349,7 @@ DA-005 | v0.19 | 2026-12-09 | current derived index, not claim approval
 | PD-06 — רעיונאות וחלופות | 8 | R012, R136, R137, R146, R147, R225, R227, R272 |
 | PD-07 — Wireframes ופרוטוטייפ | 12 | R010, R146, R147, R217, R218, R233, R234, R235, R241, R242, R272, R273 |
 | PD-08 — דפוסי אינטראקציה | 7 | R016, R044, R237, R238, R254, R274, R275 |
-| PD-09 — מצבי מערכת | 12 | R004, R030, R174, R177, R178, R179, R237, R250, R251, R275, R276, R277 |
+| PD-09 — מצבי מערכת | 13 | R004, R030, R174, R177, R178, R179, R237, R250, R251, R275, R276, R277, R296 |
 | PD-10 — תעדוף ו-MVP | 6 | R051, R136, R137, R147, R278, R279 |
 | PD-11 — מדדי מוצר ואיטרציה | 7 | R014, R047, R263, R264, R265, R280, R281 |
 | PD-12 — שיתוף פעולה ומסירה | 10 | R002, R050, R208, R219, R220, R245, R282, R283, R284, R285 |
@@ -359,32 +368,32 @@ DA-005 | v0.19 | 2026-12-09 | current derived index, not claim approval
 | UI-12 — ביקורת UI ואיכות | 13 | R011, R102, R105, R106, R107, R196, R198, R199, R200, R201, R232, R233, R235 |
 | UI-13 — Design Systems מתקדמים | 20 | R052, R188, R189, R190, R191, R192, R193, R196, R197, R198, R199, R200, R201, R202, R203, R214, R216, R220, R221, R223 |
 | CX-01 — הבנת סביבת עבודה | 7 | R016, R017, R117, R132, R139, R176, R187 |
-| CX-02 — מודל נתונים למעצבים | 2 | R122, R132 |
+| CX-02 — מודל נתונים למעצבים | 3 | R122, R132, R294 |
 | CX-03 — טבלאות עתירות מידע | 6 | R018, R020, R118, R120, R132, R151 |
 | CX-04 — חיפוש וסינון | 3 | R020, R119, R179 |
-| CX-05 — טפסים ותהליכים מורכבים | 6 | R021, R044, R121, R125, R126, R132 |
+| CX-05 — טפסים ותהליכים מורכבים | 8 | R021, R044, R121, R125, R126, R132, R295, R296 |
 | CX-06 — פעולות על רשומות | 5 | R018, R020, R118, R120, R121 |
 | CX-07 — תפקידים והרשאות | 2 | R123, R124 |
-| CX-08 — Dashboards וויזואליזציה | 5 | R014, R019, R129, R130, R252 |
+| CX-08 — Dashboards וויזואליזציה | 6 | R014, R019, R129, R130, R252, R300 |
 | CX-09 — Workflows ותהליכי סטטוס | 4 | R121, R125, R127, R132 |
 | CX-10 — התאמה למשתמשים מנוסים | 4 | R016, R117, R118, R131 |
 | CX-11 — זמן אמת ועבודה משותפת | 3 | R121, R128, R131 |
-| CX-12 — תכנון תפעולי מתקדם | 5 | R016, R017, R117, R131, R177 |
+| CX-12 — תכנון תפעולי מתקדם | 8 | R016, R017, R117, R131, R177, R297, R298, R299 |
 | AX-01 — יסודות הכלה | 4 | R022, R038, R148, R149 |
 | AX-02 — WCAG | 5 | R022, R148, R149, R161, R162 |
 | AX-03 — נגישות חזותית | 6 | R022, R111, R112, R113, R288, R290 |
 | AX-04 — קלט וניווט | 7 | R022, R023, R151, R152, R289, R292, R293 |
-| AX-05 — סמנטיקה וטכנולוגיות מסייעות | 9 | R022, R023, R150, R151, R152, R174, R181, R195, R274 |
-| AX-06 — תוכן ומדיה | 3 | R022, R155, R156 |
-| AX-07 — נגישות קוגניטיבית | 4 | R022, R157, R172, R173 |
+| AX-05 — סמנטיקה וטכנולוגיות מסייעות | 10 | R022, R023, R150, R151, R152, R174, R181, R195, R274, R301 |
+| AX-06 — תוכן ומדיה | 4 | R022, R155, R156, R300 |
+| AX-07 — נגישות קוגניטיבית | 5 | R022, R157, R172, R173, R301 |
 | AX-08 — RTL וטקסט דו-כיווני | 6 | R025, R026, R108, R158, R159, R160 |
 | AX-09 — לוקליזציה | 2 | R158, R159 |
 | AX-10 — בדיקות נגישות | 6 | R024, R149, R153, R154, R162, R200 |
-| AX-11 — נגישות מתקדמת | 8 | R022, R023, R150, R151, R152, R154, R157, R200 |
+| AX-11 — נגישות מתקדמת | 9 | R022, R023, R150, R151, R152, R154, R157, R200, R300 |
 | CW-01 — יסודות כתיבה | 9 | R027, R028, R029, R175, R182, R183, R187, R231, R241 |
 | CW-02 — מינוח ושמות | 7 | R029, R175, R176, R178, R180, R181, R182 |
-| CW-03 — טפסים והנחיות | 5 | R021, R028, R030, R044, R181 |
-| CW-04 — משוב ומצבי מערכת | 10 | R028, R030, R175, R176, R177, R178, R179, R237, R276, R277 |
+| CW-03 — טפסים והנחיות | 7 | R021, R028, R030, R044, R181, R295, R301 |
+| CW-04 — משוב ומצבי מערכת | 11 | R028, R030, R175, R176, R177, R178, R179, R237, R276, R277, R296 |
 | CW-05 — פעולות רגישות | 5 | R177, R179, R180, R251, R275 |
 | CW-06 — Voice & Tone | 7 | R027, R029, R175, R176, R177, R186, R187 |
 | CW-07 — כתיבה בעברית | 5 | R026, R027, R028, R186, R187 |
