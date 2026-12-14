@@ -261,3 +261,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 (2026-12-10). Owner authorized four CUR and PA v0.1.1 runs on a separate branch with pinned rubric and inputs. The preliminary results introduce no curricular decision or assessment threshold. [EV-CUR-03 and EV-PA-03 results](evals/results/cur-pa-0.1.1-windows.md)
 
 - Workstream 01 (2026-12-14). Owner authorized the final four seed runs on a separate branch under the existing controls. The initial seven-Skill evidence is available for review. Proposed improvements remain pending. [Seven-Skill initial summary](evals/results/seven-skills-initial-summary.md)
+
+- Workstream 01 (2026-12-14). Owner requested four v0.1.2 candidates and static review on a separate branch. Candidate adoption and behavioral validation remain pending. [Cross-Skill 0.1.2 static review](evals/results/cross-skill-0.1.2-static-review.md)

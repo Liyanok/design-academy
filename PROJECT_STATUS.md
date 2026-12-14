@@ -420,3 +420,7 @@ Four first-pair runs completed. Both CUR answers proposed practical diagnostics.
 ## Stage 18.4 — Initial seven-Skill evaluation (2026-12-14)
 
 The UIDS and DCR pairs complete coverage of the seven seed cases. UIDS D1 met the preliminary written anchors. Both DCR answers omitted severity and ownership. Independent review, broader behavioral testing, native discovery and Gate C remain open. [Seven-Skill initial summary](evals/results/seven-skills-initial-summary.md)
+
+## Workstream 01 — Four Skill candidates v0.1.2 (2026-12-14)
+
+LCD, CUR, PA and DCR have targeted output and self-review changes on a separate candidate branch. Static checks passed. Regression execution, human review and Gate C remain open. [Cross-Skill 0.1.2 static review](evals/results/cross-skill-0.1.2-static-review.md)

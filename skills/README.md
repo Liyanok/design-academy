@@ -6,10 +6,12 @@ Seven approved conceptual Skills. Candidate files in `skills/drafts/<name>/SKILL
 | Knowledge & Evidence Management | [SKILL.md](drafts/knowledge-evidence-management/SKILL.md) | v0.1.1 in_review |
 | UX & Product Design | [SKILL.md](drafts/ux-product-design/SKILL.md) | v0.1.1 in_review |
 | UI & Design Systems | [SKILL.md](drafts/ui-design-systems/SKILL.md) | v0.1.1 in_review |
-| Design & Content Review | [SKILL.md](drafts/design-content-review/SKILL.md) | v0.1.1 in_review |
-| Curriculum Design | [SKILL.md](drafts/curriculum-design/SKILL.md) | v0.1.1 in_review |
-| Learning Content Design | [SKILL.md](drafts/learning-content-design/SKILL.md) | v0.1.1 in_review |
-| Practice & Assessment | [SKILL.md](drafts/practice-assessment/SKILL.md) | v0.1.1 in_review |
+| Design & Content Review | [SKILL.md](drafts/design-content-review/SKILL.md) | v0.1.2 candidate, in_review |
+| Curriculum Design | [SKILL.md](drafts/curriculum-design/SKILL.md) | v0.1.2 candidate, in_review |
+| Learning Content Design | [SKILL.md](drafts/learning-content-design/SKILL.md) | v0.1.2 candidate, in_review |
+| Practice & Assessment | [SKILL.md](drafts/practice-assessment/SKILL.md) | v0.1.2 candidate, in_review |
+
+[Cross-Skill candidate review](../evals/results/cross-skill-0.1.2-static-review.md) and [regression plan](../evals/protocols/cross-skill-0.1.2-regression-plan.md).
 [Knowledge index](../knowledge/index/README.md) · [Architecture](../docs/knowledge-architecture.md) · [Quality gates](../docs/standards/quality-checklist.md) · [KEM candidate Evals](../evals/test-cases/knowledge-evidence-management-v0.1.md) (not run).
 
 [UXP candidate Evals](../evals/test-cases/ux-product-design-v0.1.md) (not run).

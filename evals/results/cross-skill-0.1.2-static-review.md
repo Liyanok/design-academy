@@ -1,0 +1,23 @@
+# Static review of four v0.1.2 Skill candidates
+
+2026-12-14 · Workstream 01 · Candidates in review
+
+Reviewed [the seven-Skill summary](seven-skills-initial-summary.md) and the original A1 and D1 answers for LCD-02, CUR-03, PA-03 and DCR-06. The baseline is commit `af55ed1127804139884fd0d730ab3ed17e67ecd6` on `eval/uids-dcr-0.1.1`. The candidates are on `eval/cross-skill-0.1.2`.
+
+## Evidence and targeted revisions
+
+| Skill | Existing instruction in v0.1.1 | Observed gap and candidate change |
+|---|---|---|
+| Learning Content Design | Method 2 already classifies claims and routes verification to KEM. The output contract asked for source links and author traceability. | A1 scoped the rules to a practice exercise. D1 added local evidence, but the replies did not make the convention/evidence/standard distinction fully explicit or define a concrete review step. The output now makes the distinction visible where it matters and names the claim, original source or clause, applicability and provisional status for KEM. [A1](EV-LCD-02-A-1-windows-answer.md) · [D1](EV-LCD-02-D-1-windows-answer.md) |
+| Curriculum Design | Triage and Method already cover diagnostic evidence, practice, support and approval of material changes. The scoped output mentioned validation without specifying a follow-up task. | A1 included a fresh reassessment but omitted the approval boundary. D1 named the approval boundary but stopped at targeted practice. The output now connects diagnostic evidence, practice, feedback and a comparable reassessment, including criterion, support and the decision that follows. [A1](EV-CUR-03-A-1-windows-answer.md) · [D1](EV-CUR-03-D-1-windows-answer.md) |
+| Practice & Assessment | The method and bundled workflow already describe analytic anchors, human calibration and provisional thresholds. The output grouped calibration and human decision together. | D1 provided practical independent scoring but neither answer identified who could adopt a consequential threshold. The output now asks for a concise calibration sequence with a fresh sample and a separate recorded approval state. The owner retains authority over threshold adoption. [A1](EV-PA-03-A-1-windows-answer.md) · [D1](EV-PA-03-D-1-windows-answer.md) |
+| Design & Content Review | Method 4–7 already define evidence, impact, severity, handoff and retest. The full finding table included those fields. The targeted output omitted severity and owner. | Both answers confirmed the contradiction and explained its impact. D1 added an observable retest, and both omitted severity and ownership. The targeted output now includes them in a compact finding and labels uncertainty when those fields are provisional. [A1](EV-DCR-06-A-1-windows-answer.md) · [D1](EV-DCR-06-D-1-windows-answer.md) |
+
+## Checks completed
+
+- **Structure and version.** Compared the four files with v0.1.1. Frontmatter still names the same Skill and marks it `in_review`. Only the version, Output Contract and Quality gates paragraphs changed in each `SKILL.md`. Heading order and uniqueness passed. All four bundled workflow references are byte-equivalent after line-ending normalization.
+- **References.** Inspected all relative link targets in the four candidates, their bundled references and the regression plan. All 142 occurrences resolved, including the scoring anchors linked from the plan. Each candidate retains the original link list.
+- **Overlap and consistency.** Compared each edit with the existing method, workflow and approval boundary. The contracts surface previously required behavior in the deliverable. The self-checks verify those outputs without adding a second process. The targeted review uses the existing severity scheme. A calibration result supplies evidence for a human decision while threshold approval remains with the authorized owner. Diagnostic reassessment informs adaptation within approved scope. The reviewed edits introduce no new duplicates, threshold, severity taxonomy or approval route.
+- **Preservation.** The original fixtures, catalog and frozen evaluation rubrics match the baseline. KEM, UIDS and the UX draft match the baseline on this branch. The UX 0.1.2 candidate remains separately pinned at `630aaca30534c0d189cd75c00d4d27b6598f8ee5`. Git whitespace checks passed.
+
+Static checks cover structure, links and the reviewed instructions. No model turns, native activation, learner testing or independent review were performed for these four candidates. The [proposed regression plan](../protocols/cross-skill-0.1.2-regression-plan.md) preserves the original rubrics, budgets the first matched comparisons and identifies held-out scenario directions for a later stage. Candidate approval and Gate C remain open.
