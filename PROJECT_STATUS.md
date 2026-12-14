@@ -416,3 +416,7 @@ Four first-pair runs completed. Both KEM answers met the preliminary written cri
 ## Stage 18.4 — CUR and PA v0.1.1 (2026-12-10)
 
 Four first-pair runs completed. Both CUR answers proposed practical diagnostics. PA answers used observable anchors. Approval roles and operational follow-through were uneven. Independent review and Gate C remain open. [EV-CUR-03 and EV-PA-03 results](evals/results/cur-pa-0.1.1-windows.md)
+
+## Stage 18.4 — Initial seven-Skill evaluation (2026-12-14)
+
+The UIDS and DCR pairs complete coverage of the seven seed cases. UIDS D1 met the preliminary written anchors. Both DCR answers omitted severity and ownership. Independent review, broader behavioral testing, native discovery and Gate C remain open. [Seven-Skill initial summary](evals/results/seven-skills-initial-summary.md)

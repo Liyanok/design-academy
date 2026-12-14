@@ -665,3 +665,7 @@ Pinned the current drafts and froze both rubrics before running. Executed KEM A/
 ## 2026-12-10 — CUR and PA first pairs
 
 Reused the KEM/LCD snapshot, froze catalog-derived rubrics and executed CUR A/D followed by PA D/A. Verified fixture access and included allowance and recorded the review of authority boundaries and workflow. Verified anonymous download of the UX reviewer archive with neutral copies and no mapping. [EV-CUR-03 and EV-PA-03 results](evals/results/cur-pa-0.1.1-windows.md)
+
+## 2026-12-14 — UIDS and DCR and synthesis
+
+Froze the original-case rubrics and reused the prior snapshot and Windows profile. Two preflight command timeouts resolved with a longer timeout. DCR A1 completed without a tool call, so the report separates readable inputs from actual use. Preserved the four answers and synthesized the observations and remaining checks across the seven Skills. [Seven-Skill initial summary](evals/results/seven-skills-initial-summary.md)
