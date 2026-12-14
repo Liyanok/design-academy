@@ -72,3 +72,7 @@ Sources: SRC-01 (R045/R012/R003/R004/R101/R106, supplements R133/R135), HF-02/HF
 
 ## Integrated review v0.4
 See [ASSESS-01](handoffs/ASSESS-01-pilot-readiness.md): public lesson/activity alignment checked, visual companion and private parallel screen format prepared, time/support comparison limits explicit. P02 partial, P03 not passed, P01/P04/P05 unresolved. No new gate or rubric threshold.
+
+
+## v0.4 mentor decision reminder — 2026-12-14
+Final focused human check: criterion/flag alignment achieved in a single new synthetic response, but overall target judgment differed on incomplete required evidence. Before recording an A06 target, the mentor verifies all four =2, three distinct grounded observation/impact pairs, complete non-provisional evidence, suitable S4 and no unresolved flag. If a completed submission has a missing required pair, record target not yet met and focused next action; if no opportunity to attempt, record not assessed/insufficient evidence instead. R04 may be 2 provisionally for available pairs without establishing overall target. No averaging or automatic semantic grading. A01 diagnostic only. Supported A08 revision does not change the original independent A06 result. Above-target strength can be noted qualitatively. Targeted human confirmation of this distinction pending; [calibration findings](assessment-calibration-refinement.md). No release approval.
