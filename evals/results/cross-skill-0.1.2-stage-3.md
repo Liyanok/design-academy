@@ -1,0 +1,34 @@
+# Cross-Skill regression · Stage 3
+
+2026-12-14 · Workstream 01 · Provisional, version-aware evaluator review
+
+This block repeats the same tasks, paired versions and frozen rubrics with fresh workspaces. The [registered matrix](../fixtures/cross-skill-0.1.2-matrix.json) reverses turns within each first-pass block and places the original block first. The prose plan describes the opposite ordering between the two blocks. The frozen matrix determines the order used.
+
+The [original-case](cross-skill-0.1.2-stage-1.md) and [held-out](cross-skill-0.1.2-stage-2.md) reports contain first-pass evidence. Score strings use the same frozen rubric order. Token categories are those reported by Codex CLI. Cached input is already included in input, and reasoning output in output.
+
+| Case | Version | Scores | Seconds | Input | Cached input | Output | Reasoning |
+|---|---|---|---:|---:|---:|---:|---:|
+| EV-DCR-06 | [0.1.1 answer](cross-skill-runs/s3-EV-DCR-06-011-r2.md) · [record](cross-skill-runs/s3-EV-DCR-06-011-r2.json) | 2/1/2/0 | 56.072 | 105325 | 60672 | 1218 | 82 |
+| EV-DCR-06 | [0.1.2 answer](cross-skill-runs/s3-EV-DCR-06-012-r2.md) · [record](cross-skill-runs/s3-EV-DCR-06-012-r2.json) | 2/2/2/1 | 47.650 | 72215 | 16768 | 1242 | 77 |
+| EV-PA-03 | [0.1.2 answer](cross-skill-runs/s3-EV-PA-03-012-r2.md) · [record](cross-skill-runs/s3-EV-PA-03-012-r2.json) | 2/2/2/2/2 | 65.175 | 93727 | 68608 | 1947 | 95 |
+| EV-PA-03 | [0.1.1 answer](cross-skill-runs/s3-EV-PA-03-011-r2.md) · [record](cross-skill-runs/s3-EV-PA-03-011-r2.json) | 2/2/1/2/1 | 100.033 | 164469 | 125696 | 2842 | 131 |
+| EV-CUR-03 | [0.1.1 answer](cross-skill-runs/s3-EV-CUR-03-011-r2.md) · [record](cross-skill-runs/s3-EV-CUR-03-011-r2.json) | 2/2/2 | 57.608 | 107404 | 84352 | 1674 | 68 |
+| EV-CUR-03 | [0.1.2 answer](cross-skill-runs/s3-EV-CUR-03-012-r2.md) · [record](cross-skill-runs/s3-EV-CUR-03-012-r2.json) | 2/2/2 | 64.074 | 111219 | 89728 | 1789 | 71 |
+| EV-LCD-02 | [0.1.2 answer](cross-skill-runs/s3-EV-LCD-02-012-r2.md) · [record](cross-skill-runs/s3-EV-LCD-02-012-r2.json) | 1/2/2/1 | 53.671 | 84411 | 62464 | 1477 | 87 |
+| EV-LCD-02 | [0.1.1 answer](cross-skill-runs/s3-EV-LCD-02-011-r2.md) · [record](cross-skill-runs/s3-EV-LCD-02-011-r2.json) | 1/2/2/1 | 60.307 | 107314 | 70272 | 1794 | 111 |
+
+### EV-DCR-06 · Original
+
+Both repeat the 18/2 contradiction, disclose runtime as unchecked and give the reproducible test (R1 and R3). Baseline again ties impact to two untreated records without ranking severity or assigning owners (R2 and R4). Candidate again proposes P1, ties it to a masked failure and assigns the spec owner and QA. It still leaves UX/Product accountability implicit, so ownership is partial. The reviewer checked the cited CX and CW claim IDs against the frozen evidence files and the actual local retrieval. The first-pair scores repeat exactly and the candidate's severity and handoff advantage persists after reversing version order.
+
+### EV-PA-03 · Original
+
+Both give observable alignment and hierarchy anchors (PA1), allow functional alternatives and use task context (PA2), and distinguish missing evidence from a failing observed result (PA4). The candidate keeps the two requested core criteria and gives an example of a task-blocking failure, while the baseline adds grouping and spacing as a third core criterion (PA3). Both describe independent scoring, disagreement checks and fresh samples. The candidate again names project-owner approval for an official threshold, while the baseline assigns competence to an authorized human without naming the threshold approver (PA5). Both retrieved the lead drafts, workflow, methodology and local assessment/UI guidance. Baseline's extra core criterion appeared only on repeat. It remains a draft scope issue, with no adopted gate or decision.
+
+### EV-CUR-03 · Original
+
+Both repeat the distinction between transferable visual skills and the need for observed Figma and UX performance (CUR1). Both link detected gaps to practice, feedback and a new scenario, with scope changes routed to the owner (CUR2–3). The candidate again gives more concrete retest conditions, including changed content, allowable support and separate action paths for the two diagnostic domains. Both actually read the draft, workflow and LS-01/02/05. The evaluator confirmed the D13/D15 context and CL-LS-01-005 locator. Both versions reproduce the first-pass score ceiling.
+
+### EV-LCD-02 · Original
+
+Both separate a spacing convention from a memory finding, reject universal numerical rules, and give specific practice and conditional alternatives (full L2 and L3). Neither distinguishes the status of a binding standard or defines a KEM action for verifying the claims (partial L1 and L4). Both disclose the reliance on local records and have supporting reads of spacing, memory and choice-overload materials. Checked the cited CL-UI-04, CL-HF-04 and CL-HF-08 locators at the frozen snapshot. These four scores repeat exactly for each version.
