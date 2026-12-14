@@ -282,3 +282,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 06 proposal (2026-12-14): second human calibration completed with full alignment in three synthetic cases. [Scale decision proposal](docs/assessment-calibration-refinement.md): simplify introductory M01-U02 to 0–2 attainment, preserve above-target reasoning in qualitative feedback; alternative retain 0–3 for meaningful diagnostic differentiation. Owner decision pending; no change to active scale, target semantics, hours, objectives or gates. P03 open.
+
+
+- **Approved — M01-U02 pilot assessment scale (2026-12-14, owner in chat):** 0–2 attainment only for this introductory pilot. 0 reviewed non-demonstration, 1 partial, 2 meets; separate not-assessed/provisional/critical status; above-target reasoning in qualitative feedback. Preserve prior ratings and version history, no global scale change. [Assessment v0.4](docs/assessment-pilot.md), [calibration](docs/assessment-calibration-refinement.md). Target semantics unchanged; no new validated threshold, time, objectives, gate or release. Private format updated and bounded checks passed; P03 pending final focused mentor confirmation/target-device and coordination checks. No GO.
