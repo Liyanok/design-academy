@@ -276,3 +276,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 03 (2026-12-14): owner authorized independent maintenance within existing approved scope. [R01](docs/handoffs/R01-pilot-source-recommendation.md) and [RB-SYNC-02](sources/reviews/RB-SYNC-02.md) preserve scoped recommendations, reconcile source IDs and no claim/approval promotion. P01 remains in_review.
+
+
+- Workstream 06 proposal (2026-12-14): [calibration refinement](docs/assessment-calibration-refinement.md) follows actual first human rating round. Proposed simpler anchor descriptions and neutral separate response areas, unchanged objectives, hours, criteria and candidate threshold. Human retest and confirmation pending; P03 not passed; no new approved decision, release or site scope change.
