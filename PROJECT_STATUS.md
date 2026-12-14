@@ -468,3 +468,7 @@ Run 48593260551 verified Chromium 103/103, WebKit 34/34, Firefox 22/34 (12 repro
 
 ## Workstream 09 — pilot render preflight (2026-12-10)
 48598226279 verified 108 Chromium passes, 34 WebKit, 22/34 Firefox (12 scanner crashes); six individual rule checks clean, no deployment. Added offline candidate render plan with exact approved bundle checks, Markdown parser-based link/asset/alt validation, 9 public page records and 12 ordered slots (4 external without route/body), no actual content/runtime import. Added bounded rule bisection for Firefox and independent subdirectory smoke evidence; full deployment gate retained. 4fc06bb, CI 48600173485 build passed, browser checks pending. TECH-18 and site/PILOT-IMPORT.md. P01–P05 and 08/10 independent review remain open.
+
+
+## Workstream 12 — owner sandbox setup checkpoint (2026-12-14)
+Owner reported both test projects created. Verified current official hosted setup documentation and discovered provider plugins; connection and actual plan/region verification pending. [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md) updated with secure configuration sequence, notably no automatic Neon public schema grants. No hosted test, cloud configuration change, credential, real learner data, billing upgrade or provider selection. Local evidence unchanged.

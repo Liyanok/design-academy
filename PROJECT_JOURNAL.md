@@ -717,3 +717,7 @@ Verified supplemental and recovery regressions (107 Chromium passes; 34 WebKit; 
 
 ## 2026-12-10 — pilot rendering preflight and Firefox rule bisection
 Verified prior catalog tests (108 Chromium, 34 WebKit, 22 Firefox) and performance; full scanner crash persists despite six individual rule scans passing. Candidate render plan uses same Markdown parser to verify reviewed page-associated assets/alt, links and raw HTML rejection, projects 9 public records and 12 ordered slots with external slots metadata only. Synthetic tests, no actual content/runtime import; candidate conventions require handoff review. Added bounded rule registry bisection and independent smoke execution while keeping all checks as deployment gates. 4fc06bb CI 48600173485 build passed, browser tests pending. TECH-18 records scope and no release authorization.
+
+
+## Workstream 12 — owner sandbox setup checkpoint (2026-12-14)
+Owner reported both test projects created. Verified current official hosted setup documentation and discovered provider plugins; connection and actual plan/region verification pending. [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md) updated with secure configuration sequence, notably no automatic Neon public schema grants. No hosted test, cloud configuration change, credential, real learner data, billing upgrade or provider selection. Local evidence unchanged.
