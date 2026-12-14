@@ -427,4 +427,4 @@ LCD, CUR, PA and DCR have targeted output and self-review changes on a separate 
 
 ## Workstream 01 — Three-stage cross-Skill regression (2026-12-14)
 
-The 8/8/16 matrix and rubrics are frozen. Isolated login and included usage were verified. The original-case block is complete and review of the new-case block is underway. All four versions 0.1.2 remain candidates, with human review and Gate C pending. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
+The 8/8/16 matrix and rubrics are frozen. Isolated login and included usage were verified. Both the original and new-case blocks are complete (16/32) and passed the preliminary stage reviews. The reversed repeat block is underway. All four versions 0.1.2 remain candidates, with human review and Gate C pending. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
