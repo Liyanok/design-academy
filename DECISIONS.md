@@ -270,3 +270,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 05 (2026-12-14): under existing D15/D22/D23 and owner authorization to proceed within approved scope, fixed duplicate practice navigation and applied 03-recommended R010 optional-source fallback; frozen candidate 0.3 and isolated browser preflight verified. [R02 evidence](content/drafts/M01-U02/delivery-candidate-v03.md). This is an editorial correction and author verification, not a new curriculum/architecture decision, source or release approval. No gate closed; historical 0.2 retained.
+
+
+- Workstream 06 (2026-12-14): owner authorizes autonomous continuation within previously approved decisions, with explicit stops for material new decisions/scope/budget, inaccessible account/device action, required human review or real blocker. [ASSESS-01 R02/R03 recheck](docs/handoffs/ASSESS-01-pilot-readiness.md) records current candidate 0.3 alignment and bounded actual private browser tests. Human calibration required; P03 not passed, no new rubric threshold, content approval, release or GO decision. Existing D15/D23/P01–P06 unchanged.
