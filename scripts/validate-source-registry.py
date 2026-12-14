@@ -75,15 +75,44 @@ def check():
             if n > 1:
                 errors.append(f"normalized duplicate {label}: {value}")
     aliases = (ROOT / "sources/alias-reconciliation.md").read_text(encoding="utf-8")
+    alias_ids = []
     for line in aliases.splitlines():
-        if re.match(r"^\| (?:HF3|UR2|PD1|PD2|UI1|LS|CX-KM[12]|AX-KM1|CW-KM1)-S\d+", line):
+        if re.match(r"^\| [\w-]+-S\d+ \|", line):
+            alias_ids.append(line.split("|")[1].strip())
             refs = re.findall(r"R\d+", line.split("|")[2])
             if not refs or any(r not in known for r in refs):
                 errors.append(f"unresolved alias: {line}")
+    if not alias_ids or len(alias_ids) != len(set(alias_ids)):
+        errors.append("missing or duplicate source aliases")
+
+    index = (ROOT / "sources/registry.md").read_text(encoding="utf-8")
+    rows = re.findall(r"^\| (R\d+) \| \[(.*?)\]\((.*?)\) \| (.*) \|$", index, re.M)
+    if Counter(row[0] for row in rows) != Counter(ids):
+        errors.append("registry.md source IDs differ from YAML")
+    for rid, title, url, tail in rows:
+        if rid not in known:
+            continue
+        r = known[rid]
+        fields = [r["title"], r["url"], r["author"], r["priority"], ", ".join(r["knowledge_ids"]),
+                  r["review_status"], r["approval_status"], r["language"], str(r["review_due"])]
+        if [title, url, *tail.split(" | ")] != fields:
+            errors.append(f"{rid}: registry.md metadata differs from YAML")
+
+    # The resource map is a dated shortlist, not a manifest of delivered links.
+    mapped = yaml.load((ROOT / "sources/learner-resource-map.yaml").read_text(encoding="utf-8"),
+                       Loader=UniqueLoader)["units"]
+    unit_ids = [unit["unit_id"] for unit in mapped]
+    if not unit_ids or len(unit_ids) != len(set(unit_ids)):
+        errors.append("missing or duplicate mapped units")
+    for unit in mapped:
+        candidates = [item["source_id"] for item in unit["learner_candidates"]]
+        for refs in (candidates, unit["mentor_reference_ids"]):
+            if len(refs) != len(set(refs)) or any(ref not in known for ref in refs):
+                errors.append(f"{unit['unit_id']}: duplicate or unknown reference within role")
     if errors:
         print("\n".join(errors))
         return 1
-    print(f"PASS: {len(sources)} source IDs, {len(coverage)} coverage clusters; structural QA only.")
+    print(f"PASS: {len(sources)} source IDs, {len(coverage)} coverage clusters, {len(alias_ids)} aliases, {len(mapped)} units; structural QA only.")
     return 0
 
 if __name__ == "__main__":

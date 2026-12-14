@@ -17,7 +17,7 @@ Supersedes 0.2 delivery snapshot for future retests; historical evidence retaine
 | learner/README.md | 008633f663a32ff3d0ed4c0b289384273d36f362 |
 | learner/M01-U02-L01.md | 603566e32550f7f5298416a9dac311d57c2308c2 |
 | learner/M01-U02-L02.md | 5ff5a459b115b4462d452a4f3cb0d061c48f96be |
-| learner/M01-U02-L03.md | 840e37fa044058b3804e49fae937b3f256026 |
+| learner/M01-U02-L03.md | 840e37fa044058b3804e49fae937b3f38b256026 |
 | learner/practice.md | a219bf8d3b89ee3439df07830a61854d1e6fe395 |
 | learner/glossary.md | cd20f493280cd878550ab2edf88fc013c066bfcd |
 | learner/practice-screens.html | 72d470cd1456ebafe54395326157ea5d2111c640 |

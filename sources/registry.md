@@ -1,5 +1,5 @@
 # Design Academy — Source Registry
-DA-005 | v0.20 | 2026-12-14 | current derived index, not claim approval
+DA-005 | v0.21 | 2026-12-14 | current derived index, not claim approval
 
 מקור אמת: [registry.yaml](registry.yaml). תצוגה זו משקפת את תמונת המצב בעת ה-commit. כל פרטי עומק סקירה, רישיונות, שימושי AI, גישה והגבלות נמצאים ברשומת המקור הקנונית. [היסטוריית תצוגה לפני QA](https://github.com/Liyanok/design-academy/blob/526da83f401cce470ff9fba74c55d55bae79bb04/sources/registry.md) · [מיפוי מזהים זמניים](alias-reconciliation.md) · [דוח QA](reviews/RB-QA-01.md).
 

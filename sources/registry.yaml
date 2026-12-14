@@ -1,6 +1,6 @@
 project: Design Academy
 decision_id: DA-005
-version: '0.20'
+version: '0.21'
 date: '2026-12-14'
 status: approved_inventory
 knowledge_map: DA-004 v0.2 approved
@@ -7363,12 +7363,12 @@ sources:
   knowledge_ids:
   - CX-12
   scope: "Reconciled CX-KM2-S02 — The effects of cues on task interruption recovery in a concurrent multitasking environment"
-  limitations: "Small simulated task study per 01; current body retry failed; no full appraisal or generalization."
-  access: "public_metadata_observed; prior_selected_html_sections; body_retry_challenged"
-  license: "link_only; license not reverified"
+  limitations: "Two simulated experiments (15 and 25 distinct participants). Benefits varied by cue and outcome. No universal timing or product recommendation."
+  access: "public_PMC_HTML_selected_sections_observed_after_retry"
+  license: "link_only; PMC notice CC BY-NC-ND 4.0; no reuse clearance"
   review_status: screened
   review_date: '2026-12-14'
-  review_depth: "PMC title/date/DOI 10.1038/s41598-025-09358-4; 01 prior sections 177–181,252–256,439–443"
+  review_depth: "DOI 10.1038/s41598-025-09358-4; selected PMC methods, results, discussion, limitations and rights; RB-VERIFY-03"
   priority: P1
   language: en
   level: advanced
