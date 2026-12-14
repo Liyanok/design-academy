@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright'
 const routes=[['/','ראשי'],['/path','מסלול ההכשרה'],['/path/outline/m01-u02','מגרפיקה לחשיבה מוצרית (פיילוט)'],['/path/demo','סקירת יחידה'],['/path/demo/lesson','שיעור לדוגמה'],['/path/demo/task','תרגיל לדוגמה'],['/progress','ההתקדמות שלי'],['/library','ספריית ידע']]
 // One independent test per route/width/theme: failures do not hide later cases.
 for(const dark of [false,true])for(const width of [320,1440])for(const [path,title] of routes){
- test('route accessibility: '+width+'px '+(dark?'dark':'light')+' '+path,async({page,browserName})=>{
+ test('route accessibility: '+width+'px '+(dark?'dark':'light')+' '+path,async({page})=>{
   const errors:string[]=[]
   page.on('pageerror',e=>errors.push(e.message))
   await page.setViewportSize({width,height:900})
@@ -15,15 +15,8 @@ for(const dark of [false,true])for(const width of [320,1440])for(const [path,tit
   await expect(page.locator('html')).toHaveAttribute('dir','rtl')
   await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(dark))
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1)
-  // The newer partial-run API repeatedly crashes Firefox on the unit overview.
-  // Documented legacy axe.run fallback; fail closed if any frame is introduced.
-  const builder=new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa'])
-  if(browserName==='firefox'){
-   await expect(page.locator('iframe,frame')).toHaveCount(0)
-   expect(page.frames()).toHaveLength(1)
-   builder.setLegacyMode(true)
-  }
-  const result=await builder.analyze()
+  // Standard scanner in all engines; no rule exclusions or fallback.
+  const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()
   expect(result.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}))).toEqual([])
   expect(errors).toEqual([])
  })

@@ -32,7 +32,8 @@ test('review screenshots and actual app reflow across representative routes and 
     // Theme state is session-memory only; hash navigation preserves it.
     await expect(page.getByRole('button',{name:'מצב כהה'})).toHaveAttribute('aria-pressed',String(mode==='dark'))
     expect(await page.evaluate(()=>document.documentElement.scrollWidth),mode+' '+width+' '+name).toBeLessThanOrEqual(width)
-    if(width!==768)await page.screenshot({path:dir+'/'+name+'-'+mode+'-'+width+'.png',fullPage:true,animations:'disabled'})
+    await page.screenshot({path:dir+'/'+name+'-'+mode+'-'+width+'.png',fullPage:true,animations:'disabled'})
+    await page.screenshot({path:dir+'/'+name+'-'+mode+'-'+width+'-viewport.png',fullPage:false,animations:'disabled'})
    }
   }
  }

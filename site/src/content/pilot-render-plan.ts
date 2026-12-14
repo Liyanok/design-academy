@@ -40,6 +40,7 @@ export async function preparePilotRenderPlan(raw:unknown,approvals:unknown,suppl
   renderToStaticMarkup(createElement(Markdown,{
    remarkPlugins:[remarkGfm,rejectRawHtml],
    skipHtml:true,
+   components:{img:()=>null,a:({children})=>createElement('span',null,children)},
    urlTransform:(url,key,node)=>{
     if(key==='src'){
      const figure=localFigures.find(a=>url==='asset:'+a.id)
