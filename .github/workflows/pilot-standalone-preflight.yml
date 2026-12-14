@@ -1,0 +1,70 @@
+name: Standalone pilot preflight
+on:
+  push:
+    branches:
+      - qa/pilot-standalone-2026-12-14
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install isolated browser test tools
+        run: |
+          mkdir -p "$RUNNER_TEMP/pilot-test"
+          cd "$RUNNER_TEMP/pilot-test"
+          npm install --no-audit --no-fund --save-exact playwright@1.51.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium
+      - name: Test exact standalone candidate
+        env:
+          PILOT_PATH: ${{ github.workspace }}/content/drafts/M01-U02/learner/pilot-standalone.html
+        run: |
+          test "$(git hash-object "$PILOT_PATH")" = 9df8bf1183b278f07bbf82bf0acab2023cbbf569
+          cd "$RUNNER_TEMP/pilot-test"
+          cat > test.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const {pathToFileURL}=require('node:url');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const errors=[];
+            function check(name,ok,details=''){console.log(JSON.stringify({name,ok,details}));if(!ok)errors.push(name)}
+            for(const width of [1280,390,320]){
+              const ctx=await browser.newContext({viewport:{width,height:850},offline:true});
+              const page=await ctx.newPage();
+              const faults=[];page.on('pageerror',e=>faults.push(e.message));
+              await page.goto(pathToFileURL(process.env.PILOT_PATH).href);
+              await page.locator('h1').waitFor();
+              const metrics=await page.evaluate(()=>({
+                width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,
+                lang:document.documentElement.lang,dir:getComputedStyle(document.documentElement).direction,
+                figures:document.querySelectorAll('figure').length,
+                practices:document.querySelectorAll('.practice-visual').length,
+                links:[...document.querySelectorAll('a[href^="#"]')].filter(a=>!document.getElementById(a.hash.slice(1))).length
+              }));
+              check('offline '+width,faults.length===0&&metrics.figures===5&&metrics.practices===3,metrics);
+              check('RTL '+width,metrics.lang==='he'&&metrics.dir==='rtl');
+              check('document reflow '+width,metrics.scrollWidth<=metrics.width+1,metrics);
+              check('internal targets '+width,metrics.links===0);
+              await page.keyboard.press('Tab');
+              const first=await page.evaluate(()=>({tag:document.activeElement.tagName,href:document.activeElement.getAttribute('href')}));
+              check('first keyboard focus '+width,first.tag==='A'&&first.href==='#main',first);
+              await page.keyboard.press('Enter');
+              check('skip link '+width,await page.evaluate(()=>location.hash)==='#main');
+              await page.locator('a[href="#a04"]').click();
+              check('practice navigation '+width,await page.evaluate(()=>location.hash)==='#a04');
+              await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+              const results=await page.evaluate(async()=>await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+              check('axe violations '+width,results.violations.length===0,results.violations.map(x=>({id:x.id,impact:x.impact,nodes:x.nodes.map(n=>n.target)})));
+              await ctx.close();
+            }
+            await browser.close();
+            if(errors.length){console.error('FAILED: '+errors.join(', '));process.exitCode=1}
+            else console.log('PASS: all automated checks');
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node test.cjs
