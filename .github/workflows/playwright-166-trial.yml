@@ -1,0 +1,64 @@
+name: Playwright 1.66 isolated compatibility trial
+on:
+  push:
+    branches: [experiment/playwright-166]
+    paths: ['.github/workflows/playwright-166-trial.yml','site/**']
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate exact maintenance lock
+        run: |
+          npm install --save-dev --save-exact @playwright/test@1.66.0 --package-lock-only --ignore-scripts --no-audit --no-fund
+          git diff --stat
+          git diff -- package.json package-lock.json > playwright-lock.diff
+          npm ci --no-audit --no-fund
+          npx playwright --version
+          node -e "console.log(require('playwright-core/browsers.json').browsers.filter(b=>['chromium','firefox','webkit'].includes(b.name)))"
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium firefox webkit
+        id: install
+      - name: Full Firefox accessibility matrix without legacy fallback
+        if: ${{ !cancelled() && steps.install.conclusion == 'success' }}
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('tests/browser-accessibility.spec.ts')
+          s=p.read_text()
+          assert 'builder.setLegacyMode(true)' in s
+          p.write_text(s.replace('builder.setLegacyMode(true)','// Standard partial-run scanner restored for this trial'))
+          PY
+          npx playwright test tests/browser-accessibility.spec.ts --browser=firefox --output=test-results/firefox --workers=1
+      - name: Full Chromium regression
+        if: ${{ !cancelled() && steps.install.conclusion == 'success' }}
+        run: npm test
+      - name: WebKit focused accessibility
+        if: ${{ !cancelled() && steps.install.conclusion == 'success' }}
+        run: npx playwright test tests/browser-accessibility.spec.ts --browser=webkit --output=test-results/webkit --workers=1
+      - name: Subdirectory smoke and performance
+        if: ${{ !cancelled() && steps.install.conclusion == 'success' }}
+        run: |
+          node scripts/preview-smoke.mjs
+          node scripts/performance-check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-166-trial
+          path: |
+            site/package.json
+            site/package-lock.json
+            site/playwright-lock.diff
+            site/test-results/
+            site/dist/
+            site/performance-report.json
+          retention-days: 7
