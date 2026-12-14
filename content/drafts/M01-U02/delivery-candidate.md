@@ -1,8 +1,10 @@
-# M01-U02 — candidate standalone delivery 0.2
+# M01-U02 — candidate standalone delivery 0.2 (historical)
+
+> Superseded for future review on 2026-12-14 by [candidate 0.3 / R02](delivery-candidate-v03.md). The snapshot below documents 0.2 only; its original HTML is [pinned here](https://github.com/Liyanok/design-academy/blob/f4f8cacd319a04f9d84b4bfe2d13436d2854d607/content/drafts/M01-U02/learner/pilot-standalone.html). No release authorization.
 2026-12-10 | Workstream 05 | frozen candidate for 01/03/06/10 review, not approved for learner release.
 
 ## Single entry
-[Open/download candidate HTML](learner/pilot-standalone.html), Git blob 39dcecc8cbcbe918e0120718bb1d4bcc3ef77b48, commit f4f8cacd319a04f9d84b4bfe2d13436d2854d607. Save raw HTML and open locally in a browser; no website, Figma, account, network or additional program required for core content once downloaded. External optional reading links require network. Keep author Markdown canonical; HTML is a frozen derivative, not site schema. Do not publish or give to learner before P01–05 and A01. A01/A06 variants, keys and mentor records remain private.
+[Open/download historical candidate HTML](https://github.com/Liyanok/design-academy/blob/f4f8cacd319a04f9d84b4bfe2d13436d2854d607/content/drafts/M01-U02/learner/pilot-standalone.html), Git blob 39dcecc8cbcbe918e0120718bb1d4bcc3ef77b48, commit f4f8cacd319a04f9d84b4bfe2d13436d2854d607. Save raw HTML and open locally in a browser; no website, Figma, account, network or additional program required for core content once downloaded. External optional reading links require network. Keep author Markdown canonical; HTML is a frozen derivative, not site schema. Do not publish or give to learner before P01–05 and A01. A01/A06 variants, keys and mentor records remain private.
 
 ## Exact input versions
 | Input | Blob |
