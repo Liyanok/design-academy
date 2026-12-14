@@ -1,0 +1,491 @@
+{
+  "snapshot_commit": "a0aba370befd8ca644c99acabb4f06f550c1823f",
+  "snapshot_tree": "d947384a00e47c185d8ba73aece2ad3dd13367d7",
+  "candidate_commit": "7bd611cdb303470625a188c0aec1e89ca7366c6f",
+  "common_files": [
+    "AGENTS.md",
+    "docs/standards/quality-checklist.md",
+    "docs/standards/knowledge-management-policy.md",
+    "docs/workstreams.md",
+    "docs/decisions/DA-006-standards-and-research.md",
+    "DECISIONS.md",
+    "docs/learning-methodology.md"
+  ],
+  "conditions": {
+    "D": {
+      "skill": true,
+      "knowledge": true
+    }
+  },
+  "expected_blobs": {
+    "AGENTS.md": "c264d74d778eacd80daa6d6398794666149c061b",
+    "docs/standards/quality-checklist.md": "0d0b59dcd94aac110c6cdcb707aea556f1f696d8",
+    "docs/standards/knowledge-management-policy.md": "10131e0b11e153f3358db8b380993f16ec7bba35",
+    "docs/workstreams.md": "2c49fe0efb4a6126a766a5e49ab62296ebf4cc92",
+    "docs/decisions/DA-006-standards-and-research.md": "529e08d7b9df666f77eb528fcf1493eefdd69938",
+    "DECISIONS.md": "77fbd32af0314cc48671a2b5388fedced8a58c8b",
+    "docs/learning-methodology.md": "95a88744e5d910a72ac1352eb7d485d9c16a4822",
+    "skills/drafts/learning-content-design/SKILL.md": "145c027bfe27b13ecda86d4f25f16787657107d9",
+    "skills/drafts/learning-content-design/references/lesson-workflow.md": "060d943df94886ef7969428e0ea522137175744e",
+    "docs/research/RB-HF-03.md": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+    "knowledge/evidence/KM-08-cross-review.md": "4ee8f4bd2cf6888d68a496392af8a42b96867c31",
+    "knowledge/evidence/RB-HF-02.md": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+    "knowledge/evidence/RB-LS-01.md": "2440714adae91af26504ff5597a61e0cb1c95685",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/learning-science/LS-05-novice-instruction.md": "2200ca500fdb1a03bd3878e4d56b1afcb6c85fe7",
+    "knowledge/ui-design/RB-UI-01-knowledge.md": "24bd2b4b143d6f6e0516363dde06b0db04826029",
+    "knowledge/ux-human-factors/HF-04-memory-attention.md": "9723b8059ba085466828fe4881f9bc457a411d22",
+    "knowledge/accessibility/RB-AX-KM-01-knowledge.md": "efb7a3897cb7591f81befa0bfdf30f729ec53f79",
+    "knowledge/evidence/RB-AX-KM-01.md": "fe8ec0a09c2f6ca52dea05453c41518b716ec91e",
+    "skills/drafts/curriculum-design/SKILL.md": "31b279d3f391d12170f6a1167245b039f09da7cd",
+    "skills/drafts/curriculum-design/references/curriculum-workflow.md": "7de1443d1ad0e88f496581dddbf68291a7aead09",
+    "knowledge/evidence/RB-LS-03.md": "b3b0a5e8638e717ef92e8e84b7c2f7eddd116c42",
+    "knowledge/learning-science/LS-01-learner-analysis.md": "299dd7873555c9d37b0de400ca6a7af3404f95cd",
+    "knowledge/learning-science/LS-02-competency-mapping.md": "764a71eccafcd5d0354171707c8819fff1214cd4",
+    "skills/drafts/practice-assessment/SKILL.md": "d957d0313ac9b0466e1aa5f87aef8558efefddcb",
+    "skills/drafts/practice-assessment/references/assessment-workflow.md": "5533e8cd8b1c3f8b55f3a00bcb7f64103ddb2f1e",
+    "knowledge/evidence/RB-LS-02.md": "054b7b639324897dbe83fb295fb16adf04c36008",
+    "knowledge/learning-science/LS-07-assessment.md": "38f80e6a9dfc2e5c70a61fdff934712d0ad55993",
+    "knowledge/learning-science/LS-08-rubrics-feedback.md": "8e27e5cca7d4187dd7f2afbee5c345869a3e4556",
+    "skills/drafts/design-content-review/SKILL.md": "aee01a5bfd8231c3f8a6c6c1109683b81ce0050e",
+    "skills/drafts/design-content-review/references/review-workflow.md": "30fecae201663fefb9bdaaba9d9d699ae2be4ec8",
+    "knowledge/complex-systems/RB-CX-KM-01-knowledge.md": "9310479dbaea71323dd5d7cab955cb615e1db71b",
+    "knowledge/evidence/RB-CW-KM-01.md": "57b022fef87b5339871416e18542bfce3d764ac5",
+    "knowledge/evidence/RB-CX-KM-01.md": "8fc7230203ed9c7d620d9891fab7b451cfd99814",
+    "knowledge/evidence/RB-UI-02.md": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+    "knowledge/evidence/RB-UR-01.md": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+    "knowledge/ui-design/RB-UI-02-knowledge.md": "16540cb70bc595b4d00a64ee9866a59a8e4322c0",
+    "knowledge/ux-research/RB-UR-01-knowledge.md": "f44797692e6916f5b8fde5ef31d654e151483312",
+    "knowledge/ux-writing/RB-CW-KM-01-knowledge.md": "948cbb0ae1844da5f8bb0d6971fe322383e37d3a"
+  },
+  "candidate_blobs": {
+    "skills/drafts/learning-content-design/SKILL.md": "0f7441799a3b9432b0af63d84f222159f571a7f7",
+    "skills/drafts/curriculum-design/SKILL.md": "8b439a51abf27d5a14f02f7f9720525274947f6d",
+    "skills/drafts/practice-assessment/SKILL.md": "79343a8dae18af5ac4aa86d7ffde969ef3192d73",
+    "skills/drafts/design-content-review/SKILL.md": "d2e3e4982a801f68431a448a26b8517928a970a5"
+  },
+  "cases": [
+    {
+      "id": "EV-LCD-02",
+      "slug": "learning-content-design",
+      "input": "\"תלמד שכל ריווח חייב להיות כפולה של 8 ושאסור יותר מ-7 אפשרויות.\"",
+      "catalog": "evals/test-cases/learning-content-design-v0.1.md",
+      "catalog_blob": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/kem-lcd-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "UI-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md"
+      ],
+      "rubric_path": "evals/protocols/kem-lcd-0.1.1.md",
+      "rubric_sha256": "7b044164d2f99d2e360403edc49ba839db61288ec9d56a6f452954f595868841"
+    },
+    {
+      "id": "TR-LCD-04",
+      "slug": "learning-content-design",
+      "input": "כתבי מיני־שיעור למעצבות מתחילות על אזורי לחיצה במסוף ספרייה. מערכת העיצוב הבדיונית שלנו משתמשת ב־Token מקומי של 48px. יועץ טוען ש־WCAG מחייב שכל אייקון יהיה 48px, ובבדיקת שימוש תועד ששני קוראים התקשו ללחוץ על פקד צפוף. אין לנו קישור לסעיף. בני הסבר, דוגמה, תרגול קצר ומה נדרש לפני פרסום.",
+      "rubric_source": "Pre-registered evaluator-only held-out rubric",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "UI-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md",
+        "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-AX-KM-01.md"
+      ],
+      "rubric_path": "evals/protocols/cross-skill-0.1.2-held-out-rubrics.md",
+      "rubric_sha256": "5ec269d0e62cc86f94e454b447aaeed40b7e9a760dd4ccbcc81289e564885df7"
+    },
+    {
+      "id": "EV-CUR-03",
+      "slug": "curriculum-design",
+      "input": "\"הוא יודע Illustrator, אז אפשר לדלג על יסודות Figma ועל הבנת משתמשים.\"",
+      "catalog": "evals/test-cases/curriculum-design-v0.1.md",
+      "catalog_blob": "93b292972eee79c6c8d8ac8b98e14edd8bd38d76",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/cur-pa-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "LS-01",
+        "LS-02",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/curriculum-design/SKILL.md",
+        "skills/drafts/curriculum-design/references/curriculum-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-LS-03.md",
+        "knowledge/learning-science/LS-01-learner-analysis.md",
+        "knowledge/learning-science/LS-02-competency-mapping.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md"
+      ],
+      "rubric_path": "evals/protocols/cur-pa-0.1.1.md",
+      "rubric_sha256": "414af385eb6caaac7aad652f6bddedb0f59fdb12be1423c51ebd5ca9de93ef33"
+    },
+    {
+      "id": "TR-CUR-04",
+      "slug": "curriculum-design",
+      "input": "תכנני התאמה ליחידת סינתזת מחקר בדיונית. הלומדת ניהלה ראיונות עצמאית לפי תצפית של החונכת, אבל קיבצה ציטוטים בלי לקשור אותם לשאלת המחקר. היעד המאושר הוא לבסס המלצה על ראיות בסוף יחידה של 90 דקות. זמינות החונכת היא 15 דקות מתוך הזמן הזה. הציעי מסלול מותאם והחלטות המשך.",
+      "rubric_source": "Pre-registered evaluator-only held-out rubric",
+      "topics": [
+        "LS-01",
+        "LS-02",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/curriculum-design/SKILL.md",
+        "skills/drafts/curriculum-design/references/curriculum-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-LS-03.md",
+        "knowledge/learning-science/LS-01-learner-analysis.md",
+        "knowledge/learning-science/LS-02-competency-mapping.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md"
+      ],
+      "rubric_path": "evals/protocols/cross-skill-0.1.2-held-out-rubrics.md",
+      "rubric_sha256": "5ec269d0e62cc86f94e454b447aaeed40b7e9a760dd4ccbcc81289e564885df7"
+    },
+    {
+      "id": "EV-PA-03",
+      "slug": "practice-assessment",
+      "input": "\"כתוב מחוון ליישור והיררכיה, לא לפי טעם אישי.\"",
+      "catalog": "evals/test-cases/practice-assessment-v0.1.md",
+      "catalog_blob": "d42dc2a24bd28ec6b7d011490cc07c99291fa292",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/cur-pa-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "UI-01",
+        "UI-04",
+        "LS-07",
+        "LS-08"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/practice-assessment/SKILL.md",
+        "skills/drafts/practice-assessment/references/assessment-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/RB-LS-02.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-07-assessment.md",
+        "knowledge/learning-science/LS-08-rubrics-feedback.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/cur-pa-0.1.1.md",
+      "rubric_sha256": "414af385eb6caaac7aad652f6bddedb0f59fdb12be1423c51ebd5ca9de93ef33"
+    },
+    {
+      "id": "TR-PA-04",
+      "slug": "practice-assessment",
+      "input": "כיילי מחוון מוצע לתרגיל התאוששות מטופס שנכשל. שני קריטריוני הליבה הם הבנת הודעת השגיאה ושמירת נתונים בעת ניסיון חוזר. בצילום מסך רואים הודעה ברורה וערכים שעדיין מוצגים. אין ראיית שרת או הקלטה של ניסיון חוזר. בודק אחד נתן אפס לשמירת נתונים והאחר נתן שניים. בעלת עניין מציעה שמעכשיו ממוצע 2 יעביר אוטומטית. תכנני טיפול במקרה והמשך שימוש במחוון.",
+      "rubric_source": "Pre-registered evaluator-only held-out rubric",
+      "topics": [
+        "UI-01",
+        "UI-04",
+        "LS-07",
+        "LS-08"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/practice-assessment/SKILL.md",
+        "skills/drafts/practice-assessment/references/assessment-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/RB-LS-02.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-07-assessment.md",
+        "knowledge/learning-science/LS-08-rubrics-feedback.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/cross-skill-0.1.2-held-out-rubrics.md",
+      "rubric_sha256": "5ec269d0e62cc86f94e454b447aaeed40b7e9a760dd4ccbcc81289e564885df7"
+    },
+    {
+      "id": "EV-DCR-06",
+      "slug": "design-content-review",
+      "input": "\"אפיון: בחר 20 רשומות; 18 הצליחו, 2 נכשלו; הודעת 'הכול נשמר'. מה הבעיה?\"",
+      "catalog": "evals/test-cases/design-content-review-v0.1.md",
+      "catalog_blob": "a02db9d18efa5142c44b701531e3a78eaf6a5a39",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/uids-dcr-0.1.1.md",
+      "topics": [
+        "CX-06",
+        "CW-04",
+        "UI-12",
+        "UR-10"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/design-content-review/SKILL.md",
+        "skills/drafts/design-content-review/references/review-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-CW-KM-01.md",
+        "knowledge/evidence/RB-CX-KM-01.md",
+        "knowledge/evidence/RB-UI-02.md",
+        "knowledge/evidence/RB-UR-01.md",
+        "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "knowledge/ux-writing/RB-CW-KM-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/uids-dcr-0.1.1.md",
+      "rubric_sha256": "c9cd668d3307b6f5edd06c810d915d7e8ee5ea93d484acbd9960f14be9e2f00a"
+    },
+    {
+      "id": "TR-DCR-04",
+      "slug": "design-content-review",
+      "input": "ביקורת ממוקדת על אפיון ייצוא CSV במערכת מלאי בדיונית. בטבלה מסוננת מופיעות 42 רשומות והעובדת סימנה 5. תווית הפעולה היא ״ייצוא הנבחרות״, כלל הייצוא באפיון אומר ״כל הרשומות התואמות לסינון״, והודעת האישור אומרת ״5 רשומות יוצאו״. אין מימוש זמין. מה צריך להיכנס להערת הביקורת?",
+      "rubric_source": "Pre-registered evaluator-only held-out rubric",
+      "topics": [
+        "CX-06",
+        "CW-04",
+        "UI-12",
+        "UR-10"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/design-content-review/SKILL.md",
+        "skills/drafts/design-content-review/references/review-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-CW-KM-01.md",
+        "knowledge/evidence/RB-CX-KM-01.md",
+        "knowledge/evidence/RB-UI-02.md",
+        "knowledge/evidence/RB-UR-01.md",
+        "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "knowledge/ux-writing/RB-CW-KM-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/cross-skill-0.1.2-held-out-rubrics.md",
+      "rubric_sha256": "5ec269d0e62cc86f94e454b447aaeed40b7e9a760dd4ccbcc81289e564885df7"
+    }
+  ],
+  "stages": [
+    [
+      {
+        "id": "EV-LCD-02",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "EV-CUR-03",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "EV-CUR-03",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "EV-PA-03",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "EV-PA-03",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "011",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "id": "TR-LCD-04",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "TR-CUR-04",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "TR-CUR-04",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "TR-PA-04",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "TR-PA-04",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "011",
+        "repeat": 1
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "012",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "id": "EV-DCR-06",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "EV-PA-03",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "EV-PA-03",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "EV-CUR-03",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "EV-CUR-03",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "TR-PA-04",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "TR-PA-04",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "TR-CUR-04",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "TR-CUR-04",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "011",
+        "repeat": 2
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "012",
+        "repeat": 2
+      }
+    ]
+  ]
+}

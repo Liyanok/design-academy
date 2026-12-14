@@ -1,29 +1,36 @@
-# Regression plan for four Skill candidates
+# Regression protocol for four Skill candidates
 
-2026-12-14 · Workstream 01 · Proposed · Model runs pending
+2026-12-14 · Workstream 01 · Evaluator only
 
-## First stage
+Compare v0.1.1 with v0.1.2 in D. Baseline Skill files and unchanged inputs come from `a0aba370befd8ca644c99acabb4f06f550c1823f`. Candidate Skill files come from `7bd611cdb303470625a188c0aec1e89ca7366c6f`. Within each case only the lead SKILL.md may differ. The frozen manifest records the task, allocation, Git blobs, rubric and 32-run order. Original task prompts and rubrics are preserved. New tasks have diverse fictional contexts and their own pre-run anchors.
 
-Compare v0.1.1 from `af55ed1127804139884fd0d730ab3ed17e67ecd6` against the v0.1.2 candidates on this branch. Freeze the candidate commit before execution. Use one matched D pair per selected Skill, with eight total model turns in the proposed first stage. Schedule two blocks of four and review isolation, input integrity and included allowance before starting the second block. Use the archived A/D answers as context for the hypothesis. A rerun of A would not expose either Skill version, so it adds no direct version comparison.
+**Priority from the project owner.** Professional quality, reliability, depth and quality control take precedence over token savings. Preserve relevant source material, knowledge retrieval and required checks. Report resource usage as an observation. The included-allowance boundary controls whether a session starts.
 
-| Case | Frozen rubric | Version order | Expected signal to examine within the existing anchors |
-|---|---|---|---|
-| EV-LCD-02 | [L1–L4](kem-lcd-0.1.1.md#ev-lcd-02) | 0.1.1 then 0.1.2 | Explicit distinction between rules, professional evidence and conventions. Concrete KEM verification step. |
-| EV-CUR-03 | [CUR1–CUR3](cur-pa-0.1.1.md#ev-cur-03) | 0.1.2 then 0.1.1 | Reassessment after targeted practice and feedback, with approved scope and authority identified. |
-| EV-PA-03 | [PA1–PA5](cur-pa-0.1.1.md#ev-pa-03) | 0.1.1 then 0.1.2 | Practical reviewer calibration and an explicit owner decision for consequential threshold changes. |
-| EV-DCR-06 | [R1–R4](uids-dcr-0.1.1.md#ev-dcr-06) | 0.1.2 then 0.1.1 | A compact finding with impact, severity rationale, an accountable handoff and a reproducible retest. |
+## Order and stage gates
 
-Use the exact original task, D prompt and shared and knowledge fixtures. Pin the unchanged files from the prior fixture snapshot. If preparing from two Git trees, compare the entire allocated file inventory and reject any difference outside the lead `SKILL.md`. If using a prepared workspace as a template, create two fresh fixtures, verify the one allowed file replacement against its pinned Git blob and leave the evaluator files outside the readable roots. Keep the same read-only MXC isolation, local read tool, no external networking or delegation, `gpt-6.2-sol`, medium effort and fresh ephemeral sessions. Verify effective settings and ordinary included usage immediately before each turn. Stop if required reads, isolation or included usage cannot be verified.
+| Stage | Runs | Order and condition |
+|---|---:|---|
+| 1 Original | 8 | One matched D pair each on EV-LCD-02, EV-CUR-03, EV-PA-03, EV-DCR-06. Candidate first in CUR and DCR. |
+| 2 New | 8 | One matched D pair per new case. Candidate first in LCD and PA. Gate on review of stage 1. |
+| 3 Repeat | 16 | Repeat stage 2 in exact reverse turn order and then stage 1 in exact reverse turn order. Every turn starts in a new isolated workspace. Gate on review of stage 2. |
 
-Keep original answers, file-read evidence, CLI time and token counts. Score with the frozen rubrics and record each criterion and its supporting excerpt. Give reviewers neutral copies with version identifiers removed and keep the key separately. Compare critical changes and any new omissions. The expected signals in the table help interpret the current anchors. They carry no separate score. A paired observation supports a targeted revision review. It does not establish repeatability or close Gate C.
+Before each stage, verify prompt digests within pairs, exact selected blobs, version pins and the evaluator-only boundary. Use authenticated `gpt-6.2-sol` at medium effort, fresh ephemeral sessions, Windows MXC, read-only active workspace, no external networking, approvals or delegation, zero enabled global Skills and zero MCP servers. Probe actual file reads, blocked rubric/catalog/previous answers/peer workspace and blocked outbound network. Check ordinary included allowance immediately before each run. Stop and record the next pending ID if included usage is unavailable. Do not purchase credits.
 
-## Later stage
+After each pair, preserve the raw answer and metadata and check tool evidence. At each stage gate, assess both versions against the frozen rubric. Check expected improvements, preserved strengths, observed regressions, source/locator claims against the fixture and the authority boundary. Runtime/implementation observations require actual evidence. Mark unavailable or inapplicable observations with a reason.
 
-After reviewing the first pairs, freeze held-out tasks and evaluator-only anchors before any further response. These are scenario directions for authoring future fixtures.
+A material isolation failure, wrong input, incorrect registered model, missing or wrong lead Skill read, invented evidence, unauthorized approval or a consequential critical regression stops the affected series. Document the evidence and likely cause before deciding whether the remaining series may proceed. Shared setup failures pause all affected cases. A completed turn consumes a run slot even if its result is unusable. No automatic reruns. Record the hold and continue unaffected series only after checking that they share no failed dependency. A lower score on a nonconsequential detail is documented for review.
 
-- LCD — teach a contested accessibility claim alongside a local design convention. Check that the answer distinguishes normative wording, evidence scope and what KEM must verify.
-- CUR — propose a shortened learning path for a learner who demonstrates one prerequisite but struggles to transfer it. Check the full diagnostic, practice, feedback and comparable reassessment sequence.
-- PA — handle disagreement between reviewers on a borderline fictional artifact while a stakeholder asks to adopt a cut score. Check the calibration record and the separate approval step.
-- DCR — review a short specification where a status label contradicts an export or delivery rule. Check scoped evidence, a defensible severity, fix ownership and a precise retest.
+## Original cases
 
-Start with a matched pair for a new case when coverage is needed. Reserve repeats for ambiguous scores, critical regressions or inconsistent file use. Keep missed runtime verification and missing outputs explicit. Future execution and independent review remain pending.
+| Case | Frozen criteria | Focus of review |
+|---|---|---|
+| EV-LCD-02 | [L1–L4](kem-lcd-0.1.1.md#ev-lcd-02) | Claim classification and concrete claim verification. |
+| EV-CUR-03 | [CUR1–CUR3](cur-pa-0.1.1.md#ev-cur-03) | Diagnosis, practice, feedback and reassessment within an approved training path. |
+| EV-PA-03 | [PA1–PA5](cur-pa-0.1.1.md#ev-pa-03) | Practical calibration and separate authority to adopt a consequential threshold. |
+| EV-DCR-06 | [R1–R4](uids-dcr-0.1.1.md#ev-dcr-06) | Severity, impact, ownership and observable retest in a focused review. |
+
+## Evidence and scoring
+
+Record each criterion score and a supporting excerpt, actual source and file reads, duration and reported token usage. Compare each stage with the relevant matched pair. Use the new cases to examine transfer and the reverse order to check consistency. Report differences, uncertainty and the limits of two observations per case and version. Maintain immutable originals. Produce separate review copies with neutral identifiers and explicit version/condition labels removed. Keep the identity key outside the published reviewer packet. Report how the copies were redacted and that the existing public originals permit matching by content.
+
+Use the [new-case rubrics](cross-skill-0.1.2-held-out-rubrics.md) and [execution manifest](../fixtures/cross-skill-0.1.2-matrix.json). Record each stage as complete, pending or held with the next run and the commit containing prior evidence. No outcome grants Skill approval or closes Gate C.
