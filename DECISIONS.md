@@ -287,3 +287,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 - **Approved — M01-U02 pilot assessment scale (2026-12-14, owner in chat):** 0–2 attainment only for this introductory pilot. 0 reviewed non-demonstration, 1 partial, 2 meets; separate not-assessed/provisional/critical status; above-target reasoning in qualitative feedback. Preserve prior ratings and version history, no global scale change. [Assessment v0.4](docs/assessment-pilot.md), [calibration](docs/assessment-calibration-refinement.md). Target semantics unchanged; no new validated threshold, time, objectives, gate or release. Private format updated and bounded checks passed; P03 pending final focused mentor confirmation/target-device and coordination checks. No GO.
 
 - Workstream 03 (2026-12-14), maintenance under DA-005/006. [RB-VERIFY-03](sources/reviews/RB-VERIFY-03.md) documents R298 selected sections, structural checks and a manifest reference correction. No new decision, approval or change to the scale.
+
+
+- Workstream 06 (2026-12-14): focused v0.4 human check aligned at criterion and flag level; overall target judgment needs clarification. [Decision reminder](docs/assessment-pilot.md) restates existing all-core/three-pair/completeness/S4/flag rule, no new threshold or scale decision. Human confirmation pending. P03 not passed, no GO.
