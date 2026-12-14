@@ -2,17 +2,17 @@
 2026-12-09 | Initial bounded review. See [QA-R01](review-reports/QA-R01.md).
 | ID | Type | Severity | Finding | Owner | Status |
 |---|---|---|---|---|---|
-| QA-0001 | Suspected | P1 | Diagnostic/post differences may undermine interpretation of gain | 06 + 04 | Planning mitigation verified v0.3; private tasks/calibration pending |
-| QA-0002 | Improvement | P2 | Current status summary contains historical statements without clear snapshot boundary | 00 | Open; reconcile current summary |
+| QA-0001 | Suspected | P1 | Diagnostic/post differences may undermine interpretation of gain | 06 + 04 | Private variant checks reported by 06; matched conditions verified in docs; human calibration and independent private checks pending |
+| QA-0002 | Improvement | P2 | Current status summary contains historical statements without clear snapshot boundary | 00 | Closed (current snapshot separated; prior archive blob exactly verified) |
 | QA-0003 | Suspected | P1 | 300h plan has no external reserve; feasibility unmeasured | 02 + 04 | Open; pilot and early module timing |
 | QA-0004 | Suspected | P1 | Text-only representations may weaken interface analysis transfer | 05 + 06 | Closed (scoped visual assets verified; P04 pending) |
 | QA-0005 | Improvement | P2 | Consider earlier meaningful practice | 04 + 05 + 06 | Rationale reviewed; timing/checks pending |
 | QA-0006 | Confirmed | P1 | Clean learner package not yet assembled (known draft gap) | 05 + 09 | Closed (scoped separation verified; final delivery P04/QA-0023 pending) |
 | QA-0007 | Improvement | P2 | Include opportunity framing at appropriate scope | 01 + 05 | Open |
-| QA-0008 | Suspected | P1 | Heterogeneous claim metadata and 91 null parsed confidence values | 01 | Open; inspect originals before normalization |
-| QA-0009 | Suspected | P2 | 22 claims lack lexical source references in index | 01 + 03 | Open; original-row locator check |
+| QA-0008 | Suspected | P1 | Heterogeneous claim metadata and 91 null parsed confidence values | 01 | Partial: 91 genuine confidence gaps and 47 types unresolved; overlay pins stale after registry/alias update |
+| QA-0009 | Suspected | P2 | 22 claims lack lexical source references in index | 01 + 03 | Partial: original locators traced; alias intake recorded; refresh version-matched overlay and recheck access |
 | QA-0010 | Suspected | P1 | Skill runtime depends on repository-relative paths outside package | 01 + 09 | Open; target-runtime and fallback tests |
-| QA-0011 | Improvement | P2 | Extend baseline evaluation to distinguish skill and knowledge contribution | 01 + 10 | Open |
+| QA-0011 | Improvement | P2 | Extend baseline evaluation to distinguish skill and knowledge contribution | 01 + 10 | Closed (A/B/C/D x2 comparison exists; efficacy and independent human review not passed) |
 | QA-0012 | Improvement | P2 | Add cross-skill coordination evaluations | 01 + 10 | Open |
 | QA-0013 | Suspected | P1 | Early independent performance targets need validation | 02 + 04 + 06 | Open |
 | QA-0014 | Improvement | P2 | Explicit earlier use of existing design system instances | 02 + 05 + 06 | Open |
@@ -24,11 +24,13 @@
 | QA-0020 | Suspected | P1 | Local persistence recovery and backup freshness untested | 07 + 09 | Open |
 | QA-0021 | Improvement | P2 | Recognition identity across rule versions | 07 + 06 + 09 | Open |
 | QA-0022 | Suspected | P1 | MVP implementation effort and end-to-end slice unvalidated | 07 + 09 | Open |
-| QA-0023 | Suspected | P2 | Modular learner package delivery/navigation untested | 05 + 09 | Open |
-| QA-0024 | Confirmed | P1 | Component bootstrap failed; planned component source absent | 09 | Open |
-| QA-0025 | Confirmed | P1 | Dependency lockfile absent; routine CI uses npm install | 09 | Open |
-| QA-0026 | Suspected | P1 | Generated-source write workflow and final-head CI provenance | 09 | Open |
-| QA-0027 | Improvement | P2 | Expand gallery tests to actual component and lesson flows | 08 + 09 + 10 | Open |
-| QA-0028 | Improvement | P2 | Reconcile design handoff with optional Figma/code-first process | 08 + 09 | Open |
+| QA-0023 | Suspected | P2 | Modular learner package delivery/navigation untested | 05 + 09 | Closed (scoped exact 0.3 offline/browser/navigation retest passed; P04 manual checks pending) |
+| QA-0024 | Confirmed | P1 | Component bootstrap failed; planned component source absent | 09 | Closed (planned components and Tabler present; build/Chromium checks passed; Firefox separate) |
+| QA-0025 | Confirmed | P1 | Dependency lockfile absent; routine CI uses npm install | 09 | Closed (committed lockfile and npm ci verified at tested head) |
+| QA-0026 | Suspected | P1 | Generated-source write workflow and final-head CI provenance | 09 | Partial: current exact head CI verified; generator write workflow/merge permissions open |
+| QA-0027 | Improvement | P2 | Expand gallery tests to actual component and lesson flows | 08 + 09 + 10 | Partial: Chromium/WebKit coverage expanded; Firefox full scan and manual AT pending |
+| QA-0028 | Improvement | P2 | Reconcile design handoff with optional Figma/code-first process | 08 + 09 | Closed (DESIGN-02 code-first handoff supersedes prior Figma parity requirement; visual approval separate) |
+| QA-0029 | Confirmed | P2 | Candidate 0.3 manifest has truncated L03 learner blob SHA | 05 + 01/03 informed | Open; correct exact reference and recheck all 10 hashes |
+| QA-0030 | Confirmed | P2 | Three h2→h4 jumps in standalone lesson headings | 05 | Open; fix semantic hierarchy and retest exact candidate |
 
-See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). See also [QA-R07](review-reports/QA-R07.md). No release approval. Findings recorded for owners, not automatically delivered.
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). See also [QA-R07](review-reports/QA-R07.md). See also [QA-R08](review-reports/QA-R08.md) and [QA-R09](review-reports/QA-R09.md) (2026-12-14). 30 total; 8 scoped closures, 22 open. No release approval. Findings recorded for owners, not automatically delivered.
