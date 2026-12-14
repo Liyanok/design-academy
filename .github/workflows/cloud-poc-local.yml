@@ -53,3 +53,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: psql -v ON_ERROR_STOP=1 -f experiments/cloud-poc/postgres.sql -f experiments/cloud-poc/postgres.test.sql
+
+  neon-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: experiments/cloud-poc/neon-browser
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm ls @neondatabase/neon-js vite
+      - run: npm run build
