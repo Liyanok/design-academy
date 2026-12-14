@@ -24,7 +24,7 @@ jobs:
           git diff -- package.json package-lock.json > playwright-lock.diff
           npm ci --no-audit --no-fund
           npx playwright --version
-          node -e "console.log(require('playwright-core/browsers.json').browsers.filter(b=>['chromium','firefox','webkit'].includes(b.name)))"
+          node -e "console.log(JSON.parse(require('fs').readFileSync('node_modules/playwright-core/browsers.json','utf8')).browsers.filter(b=>['chromium','firefox','webkit'].includes(b.name)))"
       - run: npm run build
       - run: npx playwright install --with-deps chromium firefox webkit
         id: install
