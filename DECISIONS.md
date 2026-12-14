@@ -263,3 +263,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 (2026-12-14). Owner authorized the final four seed runs on a separate branch under the existing controls. The initial seven-Skill evidence is available for review. Proposed improvements remain pending. [Seven-Skill initial summary](evals/results/seven-skills-initial-summary.md)
 
 - Workstream 01 (2026-12-14). Owner requested four v0.1.2 candidates and static review on a separate branch. Candidate adoption and behavioral validation remain pending. [Cross-Skill 0.1.2 static review](evals/results/cross-skill-0.1.2-static-review.md)
+
+- Workstream 01 (2026-12-14). The owner authorized the 8/8/16 cross-Skill plan and prioritized professional depth, reliable sources and required quality checks over token savings. Only ordinary included usage is authorized. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)

@@ -673,3 +673,7 @@ Froze the original-case rubrics and reused the prior snapshot and Windows profil
 ## 2026-12-14 — Cross-Skill candidate review
 
 Compared the original paired answers with v0.1.1 and kept the existing methods. Clarified how each targeted output should demonstrate the expected professional check. Reviewed links, scope and ownership boundaries, and proposed two bounded blocks of matched version comparisons. Model runs remain pending. [Cross-Skill 0.1.2 static review](evals/results/cross-skill-0.1.2-static-review.md)
+
+## 2026-12-14 — Cross-Skill regression expansion
+
+Preserved original criteria and pinned the new prompts, evaluator anchors and reversed repeat order. Added a paired runner with preflight and start markers. Prepared original and new LCD pairs. The account check stopped at missing login in the new isolated profile before a model call. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)

@@ -424,3 +424,7 @@ The UIDS and DCR pairs complete coverage of the seven seed cases. UIDS D1 met th
 ## Workstream 01 — Four Skill candidates v0.1.2 (2026-12-14)
 
 LCD, CUR, PA and DCR have targeted output and self-review changes on a separate candidate branch. Static checks passed. Regression execution, human review and Gate C remain open. [Cross-Skill 0.1.2 static review](evals/results/cross-skill-0.1.2-static-review.md)
+
+## Workstream 01 — Three-stage cross-Skill regression (2026-12-14)
+
+The 8/8/16 run matrix and new case rubrics are frozen. First fixture preparation passed. Runtime execution awaits isolated-profile authentication and included-usage verification. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
