@@ -15,7 +15,7 @@ Standalone pilot preparation and validation; public development preview and isol
 | 02 | Curriculum v1.0 approved planning baseline: 9 modules, 36 units, 108 topics, 300 estimated hours over 2–3 months (12-week default); M01-U02 selected | [Curriculum](docs/curriculum.md), [CUR-01](docs/handoffs/CUR-01-pilot.md); actual time and outcomes unmeasured. |
 | 03 | Initial source foundation delivered; registry v0.19 recorded 293 R records and initial coverage of 97 clusters; not a verified corpus. Pilot exact-use review completed in scope, recommendation only. | [Registry](sources/registry.md), [SRC-02](docs/handoffs/SRC-02-source-foundation.md), [SRC-01](docs/handoffs/SRC-01-pilot.md); final joint scope/rights/access approval pending. |
 | 04 | Methodology stages 1–8 approved; pilot execution not authorized | [Methodology](docs/learning-methodology.md), [LEARN-01](docs/handoffs/LEARN-01-pilot.md); stage 9 requires actual evidence. |
-| 05 | M01-U02 frozen standalone candidate 0.2, three lessons, 300 estimated minutes; P02 author delivery complete as candidate | [Delivery candidate](content/drafts/M01-U02/delivery-candidate.md), [CONTENT-01](docs/handoffs/CONTENT-01-pilot.md); independent integrated QA and approval outstanding. |
+| 05 | M01-U02 frozen standalone candidate 0.3; R02 author reconciliation complete, 300 estimated minutes; isolated Chromium preflight 24/24 passed | [R02 / delivery 0.3](content/drafts/M01-U02/delivery-candidate-v03.md), [run 49255544124](https://github.com/Liyanok/design-academy/actions/runs/49255544124), [CONTENT-01](docs/handoffs/CONTENT-01-pilot.md); 01/03 delta, 06 final confirmation and independent QA/approval outstanding. |
 | 06 | Pilot tasks and rubric aligned with content; private variants and calibration materials prepared | [ASSESS-01](docs/handoffs/ASSESS-01-pilot-readiness.md); human calibration, matched conditions and final checks pending. |
 | 07 | D21 product planning baseline and D24 limited gamification approved; personal learning environment, not full LMS | [PRD](docs/product-prd.md), [MVP](docs/product-mvp.md); account continuity requested in 12; production scope revision not yet approved. |
 | 08 | Design directions and brand display assets handed off; initial actual-app review recorded findings | [DESIGN-02](docs/handoffs/DESIGN-02-pilot-implementation.md), [DESIGN-03](docs/handoffs/DESIGN-03-brand-assets.md), [actual-app review](docs/design/actual-app-review-v01.md); clean current visual verification/final signoff open. |
@@ -28,7 +28,7 @@ Standalone pilot preparation and validation; public development preview and isol
 [DEP-01 — dependency and blocker map](docs/dependencies.md) separates standalone pilot, website and isolated cloud/Skill validation tracks. It maps 11 dependency relationships and all 13 workstreams; no new gate or change of approval.
 
 ## Pilot preparation plan
-[PILOT-READY-01](docs/pilot-readiness-plan.md) maps the six existing gates to owner actions, required evidence, parallel preparation, human calibration and GO/NO-GO. Frozen candidate 0.2 blob verified; no gate passed or run permission granted.
+[PILOT-READY-01](docs/pilot-readiness-plan.md) maps the six existing gates to owner actions, required evidence, parallel preparation, human calibration and GO/NO-GO. The plan's initial 0.2 snapshot is historical; [current 0.3 candidate](content/drafts/M01-U02/delivery-candidate-v03.md) has author-side checks and a passing automated preflight; no gate passed or run permission granted.
 
 ## Weekly coordination
 [WEEK-2026-51 — 14–20 Dec](docs/plans/WEEK-2026-51.md) assigns a focused deliverable and stop condition to all 13 workstreams. Priority: pilot-critical P0, parallel site/cloud P1, targeted AI maintenance P2. Windows are conditional planning targets, not commitments or authorization.
@@ -40,10 +40,10 @@ After the prior readiness snapshot, content edits landed through bfb37896. The l
 [RISK-01](docs/risk-register.md) records 16 qualitative risks with owners, triggers, mitigation and response; [CASE-01](docs/case-study.md) synthesizes the case-study narrative, evidence, limitations and future presentation outline as of 14 Dec. Six management preparation stages completed; no risk or readiness gate closed by documentation.
 
 ## Readiness (existing LEARN-01 gates)
-- P01: in_review; exact candidate review by 01 and 03 recommends scoped use, not joint approval. Confirm rights, access, original assets and human sample.
-- P02: frozen candidate delivered and structural assessment alignment recorded; integrated acceptance not yet independently verified.
+- P01: in_review; 01/03 exact review of 0.2 recommends scoped use, not joint approval; 05 applied the recommended R010 optional-link fallback in 0.3. Verify narrow delta, target access, rights and human sample.
+- P02: 0.3 frozen candidate delivered; 05 R02 structure and content reconciliation complete; 06 final confirmation and independent integrated acceptance pending.
 - P03: human rubric calibration, comparable private tasks and support conditions not passed.
-- P04: independent actual standalone package and accessibility QA not passed.
+- P04: 05 actual offline Chromium preflight 24/24 passed on 0.3, including 320px reflow and axe scans; independent QA, manual keyboard/zoom/visual/AT and target access checks pending. Not a gate pass.
 - P05: prerequisite M01-U01, availability, private storage and explicit run permission not verified.
 - P06: not_run.
 
