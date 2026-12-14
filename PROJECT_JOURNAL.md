@@ -721,3 +721,7 @@ Verified prior catalog tests (108 Chromium, 34 WebKit, 22 Firefox) and performan
 
 ## Workstream 12 — owner sandbox setup checkpoint (2026-12-14)
 Owner reported both test projects created. Verified current official hosted setup documentation and discovered provider plugins; connection and actual plan/region verification pending. [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md) updated with secure configuration sequence, notably no automatic Neon public schema grants. No hosted test, cloud configuration change, credential, real learner data, billing upgrade or provider selection. Local evidence unchanged.
+
+
+## Workstream 12 — CLOUD-06 Neon hosted checkpoint (2026-12-14)
+Neon Free verified, restricted Data API enabled for dedicated RPC schema only; four private RLS tables, two authenticated-only RPCs, JWT-derived membership checks. Catalog verified; five no-identity/anonymous/direct-access denial assertions passed via hosted SQL role simulation. Actual JWT HTTP and positive authenticated writes remain untested. [CLOUD-06](docs/cloud/CLOUD-06-neon-hosted.md). No real learner, provider choice, billing upgrade or live site change.
