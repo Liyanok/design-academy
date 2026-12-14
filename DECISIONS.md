@@ -290,3 +290,6 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 06 (2026-12-14): focused v0.4 human check aligned at criterion and flag level; overall target judgment needs clarification. [Decision reminder](docs/assessment-pilot.md) restates existing all-core/three-pair/completeness/S4/flag rule, no new threshold or scale decision. Human confirmation pending. P03 not passed, no GO.
+
+
+- Workstream 06 (2026-12-14): independent follow-up revealed remaining duplicate-observation and target-decision discrepancy. Clarified existing distinctness rule and proposed manual decision aid; focused human calibration reopened. No change to owner-approved 0–2 scale, target, time, objectives or gates. [Refinement](docs/assessment-calibration-refinement.md); P03 open, no GO.
