@@ -1,0 +1,16 @@
+{
+  "name": "academy-neon-browser-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5173 --strictPort",
+    "build": "vite build",
+    "test": "node controller.test.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/neon-js": "latest"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

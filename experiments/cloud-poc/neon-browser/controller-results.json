@@ -1,0 +1,33 @@
+{
+  "scope": "JS isolate controller only",
+  "results": [
+    {
+      "id": "B01 initial save only after reload",
+      "status": "passed"
+    },
+    {
+      "id": "B02 offline pending not confirmed",
+      "status": "passed"
+    },
+    {
+      "id": "B03 retry same operation after network error",
+      "status": "passed"
+    },
+    {
+      "id": "B04 conflict keeps pending and blocks switch",
+      "status": "passed"
+    },
+    {
+      "id": "B05 duplicate requires authoritative reread",
+      "status": "passed"
+    },
+    {
+      "id": "B06 malformed response retains queue",
+      "status": "passed"
+    },
+    {
+      "id": "B07 account switch clears previous rows",
+      "status": "passed"
+    }
+  ]
+}
