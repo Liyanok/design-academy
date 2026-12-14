@@ -69,3 +69,11 @@ jobs:
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npm ls @neondatabase/neon-js vite
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Smoke test without cloud configuration
+        run: |
+          npm run dev > /tmp/neon-poc-vite.log 2>&1 &
+          server=$!
+          trap 'kill $server || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://localhost:5173 >/dev/null && break; sleep 1; done
+          npm run test:smoke
