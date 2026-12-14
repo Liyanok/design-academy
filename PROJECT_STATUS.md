@@ -33,6 +33,12 @@ Standalone pilot preparation and validation; public development preview and isol
 ## Weekly coordination
 [WEEK-2026-51 — 14–20 Dec](docs/plans/WEEK-2026-51.md) assigns a focused deliverable and stop condition to all 13 workstreams. Priority: pilot-critical P0, parallel site/cloud P1, targeted AI maintenance P2. Windows are conditional planning targets, not commitments or authorization.
 
+## Concurrent content changes
+After the prior readiness snapshot, content edits landed through bfb37896. The latest learner HTML blob at that revision is 9df8bf1183b278f07bbf82bf0acab2023cbbf569. Earlier frozen 0.2 references are historical; verify the revised candidate and delivery manifest before any scoped approval/retest. No new gate pass inferred.
+
+## Management risk and case-study evidence
+[RISK-01](docs/risk-register.md) records 16 qualitative risks with owners, triggers, mitigation and response; [CASE-01](docs/case-study.md) synthesizes the case-study narrative, evidence, limitations and future presentation outline as of 14 Dec. Six management preparation stages completed; no risk or readiness gate closed by documentation.
+
 ## Readiness (existing LEARN-01 gates)
 - P01: in_review; exact candidate review by 01 and 03 recommends scoped use, not joint approval. Confirm rights, access, original assets and human sample.
 - P02: frozen candidate delivered and structural assessment alignment recorded; integrated acceptance not yet independently verified.

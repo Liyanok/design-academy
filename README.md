@@ -40,3 +40,8 @@
 
 
 - [12 — משתמשים ותשתיות ענן: דרישות מוצעות](docs/cloud/CLOUD-01-requirements.md) · [תוכנית ניסוי](docs/cloud/CLOUD-02-poc.md) (לא בחירת ספק או אישור פרסום).
+
+
+## ניהול ותיעוד התהליך
+- [מפת תלויות וחסמים](docs/dependencies.md) · [תוכנית מוכנות לפיילוט](docs/pilot-readiness-plan.md) · [תוכנית עבודה שבועית](docs/plans/WEEK-2026-51.md)
+- [מרשם סיכונים](docs/risk-register.md) · [קייס סטאדי — טיוטה מתמשכת](docs/case-study.md) · [יומן תהליך](PROJECT_JOURNAL.md)
