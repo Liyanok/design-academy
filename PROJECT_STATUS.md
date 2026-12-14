@@ -24,6 +24,9 @@ Standalone pilot preparation and validation; public development preview and isol
 | 11 | All eight measurement planning stages approved; no empirical data | [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md); private record and execution only after pilot readiness. |
 | 12 | Firebase and Neon isolated trials; local engine tests passed. Neon hosted denial role simulation passed; real JWT/browser positive saves not verified. Firebase Spark setup reported and inspected; deny-all, no Auth provider at last documented setup. | [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md), [CLOUD-06](docs/cloud/CLOUD-06-neon-hosted.md), [CLOUD-09](docs/cloud/CLOUD-09-firebase-setup.md); Firebase harness [run 49244089400](https://github.com/Liyanok/design-academy/actions/runs/49244089400) checked completed/success on 14 Dec, CI only, no hosted test pass. No provider selection, paid upgrade or production cloud integration. |
 
+## Dependencies
+[DEP-01 — dependency and blocker map](docs/dependencies.md) separates standalone pilot, website and isolated cloud/Skill validation tracks. It maps 11 dependency relationships and all 13 workstreams; no new gate or change of approval.
+
 ## Readiness (existing LEARN-01 gates)
 - P01: in_review; exact candidate review by 01 and 03 recommends scoped use, not joint approval. Confirm rights, access, original assets and human sample.
 - P02: frozen candidate delivered and structural assessment alignment recorded; integrated acceptance not yet independently verified.
