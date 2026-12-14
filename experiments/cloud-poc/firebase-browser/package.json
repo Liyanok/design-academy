@@ -1,0 +1,18 @@
+{
+  "name": "academy-firebase-browser-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5173 --strictPort",
+    "build": "vite build",
+    "test:smoke": "node preflight.mjs smoke",
+    "test:hosted": "node preflight.mjs hosted"
+  },
+  "dependencies": {
+    "firebase": "12.19.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8",
+    "@playwright/test": "1.65.2"
+  }
+}
