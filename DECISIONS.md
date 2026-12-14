@@ -1,6 +1,6 @@
 # Decision log
 
-Updated: 2026-12-09. Approved decisions are separate from proposals.
+Updated: 2026-12-14 (management summary reconciled; dated historical entries preserved). Approved decisions are separate from proposals.
 
 | ID | Status | Decision | Rationale |
 |---|---|---|---|
@@ -32,15 +32,16 @@ Updated: 2026-12-09. Approved decisions are separate from proposals.
 Management-level decision IDs are summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
 
 ## Proposed / open
-- Curriculum planning baseline approved (D15); actual workload, mentor estimate, scoring thresholds, library choice and evidence validation remain open. No measured outcomes yet.
-- Six-week baseline superseded by approved 2–3 month duration; 300 hours and weekly schedule are approved planning targets; actual durations and grading weights remain unvalidated.
-- GitHub Pages/static site and local browser progress with import/export are candidates; hosting and technical stack remain open.
-- Interactive exercises, quizzes, glossary, search and progress tracking need MVP prioritization.
-- Visual identity, component library, task-specific evaluation rubrics and actual content remain open; lesson template structure approved (D22).
-- Skill implementations and verified source catalog need separate review; architecture approval does not approve their contents.
-- Publication timing, pilot success thresholds and licensing of original project assets remain open.
 
-Historical rationale: [PROJECT_JOURNAL.md](PROJECT_JOURNAL.md). Do not publish nonpublic information.
+- Curriculum v1.0 and methodology stages 1–8 are approved planning baselines (D15/D23); actual workload, mentor calibration, learner outcomes and empirical validation remain open.
+- Six-week proposal superseded by D13/D15: 2–3 months; 300 hours and 12-week default are planning targets, not measured durations.
+- TECH-06 approved initial technology/hosting; owner authorized ongoing public development preview on 10 Dec. Final course release, design signoff, accessibility and real content integration remain open. The earlier stack/hosting candidate wording is historical.
+- D21/D24 approved MVP planning scope and lightweight gamification. Account-based continuity requested and cloud workplan approved on 10 Dec; production provider, scope revision, security, durable sync/migration and any spend remain open. Local progress/backup remains prior baseline; no silent scope revision.
+- Frozen M01-U02 learner candidate 0.2 and private assessment materials exist; P01–P05 still open, P06 not_run. Rubric calibration, source rights/access, independent QA, prerequisite and explicit permission are required.
+- Seven draft Skills and initial source/knowledge foundation exist; no formal Skill validation or global claim approval. Independent human evaluation remains open.
+- Original asset licensing and formal course publication remain open where not expressly resolved.
+
+Historical rationale: [PROJECT_JOURNAL.md](PROJECT_JOURNAL.md). Previous exact open-section wording retained in the reconciliation entry and [prior decision revision](https://github.com/Liyanok/design-academy/blob/e70a806e1053ae22198c1fde020fade286edb73e/DECISIONS.md). No new approval or decision ID created by this reconciliation.
 
 
 ## Source methodology clarification (workstream 03, 2026-12-08)

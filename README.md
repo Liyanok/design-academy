@@ -14,7 +14,7 @@
 
 ## תיעוד
 - [החלטות](DECISIONS.md)
-- [סטטוס](PROJECT_STATUS.md)
+- [סטטוס עדכני](PROJECT_STATUS.md)
 - [יומן תהליך וקייס סטאדי](PROJECT_JOURNAL.md)
 - [הנחיות AI](AGENTS.md)
 - [Skills ובסיס ידע — מסמך העברה לעבודה עם טיוטות](docs/handoffs/SKILL-01-draft-use.md) (in_review; לא התקנה או אישור שימוש סופי).
@@ -24,7 +24,7 @@
 - [מאגר המקורות](sources/registry.md) · [YAML](sources/registry.yaml)
 - [מדיניות, תבניות ותקני מחקר](docs/standards/README.md)
 - [החלטת DA-006](docs/decisions/DA-006-standards-and-research.md)
-- [סילבוס ראשוני](docs/curriculum.md)
+- [סילבוס — בסיס תכנון מאושר v1.0](docs/curriculum.md)
 - [מתודולוגיה — בסיס מאושר, שלבים 1–8](docs/learning-methodology.md)
 - [ערכת תבניות תוכן](templates/learning/README.md) · [בקרת איכות מתודולוגיה](docs/learning-methodology-qa.md) · [LEARN-01 — הכנת הפיילוט](docs/handoffs/LEARN-01-pilot.md)
 - [מקורות מקצועיים](docs/sources.md) · [ספריית מקורות ללומד — טיוטה](sources/learner-resources.md) · [SRC-02 — מסמך העברת מקורות](docs/handoffs/SRC-02-source-foundation.md)
@@ -36,7 +36,7 @@
 - [הנחיות עיצוב](docs/design-guidelines.md)
 - [מפת דרכים](docs/roadmap.md)
 
-[אתר הפיתוח החי](https://liyanok.github.io/design-academy/) — גרסת פיתוח ציבורית, מתעדכנת לאחר בדיקות. מבנה סילבוס מתוכנן ותוכן הדגמה בלבד; טיוטות אינן תוכן לימודי מאושר. פרסום רשמי של ההכשרה עדיין חסום.
+[אתר הפיתוח החי](https://liyanok.github.io/design-academy/) — גרסת פיתוח ציבורית, מתעדכנת לאחר מעבר בדיקות הפרסום. מבנה סילבוס מתוכנן ותוכן הדגמה בלבד; טיוטות אינן תוכן לימודי מאושר. פרסום רשמי של ההכשרה עדיין חסום.
 
 
 - [12 — משתמשים ותשתיות ענן: דרישות מוצעות](docs/cloud/CLOUD-01-requirements.md) · [תוכנית ניסוי](docs/cloud/CLOUD-02-poc.md) (לא בחירת ספק או אישור פרסום).

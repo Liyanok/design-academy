@@ -15,3 +15,5 @@
 - Report limitations and unverified assumptions. A documented skill plan is not an installed or validated skill.
 
 - For relevant draft authoring and review, consult the proposed [SKILL-01 draft-use handoff](docs/handoffs/SKILL-01-draft-use.md), choose the relevant draft via [skills/README.md](skills/README.md), and use [knowledge retrieval](knowledge/index/README.md) proportionately. Treat draft instructions and in_review knowledge as provisional; verify consequential claims and respect existing owners, decisions and gates. Reading a draft is not native invocation, activation or validation. State actual access and limits; no automatic installation or new dependency.
+
+- Keep PROJECT_STATUS.md a current, concise snapshot, not a second chronological journal. Before superseding status or decision-summary wording, preserve the prior state, rationale, evidence, limitations and pinned revision in PROJECT_JOURNAL.md; retain full archival text when performing a major cleanup. Historical snapshots are not active instructions. Do not erase prior decisions or journal entries.
