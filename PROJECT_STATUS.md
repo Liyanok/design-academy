@@ -20,7 +20,7 @@ Standalone pilot preparation and validation; public development preview and isol
 | 07 | D21 product planning baseline and D24 limited gamification approved; personal learning environment, not full LMS | [PRD](docs/product-prd.md), [MVP](docs/product-mvp.md); account continuity requested in 12; production scope revision not yet approved. |
 | 08 | Design directions and brand display assets handed off; initial actual-app review recorded findings | [DESIGN-02](docs/handoffs/DESIGN-02-pilot-implementation.md), [DESIGN-03](docs/handoffs/DESIGN-03-brand-assets.md), [actual-app review](docs/design/actual-app-review-v01.md); clean current visual verification/final signoff open. |
 | 09 | Approved code-first stack and public development Pages preview. Synthetic demo only. Last documented live revision 6a8a0eb; latest cited candidate 4fc06bb did not pass CI. | [TECH-18](docs/handoffs/TECH-18-pilot-render-preflight.md), [run 48600173485](https://github.com/Liyanok/design-academy/actions/runs/48600173485) checked completed/failure on 14 Dec; no independent fresh live revision verification. Full Firefox accessibility scan and actual content integration remain open. |
-| 10 | Last consolidated QA-R08: 28 findings, 2 scoped closures, 26 open as of that report (not a new count today) | [QA-R08](docs/qa/review-reports/QA-R08.md), [register](docs/qa/findings-register.md); independent retests and pilot readiness not passed. |
+| 10 | QA-R09: independent standalone 0.3 browser retest 37/37 passed; 30 findings, 8 scoped closures, 22 open. | [QA-R09](docs/qa/review-reports/QA-R09.md), [register](docs/qa/findings-register.md), [run 49256347206](https://github.com/Liyanok/design-academy/actions/runs/49256347206); QA-0029/0030, manual visual/AT, target access and final readiness pending. |
 | 11 | All eight measurement planning stages approved; no empirical data | [MEASURE-01](docs/handoffs/MEASURE-01-pilot-protocol.md); private record and execution only after pilot readiness. |
 | 12 | Firebase and Neon isolated trials; local engine tests passed. Neon hosted denial role simulation passed; real JWT/browser positive saves not verified. Firebase Spark setup reported and inspected; deny-all, no Auth provider at last documented setup. | [CLOUD-05](docs/cloud/CLOUD-05-hosted-preflight.md), [CLOUD-06](docs/cloud/CLOUD-06-neon-hosted.md), [CLOUD-09](docs/cloud/CLOUD-09-firebase-setup.md); Firebase harness [run 49244089400](https://github.com/Liyanok/design-academy/actions/runs/49244089400) checked completed/success on 14 Dec, CI only, no hosted test pass. No provider selection, paid upgrade or production cloud integration. |
 
@@ -41,13 +41,13 @@ After the prior readiness snapshot, content edits landed through bfb37896. The l
 
 ## Readiness (existing LEARN-01 gates)
 - P01: in_review; [R01](docs/handoffs/R01-pilot-source-recommendation.md) consolidated and 0.3 delta reviewed; final freeze, target-network, human sample and explicit approval pending.
-- P02: 0.3 frozen candidate delivered; 05 R02 structure and content reconciliation complete; 06 final confirmation and independent integrated acceptance pending.
+- P02: frozen 0.3 delivered; 05/06 alignment and independent public prompt/link checks in scope passed; correct L03 hash in manifest (QA-0029) and finish integrated acceptance. Not a gate pass.
 - P03: private matched task/support design reviewed, bounded layout/keyboard checks passed; human rubric calibration and actual difficulty equivalence not verified. P03 not passed.
-- P04: 05 actual offline Chromium preflight 24/24 passed on 0.3, including 320px reflow and axe scans; independent QA, manual keyboard/zoom/visual/AT and target access checks pending. Not a gate pass.
+- P04: 05 preflight 24/24 and independent 10 Chromium retest 37/37 passed on exact 0.3, including actual 200% zoom, keyboard traversal, scroll and selected axe. QA-0029/0030, manual visual/bidi/AT and target access checks remain; not a gate pass.
 - P05: prerequisite M01-U01, availability, private storage and explicit run permission not verified.
 - P06: not_run.
 
-The standalone pilot does not depend on final website completion, a cloud provider decision or formal Skill activation. Full course release remains blocked. See [LEARN-01](docs/handoffs/LEARN-01-pilot.md), [QA-R08](docs/qa/review-reports/QA-R08.md) and [KB-PILOT-02](docs/research/KB-PILOT-02-final-source-review.md). No gate changed by this reconciliation.
+The standalone pilot does not depend on final website completion, a cloud provider decision or formal Skill activation. Full course release remains blocked. See [LEARN-01](docs/handoffs/LEARN-01-pilot.md), [QA-R09](docs/qa/review-reports/QA-R09.md) and [KB-PILOT-02](docs/research/KB-PILOT-02-final-source-review.md). No gate changed by this reconciliation.
 
 ## Decisions and constraints
 - Approved learning plan, methodology, product baseline and gamification remain unchanged (D13–D24).
