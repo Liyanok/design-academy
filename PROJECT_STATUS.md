@@ -30,6 +30,9 @@ Standalone pilot preparation and validation; public development preview and isol
 ## Pilot preparation plan
 [PILOT-READY-01](docs/pilot-readiness-plan.md) maps the six existing gates to owner actions, required evidence, parallel preparation, human calibration and GO/NO-GO. Frozen candidate 0.2 blob verified; no gate passed or run permission granted.
 
+## Weekly coordination
+[WEEK-2026-51 — 14–20 Dec](docs/plans/WEEK-2026-51.md) assigns a focused deliverable and stop condition to all 13 workstreams. Priority: pilot-critical P0, parallel site/cloud P1, targeted AI maintenance P2. Windows are conditional planning targets, not commitments or authorization.
+
 ## Readiness (existing LEARN-01 gates)
 - P01: in_review; exact candidate review by 01 and 03 recommends scoped use, not joint approval. Confirm rights, access, original assets and human sample.
 - P02: frozen candidate delivered and structural assessment alignment recorded; integrated acceptance not yet independently verified.
