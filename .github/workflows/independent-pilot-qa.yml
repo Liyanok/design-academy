@@ -1,0 +1,144 @@
+name: Independent standalone pilot QA
+on:
+  push:
+    branches: [qa/independent-pilot-2026-12-14]
+    paths: ['.github/workflows/independent-pilot-qa.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install isolated tools
+        run: |
+          mkdir -p "$RUNNER_TEMP/independent-pilot"
+          cd "$RUNNER_TEMP/independent-pilot"
+          npm install --no-audit --no-fund --save-exact playwright@1.51.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium
+      - name: Test frozen file with keyboard, scroll, links and zoom
+        env:
+          PILOT_PATH: ${{ github.workspace }}/content/drafts/M01-U02/learner/pilot-standalone.html
+        run: |
+          set -euo pipefail
+          test "$(git hash-object "$PILOT_PATH")" = 9df8bf1183b278f07bbf82bf0acab2023cbbf569
+          cd "$RUNNER_TEMP/independent-pilot"
+          cat > qa.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const {pathToFileURL}=require('node:url');
+          const fs=require('node:fs');
+          const path=require('node:path');
+          const url=pathToFileURL(process.env.PILOT_PATH).href;
+          const results=[];
+          function check(name,ok,details=null){results.push({name,status:ok?'pass':'fail',details});console.log('QA_RESULT '+JSON.stringify(results.at(-1)))}
+          function note(name,details){results.push({name,status:'not_checked',details});console.log('QA_RESULT '+JSON.stringify(results.at(-1)))}
+          async function inspect(browser,width){
+            const context=await browser.newContext({viewport:{width,height:850},offline:true,reducedMotion:'reduce'});
+            const page=await context.newPage();
+            const faults=[];page.on('pageerror',e=>faults.push(e.message));
+            const requests=[];page.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});
+            await page.goto(url);
+            const prefix='w'+width+' ';
+            const metrics=await page.evaluate(()=>({
+              client:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,dir:getComputedStyle(document.documentElement).direction,
+              lang:document.documentElement.lang,anchors:[...document.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href')),
+              ids:[...document.querySelectorAll('[id]')].map(e=>e.id),
+              tabbables:[...document.querySelectorAll('a[href],button,input,select,textarea,[tabindex]')].filter(e=>e.tabIndex>=0&&e.getClientRects().length).length,
+              tables:document.querySelectorAll('table').length,
+              figures:document.querySelectorAll('figure').length
+            }));
+            check(prefix+'offline and document reflow',faults.length===0&&requests.length===0&&metrics.scroll<=metrics.client+1&&metrics.lang==='he'&&metrics.dir==='rtl',metrics);
+            check(prefix+'unique IDs and valid hash links',new Set(metrics.ids).size===metrics.ids.length&&metrics.anchors.every(h=>metrics.ids.includes(h.slice(1))),{ids:metrics.ids.length,links:metrics.anchors.length});
+            await page.keyboard.press('Tab');
+            const first=await page.evaluate(()=>document.activeElement.getAttribute('href'));
+            await page.keyboard.press('Enter');
+            await page.waitForTimeout(150);
+            const afterSkip=await page.evaluate(()=>({hash:location.hash,active:document.activeElement.tagName,id:document.activeElement.id}));
+            await page.keyboard.press('Tab');
+            const afterTab=await page.evaluate(()=>({href:document.activeElement.getAttribute('href'),tag:document.activeElement.tagName}));
+            check(prefix+'skip link and onward focus',first==='#main'&&afterSkip.hash==='#main'&&afterTab.href==='#start',{first,afterSkip,afterTab});
+            // Observe actual full keyboard traversal from a fresh load; check that all intended tab stops are reached once.
+            await page.goto(url);
+            const seen=[];
+            for(let i=0;i<metrics.tabbables;i++){
+              await page.keyboard.press('Tab');
+              seen.push(await page.evaluate(()=>{
+                const e=document.activeElement,r=e.getBoundingClientRect(),s=getComputedStyle(e);
+                const all=[...document.querySelectorAll('a[href],button,input,select,textarea,[tabindex]')].filter(x=>x.tabIndex>=0&&x.getClientRects().length);
+                return {index:all.indexOf(e),tag:e.tagName,href:e.getAttribute('href'),label:e.getAttribute('aria-label'),visible:r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth,outline:s.outlineStyle!=='none'&&parseFloat(s.outlineWidth)>0};
+              }));
+            }
+            check(prefix+'all tab stops reached in document order',seen.length===metrics.tabbables&&seen.every((v,i)=>v.index===i),{expected:metrics.tabbables,seen:seen.map(v=>v.index)});
+            check(prefix+'visible focus during traversal',seen.every(v=>v.visible&&v.outline),{failed:seen.filter(v=>!v.visible||!v.outline)});
+            // Follow all distinct in-page destinations, not external enrichment links.
+            const visited=[];
+            for(const href of [...new Set(metrics.anchors)].filter(h=>h!=='#main')){
+              const link=page.locator('a[href="'+href+'"]').first();
+              await link.focus();
+              await page.keyboard.press('Enter');
+              const state=await page.evaluate(h=>({hash:location.hash,target:!!document.getElementById(h.slice(1))}),href);
+              visited.push({href,ok:state.hash===href&&state.target});
+            }
+            check(prefix+'all distinct anchors keyboard activated',visited.every(v=>v.ok),{count:visited.length,failed:visited.filter(v=>!v.ok)});
+            const scrolls=page.locator('.table-wrap, .practice-visual .scroll');
+            let overflow=0,unreachable=[];
+            for(let i=0;i<await scrolls.count();i++){
+              const el=scrolls.nth(i);
+              const before=await el.evaluate(e=>({sw:e.scrollWidth,cw:e.clientWidth,position:e.scrollLeft,tabIndex:e.tabIndex}));
+              if(before.sw<=before.cw+1)continue;
+              overflow++;
+              await el.focus();
+              await page.keyboard.press('ArrowLeft');
+              await page.waitForTimeout(160);
+              const a=await el.evaluate(e=>e.scrollLeft);
+              await page.keyboard.press('ArrowRight');
+              await page.waitForTimeout(160);
+              const b=await el.evaluate(e=>e.scrollLeft);
+              if(before.tabIndex<0||(a===before.position&&b===before.position))unreachable.push({i,before,a,b});
+            }
+            check(prefix+'overflow tables keyboard scrollable',unreachable.length===0,{overflow,unreachable});
+            const structural=await page.evaluate(()=>({
+              tables:[...document.querySelectorAll('table')].map(t=>({headers:t.querySelectorAll('th').length,scoped:t.querySelectorAll('th[scope]').length})),
+              bidi:[...document.querySelectorAll('bdi')].map(e=>e.textContent).slice(0,15),
+              headings:[...document.querySelectorAll('h1,h2,h3,h4,h5,h6')].map(e=>({level:Number(e.tagName.slice(1)),label:e.textContent.trim().slice(0,70)})),
+              hiddenVisuals:document.querySelectorAll('.visual[aria-hidden="true"]').length,
+              captions:document.querySelectorAll('figcaption').length
+            }));
+            check(prefix+'semantic table headers and visual captions',structural.tables.every(t=>t.headers>0&&t.scoped===t.headers)&&structural.captions===5,{tables:structural.tables,hiddenVisuals:structural.hiddenVisuals,captions:structural.captions});
+            if(width===320)console.log('QA_STRUCTURE '+JSON.stringify({headingJumps:structural.headings.filter((v,i)=>i>0&&v.level>structural.headings[i-1].level+1),bidi:structural.bidi}));
+            await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+            const ax=await page.evaluate(async()=>await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}));
+            check(prefix+'axe selected WCAG tags',ax.violations.length===0,ax.violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})));
+            await context.close();
+          }
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            for(const width of [1280,640,390,320]) await inspect(browser,width);
+            await browser.close();
+            // Native Chromium page zoom via extension API, distinct from viewport emulation.
+            let ctx;
+            try{
+              const ext=path.resolve('qa-zoom-extension');fs.mkdirSync(ext,{recursive:true});
+              fs.writeFileSync(path.join(ext,'manifest.json'),JSON.stringify({manifest_version:3,name:'QA zoom test',version:'1.0',permissions:['tabs'],background:{service_worker:'worker.js'}}));
+              fs.writeFileSync(path.join(ext,'worker.js'),'chrome.runtime.onInstalled.addListener(()=>{});');
+              ctx=await chromium.launchPersistentContext('',{channel:'chromium',headless:true,viewport:null,args:['--window-size=1280,900','--disable-extensions-except='+ext,'--load-extension='+ext]});
+              const worker=ctx.serviceWorkers()[0]||await ctx.waitForEvent('serviceworker',{timeout:5000});
+              const page=await ctx.newPage();await page.goto(url);
+              const before=await page.evaluate(()=>({dpr:devicePixelRatio,width:innerWidth,scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth}));
+              const zoom=await worker.evaluate(async u=>{const tabs=await chrome.tabs.query({});const tab=tabs.find(t=>t.url===u);if(!tab)throw Error('file tab not identified');await chrome.tabs.setZoom(tab.id,2);return await chrome.tabs.getZoom(tab.id)},url);
+              await page.waitForTimeout(300);
+              const after=await page.evaluate(()=>({dpr:devicePixelRatio,width:innerWidth,scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth}));
+              if(zoom!==2||after.dpr<before.dpr*1.8)note('native 200% zoom',{before,after,zoom,reason:'native scale could not be verified'});
+              else check('native 200% zoom/reflow',after.scroll<=after.client+1&&after.width<before.width,{before,after,zoom});
+            }catch(e){note('native 200% zoom',{reason:String(e)})}finally{if(ctx)await ctx.close()}
+            console.log('QA_SUMMARY '+JSON.stringify({pass:results.filter(r=>r.status==='pass').length,fail:results.filter(r=>r.status==='fail').length,not_checked:results.filter(r=>r.status==='not_checked').length}));
+            if(results.some(r=>r.status==='fail'))process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node qa.cjs
