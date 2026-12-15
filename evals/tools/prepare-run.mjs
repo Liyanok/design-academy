@@ -23,7 +23,12 @@ const flags = config.conditions[condition];
 assert(flags && typeof flags.skill === 'boolean' && typeof flags.knowledge === 'boolean', 'Invalid condition');
 const selected = [...new Set([...config.common_files, ...(flags.skill ? task.skill_files : []), ...(flags.knowledge ? task.knowledge_files : [])])].sort();
 // Only tracked, regular, explicitly pinned public fixture text files; never copy keys, catalogs, executable code, or whole checkout.
-const safe = p => typeof p === 'string' && !p.startsWith('/') && !p.includes('\\') && !p.split('/').some(s => s === '..' || s === '.' || !s) && /\.(md|json|ya?ml)$/.test(p) && /^(?:AGENTS\.md|DECISIONS\.md|docs\/|knowledge\/|skills\/drafts\/)/.test(p) && !/(?:^|\/)(?:private|secrets?|keys?|\.git|\.agents)(?:\/|$)/i.test(p);
+const publicTemplates = new Set([
+  'templates/evidence-record.md',
+  'templates/knowledge-handoff.md',
+  'templates/learning/content-review.md',
+]);
+const safe = p => typeof p === 'string' && !p.startsWith('/') && !p.includes('\\') && !p.split('/').some(s => s === '..' || s === '.' || !s) && /\.(md|json|ya?ml)$/.test(p) && (publicTemplates.has(p) || /^(?:AGENTS\.md|DECISIONS\.md|docs\/|knowledge\/|skills\/drafts\/)/.test(p)) && !/(?:^|\/)(?:private|secrets?|keys?|\.git|\.agents)(?:\/|$)/i.test(p);
 const material = selected.map(p => {
   assert(safe(p), `Unsafe path: ${p}`);
   const oid = config.expected_blobs[p];

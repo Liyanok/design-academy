@@ -689,3 +689,7 @@ Reviewed 30 complete responses under the frozen protocol. The last LCD baseline 
 ## 2026-12-15 — Cross-Skill regression recovery completed
 
 Owner authorized one replacement for the failed LCD baseline and the already scheduled candidate. The runner enforced the scoped authorization and preserved the failed attempt. Both sessions passed the file, isolation and included-usage checks. The 32 complete answers and neutral packet are available for review, together with proposed workflow changes and CUR/PA validation steps. [Execution record](evals/results/cross-skill-0.1.2-execution.md) · [Workflow analysis](evals/results/cross-skill-0.1.2-workflow-analysis.md)
+
+## 2026-12-15 — LCD and DCR workflow candidates
+
+Used the existing claim, handoff, content-review and QA finding templates to address observed omissions. Chose matched shared allocations and a new interview lesson and media critique for transfer. [Candidate review](evals/results/lcd-dcr-0.1.3-static-review.md)

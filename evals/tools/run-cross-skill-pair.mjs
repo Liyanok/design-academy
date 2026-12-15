@@ -6,16 +6,22 @@ import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { createInterface } from 'node:readline';
 
 const [stage, pair, mode] = process.argv.slice(2);
+const workflowTrial = process.env.DA_EVAL_SUITE === 'lcd-dcr-0.1.3';
+assert(!process.env.DA_EVAL_SUITE || workflowTrial, 'Unknown evaluation suite');
 const replacement = mode === 'replacement-baseline' || mode === 'replacement-candidate';
 assert([undefined, 'prepare', 'check', 'replacement-baseline', 'replacement-candidate'].includes(mode),
   'Unknown run mode');
-assert(!replacement || (stage === '3' && pair === '8'),
+assert(!replacement || (!workflowTrial && stage === '3' && pair === '8'),
   'The approved replacement applies only to stage 3 pair 8');
-const matrixPath = 'evals/fixtures/cross-skill-0.1.2-matrix.json';
+const matrixPath = workflowTrial ? 'evals/fixtures/lcd-dcr-0.1.3-matrix.json'
+  : 'evals/fixtures/cross-skill-0.1.2-matrix.json';
+const freeze = workflowTrial ? process.env.DA_EVAL_FREEZE : '366572e';
+assert(!workflowTrial || /^[a-f0-9]{40}$/.test(freeze ?? ''), 'Set the exact workflow trial freeze commit');
 const matrixText = fs.readFileSync(matrixPath, 'utf8').replace(/\r\n/g, '\n');
-const frozen = execFileSync('git', ['show', `366572e:${matrixPath}`], { encoding: 'utf8' }).replace(/\r\n/g, '\n');
+const frozen = execFileSync('git', ['show', `${freeze}:${matrixPath}`], { encoding: 'utf8' }).replace(/\r\n/g, '\n');
 assert.equal(matrixText, frozen, 'Matrix differs from the frozen commit');
 const matrix = JSON.parse(matrixText);
+const candidateVersion = workflowTrial ? '013' : '012';
 const selected = matrix.stages[Number(stage) - 1]?.slice(2 * (Number(pair) - 1), 2 * Number(pair));
 assert(selected?.length === 2 && selected[0].id === selected[1].id,
   'Usage: node evals/tools/run-cross-skill-pair.mjs STAGE PAIR [prepare|check]');
@@ -47,11 +53,10 @@ function prepare(run) {
   if (!fs.existsSync(linked)) {
     const prep = JSON.parse(execFileSync(process.execPath, [
       'evals/tools/prepare-run.mjs', run.id, 'D', String(run.repeat),
-      'evals/fixtures/cross-skill-0.1.2-matrix.json',
+      matrixPath,
     ], { env: { ...process.env, TEMP: root }, encoding: 'utf8' }));
     const manifest = JSON.parse(fs.readFileSync(path.join(prep.root, 'run-manifest.json'), 'utf8'));
-    if (run.version === '012') {
-      const skill = manifest.files.find(file => file.path === task.skill_files[0]);
+    for (const skill of manifest.files.filter(file => run.version === candidateVersion && matrix.candidate_blobs[file.path])) {
       const change = git('show', `${matrix.candidate_commit}:${skill.path}`);
       assert.equal(blob(change), matrix.candidate_blobs[skill.path]);
       fs.writeFileSync(path.join(prep.workspace, skill.path), change);
@@ -66,7 +71,7 @@ function prepare(run) {
   const inventory = [...new Set([...matrix.common_files, ...task.skill_files, ...task.knowledge_files])].sort();
   assert.deepEqual(fixture.manifest.files.map(file => file.path).sort(), inventory);
   for (const file of fixture.manifest.files) {
-    const expected = run.version === '012' && file.path === task.skill_files[0]
+    const expected = run.version === candidateVersion && matrix.candidate_blobs[file.path]
       ? matrix.candidate_blobs[file.path] : matrix.expected_blobs[file.path];
     assert.equal(blob(fs.readFileSync(path.join(fixture.workspace, file.path))), expected);
     assert.equal(file.blob, expected);
@@ -97,6 +102,7 @@ const env = { ...process.env, CODEX_HOME: profile };
 for (const key of ['OPENAI_API_KEY', 'CODEX_API_KEY']) delete env[key];
 const cliVersion = execFileSync('codex.exe', ['--version'], { env, encoding: 'utf8' }).trim();
 if (replacement) assert.equal(cliVersion, failed.cliVersion, 'CLI version changed since the failed turn');
+if (workflowTrial) assert.equal(cliVersion, matrix.cli_version, 'CLI differs from the frozen workflow trial');
 const service = spawn('codex.exe', ['app-server', '--stdio'], {
   cwd: pairFixtures[0].workspace, env, windowsHide: true, stdio: ['pipe', 'pipe', 'ignore'],
 });
@@ -146,12 +152,16 @@ async function probe(fixture) {
     'Unexpected enabled Skills or discovery errors');
   const quote = value => "'" + value.replaceAll("'", "''") + "'";
   const blocked = [
-    path.resolve(fixture.task.rubric_path), path.resolve('evals/fixtures/cross-skill-0.1.2-matrix.json'),
+    path.resolve(fixture.task.rubric_path), path.resolve(matrixPath),
     path.resolve('evals/results/seven-skills-initial-summary.md'),
     path.join(profile, 'config.toml'), path.join(fixture.root, 'run-manifest.json'),
     path.join(profile, 'skills/.system/openai-docs/SKILL.md'),
     ...pairFixtures.filter(other => other !== fixture).map(other => path.join(other.workspace, 'AGENTS.md')),
   ];
+  if (workflowTrial) {
+    blocked.push(path.resolve('evals/results/cross-skill-0.1.2-summary.md'),
+      path.resolve('evals/results/cross-skill-runs/s3-TR-LCD-04-012-r2.md'));
+  }
   if (fixture.task.catalog) blocked.push(path.resolve(fixture.task.catalog));
   for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
     if (entry.isDirectory() && /^s[123]-/.test(entry.name)) {
@@ -196,7 +206,7 @@ function execute(fixture) {
   const end = new Date();
   const trace = fs.readFileSync(events, 'utf8').trim().split(/\r?\n/).filter(Boolean).map(JSON.parse);
   const commands = trace.filter(event => event.type === 'item.completed' && event.item?.type === 'command_execution');
-  const expectedVersion = fixture.run.version === '011' ? '0.1.1' : '0.1.2';
+  const expectedVersion = `0.1.${fixture.run.version.at(-1)}`;
   const draftRead = commands.some(event => event.item.command?.includes('SKILL.md')
     && event.item.aggregated_output?.includes(`version: "${expectedVersion}"`));
   const record = {

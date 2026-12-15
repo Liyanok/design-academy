@@ -428,3 +428,7 @@ LCD, CUR, PA and DCR have targeted output and self-review changes on a separate 
 ## Workstream 01 — Three-stage cross-Skill regression (2026-12-14)
 
 The 8/8/16 matrix and rubrics are frozen. Isolated login and included usage were verified. Both the original and new-case blocks are complete (16/32) and passed the preliminary stage reviews. The experiment has 32 complete answers and eight complete repeated pairs. The original LCD usage-limit failure was preserved and the owner-authorized replacement pair completed. The neutral packet and workflow proposals are ready for human review. [Regression summary](evals/results/cross-skill-0.1.2-summary.md) All four versions 0.1.2 remain candidates, with human review and Gate C pending. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
+
+## Workstream 01 — LCD/DCR workflow candidates (2026-12-15)
+
+Prepared targeted v0.1.3 packages for two Skills and registered a matched 24-turn behavioral comparison. [Static review](evals/results/lcd-dcr-0.1.3-static-review.md) · [Execution checkpoint](evals/results/lcd-dcr-0.1.3-execution.md)

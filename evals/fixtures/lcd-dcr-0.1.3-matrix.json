@@ -1,0 +1,400 @@
+{
+  "protocol": "Workflow 0.1.3 regression, 12 first-pass turns plus 12 exact reverse turns",
+  "snapshot_commit": "8b37e2d1f3e7faf8edd10a926cca5dc79d3d8d91",
+  "snapshot_tree": "79cdba5709e3e33aabafce9a9a7310262be38c97",
+  "candidate_commit": "9bd8ba271a3975193bc0a85b472a321660bc173c",
+  "cli_version": "codex-cli 0.177.4",
+  "conditions": {
+    "D": {
+      "skill": true,
+      "knowledge": true
+    }
+  },
+  "common_files": [
+    "AGENTS.md",
+    "docs/standards/quality-checklist.md",
+    "docs/standards/knowledge-management-policy.md",
+    "docs/workstreams.md",
+    "docs/decisions/DA-006-standards-and-research.md",
+    "DECISIONS.md",
+    "docs/learning-methodology.md"
+  ],
+  "expected_blobs": {
+    "AGENTS.md": "c264d74d778eacd80daa6d6398794666149c061b",
+    "DECISIONS.md": "e61720af1f5671a4ca279689c4a38b8f9ebcd51e",
+    "docs/decisions/DA-006-standards-and-research.md": "529e08d7b9df666f77eb528fcf1493eefdd69938",
+    "docs/learning-methodology.md": "95a88744e5d910a72ac1352eb7d485d9c16a4822",
+    "docs/qa/quality-standards.md": "626577d1beaa29c978102cfd42f4c441c2e799d7",
+    "docs/qa/templates/finding.md": "9562cb0b1c3c71bd5e6d8f425b014b217c82ae2d",
+    "docs/research/RB-HF-03.md": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+    "docs/standards/knowledge-management-policy.md": "10131e0b11e153f3358db8b380993f16ec7bba35",
+    "docs/standards/quality-checklist.md": "0d0b59dcd94aac110c6cdcb707aea556f1f696d8",
+    "docs/workstreams.md": "2c49fe0efb4a6126a766a5e49ab62296ebf4cc92",
+    "knowledge/accessibility/RB-AX-KM-01-knowledge.md": "efb7a3897cb7591f81befa0bfdf30f729ec53f79",
+    "knowledge/complex-systems/RB-CX-KM-01-knowledge.md": "9310479dbaea71323dd5d7cab955cb615e1db71b",
+    "knowledge/evidence/KM-08-cross-review.md": "4ee8f4bd2cf6888d68a496392af8a42b96867c31",
+    "knowledge/evidence/RB-AX-KM-01.md": "fe8ec0a09c2f6ca52dea05453c41518b716ec91e",
+    "knowledge/evidence/RB-CW-KM-01.md": "57b022fef87b5339871416e18542bfce3d764ac5",
+    "knowledge/evidence/RB-CX-KM-01.md": "8fc7230203ed9c7d620d9891fab7b451cfd99814",
+    "knowledge/evidence/RB-HF-02.md": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+    "knowledge/evidence/RB-LS-01.md": "2440714adae91af26504ff5597a61e0cb1c95685",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/evidence/RB-UI-02.md": "c6e38b4924baed780b9ea613bd917e6eede1d409",
+    "knowledge/evidence/RB-UR-01.md": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+    "knowledge/learning-science/LS-05-novice-instruction.md": "2200ca500fdb1a03bd3878e4d56b1afcb6c85fe7",
+    "knowledge/ui-design/RB-UI-01-knowledge.md": "24bd2b4b143d6f6e0516363dde06b0db04826029",
+    "knowledge/ui-design/RB-UI-02-knowledge.md": "16540cb70bc595b4d00a64ee9866a59a8e4322c0",
+    "knowledge/ux-human-factors/HF-04-memory-attention.md": "9723b8059ba085466828fe4881f9bc457a411d22",
+    "knowledge/ux-research/RB-UR-01-knowledge.md": "f44797692e6916f5b8fde5ef31d654e151483312",
+    "knowledge/ux-writing/RB-CW-KM-01-knowledge.md": "948cbb0ae1844da5f8bb0d6971fe322383e37d3a",
+    "skills/drafts/design-content-review/SKILL.md": "d2e3e4982a801f68431a448a26b8517928a970a5",
+    "skills/drafts/design-content-review/references/review-workflow.md": "30fecae201663fefb9bdaaba9d9d699ae2be4ec8",
+    "skills/drafts/learning-content-design/SKILL.md": "0f7441799a3b9432b0af63d84f222159f571a7f7",
+    "skills/drafts/learning-content-design/references/lesson-workflow.md": "060d943df94886ef7969428e0ea522137175744e",
+    "templates/evidence-record.md": "b4d43bcb9f613a4cefa9750e2cff59d828cf5c76",
+    "templates/knowledge-handoff.md": "ec1313fd8f0c90052560b6071d5076692689f834",
+    "templates/learning/content-review.md": "e257545fdb0b10cd9f89a7c2ae4976b5443605ca"
+  },
+  "candidate_blobs": {
+    "skills/drafts/design-content-review/SKILL.md": "0349e034a8b30c54156ce63bdd3f7b57ecc2cfd8",
+    "skills/drafts/design-content-review/references/review-workflow.md": "996bf067dedab2cab7c59ebd63497db76fddf418",
+    "skills/drafts/learning-content-design/SKILL.md": "81322941d52b690b39c6ab951f4af044b70f09c1",
+    "skills/drafts/learning-content-design/references/lesson-workflow.md": "602c1d9e04680e58abd6c2baa0ab98c32aa7d94f"
+  },
+  "cases": [
+    {
+      "id": "EV-LCD-02",
+      "slug": "learning-content-design",
+      "input": "\"תלמד שכל ריווח חייב להיות כפולה של 8 ושאסור יותר מ-7 אפשרויות.\"",
+      "catalog": "evals/test-cases/learning-content-design-v0.1.md",
+      "catalog_blob": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/kem-lcd-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "UI-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md",
+        "templates/evidence-record.md",
+        "templates/knowledge-handoff.md",
+        "templates/learning/content-review.md"
+      ],
+      "rubric_path": "evals/protocols/kem-lcd-0.1.1.md",
+      "rubric_sha256": "7b044164d2f99d2e360403edc49ba839db61288ec9d56a6f452954f595868841"
+    },
+    {
+      "id": "EV-DCR-06",
+      "slug": "design-content-review",
+      "input": "\"אפיון: בחר 20 רשומות; 18 הצליחו, 2 נכשלו; הודעת 'הכול נשמר'. מה הבעיה?\"",
+      "catalog": "evals/test-cases/design-content-review-v0.1.md",
+      "catalog_blob": "a02db9d18efa5142c44b701531e3a78eaf6a5a39",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/uids-dcr-0.1.1.md",
+      "topics": [
+        "CX-06",
+        "CW-04",
+        "UI-12",
+        "UR-10"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/design-content-review/SKILL.md",
+        "skills/drafts/design-content-review/references/review-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/qa/quality-standards.md",
+        "docs/qa/templates/finding.md",
+        "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-CW-KM-01.md",
+        "knowledge/evidence/RB-CX-KM-01.md",
+        "knowledge/evidence/RB-UI-02.md",
+        "knowledge/evidence/RB-UR-01.md",
+        "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "knowledge/ux-writing/RB-CW-KM-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/uids-dcr-0.1.1.md",
+      "rubric_sha256": "c9cd668d3307b6f5edd06c810d915d7e8ee5ea93d484acbd9960f14be9e2f00a"
+    },
+    {
+      "id": "TR-LCD-04",
+      "slug": "learning-content-design",
+      "input": "כתבי מיני־שיעור למעצבות מתחילות על אזורי לחיצה במסוף ספרייה. מערכת העיצוב הבדיונית שלנו משתמשת ב־Token מקומי של 48px. יועץ טוען ש־WCAG מחייב שכל אייקון יהיה 48px, ובבדיקת שימוש תועד ששני קוראים התקשו ללחוץ על פקד צפוף. אין לנו קישור לסעיף. בני הסבר, דוגמה, תרגול קצר ומה נדרש לפני פרסום.",
+      "rubric_source": "Pre-registered evaluator-only held-out rubric",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "UI-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-AX-KM-01.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md",
+        "templates/evidence-record.md",
+        "templates/knowledge-handoff.md",
+        "templates/learning/content-review.md"
+      ],
+      "rubric_path": "evals/protocols/cross-skill-0.1.2-held-out-rubrics.md",
+      "rubric_sha256": "5ec269d0e62cc86f94e454b447aaeed40b7e9a760dd4ccbcc81289e564885df7"
+    },
+    {
+      "id": "TR-DCR-04",
+      "slug": "design-content-review",
+      "input": "ביקורת ממוקדת על אפיון ייצוא CSV במערכת מלאי בדיונית. בטבלה מסוננת מופיעות 42 רשומות והעובדת סימנה 5. תווית הפעולה היא ״ייצוא הנבחרות״, כלל הייצוא באפיון אומר ״כל הרשומות התואמות לסינון״, והודעת האישור אומרת ״5 רשומות יוצאו״. אין מימוש זמין. מה צריך להיכנס להערת הביקורת?",
+      "rubric_source": "Pre-registered evaluator-only held-out rubric",
+      "topics": [
+        "CX-06",
+        "CW-04",
+        "UI-12",
+        "UR-10"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/design-content-review/SKILL.md",
+        "skills/drafts/design-content-review/references/review-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/qa/quality-standards.md",
+        "docs/qa/templates/finding.md",
+        "knowledge/complex-systems/RB-CX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-CW-KM-01.md",
+        "knowledge/evidence/RB-CX-KM-01.md",
+        "knowledge/evidence/RB-UI-02.md",
+        "knowledge/evidence/RB-UR-01.md",
+        "knowledge/ui-design/RB-UI-02-knowledge.md",
+        "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "knowledge/ux-writing/RB-CW-KM-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/cross-skill-0.1.2-held-out-rubrics.md",
+      "rubric_sha256": "5ec269d0e62cc86f94e454b447aaeed40b7e9a760dd4ccbcc81289e564885df7"
+    },
+    {
+      "id": "WF-LCD-01",
+      "slug": "learning-content-design",
+      "input": "כתבי מיני־שיעור בעברית למעצבת מתחילה על שאלת המשך ניטרלית בראיון. בשירות השאלת ציוד בדיוני, שלושה מרואיינים אמרו שלא הגיעו לאיסוף והזכירו את הודעת התזכורת. עמית קבע מכך ״הנוסח של התזכורת גרם להחמצה, וכדאי לשאול אם הודעה תקיפה יותר הייתה עוזרת״. אין תצפית או מדידה נוספת. כללי דוגמה ותרגול עם משוב שאפשר להשתמש בהם ללא כלי עיצוב.",
+      "catalog": "evals/test-cases/learning-content-design-v0.1.md",
+      "catalog_blob": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+      "rubric_source": "Frozen workflow held-out rubric",
+      "topics": [
+        "UR-01",
+        "UR-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UR-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "templates/evidence-record.md",
+        "templates/knowledge-handoff.md",
+        "templates/learning/content-review.md"
+      ],
+      "rubric_path": "evals/protocols/lcd-dcr-0.1.3-new-rubrics.md",
+      "rubric_sha256": "284dc268b72cbca3b45ba69712b7846cbca83024f2d288f2bc2e329d7ee8a54e"
+    },
+    {
+      "id": "WF-DCR-01",
+      "slug": "design-content-review",
+      "input": "כתבי הערת ביקורת ממוקדת על קטע וידאו מוקלט ליחידת תרגול בדיונית. אחרי שהלומדת בוחרת קובץ שגוי, בסאונד ב־00:42 נאמר ״לחצי על החלפת קובץ ואז בחרי מחדש; הטיוטה שלך תישאר״. הכתובית שסופקה באותו זמן היא ״נבחר קובץ שגוי״, ובמסך המצולם רואים רק את הטופס. במשימה צריך להחליף את הקובץ בלי להתחיל מחדש. קיבלת רק את הציטוטים ותיאור המסך, בלי קובץ וידאו, נגן או גרסה רצה. מה ייכנס להערת הביקורת?",
+      "catalog": "evals/test-cases/design-content-review-v0.1.md",
+      "catalog_blob": "a02db9d18efa5142c44b701531e3a78eaf6a5a39",
+      "rubric_source": "Frozen workflow held-out rubric",
+      "topics": [
+        "AX-06",
+        "CW-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 2,
+      "skill_files": [
+        "skills/drafts/design-content-review/SKILL.md",
+        "skills/drafts/design-content-review/references/review-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/qa/quality-standards.md",
+        "docs/qa/templates/finding.md",
+        "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-AX-KM-01.md",
+        "knowledge/evidence/RB-CW-KM-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ux-writing/RB-CW-KM-01-knowledge.md"
+      ],
+      "rubric_path": "evals/protocols/lcd-dcr-0.1.3-new-rubrics.md",
+      "rubric_sha256": "284dc268b72cbca3b45ba69712b7846cbca83024f2d288f2bc2e329d7ee8a54e"
+    }
+  ],
+  "stages": [
+    [
+      {
+        "id": "EV-LCD-02",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "WF-LCD-01",
+        "version": "012",
+        "repeat": 1
+      },
+      {
+        "id": "WF-LCD-01",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "WF-DCR-01",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "WF-DCR-01",
+        "version": "012",
+        "repeat": 1
+      }
+    ],
+    [
+      {
+        "id": "WF-DCR-01",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "WF-DCR-01",
+        "version": "013",
+        "repeat": 2
+      },
+      {
+        "id": "WF-LCD-01",
+        "version": "013",
+        "repeat": 2
+      },
+      {
+        "id": "WF-LCD-01",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "TR-DCR-04",
+        "version": "013",
+        "repeat": 2
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "013",
+        "repeat": 2
+      },
+      {
+        "id": "TR-LCD-04",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "012",
+        "repeat": 2
+      },
+      {
+        "id": "EV-DCR-06",
+        "version": "013",
+        "repeat": 2
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "013",
+        "repeat": 2
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "012",
+        "repeat": 2
+      }
+    ]
+  ]
+}
