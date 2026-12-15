@@ -1,5 +1,5 @@
 import {initializeApp} from 'firebase/app'
-import {getAuth,inMemoryPersistence,setPersistence,signInWithEmailAndPassword,signOut} from 'firebase/auth'
+import {initializeAuth,inMemoryPersistence,signInWithEmailAndPassword,signOut} from 'firebase/auth'
 import {initializeFirestore,memoryLocalCache,doc,collection,getDocsFromServer,getDocFromServer,runTransaction,serverTimestamp,Timestamp} from 'firebase/firestore'
 import {fixtures,fixtureFor,validateRows} from './contract'
 import type {CloudPort,CloudRow,CloudCommand} from './contract'
@@ -8,8 +8,7 @@ export async function createFirebasePort():Promise<CloudPort>{
  // Hosted access only from the explicit local dev lab, never a built or deployed page.
  if(!env.DEV||env.MODE!=='cloud-lab'||location.origin!=='http://localhost:5173'||env.VITE_FIREBASE_PROJECT_ID!==projectId||env.VITE_FIREBASE_AUTH_DOMAIN!==projectId+'.firebaseapp.com'||!env.VITE_FIREBASE_API_KEY||!env.VITE_FIREBASE_APP_ID)throw Error('CONFIG')
  const app=initializeApp({projectId,authDomain:env.VITE_FIREBASE_AUTH_DOMAIN,apiKey:env.VITE_FIREBASE_API_KEY,appId:env.VITE_FIREBASE_APP_ID},'academy-cloud-lab')
- const auth=getAuth(app),db=initializeFirestore(app,{localCache:memoryLocalCache()})
- await setPersistence(auth,inMemoryPersistence)
+ const auth=initializeAuth(app,{persistence:inMemoryPersistence}),db=initializeFirestore(app,{localCache:memoryLocalCache()})
  const check=(a:string)=>{if(auth.currentUser?.uid!==a)throw Error('IDENTITY')}
  const record=(actor:string,key:string)=>doc(db,'learners',actor,'progress',key)
  const operation=(actor:string,key:string)=>doc(db,'learners',actor,'ops',key)

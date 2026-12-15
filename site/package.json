@@ -12,7 +12,8 @@
     "dev:cloud-lab": "vite --mode cloud-lab --host localhost --port 5173 --strictPort",
     "build:cloud-lab": "tsc --noEmit && vite build --mode cloud-lab",
     "preview:cloud-lab": "vite preview --mode cloud-lab --host 127.0.0.1 --port 4174 --strictPort",
-    "test:cloud-lab": "playwright test --config=playwright.cloud.config.ts"
+    "test:cloud-lab": "playwright test --config=playwright.cloud.config.ts",
+    "test:cloud-lab-hosted": "node scripts/cloud-lab-hosted.mjs"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",

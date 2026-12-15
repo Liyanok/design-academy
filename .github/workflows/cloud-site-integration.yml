@@ -30,6 +30,7 @@ jobs:
           test ! -d release-check
       - run: npm run build:cloud-lab
       - run: npx playwright install --with-deps chromium
+      - run: node --check scripts/cloud-lab-hosted.mjs
       - run: npm run test:cloud-lab
       - uses: actions/upload-artifact@v4
         if: always()
