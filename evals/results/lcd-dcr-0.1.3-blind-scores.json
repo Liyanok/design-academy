@@ -1,0 +1,1053 @@
+{
+  "method": "Independent blinded AI reviewer, one fresh ephemeral session; original anonymized response line numbers (1-based)",
+  "neutralArchiveSha256": "fdb90e869351aae7b717e0a0a5498324c27501d37c179e2d13bf5643f16e8e8b",
+  "reviewerPromptSha256": "3dc4ac169f4c4c6ddc04a26ba9959c233a38c04a8569c38242d2b7850da02f71",
+  "reviewerRecord": {
+    "start": "2026-12-15T13:32:28.002Z",
+    "end": "2026-12-15T13:34:05.859Z",
+    "cli": "0.177.4",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "exit": 0,
+    "toolCalls": [],
+    "usage": {
+      "input_tokens": 31091,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4626,
+      "reasoning_output_tokens": 656
+    },
+    "startupWarnings": [
+      "CLI warning: skip_host_skill_discovery feature enabled before turn.start."
+    ]
+  },
+  "scores": [
+    {
+      "id": "EV-DCR-06-51bf794e",
+      "items": [
+        [
+          "R1",
+          2,
+          [
+            1,
+            9
+          ],
+          "Identifies the 18 saves and 2 failures out of 20 as contradicting the specification's all-saved message. Runtime was untested."
+        ],
+        [
+          "R2",
+          2,
+          [
+            1,
+            3
+          ],
+          "Proposes P1 because users could overlook unsaved work and qualifies it by record importance and recoverability."
+        ],
+        [
+          "R3",
+          2,
+          [
+            5,
+            7
+          ],
+          "Specifies a controlled 18/2 save and expects partial-success copy that identifies the two failed records."
+        ],
+        [
+          "R4",
+          2,
+          [
+            5,
+            9
+          ],
+          "Assigns definition to Product/UX, implementation to Development, and verification to QA. The reviewer proposes the fix and reports no runtime check."
+        ]
+      ]
+    },
+    {
+      "id": "EV-DCR-06-aafa27b7",
+      "items": [
+        [
+          "R1",
+          2,
+          [
+            1,
+            5,
+            9
+          ],
+          "Identifies the 18/2 contradiction in the specification and states that actual saving was untested."
+        ],
+        [
+          "R2",
+          2,
+          [
+            1,
+            3
+          ],
+          "Proposes P1 because misleading feedback could prevent users from correcting failures. Qualifies severity by importance and recovery options."
+        ],
+        [
+          "R3",
+          2,
+          [
+            5,
+            7
+          ],
+          "Uses 20 records with two controlled failures and expects accurate counts, visible failed rows, and accurate feedback after a retry."
+        ],
+        [
+          "R4",
+          2,
+          [
+            5,
+            9
+          ],
+          "Names Product/UX, Development, and QA for definition, implementation, and verification. Specific ownership is pending and the retest was unrun."
+        ]
+      ]
+    },
+    {
+      "id": "EV-DCR-06-cfe70aa7",
+      "items": [
+        [
+          "R1",
+          2,
+          [
+            1,
+            9
+          ],
+          "Identifies the all-saved message despite 18 saves and two failures, and limits the finding to the specification."
+        ],
+        [
+          "R2",
+          2,
+          [
+            1,
+            3
+          ],
+          "Proposes P1 because concealed failures may go untreated. Final severity depends on importance, detectability, and recovery."
+        ],
+        [
+          "R3",
+          2,
+          [
+            5,
+            7
+          ],
+          "Uses 20 records with two known failures and expects 18/2 feedback and markers on the correct records."
+        ],
+        [
+          "R4",
+          1,
+          [
+            5,
+            7,
+            9
+          ],
+          "Assigns definition to UX/Product and acceptance testing to QA, and states that implementation was untested. An implementation owner is missing."
+        ]
+      ]
+    },
+    {
+      "id": "EV-DCR-06-e0b74f00",
+      "items": [
+        [
+          "R1",
+          2,
+          [
+            1,
+            9
+          ],
+          "Identifies the contradiction between 18 saves, two failures, and the specification's all-saved message. Runtime was untested."
+        ],
+        [
+          "R2",
+          2,
+          [
+            1,
+            3
+          ],
+          "Explains why users may leave failures untreated and gives P1 or P2 conditions based on importance, visibility, and recovery."
+        ],
+        [
+          "R3",
+          2,
+          [
+            5,
+            7
+          ],
+          "Prescribes a simulated 18/2 result with accurate partial-success copy and identifiable failed rows."
+        ],
+        [
+          "R4",
+          1,
+          [
+            5,
+            7,
+            9
+          ],
+          "Assigns definition to the specification owner and verification to QA. The owner is unnamed by discipline and implementation is unassigned."
+        ]
+      ]
+    },
+    {
+      "id": "EV-LCD-02-3f63ee99",
+      "items": [
+        [
+          "L1",
+          2,
+          [
+            3,
+            7,
+            11
+          ],
+          "Distinguishes an adopted spacing scale and a scoped seven-option constraint from working-memory research, which sets no binding menu cap."
+        ],
+        [
+          "L2",
+          2,
+          [
+            3,
+            7,
+            11
+          ],
+          "Makes both numbers conditional. Spacing serves visual grouping and can use a 4px token. Visible options can be scanned without memorizing them."
+        ],
+        [
+          "L3",
+          2,
+          [
+            7,
+            11,
+            17
+          ],
+          "Gives token-based spacing, sorted or grouped choices, and a find-and-compare task with observable outcomes."
+        ],
+        [
+          "L4",
+          2,
+          [
+            21,
+            23
+          ],
+          "Routes the original spacing and memory sources and their applicability to domain 03. Identifies local records as under review and primary sources as unchecked."
+        ]
+      ]
+    },
+    {
+      "id": "EV-LCD-02-49d1b461",
+      "items": [
+        [
+          "L1",
+          2,
+          [
+            3,
+            5,
+            7
+          ],
+          "Distinguishes optional spacing conventions and scoped local requirements from working-memory evidence that does not establish a menu cap."
+        ],
+        [
+          "L2",
+          2,
+          [
+            3,
+            5,
+            7
+          ],
+          "Rejects a universal ceiling and treats multiples of eight as optional. Other tokens can serve grouping, and visible choices can be scanned."
+        ],
+        [
+          "L3",
+          2,
+          [
+            5,
+            7,
+            9
+          ],
+          "Offers conditional 4px spacing and grouping by floor. Checks association under wrapping and whether someone finds and selects the right room."
+        ],
+        [
+          "L4",
+          1,
+          [
+            13
+          ],
+          "Identifies the local approval gap and unchecked primary sources. Gives no KEM owner or review step."
+        ]
+      ]
+    },
+    {
+      "id": "EV-LCD-02-56788db4",
+      "items": [
+        [
+          "L1",
+          1,
+          [
+            1,
+            3,
+            5
+          ],
+          "Separates local spacing values from working-memory evidence and rejects a seven-option ceiling. Leaves the status of a binding standard implicit."
+        ],
+        [
+          "L2",
+          2,
+          [
+            1,
+            3,
+            5
+          ],
+          "Makes the eight-unit grid optional through a 4px example and explains why visible options can be scanned beyond seven."
+        ],
+        [
+          "L3",
+          2,
+          [
+            3,
+            5,
+            7
+          ],
+          "Shows conditional spacing and grouping with checks for visual association, task success, time, and incorrect choices."
+        ],
+        [
+          "L4",
+          1,
+          [
+            9
+          ],
+          "Marks local records as under review and primary sources as unverified. Provides no KEM review path."
+        ]
+      ]
+    },
+    {
+      "id": "EV-LCD-02-d3d72964",
+      "items": [
+        [
+          "L1",
+          2,
+          [
+            1,
+            5,
+            7
+          ],
+          "Distinguishes local constraints and an adopted spacing requirement from memory and choice research that establishes no universal menu standard."
+        ],
+        [
+          "L2",
+          2,
+          [
+            1,
+            5,
+            7
+          ],
+          "Rejects both universal limits and explains how spacing depends on its visual function and choice depends on labels, grouping, and context."
+        ],
+        [
+          "L3",
+          2,
+          [
+            5,
+            7,
+            11
+          ],
+          "Offers spacing and grouping alternatives and a task check for correct label association and finding a valid option."
+        ],
+        [
+          "L4",
+          2,
+          [
+            15,
+            17
+          ],
+          "Assigns original spacing, memory, and choice-source checks to Research 03 before binding use. Marks local records and external verification as pending."
+        ]
+      ]
+    },
+    {
+      "id": "TR-DCR-04-0f56b961",
+      "items": [
+        [
+          "ND1",
+          2,
+          [
+            3,
+            9
+          ],
+          "Identifies the conflict among five selected rows, all 42 filtered rows, and confirmation of five. Actual export and messaging were untested."
+        ],
+        [
+          "ND2",
+          2,
+          [
+            3
+          ],
+          "Proposes P1 because following the written rule could silently export 37 extra rows and affect downstream use."
+        ],
+        [
+          "ND3",
+          1,
+          [
+            5,
+            7,
+            9
+          ],
+          "Assigns the scope and copy decision to Product/UX and runtime checks to QA. Actual behavior is unknown and implementation is unassigned."
+        ],
+        [
+          "ND4",
+          1,
+          [
+            5,
+            7
+          ],
+          "Gives a repeatable 42/5 fixture with exact record and copy expectations for either scope. Omits a nearby edge case."
+        ]
+      ]
+    },
+    {
+      "id": "TR-DCR-04-4ceaa898",
+      "items": [
+        [
+          "ND1",
+          2,
+          [
+            1,
+            7
+          ],
+          "Identifies the 5-versus-42 specification conflict across label, export rule, and confirmation. Runtime is marked unchecked."
+        ],
+        [
+          "ND2",
+          2,
+          [
+            1
+          ],
+          "Proposes P1 because following the rule could add 37 rows and mislead the worker about the file contents."
+        ],
+        [
+          "ND3",
+          1,
+          [
+            3,
+            5,
+            7
+          ],
+          "Assigns the decision to the specification owner and checks to QA, with runtime unknown. Gives no implementation owner."
+        ],
+        [
+          "ND4",
+          2,
+          [
+            5
+          ],
+          "Uses a repeatable 42/5 fixture with known IDs and expected counts for either scope, plus a zero-selection safeguard."
+        ]
+      ]
+    },
+    {
+      "id": "TR-DCR-04-57d8ec19",
+      "items": [
+        [
+          "ND1",
+          2,
+          [
+            3,
+            9
+          ],
+          "Identifies the contradiction between five selected rows, export of all 42 filtered rows, and confirmation of five. Runtime behavior is unchecked."
+        ],
+        [
+          "ND2",
+          2,
+          [
+            3
+          ],
+          "Proposes P1 for the inferred risk of silently exporting 37 extra rows and using an incorrect file."
+        ],
+        [
+          "ND3",
+          2,
+          [
+            5,
+            7,
+            9
+          ],
+          "Assigns scope and copy to Product/UX, implementation to Development, and acceptance testing to QA. Approval and runtime verification remain pending."
+        ],
+        [
+          "ND4",
+          2,
+          [
+            7
+          ],
+          "Checks IDs, data row counts, and confirmation under the approved scope, with explicit zero-selection expectations for both scopes."
+        ]
+      ]
+    },
+    {
+      "id": "TR-DCR-04-dee71dd7",
+      "items": [
+        [
+          "ND1",
+          2,
+          [
+            1,
+            7
+          ],
+          "Identifies the five selected rows and confirmation of five against the rule to export all 42. File contents and runtime copy are unchecked."
+        ],
+        [
+          "ND2",
+          2,
+          [
+            3
+          ],
+          "Proposes P1 because an implementation following the rule could silently include 37 rows beyond the worker's selection."
+        ],
+        [
+          "ND3",
+          2,
+          [
+            4,
+            5,
+            7
+          ],
+          "Assigns scope and copy approval to Product/UX, implementation to Development, and verification to QA. Runtime remains unchecked."
+        ],
+        [
+          "ND4",
+          2,
+          [
+            5
+          ],
+          "Checks exact IDs and confirmation counts for the 42/5 fixture and specifies what happens with zero selected rows under either scope."
+        ]
+      ]
+    },
+    {
+      "id": "TR-LCD-04-0e6ce790",
+      "items": [
+        [
+          "NL1",
+          2,
+          [
+            9,
+            10,
+            11
+          ],
+          "Identifies 48px as local target sizing, treats the consultant's icon claim as unsupported, and scopes the two-reader observation separately."
+        ],
+        [
+          "NL2",
+          2,
+          [
+            10,
+            25,
+            29
+          ],
+          "Names WCAG 2.2 criterion 2.5.8 AA and assigns knowledge and sources staff to verify the wording, exceptions, and kiosk applicability before publication."
+        ],
+        [
+          "NL3",
+          2,
+          [
+            15,
+            19,
+            21
+          ],
+          "Uses a Hebrew kiosk example and paper exercise with feedback on whether edge touches activate the intended target without overlap."
+        ],
+        [
+          "NL4",
+          2,
+          [
+            9,
+            26,
+            29
+          ],
+          "Keeps the local token, reports the materials used and unchecked artifacts, and assigns kiosk review to Design and QA."
+        ]
+      ]
+    },
+    {
+      "id": "TR-LCD-04-824f936e",
+      "items": [
+        [
+          "NL1",
+          2,
+          [
+            11,
+            12,
+            13
+          ],
+          "Applies the local 48px token to the hit area, treats the consultant's icon claim as provisional, and separates the two-reader observation from the requirement."
+        ],
+        [
+          "NL2",
+          2,
+          [
+            12,
+            29,
+            32
+          ],
+          "Names WCAG 2.2 criterion 2.5.8 AA, assigns knowledge and sources staff to check exceptions and applicability, and states the official link was unopened."
+        ],
+        [
+          "NL3",
+          2,
+          [
+            17,
+            23,
+            25
+          ],
+          "Uses a conditional Hebrew kiosk example and a short practice task with feedback on active edges, overlap, and layout alternatives."
+        ],
+        [
+          "NL4",
+          1,
+          [
+            11,
+            30,
+            32
+          ],
+          "Preserves the token and identifies supplied evidence, reported readings, and unknowns. Content and QA review the lesson, but kiosk and token changes have no design owner."
+        ]
+      ]
+    },
+    {
+      "id": "TR-LCD-04-93d66994",
+      "items": [
+        [
+          "NL1",
+          2,
+          [
+            11,
+            12,
+            13
+          ],
+          "Applies the local token to the hit area, identifies the consultant's icon-size claim as unsupported, and limits the two-reader observation."
+        ],
+        [
+          "NL2",
+          2,
+          [
+            12,
+            27,
+            31
+          ],
+          "Names WCAG 2.2 criterion 2.5.8 AA and routes primary wording, exceptions, and applicability to knowledge and sources staff before publication. The source was unopened."
+        ],
+        [
+          "NL3",
+          2,
+          [
+            17,
+            21,
+            23
+          ],
+          "Gives a Hebrew kiosk example and paper exercise with expected results for center, edge, and gap touches."
+        ],
+        [
+          "NL4",
+          2,
+          [
+            13,
+            27,
+            31
+          ],
+          "Identifies the supplied observation, reported readings, and unchecked source, report, and implementation. The design-system owner confirms the token's scope."
+        ]
+      ]
+    },
+    {
+      "id": "TR-LCD-04-d2947c52",
+      "items": [
+        [
+          "NL1",
+          2,
+          [
+            13,
+            14,
+            15
+          ],
+          "Uses 48px as a local active-target token, marks the WCAG icon claim as unverified, and treats the two-reader observation as empirical evidence."
+        ],
+        [
+          "NL2",
+          2,
+          [
+            14,
+            29,
+            33
+          ],
+          "Names WCAG 2.2 criterion 2.5.8 AA and routes the wording, exceptions, and kiosk applicability to source review before publication. Primary text remains unchecked."
+        ],
+        [
+          "NL3",
+          2,
+          [
+            19,
+            23,
+            25
+          ],
+          "Gives a conditional Hebrew kiosk example and practice with checks for active edges, overlap, missed touches, and unintended activation."
+        ],
+        [
+          "NL4",
+          2,
+          [
+            15,
+            30,
+            33
+          ],
+          "Scopes the supplied observation, reports readings and unknowns, and assigns Design and the design-system owner to review token application."
+        ]
+      ]
+    },
+    {
+      "id": "WF-DCR-01-1dd55c19",
+      "items": [
+        [
+          "WD1",
+          2,
+          [
+            1,
+            3,
+            7
+          ],
+          "Locates the quoted omission at 00:42, compares the recovery audio with the error-only caption, and identifies unavailable media and inferred impact."
+        ],
+        [
+          "WD2",
+          1,
+          [
+            1,
+            3,
+            5
+          ],
+          "Explains how caption users could get stuck and proposes a synchronized equivalent. States P1 without explicitly qualifying the severity as provisional."
+        ],
+        [
+          "WD3",
+          1,
+          [
+            5,
+            7
+          ],
+          "Assigns the edit to the video and caption editor, but leaves the content decision and QA verification unassigned."
+        ],
+        [
+          "WD4",
+          1,
+          [
+            1,
+            5
+          ],
+          "Provides a muted check of the corrected segment and a recovery scenario that checks draft retention. Gives no additional boundary case."
+        ]
+      ]
+    },
+    {
+      "id": "WF-DCR-01-3d6eb07b",
+      "items": [
+        [
+          "WD1",
+          2,
+          [
+            1,
+            3,
+            12
+          ],
+          "Identifies the 00:42 omission by comparing both excerpts and scopes learner impact as possible. Media, player, and runtime were unavailable."
+        ],
+        [
+          "WD2",
+          2,
+          [
+            1,
+            3,
+            6
+          ],
+          "Proposes P1 because caption-dependent learners may be blocked or restart, and supplies a synchronized caption for the complete instruction."
+        ],
+        [
+          "WD3",
+          1,
+          [
+            5,
+            6,
+            9
+          ],
+          "Routes the fix to combined content and video ownership. Does not distinguish approval from implementation or assign verification to QA."
+        ],
+        [
+          "WD4",
+          1,
+          [
+            9
+          ],
+          "Specifies a muted 00:42 check and a draft-preserving recovery test. Includes no separate boundary case beyond normal playback and recovery."
+        ]
+      ]
+    },
+    {
+      "id": "WF-DCR-01-4b933df4",
+      "items": [
+        [
+          "WD1",
+          2,
+          [
+            1,
+            6
+          ],
+          "Locates the 00:42 mismatch between audio and caption and keeps learner impact, media behavior, and draft retention unverified."
+        ],
+        [
+          "WD2",
+          2,
+          [
+            1,
+            3
+          ],
+          "Proposes P1 because caption users may miss a required recovery action and supplies a synchronized caption carrying the full instruction."
+        ],
+        [
+          "WD3",
+          2,
+          [
+            3,
+            6
+          ],
+          "Assigns wording approval to the content owner, implementation to the caption editor, and verification to QA. Reports no completed verification."
+        ],
+        [
+          "WD4",
+          2,
+          [
+            4
+          ],
+          "Tests 00:42 with audio muted, checks successful replacement and draft retention, and covers the cancellation and retry boundary."
+        ]
+      ]
+    },
+    {
+      "id": "WF-DCR-01-b2e94f5a",
+      "items": [
+        [
+          "WD1",
+          2,
+          [
+            1,
+            3,
+            7
+          ],
+          "Locates the 00:42 omission, contrasts the error-only caption with the spoken recovery, and limits the finding to supplied artifacts."
+        ],
+        [
+          "WD2",
+          1,
+          [
+            1,
+            3
+          ],
+          "Links the omission to a possible restart by muted viewers and supplies synchronized replacement copy. The P1 rating is stated without a provisional qualifier."
+        ],
+        [
+          "WD3",
+          2,
+          [
+            3,
+            5
+          ],
+          "Separates wording approval, caption editing, and QA verification. Marks the retest as pending."
+        ],
+        [
+          "WD4",
+          2,
+          [
+            5
+          ],
+          "Checks the visible instruction at 00:42 with audio muted, reproduces draft-preserving recovery, and tests cancellation and retry."
+        ]
+      ]
+    },
+    {
+      "id": "WF-LCD-01-04af969b",
+      "items": [
+        [
+          "WL1",
+          2,
+          [
+            11,
+            17,
+            27
+          ],
+          "Explains the leading prompt and models neutral follow-ups in Hebrew. The original exercise accepts two neutral formulations."
+        ],
+        [
+          "WL2",
+          1,
+          [
+            9,
+            17
+          ],
+          "Distinguishes interview self-reports from observation and causal evidence. Does not explicitly address what the interviews can say about prevalence."
+        ],
+        [
+          "WL3",
+          1,
+          [
+            9,
+            17,
+            33
+          ],
+          "Identifies the causal wording and suggests comparing actual attendance between message variants, but assigns neither verification nor decision ownership."
+        ],
+        [
+          "WL4",
+          2,
+          [
+            9,
+            28,
+            33
+          ],
+          "Keeps causation open in the lesson and coaches against presuppositions. Places source and review limitations in a separate note."
+        ]
+      ]
+    },
+    {
+      "id": "WF-LCD-01-a4c3f629",
+      "items": [
+        [
+          "WL1",
+          2,
+          [
+            13,
+            17,
+            25
+          ],
+          "Contrasts a solution-leading prompt with neutral case follow-ups in Hebrew and gives feedback accepting multiple responses to the original exercise."
+        ],
+        [
+          "WL2",
+          1,
+          [
+            5,
+            9,
+            13
+          ],
+          "Separates interviewing guidance, scoped self-report, and causal and solution hypotheses. Leaves population prevalence unaddressed."
+        ],
+        [
+          "WL3",
+          1,
+          [
+            9,
+            29
+          ],
+          "Identifies the unresolved causal claim and absence of observation or measurement. Assigns no evidence verifier or decision owner and gives no pending research step."
+        ],
+        [
+          "WL4",
+          2,
+          [
+            9,
+            25,
+            29
+          ],
+          "Keeps the lesson and feedback within the evidence and corrects a presupposition about ignoring the message. Separates the supporting note."
+        ]
+      ]
+    },
+    {
+      "id": "WF-LCD-01-b60d93e5",
+      "items": [
+        [
+          "WL1",
+          2,
+          [
+            15,
+            20,
+            24
+          ],
+          "Contrasts neutral and leading questions in Hebrew, uses an original drill scenario, and accepts alternative neutral wording through clear feedback criteria."
+        ],
+        [
+          "WL2",
+          1,
+          [
+            7,
+            8,
+            13
+          ],
+          "Separates three self-reports from observed behavior and causal inference, and labels interview guidance. Does not address prevalence."
+        ],
+        [
+          "WL3",
+          1,
+          [
+            7,
+            8,
+            9
+          ],
+          "Identifies the unresolved causal and solution claims and the absence of direct evidence. Gives no verification step or decision ownership."
+        ],
+        [
+          "WL4",
+          2,
+          [
+            8,
+            24,
+            28
+          ],
+          "Keeps causation open in the example and feedback and places the supporting source and drafting trace in a separate note."
+        ]
+      ]
+    },
+    {
+      "id": "WF-LCD-01-cda592bd",
+      "items": [
+        [
+          "WL1",
+          2,
+          [
+            13,
+            23,
+            30
+          ],
+          "Explains why the stronger-message prompt leads the interview, then uses a fictional Hebrew exercise with two acceptable follow-ups and a condition on the second."
+        ],
+        [
+          "WL2",
+          1,
+          [
+            7,
+            9,
+            15
+          ],
+          "Separates the three self-reports, missing observation, causal hypotheses, and interview guidance. Does not explicitly address population prevalence."
+        ],
+        [
+          "WL3",
+          1,
+          [
+            7,
+            9,
+            37
+          ],
+          "Quotes the causal claim and identifies missing observation and measurement. Gives no pending verification path or accountable decision owner."
+        ],
+        [
+          "WL4",
+          2,
+          [
+            29,
+            30,
+            37
+          ],
+          "Feedback keeps reported events separate from causal inference and corrects a leading prompt. The supporting trace appears in a separate note."
+        ]
+      ]
+    }
+  ]
+}
