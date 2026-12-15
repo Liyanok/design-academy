@@ -697,3 +697,7 @@ Used the existing claim, handoff, content-review and QA finding templates to add
 ## 2026-12-15 — LCD and DCR workflow regression completed
 
 The final EV-LCD-02 baseline was held before invocation by the included-usage check. After allowance returned, the installed CLI no longer matched the pin. Used the verified official 0.177.4 package in the scratch folder and rechecked isolation and included usage. Completed the last baseline without rerunning the candidate or altering the frozen comparison. Published 24 raw answers, records and neutral copies. [Workflow regression summary](evals/results/lcd-dcr-0.1.3-summary.md)
+
+## 2026-12-15 — LCD and DCR blinded scoring
+
+Verified an isolated reviewer, froze all 96 anonymous criterion scores before unblinding, and documented the five disagreements with the operator. Human sample review remains pending. [Review and next steps](evals/results/lcd-dcr-0.1.3-blind-review.md)
