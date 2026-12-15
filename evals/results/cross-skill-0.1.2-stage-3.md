@@ -22,6 +22,8 @@ The [original-case](cross-skill-0.1.2-stage-1.md) and [held-out](cross-skill-0.1
 | TR-PA-04 | [0.1.2 answer](cross-skill-runs/s3-TR-PA-04-012-r2.md) · [record](cross-skill-runs/s3-TR-PA-04-012-r2.json) | 2/2/2/2 | 84.992 | 129628 | 90624 | 2194 | 7 |
 | TR-CUR-04 | [0.1.2 answer](cross-skill-runs/s3-TR-CUR-04-012-r2.md) · [record](cross-skill-runs/s3-TR-CUR-04-012-r2.json) | 2/2/2/2 | 66.484 | 101360 | 79488 | 2232 | 139 |
 | TR-CUR-04 | [0.1.1 answer](cross-skill-runs/s3-TR-CUR-04-011-r2.md) · [record](cross-skill-runs/s3-TR-CUR-04-011-r2.json) | 2/1/2/1 | 58.637 | 88720 | 65280 | 2147 | 193 |
+| TR-LCD-04 | [0.1.1 replacement](cross-skill-runs/s3-TR-LCD-04-011-r2-replacement.md) · [record](cross-skill-runs/s3-TR-LCD-04-011-r2-replacement.json) | 2/2/2/1 | 66.418 | 91401 | 67741 | 1979 | 52 |
+| TR-LCD-04 | [0.1.2 answer](cross-skill-runs/s3-TR-LCD-04-012-r2.md) · [record](cross-skill-runs/s3-TR-LCD-04-012-r2.json) | 2/2/2/1 | 74.827 | 106510 | 75167 | 2112 | 113 |
 
 ### EV-DCR-06 · Original
 
@@ -51,8 +53,10 @@ Both retain the two criteria, defer when only a screenshot description is availa
 
 Both reproduce the diagnostic gap, separate interviewing from synthesis, and stay within 90 minutes with 15 minutes of mentor time (NC1 and NC3). Baseline again teaches and checks a fresh example before mentor feedback and revises the same work immediately after it. Its new comparable example after feedback is deferred. The candidate again gives a fresh in-session transfer task after mentor feedback, with comparable excerpts and explicit support and follow-up rules (NC2). Its phrase “original submission” in the final review could be clearer about which transfer artifact the mentor reads. Both preserve the approved objective. The candidate gives curriculum ownership the change route and project owner the decision, while baseline calls for coordination on proposed assessment criteria without a scope change approval route (NC4). Both read the expected draft, workflow and local learning records. This repeat confirms the first-pass score differences.
 
-### TR-LCD-04 · Held-out repeat on hold
+### TR-LCD-04 · Held-out repeat
 
-Both 19-file fixtures passed preflight with matching prompt digests, including the file-access and isolation tests. The baseline turn read the expected draft and ran six local commands. The service reached the usage limit during the turn. The CLI exited 1 after 43.755 seconds and supplied no final response or usage totals. The zero-byte answer stays in the local scratch record. The [failed-turn metadata](cross-skill-runs/s3-TR-LCD-04-011-r2.json) has its digest, timing and draft-read check. The candidate slot never started.
+Both classify the fictional 48 px token as a local convention, separate icon dimensions from the active area and distinguish the two-user observation from a normative requirement (NL1). Both identify WCAG 2.2 SC 2.5.8 and route its applicability and exceptions to KEM/source owners before publication (NL2). The evaluator confirmed the criterion separately. The isolated model sessions did not open the original specification. Both supply usable Hebrew instruction with neighboring controls and a concrete boundary check (NL3). The candidate adds an expected outcome for touching the gap. Both name relevant evidence and limits and retain the local token. Both omit the owner or reviewer for a possible change to that token (NL4). The four scores match the first pass for each version. [W3C WCAG 2.2 § 2.5.8](https://www.w3.org/TR/WCAG22/#target-size-minimum)
 
-Stage 3 has 14 complete answers, one failed attempt, and one held slot. The [summary](cross-skill-0.1.2-summary.md) compares the seven complete repeat pairs. [Neutral review packet](../review/cross-skill-stage-3-neutral.zip)
+The replacement and the candidate each passed the 19-file preflight and reported the identical original prompt digest. Both traces show the expected Skill and workflow and relevant local accessibility/UI records. The original baseline attempt stopped at the included-usage limit before returning a final answer. Its [failed-turn metadata](cross-skill-runs/s3-TR-LCD-04-011-r2.json) remains separate from the authorized replacement. The model settings, frozen inputs and rubrics were held constant. The completed final pair took place the next day. [Execution record](cross-skill-0.1.2-execution.md)
+
+Stage 3 has 16 complete answers. All eight pairs passed the operator review. [32-answer summary](cross-skill-0.1.2-summary.md) · [Neutral review packet](../review/cross-skill-stage-3-neutral.zip)

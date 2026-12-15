@@ -6,6 +6,11 @@ import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { createInterface } from 'node:readline';
 
 const [stage, pair, mode] = process.argv.slice(2);
+const replacement = mode === 'replacement-baseline' || mode === 'replacement-candidate';
+assert([undefined, 'prepare', 'check', 'replacement-baseline', 'replacement-candidate'].includes(mode),
+  'Unknown run mode');
+assert(!replacement || (stage === '3' && pair === '8'),
+  'The approved replacement applies only to stage 3 pair 8');
 const matrixPath = 'evals/fixtures/cross-skill-0.1.2-matrix.json';
 const matrixText = fs.readFileSync(matrixPath, 'utf8').replace(/\r\n/g, '\n');
 const frozen = execFileSync('git', ['show', `366572e:${matrixPath}`], { encoding: 'utf8' }).replace(/\r\n/g, '\n');
@@ -20,7 +25,19 @@ assert(fs.statSync(root).isDirectory());
 const git = (...args) => execFileSync('git', args);
 const digest = (bytes, kind = 'sha256') => crypto.createHash(kind).update(bytes).digest('hex');
 const blob = bytes => digest(Buffer.concat([Buffer.from(`blob ${bytes.length}\0`), bytes]), 'sha1');
-const idFor = run => `s${stage}-${run.id}-${run.version}-r${run.repeat}`;
+const slotFor = run => `s${stage}-${run.id}-${run.version}-r${run.repeat}`;
+const idFor = run => replacement && run === selected[0] ? `${slotFor(run)}-replacement` : slotFor(run);
+
+let failed;
+if (replacement) {
+  const slot = slotFor(selected[0]);
+  const state = path.join(root, slot);
+  assert(fs.existsSync(path.join(state, 'started.txt')), 'Missing original start marker');
+  failed = JSON.parse(fs.readFileSync(path.join(state, 'record.json'), 'utf8'));
+  assert.deepEqual(failed, JSON.parse(fs.readFileSync(`evals/results/cross-skill-runs/${slot}.json`, 'utf8')),
+    'Original failed record differs from the published checkpoint');
+  assert(failed.exit === 1 && failed.usage === null, 'Expected the documented failed turn');
+}
 
 function prepare(run) {
   const task = matrix.cases.find(c => c.id === run.id);
@@ -68,6 +85,7 @@ function prepare(run) {
 
 const pairFixtures = selected.map(prepare);
 assert(pairFixtures[0].prompt.equals(pairFixtures[1].prompt), 'Pair prompt mismatch');
+if (replacement) assert.equal(digest(pairFixtures[0].prompt), failed.promptSha256, 'Replacement prompt differs');
 if (mode === 'prepare') {
   console.log('Prepared', pairFixtures.map(fixture => idFor(fixture.run)).join(', '), digest(pairFixtures[0].prompt));
   process.exit(0);
@@ -78,6 +96,7 @@ assert(fs.existsSync(path.join(profile, 'config.toml')));
 const env = { ...process.env, CODEX_HOME: profile };
 for (const key of ['OPENAI_API_KEY', 'CODEX_API_KEY']) delete env[key];
 const cliVersion = execFileSync('codex.exe', ['--version'], { env, encoding: 'utf8' }).trim();
+if (replacement) assert.equal(cliVersion, failed.cliVersion, 'CLI version changed since the failed turn');
 const service = spawn('codex.exe', ['app-server', '--stdio'], {
   cwd: pairFixtures[0].workspace, env, windowsHide: true, stdio: ['pipe', 'pipe', 'ignore'],
 });
@@ -200,12 +219,15 @@ try {
   await verifyQuota();
   for (const fixture of pairFixtures) await probe(fixture);
   if (mode !== 'check') {
-    for (const fixture of pairFixtures) {
+    const turns = mode === 'replacement-baseline' ? pairFixtures.slice(0, 1) : pairFixtures;
+    for (const fixture of turns) {
       if (fs.existsSync(path.join(fixture.state, 'started.txt'))) {
         const record = JSON.parse(fs.readFileSync(path.join(fixture.state, 'record.json'), 'utf8'));
         assert(record.exit === 0 && record.draftRead && record.usage && record.answerSha256, 'Prior turn is held');
         continue;
       }
+      assert(mode !== 'replacement-candidate' || fixture === pairFixtures[1],
+        'Review the completed replacement baseline before invoking the candidate');
       await verifyQuota();
       execute(fixture);
     }

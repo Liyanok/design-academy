@@ -269,3 +269,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 (2026-12-14). For the repeat block, use the exact order registered in the frozen matrix. That sequence reverses the original and new blocks internally and places the original block first. The written plan lists the two blocks in the opposite order. The rubrics stay frozen and the scores remain preliminary pending human review. [Cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
 
 - Workstream 01 (2026-12-15). Recorded 30 complete regression responses and a held LCD repeat pair under the existing no-automatic-rerun rule. Candidate human review and Gate C remain open. [Execution record](evals/results/cross-skill-0.1.2-execution.md)
+
+- Workstream 01 (2026-12-15). Owner approved a single replacement for the LCD baseline lost to the usage limit, followed by the scheduled candidate. The 32-answer experiment is complete. It remains evidence for human review and establishes no new approval, workflow requirement or threshold. [Regression summary](evals/results/cross-skill-0.1.2-summary.md)

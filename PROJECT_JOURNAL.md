@@ -685,3 +685,7 @@ The official isolated login passed. Completed the original four pairs and review
 ## 2026-12-15 — Cross-Skill regression hold
 
 Reviewed 30 complete responses under the frozen protocol. The last LCD baseline turn stopped at the service usage limit despite passing the account preflight. Preserved the failed attempt and kept the candidate turn unstarted. The 30 originals and their neutral review copies support comparison of seven repeat pairs. No automatic retry, candidate adoption or Gate C decision. [Regression summary](evals/results/cross-skill-0.1.2-summary.md)
+
+## 2026-12-15 — Cross-Skill regression recovery completed
+
+Owner authorized one replacement for the failed LCD baseline and the already scheduled candidate. The runner enforced the scoped authorization and preserved the failed attempt. Both sessions passed the file, isolation and included-usage checks. The 32 complete answers and neutral packet are available for review, together with proposed workflow changes and CUR/PA validation steps. [Execution record](evals/results/cross-skill-0.1.2-execution.md) · [Workflow analysis](evals/results/cross-skill-0.1.2-workflow-analysis.md)
