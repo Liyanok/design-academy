@@ -299,3 +299,7 @@ Owner supplied Codex report, verified repository file at [7cc3f589](https://gith
 
 
 - Workstream 06 (2026-12-14): [ASSESS-02](docs/handoffs/ASSESS-02-integrated-review.md) documents final assessment-side alignment and 34/34 isolated named decision-routing tests plus 810/810 eligibility combinations. Reproducible public-safe script, private ZIP verified locally; no change to approved 0–2 scale, objectives, local target semantics, hours, source status, site scope or gates. Independent QA and target-device/coordination checks outstanding; no GO.
+
+
+## Workstream 12 — CLOUD-12 authorized browser test preparation (2026-12-15)
+Prior snapshot: 042bd64e16e34ef66983535aaafcc9c7f4079d2f. Verified Codex report at 31c95fe4d78ea7e315e6e8335f389605cddc3a6b (Firebase 12/12, Neon 2/2 limited UI preflight), CI 49244089400 success. Neon rechecked 2 auth accounts, zero memberships/progress/ops. Prepared parallel authorized SDK/browser tests at ac5c0e181a182395b6f7ad626010b6a950cef6f6; CI 49569780473 in_progress/pending. No actual hosted positive writes, grants, changes to provider configuration, spend or live site. [CLOUD-12](docs/cloud/CLOUD-12-authorized-checkpoint.md) sets scope, credential recovery/fresh pair recommendation, and execution gate. Needs owner/Codex local browser and explicit verified synthetic membership. Existing account credentials not recoverable from current evidence, no deletion/reset. No provider selection or C01–C14 closure.
