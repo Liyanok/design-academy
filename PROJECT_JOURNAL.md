@@ -693,3 +693,7 @@ Owner authorized one replacement for the failed LCD baseline and the already sch
 ## 2026-12-15 — LCD and DCR workflow candidates
 
 Used the existing claim, handoff, content-review and QA finding templates to address observed omissions. Chose matched shared allocations and a new interview lesson and media critique for transfer. [Candidate review](evals/results/lcd-dcr-0.1.3-static-review.md)
+
+## 2026-12-15 — LCD and DCR workflow regression completed
+
+The final EV-LCD-02 baseline was held before invocation by the included-usage check. After allowance returned, the installed CLI no longer matched the pin. Used the verified official 0.177.4 package in the scratch folder and rechecked isolation and included usage. Completed the last baseline without rerunning the candidate or altering the frozen comparison. Published 24 raw answers, records and neutral copies. [Workflow regression summary](evals/results/lcd-dcr-0.1.3-summary.md)

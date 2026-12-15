@@ -432,3 +432,5 @@ The 8/8/16 matrix and rubrics are frozen. Isolated login and included usage were
 ## Workstream 01 — LCD/DCR workflow candidates (2026-12-15)
 
 Prepared targeted v0.1.3 packages for two Skills and registered a matched 24-turn behavioral comparison. [Static review](evals/results/lcd-dcr-0.1.3-static-review.md) · [Execution checkpoint](evals/results/lcd-dcr-0.1.3-execution.md)
+
+The two-block workflow comparison completed 24 of 24 planned turns. See the [workflow regression summary](evals/results/lcd-dcr-0.1.3-summary.md) and [neutral reviewer packet](evals/review/lcd-dcr-0.1.3-neutral.zip). Candidate human review and Gate C remain open.

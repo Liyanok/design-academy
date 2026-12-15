@@ -273,3 +273,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 (2026-12-15). Owner approved a single replacement for the LCD baseline lost to the usage limit, followed by the scheduled candidate. The 32-answer experiment is complete. It remains evidence for human review and establishes no new approval, workflow requirement or threshold. [Regression summary](evals/results/cross-skill-0.1.2-summary.md)
 
 - Workstream 01 (2026-12-15). Owner authorized LCD and DCR v0.1.3 workflow candidates and a 24-turn comparison on included usage. The named candidate packages and existing gates remain under review. [Protocol](evals/protocols/lcd-dcr-0.1.3-regression.md)
+
+- Workstream 01 (2026-12-15). Recorded the two-block LCD/DCR workflow comparison as complete, with 24 planned starts, and isolated recovery of the pinned CLI for the final baseline. Candidate and gate decisions remain with their owners. [Execution record](evals/results/lcd-dcr-0.1.3-execution.md)
