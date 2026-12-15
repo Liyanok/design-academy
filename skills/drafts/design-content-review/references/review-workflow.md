@@ -1,4 +1,4 @@
-# Review workflow and evidence boundaries — v0.1.0
+# Review workflow and evidence boundaries — v0.1.1
 2026-12-09 | in_review | supporting operational draft
 Follow approved [workstream 10 QA standards](../../../../docs/qa/quality-standards.md), [gates](../../../../docs/qa/quality-gates.md), [finding template](../../../../docs/qa/templates/finding.md), [DA-006 checklist](../../../../docs/standards/quality-checklist.md) and [retrieval contract](../../../../knowledge/index/README.md). This reference operationalizes existing standards, not new approval or scoring rules.
 
@@ -16,12 +16,14 @@ Follow approved [workstream 10 QA standards](../../../../docs/qa/quality-standar
 
 Use relevant domains (professional, research, pedagogy, content, assessment, UX/UI, technical, integration). For UI look at UI-01–13, HF-07, UR-10, AX-03–11, CW, PD/CX. For pedagogy use LS-03–08/11/12, approved curriculum and methodology, actual lesson, 06 rubric and support conditions. For technical checks include data integrity, permissions, recovery, privacy and maintainability where accessible. No invented findings for irrelevant domains.
 
-## 2. Finding construction
-Use an explicit scope and version. Record:
-- location or reproduction steps, expected criterion/decision/behavior, observed actual result and evidence.
-- type: confirmed, suspected, improvement. Separate visible observation from inferred consequence. If unable to verify, use not_checked or suspected only when there is a grounded risk.
-- severity P0–P3 from current QA standards. Explain affected task, consequence, exposure, recovery, uncertainty; no automatic priority from effort or aesthetics. If frequency unknown say so.
-- recommendation with tradeoffs, owner, retest condition and limitations. A single root issue may affect multiple surfaces; preserve those locations.
+## Finding-to-retest workflow
+
+Use the canonical [finding template](../../../../docs/qa/templates/finding.md) for formal QA. For a targeted review, project the applicable fields into one concise finding using the steps below. Use the existing register only with authorization.
+
+1. **Evidence and impact.** Anchor the finding to the inspected artifact, version or supplied excerpt. State expected and observed behavior and any limits of access. Classify the issue and distinguish the observed effect from possible downstream harm. Use current [QA severity](../../../../docs/qa/quality-standards.md) and explain the consequence for the task, including reversibility or reach when known. Mark severity provisional when needed.
+2. **Recommendation and roles.** Propose a bounded fix. Within the template's responsible-workstream field, identify **Decision** (Product/UX for behavior, the content owner for editorial choices, or the relevant domain owner), **Implementation** (Development for runtime, or the actual artifact maintainer), and **Verification** (QA for independent retest). Where roles are unassigned, state whom to consult or what needs confirmation; for a content-only change identify the maintainer and mark development inapplicable if there is no runtime change. Keep owner approval separate from the reviewer's recommendation. A proposed handoff is pending until evidence confirms receipt.
+3. **Acceptance and retest.** Specify the original setup, action and observable expected result, and choose an affected state that can change the result, such as retry, empty or boundary state, alternate input or fallback. Explain briefly when no additional state applies. Compare expected and actual only on the inspected version; leave a plan as not_checked until executed. Record actual retest evidence in the existing finding when authorized.
+
 Example fictional: two icon-only controls share the same visible glyph but represent archive and delete in a screenshot. Confirmed visual ambiguity if labels/meaning actually visible and ambiguous; potential mistaken action is inferred, not measured. Accessible names and actual consequences not_checked without runtime/requirements. Provisional severity depends on reversibility, exposure and recoverability. Recommend distinct labels/icons and inspect real names/actions; retest representative task and keyboard/AT. Do not assert P0 without supported critical consequence.
 Example fictional: lesson states "all menus must have at most seven items." Review exact wording and original evidence HF-04/08 via KEM; flag unsupported generalization if verified against source; replace with scoped explanation and task-based example, retest lesson alignment. Not proof that a learner misunderstood.
 
