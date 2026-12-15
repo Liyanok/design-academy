@@ -23,6 +23,7 @@ try{
  step('login-A2');const A2=await success(a2,'login',prefix+'-a@example.com',password);
  step('login-B');const B=await success(b,'login',prefix+'-b@example.com',password);
  step('identity-match');assert.equal(A,A2);assert.notEqual(A,B);
+ for(const [label,p,actor] of [['A',a,A],['A2',a2,A2],['B',b,B]]){step('identity-probe-'+label);const probe=await success(p,'identityProbe',actor);console.log(JSON.stringify({step:stage,probe}));assert.deepEqual(probe,{hasIdentity:true,matchesExpected:true,activeLearner:true})}
  step('read-A');const before=safeRows(await success(a,'read',A));
  step('read-A2');const before2=safeRows(await success(a2,'read',A));
  step('read-B');const beforeB=safeRows(await success(b,'read',B));
