@@ -7,7 +7,8 @@
     "build": "vite build",
     "test": "node controller.test.mjs",
     "test:smoke": "node browser-smoke.mjs",
-    "test:hosted": "node hosted-browser.mjs"
+    "test:hosted": "node hosted-browser.mjs",
+    "test:authorized-api": "node authorized-browser.mjs"
   },
   "dependencies": {
     "@neondatabase/neon-js": "0.9.0-beta"

@@ -68,6 +68,7 @@ jobs:
       - run: npm test
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npm ls @neondatabase/neon-js vite
+      - run: node --check authorized.mjs && node --check authorized-browser.mjs
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - name: Smoke test without cloud configuration
@@ -91,6 +92,7 @@ jobs:
           node-version: '22'
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npm run build
+      - run: node --check authorized.mjs && node --check authorized-browser.mjs
       - run: npx playwright install --with-deps chromium
       - name: Smoke test without cloud configuration
         run: |
