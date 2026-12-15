@@ -6,14 +6,15 @@ import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { createInterface } from 'node:readline';
 
 const [stage, pair, mode] = process.argv.slice(2);
-const workflowTrial = process.env.DA_EVAL_SUITE === 'lcd-dcr-0.1.3';
-assert(!process.env.DA_EVAL_SUITE || workflowTrial, 'Unknown evaluation suite');
+const suite = process.env.DA_EVAL_SUITE;
+const workflowTrial = suite === 'lcd-dcr-0.1.3' || suite === 'lcd-0.1.4';
+assert(!suite || workflowTrial, 'Unknown evaluation suite');
 const replacement = mode === 'replacement-baseline' || mode === 'replacement-candidate';
 assert([undefined, 'prepare', 'check', 'replacement-baseline', 'replacement-candidate'].includes(mode),
   'Unknown run mode');
 assert(!replacement || (!workflowTrial && stage === '3' && pair === '8'),
   'The approved replacement applies only to stage 3 pair 8');
-const matrixPath = workflowTrial ? 'evals/fixtures/lcd-dcr-0.1.3-matrix.json'
+const matrixPath = workflowTrial ? `evals/fixtures/${suite}-matrix.json`
   : 'evals/fixtures/cross-skill-0.1.2-matrix.json';
 const freeze = workflowTrial ? process.env.DA_EVAL_FREEZE : '366572e';
 assert(!workflowTrial || /^[a-f0-9]{40}$/.test(freeze ?? ''), 'Set the exact workflow trial freeze commit');
@@ -21,7 +22,7 @@ const matrixText = fs.readFileSync(matrixPath, 'utf8').replace(/\r\n/g, '\n');
 const frozen = execFileSync('git', ['show', `${freeze}:${matrixPath}`], { encoding: 'utf8' }).replace(/\r\n/g, '\n');
 assert.equal(matrixText, frozen, 'Matrix differs from the frozen commit');
 const matrix = JSON.parse(matrixText);
-const candidateVersion = workflowTrial ? '013' : '012';
+const candidateVersion = suite === 'lcd-0.1.4' ? '014' : workflowTrial ? '013' : '012';
 const selected = matrix.stages[Number(stage) - 1]?.slice(2 * (Number(pair) - 1), 2 * Number(pair));
 assert(selected?.length === 2 && selected[0].id === selected[1].id,
   'Usage: node evals/tools/run-cross-skill-pair.mjs STAGE PAIR [prepare|check]');
@@ -161,6 +162,11 @@ async function probe(fixture) {
   if (workflowTrial) {
     blocked.push(path.resolve('evals/results/cross-skill-0.1.2-summary.md'),
       path.resolve('evals/results/cross-skill-runs/s3-TR-LCD-04-012-r2.md'));
+  }
+  if (suite === 'lcd-0.1.4') {
+    blocked.push(path.resolve('evals/results/lcd-dcr-0.1.3-blind-scores.json'),
+      path.resolve('evals/results/lcd-dcr-0.1.3-blind-review.md'),
+      path.resolve('evals/results/lcd-dcr-0.1.3-runs/s1-EV-LCD-02-013-r1.md'));
   }
   if (fixture.task.catalog) blocked.push(path.resolve(fixture.task.catalog));
   for (const entry of fs.readdirSync(root, { withFileTypes: true })) {

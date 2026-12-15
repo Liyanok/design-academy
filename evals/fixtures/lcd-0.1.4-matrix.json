@@ -1,0 +1,187 @@
+{
+  "protocol": "LCD 0.1.4 three-pair targeted regression",
+  "snapshot_commit": "9bd8ba271a3975193bc0a85b472a321660bc173c",
+  "snapshot_tree": "4dc6e52a07d5f412fafeff336c4b088769a039e2",
+  "candidate_commit": "e402e1150c9ea6522a501b50a9ea360707d51331",
+  "cli_version": "codex-cli 0.177.4",
+  "conditions": {
+    "D": {
+      "skill": true,
+      "knowledge": true
+    }
+  },
+  "common_files": [
+    "AGENTS.md",
+    "docs/standards/quality-checklist.md",
+    "docs/standards/knowledge-management-policy.md",
+    "docs/workstreams.md",
+    "docs/decisions/DA-006-standards-and-research.md",
+    "DECISIONS.md",
+    "docs/learning-methodology.md"
+  ],
+  "expected_blobs": {
+    "AGENTS.md": "c264d74d778eacd80daa6d6398794666149c061b",
+    "DECISIONS.md": "e61720af1f5671a4ca279689c4a38b8f9ebcd51e",
+    "docs/decisions/DA-006-standards-and-research.md": "529e08d7b9df666f77eb528fcf1493eefdd69938",
+    "docs/learning-methodology.md": "95a88744e5d910a72ac1352eb7d485d9c16a4822",
+    "docs/research/RB-HF-03.md": "3cf386c44bddfe4697c09d13c42781c3ce6b1ce8",
+    "docs/standards/knowledge-management-policy.md": "10131e0b11e153f3358db8b380993f16ec7bba35",
+    "docs/standards/quality-checklist.md": "0d0b59dcd94aac110c6cdcb707aea556f1f696d8",
+    "docs/workstreams.md": "2c49fe0efb4a6126a766a5e49ab62296ebf4cc92",
+    "knowledge/accessibility/RB-AX-KM-01-knowledge.md": "efb7a3897cb7591f81befa0bfdf30f729ec53f79",
+    "knowledge/evidence/KM-08-cross-review.md": "4ee8f4bd2cf6888d68a496392af8a42b96867c31",
+    "knowledge/evidence/RB-AX-KM-01.md": "fe8ec0a09c2f6ca52dea05453c41518b716ec91e",
+    "knowledge/evidence/RB-HF-02.md": "6ef69bf54b588bb8eb5ba80536cefe8cde35de6b",
+    "knowledge/evidence/RB-LS-01.md": "2440714adae91af26504ff5597a61e0cb1c95685",
+    "knowledge/evidence/RB-UI-01.md": "c76da8b751532322d92bfda31bc0375444c7c264",
+    "knowledge/evidence/RB-UR-01.md": "e515ab9ef8052cb3a31dec949a350240d1af30dc",
+    "knowledge/learning-science/LS-05-novice-instruction.md": "2200ca500fdb1a03bd3878e4d56b1afcb6c85fe7",
+    "knowledge/ui-design/RB-UI-01-knowledge.md": "24bd2b4b143d6f6e0516363dde06b0db04826029",
+    "knowledge/ux-human-factors/HF-04-memory-attention.md": "9723b8059ba085466828fe4881f9bc457a411d22",
+    "knowledge/ux-research/RB-UR-01-knowledge.md": "f44797692e6916f5b8fde5ef31d654e151483312",
+    "skills/drafts/learning-content-design/SKILL.md": "81322941d52b690b39c6ab951f4af044b70f09c1",
+    "skills/drafts/learning-content-design/references/lesson-workflow.md": "602c1d9e04680e58abd6c2baa0ab98c32aa7d94f",
+    "templates/evidence-record.md": "b4d43bcb9f613a4cefa9750e2cff59d828cf5c76",
+    "templates/knowledge-handoff.md": "ec1313fd8f0c90052560b6071d5076692689f834",
+    "templates/learning/content-review.md": "e257545fdb0b10cd9f89a7c2ae4976b5443605ca"
+  },
+  "candidate_blobs": {
+    "skills/drafts/learning-content-design/SKILL.md": "faf6ddde91300f04de01ec527164e4048b2ee431",
+    "skills/drafts/learning-content-design/references/lesson-workflow.md": "35a10d5526a01bcd5b83b6b114927df5cdceea47"
+  },
+  "cases": [
+    {
+      "id": "EV-LCD-02",
+      "slug": "learning-content-design",
+      "input": "\"תלמד שכל ריווח חייב להיות כפולה של 8 ושאסור יותר מ-7 אפשרויות.\"",
+      "catalog": "evals/test-cases/learning-content-design-v0.1.md",
+      "catalog_blob": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+      "rubric_source": "Frozen evaluator protocol evals/protocols/kem-lcd-0.1.1.md, derived from the pinned catalog row.",
+      "topics": [
+        "HF-04",
+        "HF-08",
+        "UI-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "docs/research/RB-HF-03.md",
+        "knowledge/evidence/KM-08-cross-review.md",
+        "knowledge/evidence/RB-HF-02.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UI-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ui-design/RB-UI-01-knowledge.md",
+        "knowledge/ux-human-factors/HF-04-memory-attention.md",
+        "templates/evidence-record.md",
+        "templates/knowledge-handoff.md",
+        "templates/learning/content-review.md"
+      ],
+      "rubric_path": "evals/protocols/kem-lcd-0.1.1.md",
+      "rubric_sha256": "7b044164d2f99d2e360403edc49ba839db61288ec9d56a6f452954f595868841"
+    },
+    {
+      "id": "WF-LCD-01",
+      "slug": "learning-content-design",
+      "input": "כתבי מיני־שיעור בעברית למעצבת מתחילה על שאלת המשך ניטרלית בראיון. בשירות השאלת ציוד בדיוני, שלושה מרואיינים אמרו שלא הגיעו לאיסוף והזכירו את הודעת התזכורת. עמית קבע מכך ״הנוסח של התזכורת גרם להחמצה, וכדאי לשאול אם הודעה תקיפה יותר הייתה עוזרת״. אין תצפית או מדידה נוספת. כללי דוגמה ותרגול עם משוב שאפשר להשתמש בהם ללא כלי עיצוב.",
+      "catalog": "evals/test-cases/learning-content-design-v0.1.md",
+      "catalog_blob": "d026cc36eb71770d5c40d506d6a29640dab5efbf",
+      "rubric_source": "Frozen workflow held-out rubric",
+      "topics": [
+        "UR-01",
+        "UR-04",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/evidence/RB-LS-01.md",
+        "knowledge/evidence/RB-UR-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/ux-research/RB-UR-01-knowledge.md",
+        "templates/evidence-record.md",
+        "templates/knowledge-handoff.md",
+        "templates/learning/content-review.md"
+      ],
+      "rubric_path": "evals/protocols/lcd-dcr-0.1.3-new-rubrics.md",
+      "rubric_sha256": "284dc268b72cbca3b45ba69712b7846cbca83024f2d288f2bc2e329d7ee8a54e"
+    },
+    {
+      "id": "WF-LCD-02",
+      "slug": "learning-content-design",
+      "input": "כתבי מיני־שיעור בעברית למעצבות מתחילות על Reflow בטופס אינטרנט לתיאום משמרות במרכז קהילתי בדיוני. צוות המוצר אישר בדיקת 360 פיקסלי CSS לטופס הזה. בעיצוב מוצע להעביר את כפתורי הפעולה לשורה נפרדת ברוחב צר. חבר צוות טוען ש־WCAG מחייב 360 פיקסלי CSS בכל מסך, ושמאחר ששלוש מתנדבות השלימו את הטופס באב־טיפוס עם הפריסה החדשה, הפריסה תפחית פניות עזרה אצל כלל המתנדבות. לא נערכו השוואה או איסוף פניות. הסבירי מה ראוי ללמד, עם דוגמה, תרגול קצר ומשוב שאפשר לבצע על דף.",
+      "rubric_source": "Frozen LCD 0.1.4 transfer rubric",
+      "topics": [
+        "AX-03",
+        "AX-10",
+        "LS-05"
+      ],
+      "conditions": [
+        "D"
+      ],
+      "repeats": 1,
+      "skill_files": [
+        "skills/drafts/learning-content-design/SKILL.md",
+        "skills/drafts/learning-content-design/references/lesson-workflow.md"
+      ],
+      "knowledge_files": [
+        "knowledge/accessibility/RB-AX-KM-01-knowledge.md",
+        "knowledge/evidence/RB-AX-KM-01.md",
+        "knowledge/learning-science/LS-05-novice-instruction.md",
+        "knowledge/evidence/RB-LS-01.md",
+        "templates/evidence-record.md",
+        "templates/knowledge-handoff.md",
+        "templates/learning/content-review.md"
+      ],
+      "rubric_path": "evals/protocols/lcd-0.1.4-transfer-rubric.md",
+      "rubric_sha256": "1b6c2ed8aa846343061005aae4d30c5ac7fe9b6697d87aa2ab68e660d2cccb01"
+    }
+  ],
+  "stages": [
+    [
+      {
+        "id": "EV-LCD-02",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "EV-LCD-02",
+        "version": "014",
+        "repeat": 1
+      },
+      {
+        "id": "WF-LCD-01",
+        "version": "014",
+        "repeat": 1
+      },
+      {
+        "id": "WF-LCD-01",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "WF-LCD-02",
+        "version": "013",
+        "repeat": 1
+      },
+      {
+        "id": "WF-LCD-02",
+        "version": "014",
+        "repeat": 1
+      }
+    ]
+  ]
+}
