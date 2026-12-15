@@ -7,7 +7,8 @@
     "build": "vite build",
     "test:smoke": "node preflight.mjs smoke",
     "test:hosted": "node preflight.mjs hosted",
-    "test:authorized": "node authorized-browser.mjs"
+    "test:authorized": "node authorized-browser.mjs",
+    "test:diagnostic": "node diagnostic-browser.mjs firebase"
   },
   "dependencies": {
     "firebase": "12.19.0"

@@ -1,0 +1,4 @@
+// Allowlisted diagnostics only: never export raw errors, URLs, tokens or IDs.
+const knownCodes=new Set(['permission-denied','aborted','unavailable','deadline-exceeded','resource-exhausted','failed-precondition','unauthenticated','cancelled','internal','unknown','invalid-argument','already-exists','42501','40001','40P01','23505','23503','23514','57014','55P03','P0001','PGRST000','PGRST001','PGRST002','PGRST003','PGRST301','PGRST302','PGRST303','PGRST202']);
+const knownMessages=new Set(['CONFLICT','OP_REUSE','DENIED','AUTH','CONFIG','IDENTITY','NO_IDENTITY','RESPONSE','INVALID','OTHER','NETWORK','UNEXPECTED_HTTP']);
+export function diagnostic(e){const code=String(e?.code??'');const message=String(e?.message??'');return {category:knownMessages.has(message)?message:code==='42501'||code==='permission-denied'?'DENIED':knownCodes.has(code)?'SERVICE_ERROR':'OTHER',code:knownCodes.has(code)?code:null};}
