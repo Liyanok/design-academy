@@ -1,0 +1,34 @@
+import {useEffect,useState,useSyncExternalStore} from 'react'
+import type {FormEvent} from 'react'
+import {DirectionProvider} from '@base-ui/react/direction-provider'
+import {Button} from '@/components/ui/button'
+import {ActivityStatus,LearningNotice,LearningCard} from '../components/LearningUI'
+import {getEntry} from '../content/catalog'
+import LessonReading from '../content/LessonReading'
+import {fixtures,nextActivity} from './contract'
+import type {ActivityId,CloudPort} from './contract'
+import {createCloudSession} from './session'
+const problems={AUTH:'לא ניתן להתחבר לחשבון הניסוי.',DENIED:'אין הרשאת גישה לנתונים. ההתקדמות הקודמת מוסתרת.',IDENTITY:'זהות החשבון השתנתה. יש לצאת ולהתחבר מחדש.',OFFLINE:'אין חיבור לשרת.',CONFLICT:'התקבל עדכון חדש. הפעולה עדיין ממתינה; אפשר לבטל אותה ולרענן.',OP_REUSE:'מזהה הפעולה כבר משויך לעדכון אחר. אין לדרוס מידע.',NETWORK:'לא ניתן לאמת את הפעולה מול השרת. נסו שוב.',INVALID_RESPONSE:'התקבלה תשובה לא תקינה. השמירה לא אומתה.',PENDING:'יש לטפל בפעולה הממתינה לפני המשך.'} as const
+export function CloudLab({port,mode}:{port:CloudPort;mode:'mock'|'hosted'}){
+ const [controller]=useState(()=>createCloudSession(port)),state=useSyncExternalStore(controller.subscribe,controller.snapshot)
+ const [selected,setSelected]=useState<ActivityId>(fixtures[0].id),[email,setEmail]=useState(''),[discard,setDiscard]=useState(false),[dark,setDark]=useState(false)
+ useEffect(()=>{const sync=()=>controller.setOnline(navigator.onLine);sync();window.addEventListener('online',sync);window.addEventListener('offline',sync);const unload=(e:BeforeUnloadEvent)=>{if(controller.snapshot().pending){e.preventDefault();e.returnValue=''}};window.addEventListener('beforeunload',unload);return()=>{window.removeEventListener('online',sync);window.removeEventListener('offline',sync);window.removeEventListener('beforeunload',unload)}},[controller])
+ useEffect(()=>{document.documentElement.classList.toggle('dark',dark)},[dark])
+ const entry=getEntry(selected);if(!entry||entry.status!=='fixture'||entry.version!==1)throw Error('Invalid lab content mapping')
+ const current=state.rows?.find(r=>r.id===selected),recommendation=state.rows?nextActivity(state.rows):null
+ const blocked=state.busy||!state.actor||!state.rows||!!state.pending||state.problem==='DENIED'||state.problem==='IDENTITY'
+ function login(e:FormEvent<HTMLFormElement>){e.preventDefault();const data=new FormData(e.currentTarget);const password=String(data.get('password')??'');e.currentTarget.reset();setEmail('');void controller.signIn(String(data.get('email')??''),password)}
+ return <DirectionProvider direction="rtl"><header><div><strong>Design Academy</strong><p className="muted">מעבדת חיבור לענן · {mode==='mock'?'שרת מדומה':'Firebase POC'}</p></div><Button variant="outline" onClick={()=>setDark(x=>!x)}>{dark?'מצב בהיר':'מצב כהה'}</Button></header><main>
+ <h1>התקדמות בלמידה — ניסוי מבודד</h1><LearningNotice title="תוכן דמיוני בלבד">אין להזין פרטים אמיתיים. המידע כאן נפרד מההתקדמות באתר הפעיל. אין שמירה קבועה במכשיר.</LearningNotice>
+ <section aria-labelledby="account-heading"><h2 id="account-heading">חשבון ניסוי</h2>{!state.actor?<form onSubmit={login} className="grid gap-3 max-w-md">{mode==='mock'&&<p className="muted">בדיקה מקומית: a@example.com או b@example.com, סיסמה fixture-only.</p>}<label htmlFor="lab-email">כתובת דוא״ל של חשבון דמה</label><input id="lab-email" name="email" type="email" required value={email} onChange={e=>setEmail(e.target.value)} autoComplete="off" className="border border-input rounded-lg p-3" dir="ltr"/><label htmlFor="lab-password">סיסמת ניסוי</label><input id="lab-password" name="password" type="password" required autoComplete="off" className="border border-input rounded-lg p-3" dir="ltr"/><Button type="submit" disabled={state.busy||!state.online}>התחברות</Button></form>:<><p>מחובר לחשבון דמה</p><div className="actions"><Button variant="outline" disabled={state.busy||!state.online} onClick={()=>void controller.reload()}>רענון מהשרת</Button><Button variant="outline" disabled={state.busy||!!state.pending} onClick={()=>void controller.signOut()}>התנתקות</Button></div></>}</section>
+ <section aria-labelledby="sync-heading"><h2 id="sync-heading">מצב השמירה</h2><p role="status" data-testid="sync-status">{state.busy?'מתבצעת פעולה…':state.pending?'פעולה ממתינה לסנכרון — טרם אושרה':state.message==='confirmed'?'השמירה אומתה בשרת':state.rows?'הנתונים נטענו מהשרת':state.message==='discarded'?'הפעולה המקומית בוטלה; יש לרענן':'אין מידע מאומת על ההתקדמות'}</p>
+ {!state.online&&<LearningNotice tone="warning" title="אין חיבור לאינטרנט">פעולה ממתינה נשמרת בזיכרון בלבד. סגירת הדפדפן עלולה לגרום לאובדנה.</LearningNotice>}
+ {state.problem&&<LearningNotice tone="error" title={problems[state.problem]} announce/>}
+ {state.pending&&<div className="actions"><Button disabled={state.busy||!state.online} onClick={()=>void controller.retry()}>סנכרון פעולה ממתינה</Button><Button variant="outline" disabled={state.busy} onClick={()=>setDiscard(true)}>ביטול פעולה מקומית</Button></div>}
+ {discard&&state.pending&&<div role="group" aria-label="אישור ביטול"><p>לבטל את הפעולה הממתינה בלבד? נתוני השרת לא יימחקו.</p><div className="actions"><Button variant="outline" onClick={()=>setDiscard(false)}>להמשיך להמתין</Button><Button variant="destructive" onClick={()=>{controller.discard(true);setDiscard(false)}}>אישור ביטול</Button></div></div>}
+ {state.rows&&<p data-testid="progress-summary">{state.rows.filter(r=>r.state==='completed').length} מתוך {fixtures.length} פעילויות דוגמה הושלמו בדיווח עצמי</p>}
+ {recommendation&&<Button variant="outline" onClick={()=>setSelected(recommendation)}>הצעה לפעילות הבאה: {getEntry(recommendation)?.title}</Button>}</section>
+ <section aria-labelledby="activity-heading"><h2 id="activity-heading">פעילויות לדוגמה</h2><p>אפשר לקרוא גם ללא חשבון.</p><div className="grid gap-3 sm:grid-cols-2">{fixtures.map(f=>{const r=state.rows?.find(x=>x.id===f.id);return <LearningCard key={f.id}><h3>{getEntry(f.id)?.title}</h3><ActivityStatus state={state.rows?r?.state??'not_recorded':'unknown'}/><div className="actions"><Button variant={selected===f.id?'default':'outline'} aria-pressed={selected===f.id} onClick={()=>setSelected(f.id)}>פתיחת {getEntry(f.id)?.title}</Button></div></LearningCard>})}</div></section>
+ <section aria-labelledby="content-heading"><h2 id="content-heading">{entry.title}</h2><article className="lesson-article"><LessonReading entry={entry}/></article><p className="muted">השלמה בדיווח עצמי בלבד; לא הערכת כשירות.</p><div className="actions"><Button variant="outline" disabled={blocked||current?.state==='in_progress'} onClick={()=>void controller.change(selected,'in_progress')}>סימון התחלת פעילות</Button><Button disabled={blocked||current?.state==='completed'} onClick={()=>void controller.change(selected,'completed')}>סימון השלמת פעילות</Button></div></section>
+ </main></DirectionProvider>
+}

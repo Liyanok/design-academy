@@ -5,3 +5,5 @@ test-results/
 .env*
 
 /public/licenses/noto-sans-hebrew.txt
+
+dist-cloud-lab/

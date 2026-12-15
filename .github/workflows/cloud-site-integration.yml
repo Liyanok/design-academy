@@ -1,0 +1,41 @@
+name: Isolated Firebase site integration
+on:
+  push:
+    branches: [experiment/firebase-site-integration]
+    paths: ['site/**', '.github/workflows/cloud-site-integration.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cloud-site-integration
+  cancel-in-progress: true
+jobs:
+  local-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - name: Normal build must not contain lab or release
+        run: |
+          test ! -f dist/cloud-lab.html
+          if grep -R -l 'design-academy-poc-firebase' dist; then exit 1; fi
+          if npx vite build --mode release --outDir release-check; then exit 1; fi
+          test ! -d release-check
+      - run: npm run build:cloud-lab
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:cloud-lab
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cloud-lab-lock-and-test-results
+          path: |
+            site/package-lock.json
+            site/test-results/
+          retention-days: 7
