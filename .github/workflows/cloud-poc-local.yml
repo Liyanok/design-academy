@@ -96,7 +96,7 @@ jobs:
       - run: node --check authorized.mjs && node --check authorized-browser.mjs
       - run: node --check diagnostic-browser.mjs && node diagnostic.test.mjs
       - run: node conflict-evidence.test.mjs
-      - run: node recovery-controller.test.mjs && node --check recovery-hosted.mjs && node --check mentor-hosted.mjs
+      - run: node recovery-controller.test.mjs && node --check recovery-hosted.mjs && node --check mentor-hosted.mjs && node --check final-hosted.mjs
       - run: node portability.test.mjs
       - run: npx playwright install --with-deps chromium
       - name: Smoke test without cloud configuration

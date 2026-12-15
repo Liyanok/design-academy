@@ -19,3 +19,15 @@ export async function bypass(owner,c,mode){if(mode==='role')return setDoc(doc(db
 
 export async function readMember(owner){const r=await getDocFromServer(doc(db,'members',owner));return r.exists()}
 export async function readOperation(owner,operationId){const r=await getDocFromServer(op(owner,operationId));return r.exists()}
+
+// Sandbox-only verification: never return a token, UID, URL or response body.
+export async function sessionCheck(){
+ const user=auth.currentUser;if(!user)throw Error('NO_IDENTITY');const owner=user.uid;
+ const token=await user.getIdToken(true);
+ if(auth.currentUser?.uid!==owner)throw Error('IDENTITY');
+ const parts=token.split('.');if(parts.length!==3||!parts[2])throw Error('AUTH');
+ const altered=[parts[0],parts[1],(parts[2][0]==='A'?'B':'A')+parts[2].slice(1)].join('.');
+ const endpoint='https://firestore.googleapis.com/v1/projects/'+projectId+'/databases/(default)/documents/learners/'+encodeURIComponent(owner)+'/progress/L1';
+ async function status(bearer){const response=await fetch(endpoint,{headers:{Authorization:'Bearer '+bearer},cache:'no-store',credentials:'omit',redirect:'error'});return response.status}
+ return {sameIdentity:auth.currentUser?.uid===owner,validStatus:await status(token),alteredStatus:await status(altered)};
+}
