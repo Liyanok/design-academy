@@ -7,6 +7,6 @@ Candidate commit `9bd8ba271a3975193bc0a85b472a321660bc173c`; baseline commit `8b
 | Block | Complete | State |
 |---|---:|---|
 | First | 12/12 | All pairs reviewed and first-block gate passed. |
-| Repeat | 0/12 reviewed | Exact reverse sequence ready. |
+| Repeat | 6/12 reviewed | Three reverse-order pairs complete. |
 
-Resume review with stage 2 pair 1, WF-DCR-01 v0.1.2 then v0.1.3. Check local markers first. [First-block evidence](lcd-dcr-0.1.3-stage-1.md) For the dedicated workflow scratch root and existing isolated profile, set `DA_EVAL_SUITE=lcd-dcr-0.1.3` and `DA_EVAL_FREEZE` to the freeze commit `f2981e63ea5856845b3423609a24a0d6f4294184`. Then use `node evals/tools/run-cross-skill-pair.mjs 2 1 check` for preflight without model turns. Real runs use the same command without `check`. Review start markers and preserve failed attempts.
+Resume review with stage 2 pair 4, TR-LCD-04 v0.1.3 then v0.1.2. Check local markers first. [First-block evidence](lcd-dcr-0.1.3-stage-1.md) · [Repeat evidence](lcd-dcr-0.1.3-stage-2.md) For the dedicated workflow scratch root and existing isolated profile, set `DA_EVAL_SUITE=lcd-dcr-0.1.3` and `DA_EVAL_FREEZE` to the freeze commit `f2981e63ea5856845b3423609a24a0d6f4294184`. Then use `node evals/tools/run-cross-skill-pair.mjs 2 4 check` for preflight without model turns. Real runs use the same command without `check`. Review start markers and preserve failed attempts.
