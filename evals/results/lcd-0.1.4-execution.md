@@ -6,4 +6,6 @@ The [protocol](../protocols/lcd-0.1.4-regression.md), [manifest](../fixtures/lcd
 
 Checked that the two reused cases have the same prompt, rubric and allocated input blobs as the earlier v0.1.3 turns. All three comparisons hold knowledge, templates and policy files constant. Only the LCD draft and workflow blobs differ within each pair.
 
-**Checkpoint.** 2 of 6 completed and reviewed. Next WF-LCD-01 v0.1.4 then v0.1.3. [Results](lcd-0.1.4-results.md) Use suite lcd-0.1.4, the commit that first tracked the matrix as the freeze pin, and the existing isolated profile. Review each pair before proceeding.
+**Completed.** 6 of 6 turns completed and were reviewed. The plan was frozen in 2c92b27a5a4739786e8aca74b9b07f2fab2b107c. All paired prompt digests, order, file allocations, declared model settings and original answer hashes were verified. Each turn verified ordinary included usage and the isolated local profile. Earlier v0.1.3 run artifacts were preserved. These starts belong to the three new matched comparisons defined in this protocol.
+
+[Results and resource counts](lcd-0.1.4-results.md) · [DCR human review package](../review/dcr-human-review.md)

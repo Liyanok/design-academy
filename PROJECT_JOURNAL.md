@@ -701,3 +701,7 @@ The final EV-LCD-02 baseline was held before invocation by the included-usage ch
 ## 2026-12-15 — LCD and DCR blinded scoring
 
 Verified an isolated reviewer, froze all 96 anonymous criterion scores before unblinding, and documented the five disagreements with the operator. Human sample review remains pending. [Review and next steps](evals/results/lcd-dcr-0.1.3-blind-review.md)
+
+## 2026-12-15 — DCR human review packet and LCD 0.1.4
+
+Built the offline packet from the existing neutral answers and frozen anchors without using the identity key or prior scores. Edge verified desktop and mobile layout, scoring navigation and export. Froze the three LCD comparison pairs and kept the previous knowledge allocation for reused cases. The candidate restored a review route in the spacing case, addressed scope and accountable roles in the interview case, and improved routing in a new reflow lesson. Binding-standard wording in spacing remains partial. All six runs and their resource records are available; no additional turns were used. [Execution and limitations](evals/results/lcd-0.1.4-execution.md)

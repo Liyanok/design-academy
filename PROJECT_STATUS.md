@@ -436,3 +436,7 @@ Prepared targeted v0.1.3 packages for two Skills and registered a matched 24-tur
 The two-block workflow comparison completed 24 of 24 planned turns. See the [workflow regression summary](evals/results/lcd-dcr-0.1.3-summary.md) and [neutral reviewer packet](evals/review/lcd-dcr-0.1.3-neutral.zip). Candidate human review and Gate C remain open.
 
 The independent blinded AI review of the 24 workflow answers is complete. DCR v0.1.3 can enter targeted human review, with the media severity criterion still open. LCD v0.1.3 remains a candidate with a repeatable verification-routing gap. [Blinded comparison](evals/results/lcd-dcr-0.1.3-blind-review.md)
+
+## Workstream 01 — DCR human review and LCD 0.1.4 (2026-12-15)
+
+DCR v0.1.3 is preserved. Its offline blinded package contains 28 targeted judgments across 12 existing neutral answers. Human scoring remains pending. LCD v0.1.4 completed six targeted runs and improved verification routing with a remaining binding-standard classification gap. Both Skills remain candidates. [DCR reviewer package](evals/review/dcr-human-review.md) · [LCD regression evidence](evals/results/lcd-0.1.4-results.md)

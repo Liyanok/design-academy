@@ -277,3 +277,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 (2026-12-15). Recorded the two-block LCD/DCR workflow comparison as complete, with 24 planned starts, and isolated recovery of the pinned CLI for the final baseline. Candidate and gate decisions remain with their owners. [Execution record](evals/results/lcd-dcr-0.1.3-execution.md)
 
 - Workstream 01 (2026-12-15). Recorded the blinded AI scores and the recommendation to send DCR v0.1.3 to targeted human review. LCD remains a candidate. No activation or Gate C decision. [Blinded comparison](evals/results/lcd-dcr-0.1.3-blind-review.md)
+
+- Workstream 01 (2026-12-15). The owner authorized a targeted DCR human validation package and a limited LCD v0.1.4 candidate comparison. Six planned runs completed. Human judgment, Skill activation and Gate C remain separate decisions. [DCR review package](evals/review/dcr-human-review.md) · [LCD results](evals/results/lcd-0.1.4-results.md)
