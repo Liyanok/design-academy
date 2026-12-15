@@ -9,7 +9,8 @@
     "test:hosted": "node preflight.mjs hosted",
     "test:authorized": "node authorized-browser.mjs",
     "test:diagnostic": "node diagnostic-browser.mjs firebase",
-    "test:recovery-browser": "node recovery-browser.mjs"
+    "test:recovery-browser": "node recovery-browser.mjs",
+    "test:recovery-hosted": "node recovery-hosted.mjs"
   },
   "dependencies": {
     "firebase": "12.19.0"
