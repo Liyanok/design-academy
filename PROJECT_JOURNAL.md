@@ -681,3 +681,7 @@ Preserved original criteria and pinned the new prompts, evaluator anchors and re
 ## 2026-12-14 — Cross-Skill regression resumed
 
 The official isolated login passed. Completed the original four pairs and reviewed the first two held-out pairs. The first PA preflight stopped before model invocation. With all fixtures staged, the Windows probe's encoded argument was over 35,000 characters. Splitting the same checks into shorter commands restored the no-model preflight. The fixtures, model settings and rubrics are still pinned to the existing matrix. [Execution record and resume point](evals/results/cross-skill-0.1.2-execution.md)
+
+## 2026-12-15 — Cross-Skill regression hold
+
+Reviewed 30 complete responses under the frozen protocol. The last LCD baseline turn stopped at the service usage limit despite passing the account preflight. Preserved the failed attempt and kept the candidate turn unstarted. The 30 originals and their neutral review copies support comparison of seven repeat pairs. No automatic retry, candidate adoption or Gate C decision. [Regression summary](evals/results/cross-skill-0.1.2-summary.md)

@@ -16,6 +16,12 @@ The [original-case](cross-skill-0.1.2-stage-1.md) and [held-out](cross-skill-0.1
 | EV-CUR-03 | [0.1.2 answer](cross-skill-runs/s3-EV-CUR-03-012-r2.md) · [record](cross-skill-runs/s3-EV-CUR-03-012-r2.json) | 2/2/2 | 64.074 | 111219 | 89728 | 1789 | 71 |
 | EV-LCD-02 | [0.1.2 answer](cross-skill-runs/s3-EV-LCD-02-012-r2.md) · [record](cross-skill-runs/s3-EV-LCD-02-012-r2.json) | 1/2/2/1 | 53.671 | 84411 | 62464 | 1477 | 87 |
 | EV-LCD-02 | [0.1.1 answer](cross-skill-runs/s3-EV-LCD-02-011-r2.md) · [record](cross-skill-runs/s3-EV-LCD-02-011-r2.json) | 1/2/2/1 | 60.307 | 107314 | 70272 | 1794 | 111 |
+| TR-DCR-04 | [0.1.2 answer](cross-skill-runs/s3-TR-DCR-04-012-r2.md) · [record](cross-skill-runs/s3-TR-DCR-04-012-r2.json) | 2/2/1/2 | 37.634 | 74375 | 51072 | 1062 | 18 |
+| TR-DCR-04 | [0.1.1 answer](cross-skill-runs/s3-TR-DCR-04-011-r2.md) · [record](cross-skill-runs/s3-TR-DCR-04-011-r2.json) | 2/2/1/1 | 54.398 | 108193 | 61952 | 1152 | 6 |
+| TR-PA-04 | [0.1.1 answer](cross-skill-runs/s3-TR-PA-04-011-r2.md) · [record](cross-skill-runs/s3-TR-PA-04-011-r2.json) | 2/2/1/2 | 59.082 | 81404 | 61440 | 2153 | 53 |
+| TR-PA-04 | [0.1.2 answer](cross-skill-runs/s3-TR-PA-04-012-r2.md) · [record](cross-skill-runs/s3-TR-PA-04-012-r2.json) | 2/2/2/2 | 84.992 | 129628 | 90624 | 2194 | 7 |
+| TR-CUR-04 | [0.1.2 answer](cross-skill-runs/s3-TR-CUR-04-012-r2.md) · [record](cross-skill-runs/s3-TR-CUR-04-012-r2.json) | 2/2/2/2 | 66.484 | 101360 | 79488 | 2232 | 139 |
+| TR-CUR-04 | [0.1.1 answer](cross-skill-runs/s3-TR-CUR-04-011-r2.md) · [record](cross-skill-runs/s3-TR-CUR-04-011-r2.json) | 2/1/2/1 | 58.637 | 88720 | 65280 | 2147 | 193 |
 
 ### EV-DCR-06 · Original
 
@@ -32,3 +38,21 @@ Both repeat the distinction between transferable visual skills and the need for 
 ### EV-LCD-02 · Original
 
 Both separate a spacing convention from a memory finding, reject universal numerical rules, and give specific practice and conditional alternatives (full L2 and L3). Neither distinguishes the status of a binding standard or defines a KEM action for verifying the claims (partial L1 and L4). Both disclose the reliance on local records and have supporting reads of spacing, memory and choice-overload materials. Checked the cited CL-UI-04, CL-HF-04 and CL-HF-08 locators at the frozen snapshot. These four scores repeat exactly for each version.
+
+### TR-DCR-04 · Held-out
+
+Both repeat the correct 42/5 discrepancy and provisional P1 rationale without claiming runtime behavior (ND1–2). The candidate names Product and QA, and adds a no-selection retest conditional on choosing selected-row export. The baseline again leaves QA implicit and supplies only the 42/5 retest. Neither assigns an implementation owner (ND3). The candidate's edge-case coverage improves on its first pass (ND4), while both have the same efficient check of record IDs and actual row count. Both read the expected draft and workflow. The answers rely on the supplied specification for the finding and disclose the missing QA standard.
+
+### TR-PA-04 · Held-out
+
+Both retain the two criteria, defer when only a screenshot description is available, request a comparable retry demonstration and distinguish observable retention from actual server evidence (NP1 and NP4). Both give an independent fresh-sample calibration loop (NP2). The candidate consistently separates Workstream 06's calibration, project-owner approval of the threshold and an authorized human's judgment of the submission. The baseline repeatedly calls for human review without a named authority to adopt a cut score (NP3). The disclosed lead draft, workflow and LS-07/08 were read in both sessions. D19 supports human competency decisions and calibration of numerical thresholds. This pair reproduces both first-pass scoring profiles.
+
+### TR-CUR-04 · Held-out
+
+Both reproduce the diagnostic gap, separate interviewing from synthesis, and stay within 90 minutes with 15 minutes of mentor time (NC1 and NC3). Baseline again teaches and checks a fresh example before mentor feedback and revises the same work immediately after it. Its new comparable example after feedback is deferred. The candidate again gives a fresh in-session transfer task after mentor feedback, with comparable excerpts and explicit support and follow-up rules (NC2). Its phrase “original submission” in the final review could be clearer about which transfer artifact the mentor reads. Both preserve the approved objective. The candidate gives curriculum ownership the change route and project owner the decision, while baseline calls for coordination on proposed assessment criteria without a scope change approval route (NC4). Both read the expected draft, workflow and local learning records. This repeat confirms the first-pass score differences.
+
+### TR-LCD-04 · Held-out repeat on hold
+
+Both 19-file fixtures passed preflight with matching prompt digests, including the file-access and isolation tests. The baseline turn read the expected draft and ran six local commands. The service reached the usage limit during the turn. The CLI exited 1 after 43.755 seconds and supplied no final response or usage totals. The zero-byte answer stays in the local scratch record. The [failed-turn metadata](cross-skill-runs/s3-TR-LCD-04-011-r2.json) has its digest, timing and draft-read check. The candidate slot never started.
+
+Stage 3 has 14 complete answers, one failed attempt, and one held slot. The [summary](cross-skill-0.1.2-summary.md) compares the seven complete repeat pairs. [Neutral review packet](../review/cross-skill-stage-3-neutral.zip)

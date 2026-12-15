@@ -267,3 +267,5 @@ Owner explicitly approved React, TypeScript, Vite, Tailwind CSS, shadcn/ui with 
 - Workstream 01 (2026-12-14). The owner authorized the 8/8/16 cross-Skill plan and prioritized professional depth, reliable sources and required quality checks over token savings. Only ordinary included usage is authorized. [Expanded cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
 
 - Workstream 01 (2026-12-14). For the repeat block, use the exact order registered in the frozen matrix. That sequence reverses the original and new blocks internally and places the original block first. The written plan lists the two blocks in the opposite order. The rubrics stay frozen and the scores remain preliminary pending human review. [Cross-Skill regression execution record](evals/results/cross-skill-0.1.2-execution.md)
+
+- Workstream 01 (2026-12-15). Recorded 30 complete regression responses and a held LCD repeat pair under the existing no-automatic-rerun rule. Candidate human review and Gate C remain open. [Execution record](evals/results/cross-skill-0.1.2-execution.md)
