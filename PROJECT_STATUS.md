@@ -440,3 +440,7 @@ The independent blinded AI review of the 24 workflow answers is complete. DCR v0
 ## Workstream 01 — DCR human review and LCD 0.1.4 (2026-12-15)
 
 DCR v0.1.3 is preserved. Its offline blinded package contains 28 targeted judgments across 12 existing neutral answers. Human scoring remains pending. LCD v0.1.4 completed six targeted runs and improved verification routing with a remaining binding-standard classification gap. Both Skills remain candidates. [DCR reviewer package](evals/review/dcr-human-review.md) · [LCD regression evidence](evals/results/lcd-0.1.4-results.md)
+
+## Workstream 01 — DCR abbreviated human sample and severity candidate (2026-12-16)
+
+The owner completed the agreed eight-judgment chat sample; 7 scored and 1 unchecked. Six of seven numeric scores agree with the frozen blind AI reviewer; R4 wording drift and an unbalanced abbreviated sample limit interpretation. The candidate's repeat WD2 partial is still open and was not sampled. The full 28-item review was not completed. A focused DCR v0.1.4 candidate updates provisional-severity wording in the lead Skill and bundled reference; a proposed two-pair regression is not yet frozen or run. No change to LCD results, other Skills, QA gates or activation; preserve v0.1.3 in the previous evaluation commit. [Human evidence](evals/results/dcr-0.1.3-human-sample.md) · [Proposed protocol](evals/protocols/dcr-0.1.4-targeted-regression.md)
