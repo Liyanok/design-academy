@@ -134,3 +134,6 @@ Trace all FR to PG/UF; 49 FR, 12 NFR, 9 business rules and 27 edge cases. Each c
 
 ## D24 addendum — 2026-12-09
 FR50 and FR51 extend original D21 allocation, with GM01/03/04/06 refinements to existing FR (see [gamification](product-gamification.md)). FR38 detailed skill map and FR44 full search remain deferred. Totals now 51 FR, 12 NFR, 9 original BR plus 10 engagement safeguards GBR01–10, 32 EC. Earlier QA totals refer to v0.2; no tests performed. Stage 1–8 methodology approved D23; numerical assessment calibration and pilot remain pending. D24 does not authorize technical stack, final visual design, code or release.
+
+## D25 clarification — 2026-12-16
+Approved [PEX01–08](product-progress-experience-proposal.md) refines FR01–05,28,31,33–39,50–51, GM01–06 and NFR/GBR without adding, renumbering or reallocating FR, NFR, EC or BR. FR36 denominator remains unique assigned/published currently available core activity IDs, never all planned/unpublished or unknown; no combined competency percentage. FR50 requires evidence/provenance; exact criteria from 04/06. FR51 flexible manual/authored target; optional storage after feasibility. See [PROD-02](handoffs/PROD-02-progress-experience.md) for candidate QA scenarios, not evidence of passing. No new gates, implementation or release approval.

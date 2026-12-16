@@ -1,6 +1,6 @@
 # Decision log
 
-Updated: 2026-12-14 (management summary reconciled; dated historical entries preserved). Approved decisions are separate from proposals.
+Updated: 2026-12-16 (D25 added; management summary last reconciled 2026-12-14; dated historical entries preserved). Approved decisions are separate from proposals.
 
 | ID | Status | Decision | Rationale |
 |---|---|---|---|
@@ -28,6 +28,7 @@ Updated: 2026-12-14 (management summary reconciled; dated historical entries pre
 | D22 | Approved | Stage 7 learning authoring templates: 15 templates + guide, shared lesson base and four extensions, author/learner/evaluator separation | [Methodology v0.8](docs/learning-methodology.md); template kit structure approved; [QA and handoff](docs/learning-methodology-qa.md) stage 8 subsequently approved; no course content approval |
 | D23 | Approved | Stage 8 methodology QA and LEARN-01 pilot authoring handoff (workstream 04); stages 1–8 form the approved planning baseline; prepare one standalone pilot in coordinated parallel workstreams | [Methodology v0.9](docs/learning-methodology.md), [QA](docs/learning-methodology-qa.md), [LEARN-01](docs/handoffs/LEARN-01-pilot.md). Stage 9 not run; source/rights, content, calibrated assessment, accessibility, availability and private recording remain release gates |
 | D24 | Approved planning extension (workstream 07) | Lightweight professional-growth gamification GM01–06 in R1; GM07 detailed skill map remains deferred; no XP, leaderboards, punitive streaks, reward locks or new gates | Owner explicitly approved on 2026-12-09. [Engagement](docs/product-gamification.md), [PRD](docs/product-prd.md), [MVP](docs/product-mvp.md). Extends D21: FR-50 achievement recognition (minimal product), FR-51 flexible goals (content/manual). Optional stored goal field subject to feasibility; assessment conditions, effort, pilot, design and implementation remain open. |
+| D25 | Approved product direction (workstream 07) | Professional learning journey PEX01–08: personal home, concrete next action, visual path, separate completion/feedback/competency, informative completion moments, evidence-linked recognition, flexible goals and existing retrieval; mature accessible style | Owner explicitly approved on 2026-12-16. [PEX v0.2](docs/product-progress-experience-proposal.md), [PROD-02](docs/handoffs/PROD-02-progress-experience.md). Refines D21/D24; no FR allocation/syllabus/assessment thresholds or implementation/release change. GM07/FR38 and FR44 remain deferred; criteria, design, feasibility and pilot validation open. |
 
 Management-level decision IDs are summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
 
@@ -36,7 +37,7 @@ Management-level decision IDs are summaries; detailed professional decisions ret
 - Curriculum v1.0 and methodology stages 1–8 are approved planning baselines (D15/D23); actual workload, mentor calibration, learner outcomes and empirical validation remain open.
 - Six-week proposal superseded by D13/D15: 2–3 months; 300 hours and 12-week default are planning targets, not measured durations.
 - TECH-06 approved initial technology/hosting; owner authorized ongoing public development preview on 10 Dec. Final course release, design signoff, accessibility and real content integration remain open. The earlier stack/hosting candidate wording is historical.
-- D21/D24 approved MVP planning scope and lightweight gamification. Account-based continuity requested and cloud workplan approved on 10 Dec; production provider, scope revision, security, durable sync/migration and any spend remain open. Local progress/backup remains prior baseline; no silent scope revision.
+- D21/D24/D25 approved MVP planning scope, lightweight gamification and professional progress direction. Account-based continuity requested and cloud workplan approved on 10 Dec; production provider, scope revision, security, durable sync/migration and any spend remain open. Local progress/backup remains prior baseline; no silent scope revision.
 - Frozen M01-U02 learner candidate 0.2 and private assessment materials exist; P01–P05 still open, P06 not_run. Rubric calibration, source rights/access, independent QA, prerequisite and explicit permission are required.
 - Seven draft Skills and initial source/knowledge foundation exist; no formal Skill validation or global claim approval. Independent human evaluation remains open.
 - Original asset licensing and formal course publication remain open where not expressly resolved.
@@ -343,3 +344,6 @@ Owner explicitly approved Firebase free plan and autonomous architecture/isolate
 
 ## Workstream 12 — CLOUD-24 isolated integration implementation (2026-12-15)
 Following explicit CLOUD-23 approval, created actual React/TypeScript site lab on experiment/firebase-site-integration, exact fb761273ae8fb55c9b27b74ac8709dc01b964422, using existing catalog, LessonReading, UI components and tokens; typed session/port/mock and guarded modular Firebase adapter. Normal build excludes lab and release blocked. Initial CI 49650493071 build, isolation and lab build steps successful; full workflow completed/cancelled at check. Latest strengthened revision CI 49650873481 in_progress/pending. No unrun test success claimed. [CLOUD-24](docs/cloud/CLOUD-24-integration-handoff.md) records handoff and scoped hosted operator runner, one logical existing-pair mutation only; updated lock and CI required. No production region, real data, persistent-device policy, resume pointer or release approval. One pending op memory-only in lab; durable recovery separately verified in POC. Dev head 695f4b6c1223e46112ab82e3ccff577ff1b0e6b5, no cloud changes, charges or live site changes.
+
+## Workstream 07 — D25 progress experience (2026-12-16)
+Owner approved the product direction in [PEX v0.2](docs/product-progress-experience-proposal.md), following 15 Dec research/proposal. See [PROD-02](docs/handoffs/PROD-02-progress-experience.md) and journal. D21/D24 and all existing R1 allocations retained, with prioritization inside scope (not an estimate or change in release criteria). Detailed design and evidence/assessment specifications remain open; no development, production sync or release approved here.
