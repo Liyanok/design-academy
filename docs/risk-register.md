@@ -37,3 +37,6 @@ Baseline: 0ce5695b7d465878b759747097006f5c2dfa5a7b. [סטטוס](../PROJECT_STAT
 
 ## עדכון סנכרון במהלך הכתיבה (14.12.2026)
 במהלך הכנת מסמכי הניהול נוספו ב-main תיקוני טיוטת תוכן על ידי שיחה אחרת, עד commit bfb3789604e24da22e2150953927044e10631438. גרסת HTML הנוכחית בעץ היא blob 9df8bf1183b278f07bbf82bf0acab2023cbbf569; מסמך CASE-01 מתאר מדדים לפי חתך 0ce5695b7d465878b759747097006f5c2dfa5a7b. שינויי תוכן אינם מוכיחים אישור P01/P02/P04; יש לאמת מול מסמך ההקפאה ולקבל ראיות מדויקות לגרסה החדשה. המידע הקודם נשמר כחתך היסטורי.
+
+## 2026-12-16 — RK10/RK16 mitigation update
+[AI-EFF-01](ai-resource-efficiency.md) adopted after owner-reported resource diagnosis. Mitigation in progress; no risk closed or savings demonstrated. Monitor comparable work and quality at existing checkpoints; no blanket effort reduction or gate waiver.

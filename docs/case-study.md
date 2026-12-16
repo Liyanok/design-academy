@@ -85,3 +85,6 @@ PROJECT_JOURNAL הוא מקור כרונולוגי; CASE-01 מסנתז אותו 
 ## עדכון סנכרון במהלך הכתיבה (14.12.2026)
 במהלך הכנת מסמכי הניהול נוספו ב-main תיקוני טיוטת תוכן על ידי שיחה אחרת, עד commit bfb3789604e24da22e2150953927044e10631438. גרסת HTML הנוכחית בעץ היא blob 9df8bf1183b278f07bbf82bf0acab2023cbbf569; מסמך CASE-01 מתאר מדדים לפי חתך 0ce5695b7d465878b759747097006f5c2dfa5a7b. שינויי תוכן אינם מוכיחים אישור P01/P02/P04; יש לאמת מול מסמך ההקפאה ולקבל ראיות מדויקות לגרסה החדשה. המידע הקודם נשמר כחתך היסטורי.
 אירוע זה הוא דוגמה נוספת לעבודה במקביל: ניסיון העדכון הראשון לא הצליח לאחר שינוי ה-head; התיעוד שולב מחדש על בסיס השינויים האחרונים, ללא דריסת התוכן.
+
+## 2026-12-16 — AI resource efficiency intervention
+[D26 / AI-EFF-01](ai-resource-efficiency.md): owner-reported two Codex threads equivalent to 94.21% weekly allowance; Skills 228.3M cumulative tokens / 1048 calls / 98.93% cached input; Firebase 37M / 277 / 97.45%; identical repeats 7.3%. Light/Medium, Standard. Raw logs not independently audited; quota weighting unknown. Intervention: targeted context, batching, checkpoints, valid test reuse, routine matched quality/resource records. Target 25–40% unverified; no causal or savings claim. No learner or private logs published.

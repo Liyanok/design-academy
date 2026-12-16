@@ -354,3 +354,7 @@ Owner explicitly approved replacing Noto Sans Hebrew Variable with Rubik for the
 
 
 Rubik follow-up 16 Dec: [CI/deploy 49829147020](https://github.com/Liyanok/design-academy/actions/runs/49829147020) passed all 184 tests, smoke/build/performance and deployment; direct external home/lesson CSS and visual spot check verified Rubik and unchanged reading scale. [Evidence](docs/design/typography-rubik-2026-12-16.md). Human reading and independent manual QA remain open; no new release decision.
+
+
+## Workstream 00 — D26 AI resource efficiency (2026-12-16)
+Owner supplied preliminary Codex diagnosis and authorized cross-project operating policy [AI-EFF-01](docs/ai-resource-efficiency.md). Target 25–40% is a hypothesis, not measured savings or a hard cap. Preserve quality gates, research depth, autonomy and pinned eval conditions. Targeted startup reads, deterministic batching, valid evidence reuse, checkpoints and lightweight routine measurement; no new architecture, telemetry, broad experiments or paid usage.

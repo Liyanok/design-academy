@@ -58,3 +58,7 @@ The standalone pilot does not depend on final website completion, a cloud provid
 
 ## Update convention
 Keep this snapshot concise and current. For significant changes first record prior state, decision/evidence, reason, limitations and source revision in PROJECT_JOURNAL.md; then update affected rows. Append approval history to DECISIONS.md when appropriate; do not erase approved decisions or historical records. Recheck exact evidence before marking any gate passed. This convention implements existing D09 and the owner's 14 Dec clarification, not a new product decision.
+
+
+## AI resource efficiency (2026-12-16)
+[D26 / AI-EFF-01](docs/ai-resource-efficiency.md) adopted as operating policy; baseline owner-reported, savings unverified. Existing workstream autonomy and gates unchanged. No other status revalidated in this update.
