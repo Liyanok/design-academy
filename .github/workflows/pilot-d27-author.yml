@@ -24,7 +24,7 @@ jobs:
         env:
           PILOT_PATH: ${{ github.workspace }}/content/drafts/M01-U02/learner/pilot-standalone.html
         run: |
-          test "$(git hash-object "$PILOT_PATH")" = 2165353e59fad28260a81dae09da7e7fafb64b14
+          test "$(git hash-object "$PILOT_PATH")" = ff70c5216768897fc1a904cea27bd2d28976d530
           cd "$RUNNER_TEMP/d27-test"
           cat > test.cjs <<'JS'
           const {chromium}=require('playwright');
