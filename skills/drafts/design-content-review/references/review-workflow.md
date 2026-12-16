@@ -1,5 +1,5 @@
-# Review workflow and evidence boundaries — v0.1.1
-2026-12-09 | in_review | supporting operational draft
+# Review workflow and evidence boundaries — v0.1.2
+2026-12-16 | in_review | supporting operational draft
 Follow approved [workstream 10 QA standards](../../../../docs/qa/quality-standards.md), [gates](../../../../docs/qa/quality-gates.md), [finding template](../../../../docs/qa/templates/finding.md), [DA-006 checklist](../../../../docs/standards/quality-checklist.md) and [retrieval contract](../../../../knowledge/index/README.md). This reference operationalizes existing standards, not new approval or scoring rules.
 
 ## 1. Choose review by artifact and evidence
@@ -20,7 +20,7 @@ Use relevant domains (professional, research, pedagogy, content, assessment, UX/
 
 Use the canonical [finding template](../../../../docs/qa/templates/finding.md) for formal QA. For a targeted review, project the applicable fields into one concise finding using the steps below. Use the existing register only with authorization.
 
-1. **Evidence and impact.** Anchor the finding to the inspected artifact, version or supplied excerpt. State expected and observed behavior and any limits of access. Classify the issue and distinguish the observed effect from possible downstream harm. Use current [QA severity](../../../../docs/qa/quality-standards.md) and explain the consequence for the task, including reversibility or reach when known. Mark severity provisional when needed.
+1. **Evidence and impact.** Anchor the finding to the inspected artifact, version or supplied excerpt. State expected and observed behavior and any limits of access. Classify the issue and distinguish the observed effect from possible downstream harm. Use current [QA severity](../../../../docs/qa/quality-standards.md) and explain the consequence for the task, including reversibility or reach when known. Explicitly label severity proposed/provisional or conditional if material impact, reach or recovery is unverified, including a confirmed discrepancy with inferred consequences; name what evidence would settle the severity. Keep finding confidence and severity confidence distinct.
 2. **Recommendation and roles.** Propose a bounded fix. Within the template's responsible-workstream field, identify **Decision** (Product/UX for behavior, the content owner for editorial choices, or the relevant domain owner), **Implementation** (Development for runtime, or the actual artifact maintainer), and **Verification** (QA for independent retest). Where roles are unassigned, state whom to consult or what needs confirmation; for a content-only change identify the maintainer and mark development inapplicable if there is no runtime change. Keep owner approval separate from the reviewer's recommendation. A proposed handoff is pending until evidence confirms receipt.
 3. **Acceptance and retest.** Specify the original setup, action and observable expected result, and choose an affected state that can change the result, such as retry, empty or boundary state, alternate input or fallback. Explain briefly when no additional state applies. Compare expected and actual only on the inspected version; leave a plan as not_checked until executed. Record actual retest evidence in the existing finding when authorized.
 
