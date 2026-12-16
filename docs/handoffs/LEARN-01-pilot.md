@@ -1,5 +1,7 @@
 # LEARN-01 — Pilot authoring & readiness handoff
-2026-12-09 | v0.2 | Workstream 04 → 01/02/03/05/06/07/10/11 | Authoring handoff approved by owner (D23); release blocked.
+2026-12-09 | v0.2 (historical baseline; D27 delta 2026-12-16) | Workstream 04 → 01/02/03/05/06/07/10/11 | Authoring handoff approved by owner (D23); release blocked.
+
+**Active overlay:** [LEARN-03](LEARN-03-pilot-studio.md) and [methodology v1.0 LM01–10](../learning-methodology.md) supersede earlier learner-facing assignment, grading and G progression semantics. P01–P06 are DELIVERY quality/readiness and remain. Historical 0–3 proposals below superseded for M01-U02 by existing local 0–2 approved calibration. Scope and time baseline unchanged; prior readiness status is historical, check PROJECT_STATUS. No learner GO implied.
 Read [CUR-01](CUR-01-pilot.md), [SRC-01](SRC-01-pilot.md), [KM-08](KM-08-pilot.md), [RB-HF-01](RB-HF-01-pilot.md), [methodology](../learning-methodology.md), [QA](../learning-methodology-qa.md), [template guide](../../templates/learning/README.md), [DA-006](../standards/README.md). CUR-01 remains canonical scope, no parallel curriculum. D15/D17–D23 preserved; D21 product planning baseline permits design, not pilot delivery or deployment.
 ## Scope
 M01-U02 — מגרפיקה לחשיבה מוצרית; after M01-U01. No Figma skill prerequisite; original fictional civilian examples, Hebrew/RTL + English professional terms. CF3 guided application; assessment S4 general guidance documented; K1–2; no requirement for CF4. 5h net estimated; standalone before site. 

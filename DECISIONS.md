@@ -1,6 +1,6 @@
 # Decision log
 
-Updated: 2026-12-16 (D25 added; management summary last reconciled 2026-12-14; dated historical entries preserved). Approved decisions are separate from proposals.
+Updated: 2026-12-16 (D27 added; D26 policy recorded; dated historical entries preserved). Approved decisions are separate from proposals.
 
 | ID | Status | Decision | Rationale |
 |---|---|---|---|
@@ -30,11 +30,14 @@ Updated: 2026-12-16 (D25 added; management summary last reconciled 2026-12-14; d
 | D24 | Approved planning extension (workstream 07) | Lightweight professional-growth gamification GM01–06 in R1; GM07 detailed skill map remains deferred; no XP, leaderboards, punitive streaks, reward locks or new gates | Owner explicitly approved on 2026-12-09. [Engagement](docs/product-gamification.md), [PRD](docs/product-prd.md), [MVP](docs/product-mvp.md). Extends D21: FR-50 achievement recognition (minimal product), FR-51 flexible goals (content/manual). Optional stored goal field subject to feasibility; assessment conditions, effort, pilot, design and implementation remain open. |
 | D25 | Approved product direction (workstream 07) | Professional learning journey PEX01–08: personal home, concrete next action, visual path, separate completion/feedback/competency, informative completion moments, evidence-linked recognition, flexible goals and existing retrieval; mature accessible style | Owner explicitly approved on 2026-12-16. [PEX v0.2](docs/product-progress-experience-proposal.md), [PROD-02](docs/handoffs/PROD-02-progress-experience.md). Refines D21/D24; no FR allocation/syllabus/assessment thresholds or implementation/release change. GM07/FR38 and FR44 remain deferred; criteria, design, feasibility and pilot validation open. |
 
+| D26 | Approved operating policy | AI-EFF-01: quality-preserving resource efficiency; targeted context, batching and evidence reuse | [Policy](docs/ai-resource-efficiency.md); target savings unverified; all quality gates remain. |
+| D27 | Approved pedagogical revision (workstream 04) | Guided Independent Learning Studio (LM01–10): self-practice without routine grades/submissions, free navigation of published content, progressive support, two rubric views, formative AI, four professional reviews retaining G0–G6 evidence | Explicit owner approval 2026-12-16. [Methodology v1.0](docs/learning-methodology.md), [LEARN-02](docs/handoffs/LEARN-02-studio-transition.md), [LEARN-03](docs/handoffs/LEARN-03-pilot-studio.md). Refines D14–D20/D23/D25, learner progression semantics of D15; P01–P06, curriculum outcomes, hours, quality, privacy and release authority remain. No deployment or pilot GO. |
+
 Management-level decision IDs are summaries; detailed professional decisions retain their DA identifiers. See [DA-006](docs/decisions/DA-006-standards-and-research.md) and [knowledge map](knowledge/knowledge-map.md). Do not create independent competing decision records.
 
 ## Proposed / open
 
-- Curriculum v1.0 and methodology stages 1–8 are approved planning baselines (D15/D23); actual workload, mentor calibration, learner outcomes and empirical validation remain open.
+- Curriculum v1.0 and methodology stages 1–8 as revised by D27 are approved planning baselines (D15/D23); actual workload, mentor calibration, learner outcomes and empirical validation remain open.
 - Six-week proposal superseded by D13/D15: 2–3 months; 300 hours and 12-week default are planning targets, not measured durations.
 - TECH-06 approved initial technology/hosting; owner authorized ongoing public development preview on 10 Dec. Final course release, design signoff, accessibility and real content integration remain open. The earlier stack/hosting candidate wording is historical.
 - D21/D24/D25 approved MVP planning scope, lightweight gamification and professional progress direction. Account-based continuity requested and cloud workplan approved on 10 Dec; production provider, scope revision, security, durable sync/migration and any spend remain open. Local progress/backup remains prior baseline; no silent scope revision.
@@ -358,3 +361,7 @@ Rubik follow-up 16 Dec: [CI/deploy 49829147020](https://github.com/Liyanok/desig
 
 ## Workstream 00 — D26 AI resource efficiency (2026-12-16)
 Owner supplied preliminary Codex diagnosis and authorized cross-project operating policy [AI-EFF-01](docs/ai-resource-efficiency.md). Target 25–40% is a hypothesis, not measured savings or a hard cap. Preserve quality gates, research depth, autonomy and pinned eval conditions. Targeted startup reads, deterministic batching, valid evidence reuse, checkpoints and lightweight routine measurement; no new architecture, telemetry, broad experiments or paid usage.
+
+
+## Workstream 04 — D27 Guided Independent Learning Studio (2026-12-16)
+Owner explicitly approved the researched proposal after expressing concern that approval/submission/testing routines felt school-like. Approved policy LM01–10: preserve 4C/ID, CF/K/S/PT, local criteria, practice and learning objectives; no routine grades or submissions, no navigation locks for published content, self-check and optional bounded AI, mentor-initiated early support and learner-initiated consultation, project-based authentic critique. Four planned human review windows (G1, G2+G3, G4+G5, G6), G0 informal, intermediate review where important; evidence remains required to claim attainment, not to access content. Pilot 0–2 calibration local only; no formal numeric grade exposed routinely. Refines D14–D20, D23, D15 learner gate semantics and D25 product semantics; 300 hours and 9 modules/36 units/108 topic anchors retained, internal allocation review by 02. [LEARN-02](docs/handoffs/LEARN-02-studio-transition.md) and [LEARN-03](docs/handoffs/LEARN-03-pilot-studio.md) define priority, evidence and responsibilities; prior baseline pinned in journal. Existing P01–P06 readiness and independent/human quality checks remain, no changes to code, deployment or release/GO authority. Research is a focused design review, not direct proof of an optimal number of reviews, full claim approval or learner outcomes.
