@@ -24,6 +24,8 @@ Use Node 22, committed package-lock.json and exact direct versions. Browser depe
 - src/progress/: versioned local demo progress, backup/migration/reset and reported evidence. Cloud/auth belongs to workstream 12; do not add a parallel provider.
 - /#/components: live catalog uses actual shared components, examples do not write progress.
 - tests/: pure contract tests, Playwright route/interaction/accessibility and review screenshots. Browser-specific diagnostic is evidence, not a substitute for full scanning.
+## Typography
+Rubik Variable, pinned via Fontsource 5.3.1 (OFL-1.1), is the owner-approved development-site family since 2026-12-16. Normal and italic are served locally; existing font sizes, line spacing and weights remain unchanged. The prebuild copies the license to public/licenses/rubik.txt; the font regression tests require Hebrew and Latin loading with no external requests. End-user long-form reading validation remains open.
 ## Safe changes and deployment
 Keep main project documentation in sync, use explicit branch and latest file SHA. CI installs locked dependencies, builds, verifies release remains blocked, runs browser checks and performance budget, and only then deploys the development artifact to Pages. A failing check preserves the last deployed version. Never bypass a failing browser gate or publish private evaluation material. GitHub Pages is public; noindex is not access control. Do not enter real learner data. For a rollback, choose a reviewed known-good source revision, revert the changes on the development branch and run the same checks; do not force-push or bypass review. See GitHub Actions logs for exact commit/run evidence.
 ## Before adding a real lesson

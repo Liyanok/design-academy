@@ -11,7 +11,7 @@ cpSync('dist',dest,{recursive:true})
 const walk=(dir,prefix='')=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(join(dir,e.name),prefix+e.name+'/'):[prefix+e.name])
 const files=walk(dest)
 assert(files.includes('index.html'))
-assert(files.every(f=>f==='index.html'||f==='licenses/noto-sans-hebrew.txt'||/^assets\/[\w.-]+\.(js|css|woff2?|svg|png|webp)$/.test(f)), 'Unexpected preview file: '+files.join(', '))
+assert(files.every(f=>f==='index.html'||f==='licenses/rubik.txt'||/^assets\/[\w.-]+\.(js|css|woff2?|svg|png|webp)$/.test(f)), 'Unexpected preview file: '+files.join(', '))
 assert(readFileSync(join(dest,'index.html'),'utf8').includes('noindex, nofollow'))
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.woff':'font/woff','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.txt':'text/plain; charset=utf-8'}
 const server=createServer((req,res)=>{
@@ -41,8 +41,11 @@ try{
  await page.goto(url+'#/')
  await page.locator('.brand-art-hero img').evaluate(el=>el.decode())
  await page.locator('.brand-lockup-image').evaluate(el=>el.decode())
- assert.equal(await page.evaluate(()=>document.fonts.check('400 16px "Noto Sans Hebrew Variable"','למידה')),true)
+ assert.equal(await page.evaluate(async()=>{
+  const results=await Promise.all(['למידה','Design Academy'].map(text=>document.fonts.load('400 16px "Rubik Variable"',text)))
+  return results.every(faces=>faces.length>0&&faces.every(f=>f.status==='loaded'))
+ }),true)
  assert.deepEqual(errors,[])
- assert((await page.request.get(url+'licenses/noto-sans-hebrew.txt')).ok())
+ assert((await page.request.get(url+'licenses/rubik.txt')).ok())
  console.log('PREVIEW_SMOKE_OK: subdirectory, deep link, reload, navigation, font and output allowlist')
 }finally{await browser?.close();server.close();rmSync(root,{recursive:true,force:true})}
