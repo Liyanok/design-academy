@@ -88,3 +88,7 @@ PROJECT_JOURNAL הוא מקור כרונולוגי; CASE-01 מסנתז אותו 
 
 ## 2026-12-16 — AI resource efficiency intervention
 [D26 / AI-EFF-01](ai-resource-efficiency.md): owner-reported two Codex threads equivalent to 94.21% weekly allowance; Skills 228.3M cumulative tokens / 1048 calls / 98.93% cached input; Firebase 37M / 277 / 97.45%; identical repeats 7.3%. Light/Medium, Standard. Raw logs not independently audited; quota weighting unknown. Intervention: targeted context, batching, checkpoints, valid test reuse, routine matched quality/resource records. Target 25–40% unverified; no causal or savings claim. No learner or private logs published.
+
+
+## 2026-12-16 — D27 Guided Independent Learning Studio
+Owner approved shift from routine assessment/submission toward independent practice, self-check, explanatory feedback, optional AI after attempt and four professional review windows. G IDs and objectives retained; no learner locks, no automatic competency. Pilot target moved to 20 Dec, standalone independent of site/cloud. [LEARN-02](handoffs/LEARN-02-studio-transition.md) / [LEARN-03](handoffs/LEARN-03-pilot-studio.md). Prior 0.3 author 24/24 and independent browser 37/37, bounded human calibration and 34/34 + 810/810 rule checks are historical scoped evidence; revised freeze, source/rights, manual QA, private measurement and P05 remain open. No learner exposure/use or outcomes inferred from temporary PDF. D26 applies; no broad reruns. Management requested owner evidence, not plan-based closure. No new approval or GO.

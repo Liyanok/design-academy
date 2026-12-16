@@ -2,6 +2,20 @@
 2026-12-14 | Workstream 00 | v0.1 | management coordination, not a new approval
 Baseline: main 2d7934a5e9994c15296377adc03087fe4a3239ec, [current status](../PROJECT_STATUS.md), [decisions](../DECISIONS.md), [LEARN-01](handoffs/LEARN-01-pilot.md), [QA-R08](qa/review-reports/QA-R08.md). Statuses are documentary; recheck at execution. No duration-based critical-path calculation: actual task estimates unavailable.
 
+
+## D27 — תיאום P0 פעיל ל-20.12.2026 (16.12)
+[LEARN-02](handoffs/LEARN-02-studio-transition.md) ו-[LEARN-03](handoffs/LEARN-03-pilot-studio.md) קובעים את הדלתא; D26 בתוקף. הטבלאות המקוריות הן חתך היסטורי במקום שבו הן סותרות עדכון זה. יום א׳ 20.12 יעד התחלה מאושר, לא GO. P01–P05 הם שערי איכות והפעלה בלבד, לא נעילת לומד.
+| סדר P0 / בעלים | תוצר וראיה נדרשת | מצב מתועד, לא אישור |
+|---|---|---|
+| 1 — 05/06 | חבילה אחת קפואה + manifest, HTML/PDF בפורמט המסירה בפועל, O01–04/R01–04, צ׳קליסט, משוב עצמי, ללא ציונים/הגשה/נעילה או זמן בחומר לומד; תנאי A01/A06/S4 ומפתחות פרטיים | 0.3 ו-private v0.4-r1 נבדקו בעבר; דלתא ו-joint acceptance פתוחים P02/P03 |
+| 2 — 01/03 עם 05 (במקביל) | R01 על ההקפאה המדויקת, claim/locator/rights, מקוריות, רשת יעד או חלופה, סקירה אנושית ואישור שימוש | P01 in_review; אין אישור כל הקורפוס |
+| 3 — 02 | אישור יעדים, CF3/K1–2/S4, 300 דקות פנימיות וידע מקדים M01-U01; אין מבחן קדם או נעילת ניווט | אישור דלתא נדרש |
+| 4 — 10 | QA עצמאי על exact freeze ופורמט בפועל; QA-0029/0030, פתוחים רלוונטיים, ידני visual/bidi/AT, מכשיר ורשת יעד, פרטיות; retest מושפע | P04 פתוח; 24/24 author ו-37/37 independent browser על 0.3 בלבד |
+| 5 — 11/04 עם 06 (הכנה במקביל) | MEASURE-01 דלתא, רשומה פרטית, מדגם אופציונלי, חשיפה לפני baseline, סיוע/עצמאות/תיקון/לחץ/זמן חונכת; חסר ראיה אינו אפס | לא אומתה הכנה מעודכנת; P06 not_run |
+| 6 — 00/04/11 + owner | P05: ידע מקדים/חיזוק, זמינות, פורמט, חשיפה קודמת, מקום פרטי מאושר, אישור מפורש לגרסה אחרי P01–P04 | not_checked; אין GO |
+P03: כיול אנושי 0–2 קיים בהיקף מוגדר; 34/34 ו-810/810 בדיקות כללים קודמות. אין כיול חוזר ללא שינוי קריטריון/בעיה; תנאי A01/A06, target-device/export, QA ותיאום עדיין נדרשים. A01 רק לפני חשיפה; אם PDF קודם נמסר/נחשף, לברר ולא לשחזר baseline. אין חובה להשתתף במדגם או להגיש תרגילים. אין להסיק כשירות מ-AI או השלמה.
+**בקשת ראיות לכל בעלים:** עד לפני החלטת P05, עדכנו במסמך הקנוני: P/DEP, path+version/commit, בדיקה בפועל, pass/fail/not_checked או N/A מנומק, ראיה, reused/new והיקף תוקף, פער/בעלים/פעולה הבאה. אין סגירה לפי תכנון או דיווח ללא ראיה. 00 מרכזת; אין שליחת הודעות אוטומטית לשיחות. P1 אתר/ענן/Skills רק לאחר כיסוי P0 ובמסגרת אישורים; אינם תלות. אם חסם אמיתי נשאר ב-20.12, להציג NO-GO ממוקד ולא לעקוף שער.
+
 ## 1. Three independent delivery tracks
 A. Standalone learning pilot: P01/P02/P03 may progress in parallel with P04 checks on the frozen candidate. P04 final acceptance requires exact final artifact, source/rights and assessment separation; P05 preparation can begin independently, explicit release permission only after P01–P04. All P01–P05 must resolve before P06. No new gate or required order beyond LEARN-01.
 B. Website: approved design and synthetic development can continue; latest cited CI failure and independent visual/accessibility QA block next eligible deployment/release at their existing gates. Real content integration needs approved export and validation; synthetic work is not evidence of actual pilot readiness.

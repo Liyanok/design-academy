@@ -65,3 +65,7 @@ Keep this snapshot concise and current. For significant changes first record pri
 
 ## AI resource efficiency (2026-12-16)
 [D26 / AI-EFF-01](docs/ai-resource-efficiency.md) adopted as operating policy; baseline owner-reported, savings unverified. Existing workstream autonomy and gates unchanged. No other status revalidated in this update.
+
+
+## 00 coordination — 20 Dec P0 (16 Dec)
+[DEP-01](docs/dependencies.md), [PILOT-READY-01](docs/pilot-readiness-plan.md), [WEEK-2026-51](docs/plans/WEEK-2026-51.md), risk register and case study synchronized to D27. Active P0 owner evidence requests in readiness plan; 05/06 freeze, 01/03 exact-use, 02 objectives, 10 independent QA, 11/04 private protocol, owner P05. No new gate pass, no GO, no other evidence revalidated. D26 retained.
