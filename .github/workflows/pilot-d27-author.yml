@@ -1,0 +1,94 @@
+name: D27 exact pilot author preflight
+on:
+  push:
+    branches:
+      - qa/pilot-d27-author-2026-12-16
+permissions:
+  contents: read
+jobs:
+  d27:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install isolated pinned test tools
+        run: |
+          mkdir -p "$RUNNER_TEMP/d27-test"
+          cd "$RUNNER_TEMP/d27-test"
+          npm install --no-audit --no-fund --save-exact playwright@1.51.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium
+      - name: Verify exact candidate and run targeted browser checks
+        env:
+          PILOT_PATH: ${{ github.workspace }}/content/drafts/M01-U02/learner/pilot-standalone.html
+        run: |
+          test "$(git hash-object "$PILOT_PATH")" = 2165353e59fad28260a81dae09da7e7fafb64b14
+          cd "$RUNNER_TEMP/d27-test"
+          cat > test.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const {pathToFileURL}=require('node:url');
+          (async()=>{
+            let passes=0, fails=0;
+            function check(caseId,ok,details){console.log(JSON.stringify({caseId,ok,details}));if(ok)passes++;else fails++}
+            const b=await chromium.launch({headless:true});
+            for(const width of [1280,640,390,320]){
+              const ctx=await b.newContext({viewport:{width,height:900},offline:true});
+              const page=await ctx.newPage(), errors=[], requests=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              page.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});
+              await page.goto(pathToFileURL(process.env.PILOT_PATH).href);
+              const layout=()=>page.evaluate(()=>document.documentElement.clientWidth===document.documentElement.scrollWidth);
+              let metrics=await page.evaluate(()=>({rtl:document.documentElement.lang==='he'&&getComputedStyle(document.documentElement).direction==='rtl',details:document.querySelectorAll('details').length,open:document.querySelectorAll('details[open]').length,ids:[...document.querySelectorAll('[id]')].map(n=>n.id),anchors:[...document.querySelectorAll('a[href^="#"]')].map(n=>n.hash.slice(1)),headings:[...document.querySelectorAll('h1,h2,h3,h4,h5,h6')].map(n=>Number(n.tagName[1]))}));
+              check('initial metrics '+width,metrics.rtl&&metrics.details===3&&metrics.open===0&&metrics.ids.length===18&&new Set(metrics.ids).size===18&&metrics.anchors.length===32&&metrics.anchors.every(a=>metrics.ids.includes(a)),metrics);
+              check('heading order '+width,metrics.headings[0]===1&&metrics.headings.filter(h=>h===1).length===1&&metrics.headings.every((h,i)=>!i||h<=metrics.headings[i-1]+1));
+              check('initial reflow '+width,await layout());
+              await page.keyboard.press('Tab');
+              check('first tab '+width,await page.evaluate(()=>document.activeElement.getAttribute('href'))==='#main');
+              await page.keyboard.press('Enter');
+              check('skip hash '+width,await page.evaluate(()=>location.hash)==='#main');
+              for(let i=0;i<3;i++){
+                const summary=page.locator('details summary').nth(i);
+                const details=page.locator('details').nth(i);
+                await summary.focus();
+                await summary.scrollIntoViewIfNeeded();
+                check('summary focus '+width+' '+i,await summary.evaluate(e=>document.activeElement===e&&getComputedStyle(e).outlineStyle!=='none'));
+                await page.keyboard.press('Enter');
+                check('summary open/reflow '+width+' '+i,await details.getAttribute('open')!==null&&await details.locator('p').first().isVisible()&&await layout());
+                await page.keyboard.press('Space');
+                check('summary close '+width+' '+i,await details.getAttribute('open')===null);
+              }
+              for(const target of ['#practice','#assessment','#summary','#self-check']){
+                const link=page.locator('a[href="'+target+'"]').last();
+                await link.focus();await page.keyboard.press('Enter');
+                check('anchor '+target+' '+width,await page.evaluate(()=>location.hash)===target);
+              }
+              check('offline no errors '+width,errors.length===0&&requests.length===0,{errors,requests});
+              await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+              const scan=()=>page.evaluate(()=>axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+              const closed=await scan();
+              check('axe closed '+width,closed.violations.length===0,closed.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})));
+              for(const summary of await page.locator('details summary').all())await summary.click();
+              check('all examples expanded reflow '+width,await page.locator('details[open]').count()===3&&await layout());
+              const expanded=await scan();
+              check('axe expanded '+width,expanded.violations.length===0,expanded.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})));
+              if([1280,390].includes(width)){
+                await page.locator('#self-check').screenshot({path:'checklist-'+width+'.png'});
+                await page.locator('details').last().screenshot({path:'example-'+width+'.png'});
+                await page.locator('#start').screenshot({path:'intro-'+width+'.png'});
+              }
+              await ctx.close();
+            }
+            await b.close();
+            console.log('D27_DELTA_SUMMARY pass='+passes+' fail='+fails);
+            if(fails)process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node test.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: d27-public-learner-screenshots
+          path: ${{ runner.temp }}/d27-test/*.png
+          retention-days: 7
