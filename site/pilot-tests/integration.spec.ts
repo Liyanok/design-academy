@@ -7,7 +7,7 @@ for(const width of [320,768,1440])for(const dark of [false,true]){
   await page.setViewportSize({width,height:900})
   const errors:string[]=[]
   page.on('pageerror',e=>errors.push(e.message))
-  await page.goto('/#'+unit)
+  await page.goto('./#'+unit)
   await expect(page.getByRole('heading',{level:1})).toHaveText('התחלת היחידה')
   if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
   for(const path of pages){
@@ -29,7 +29,7 @@ for(const width of [320,768,1440])for(const dark of [false,true]){
  })
 }
 test('free navigation, real illustrations, examples and self-check without submission',async({page})=>{
- await page.goto('/#'+unit+'-a05')
+ await page.goto('./#'+unit+'-a05')
  await expect(page.getByRole('heading',{level:1})).toContainText('יישום בתרחיש חדש')
  const example=page.locator('details').filter({hasText:'דוגמה חלקית — לאחר ניסיון עצמאי'})
  await expect(example).not.toHaveAttribute('open','')
@@ -53,20 +53,20 @@ test('free navigation, real illustrations, examples and self-check without submi
  await expect(page.locator('figure')).toHaveCount(3)
  await page.getByRole('navigation',{name:'פעילויות ביחידה'}).getByRole('link',{name:'מילון מושגים'}).click()
  await expect(page.locator('tbody tr')).toHaveCount(17)
- await page.goto('/#'+unit+'-a06');await expect(page.getByRole('heading',{level:1})).toHaveText('עמוד לא נמצא')
- await page.goto('/#'+unit+'-a01');await expect(page.getByRole('heading',{level:1})).toHaveText('עמוד לא נמצא')
+ await page.goto('./#'+unit+'-a06');await expect(page.getByRole('heading',{level:1})).toHaveText('עמוד לא נמצא')
+ await page.goto('./#'+unit+'-a01');await expect(page.getByRole('heading',{level:1})).toHaveText('עמוד לא נמצא')
 })
 
 test('projection matches exact learner sections, figures, practice screen data and sources',async({page})=>{
- await page.goto('/#'+unit)
+ await page.goto('./#'+unit)
  await expect(page.getByRole('heading',{level:1})).toHaveText('התחלת היחידה')
- const reference=await page.evaluate(async()=>{
-  const response=await fetch('/__pilot_local_candidate')
+ const reference=await page.evaluate(async(sourcePath)=>{
+  const response=await fetch(sourcePath)
   const doc=new DOMParser().parseFromString(await response.text(),'text/html')
   const parts=Array.from(doc.querySelectorAll('main > section'))
   const text=(n:Element)=>n.textContent?.replace(/\s+/g,' ').trim()
   return {sections:parts.flatMap(s=>Array.from(s.children)).filter(e=>e.localName!=='hr').map(text),figures:parts.flatMap(s=>Array.from(s.querySelectorAll('figure,.practice-visual'))).map(text),links:parts.flatMap(s=>Array.from(s.querySelectorAll('a[href^="https:"]'))).map(a=>a.getAttribute('href'))}
- })
+ },process.env.PILOT_STATIC_REVIEW?'./pilot-candidate.txt':'/__pilot_local_candidate')
  const received={sections:[] as (string|null)[],figures:[] as (string|null)[],links:[] as (string|null)[]}
  for(const path of pages){
   await page.evaluate(p=>location.hash=p,path)
@@ -88,7 +88,7 @@ test('projection matches exact learner sections, figures, practice screen data a
 
 test('keyboard entry and mobile navigation preserve focus and visible layout',async({page})=>{
  await page.setViewportSize({width:320,height:800})
- await page.goto('/#'+unit)
+ await page.goto('./#'+unit)
  await expect(page.getByRole('heading',{level:1})).toHaveText('התחלת היחידה')
  await page.keyboard.press('Tab')
  await expect(page.getByRole('link',{name:'דילוג לתוכן'})).toBeFocused()
@@ -112,7 +112,7 @@ test('keyboard entry and mobile navigation preserve focus and visible layout',as
 test('next action has visible text and glossary/lesson tables preserve whole terms',async({page})=>{
  for(const width of [320,768,1440]){
   await page.setViewportSize({width,height:900})
-  await page.goto('/#'+unit+'-a03')
+  await page.goto('./#'+unit+'-a03')
   await expect(page.locator('.pilot-next')).toBeVisible()
   for(const dark of [false,true]){
    if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
