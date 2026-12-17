@@ -108,3 +108,44 @@ test('keyboard entry and mobile navigation preserve focus and visible layout',as
  await page.goBack()
  await expect(page.getByRole('heading',{level:1})).toHaveText('התחלת היחידה')
 })
+
+test('next action has visible text and glossary/lesson tables preserve whole terms',async({page})=>{
+ for(const width of [320,768,1440]){
+  await page.setViewportSize({width,height:900})
+  await page.goto('/#'+unit+'-a03')
+  await expect(page.locator('.pilot-next')).toBeVisible()
+  for(const dark of [false,true]){
+   if(dark)await page.getByRole('button',{name:'מצב כהה'}).click()
+   const next=page.locator('.pilot-next')
+   const contrast=await next.evaluate(el=>{
+    const rgb=(s:string)=>s.match(/\d+/g)!.slice(0,3).map(Number)
+    const lum=(s:string)=>rgb(s).map(x=>{const v=x/255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0)
+    const c=getComputedStyle(el),a=lum(c.color),b=lum(c.backgroundColor)
+    return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)
+   })
+   expect(contrast).toBeGreaterThanOrEqual(4.5)
+   await next.focus()
+   await expect(next).toBeFocused()
+   await page.keyboard.press('Enter')
+   await expect(page.locator('article')).toHaveAttribute('data-pilot-page','a04')
+   await page.evaluate(()=>history.back())
+   await expect(page.locator('article')).toHaveAttribute('data-pilot-page','a03')
+  }
+  await page.evaluate(p=>location.hash=p,unit+'/glossary')
+  const glossary=page.locator('.pilot-table-wrap')
+  await expect(glossary.locator('tbody tr')).toHaveCount(17)
+  expect(await glossary.locator('table').evaluate(el=>el.getBoundingClientRect().width)).toBeGreaterThanOrEqual(576)
+  await expect(glossary.locator('td').last()).toHaveCSS('white-space','nowrap')
+  if(width<1000){
+   expect(await glossary.evaluate(el=>getComputedStyle(el,'::before').content)).toContain('גלילה לרוחב')
+   await glossary.focus()
+   await expect(glossary).toBeFocused()
+   await page.keyboard.press('ArrowLeft')
+   await expect.poll(()=>glossary.evaluate(el=>Math.abs(el.scrollLeft))).toBeGreaterThan(0)
+  }
+  await page.evaluate(p=>location.hash=p,unit+'-l01')
+  await expect(page.locator('article')).toHaveAttribute('data-pilot-page','l01')
+  expect(await page.locator('.pilot-table-wrap table').first().evaluate(el=>el.getBoundingClientRect().width)).toBeGreaterThanOrEqual(448)
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true)
+ }
+})

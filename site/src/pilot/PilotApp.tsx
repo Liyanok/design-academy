@@ -39,7 +39,7 @@ function renderNode(node:Node,key:string,projection:Projection,shift:number):Rea
 }
 function PageContent({page,projection}:{page:PilotPage;projection:Projection}){
  const shift=/^a0[345]$/.test(page.id)?2:1
- return <article className="learning-prose pilot-prose" key={page.id}>
+ return <article className="learning-prose pilot-prose" data-pilot-page={page.id} key={page.id}>
   {page.nodes.map((n,i)=>renderNode(n,String(i),projection,shift))}
   {/^a0[345]$/.test(page.id)&&<details className="pilot-example"><summary>צ׳קליסט לבדיקה עצמית</summary><Checklist items={Array.from(projection.pages.find(p=>p.id==='practice')!.nodes.find(n=>n.id==='self-check')!.querySelectorAll('li')).map(li=>li.textContent??'')}/></details>}
  </article>
@@ -84,6 +84,6 @@ export function PilotApp(){
  <p className="muted pilot-review-label">מועמד 0.4 — לסקירה בלבד, טרם אושר למסירה.</p>
  {failed?<LearningNotice tone="error" title="לא ניתן לטעון את המועמד המקומי" announce>בדוק את המקור ואת ההרצה. אין פרסום או טעינת תוכן חלופי.</LearningNotice>:!projection?<p role="status">התוכן נטען…</p>:!selected?<a href={url('start')}>חזרה ליחידה</a>:<>
  <section className="pilot-reading" aria-label="תוכן הפעילות"><ReadingBoundary key={selected.id}><PageContent page={selected} projection={projection}/></ReadingBoundary></section>
- <nav className="lesson-next" aria-label="המשך ביחידה"><a href={url('start')}>חזרה ליחידה</a>{previous&&<a href={url(previous.id)}>הקודם: {previous.title}</a>}{next&&<a className={buttonVariants({variant:'default'})} href={url(next.id)}>הבא: {next.title}</a>}</nav></>}
+ <nav className="lesson-next" aria-label="המשך ביחידה"><a href={url('start')}>חזרה ליחידה</a>{previous&&<a href={url(previous.id)}>הקודם: {previous.title}</a>}{next&&<a className={buttonVariants({variant:'default',className:'pilot-next'})} href={url(next.id)}>הבא: {next.title}</a>}</nav></>}
  </main></div></DirectionProvider>
 }

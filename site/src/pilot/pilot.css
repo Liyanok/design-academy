@@ -57,3 +57,40 @@
 .pilot-mock th{background:#e9f0f7}
 .pilot-poster{background:#f6f1df;color:#233e36;border-color:#b8bd9a}
 .pilot-mock :is(.pilot-small,.pilot-kicker,.pilot-branch){color:#40536b}
+
+/* Keep the actual next action visible: global unlayered anchor colors
+   otherwise override the utility class foreground in both themes. */
+.pilot-main .lesson-next .pilot-next{color:var(--primary-foreground);text-decoration:none;background:var(--primary);overflow-wrap:normal}
+.pilot-main .lesson-next .pilot-next:hover{background:var(--primary-hover)}
+.pilot-main .lesson-next .pilot-next:focus-visible{outline:3px solid var(--ring);outline-offset:3px}
+
+/* Preserve whole terms and comparisons instead of compressing columns
+   into single-letter lines. Frozen regions already support keyboard scroll. */
+.pilot-prose[data-pilot-page^="l0"] .pilot-table-wrap table{min-inline-size:20rem}
+.pilot-prose[data-pilot-page^="l0"] .pilot-table-wrap table:has(thead th:nth-child(3)){min-inline-size:28rem}
+.pilot-prose[data-pilot-page="glossary"] .pilot-table-wrap table{min-inline-size:36rem}
+.pilot-prose:is([data-pilot-page^="l0"],[data-pilot-page="glossary"]) .pilot-table-wrap :is(th,td){overflow-wrap:normal;word-break:normal}
+.pilot-prose[data-pilot-page="glossary"] .pilot-table-wrap :is(th,td):last-child{white-space:nowrap}
+.pilot-table-wrap,.pilot-scroll{scrollbar-color:var(--input) var(--muted);scrollbar-width:auto}
+.pilot-scroll{scrollbar-color:#72829a #e8eef5}
+.pilot-scroll:focus-visible{outline-offset:-3px;outline-color:#1759a4}
+
+/* A long scroll region can hide its scrollbar below the fold or use an
+   overlay scrollbar. Indicate lateral scrolling at the top, only when
+   the instructional table's minimum width exceeds its reading column. */
+.pilot-prose{container-type:inline-size}
+.pilot-mock{container-type:inline-size}
+@container (width < 36rem){
+ .pilot-prose[data-pilot-page="glossary"] .pilot-table-wrap::before{content:"גלילה לרוחב להצגת כל העמודות"}
+}
+@container (width < 28rem){
+ .pilot-prose[data-pilot-page^="l0"] .pilot-table-wrap:has(thead th:nth-child(3))::before{content:"גלילה לרוחב להצגת כל העמודות"}
+}
+@container (width < 20rem){
+ .pilot-prose[data-pilot-page^="l0"] .pilot-table-wrap::before{content:"גלילה לרוחב להצגת כל העמודות"}
+}
+@container (width < 360px){
+ .pilot-scroll::before{content:"גלילה לרוחב להצגת כל העמודות"}
+}
+.pilot-table-wrap::before,.pilot-scroll::before{display:block;position:sticky;inset-inline-start:0;inline-size:100%;padding-block-end:.4rem;font-size:.875rem;color:var(--muted-foreground)}
+.pilot-scroll::before{color:#40536b}
