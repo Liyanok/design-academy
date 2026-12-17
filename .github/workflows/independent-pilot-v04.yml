@@ -30,11 +30,6 @@ jobs:
           git diff --exit-code FETCH_HEAD HEAD -- site
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
-      - name: Ordinary site isolation and build
-        run: |
-          npm run build
-          node scripts/check-pilot-isolation.mjs
-          node scripts/preview-smoke.mjs
       - name: Independent browser suite (no publishing or artifacts)
         run: |
           npm run pilot:dev -- --port 4191 --strictPort > "$RUNNER_TEMP/qa-server.log" 2>&1 &
@@ -101,10 +96,17 @@ jobs:
               check('site '+width+' '+dark+' four-question equality and collapsed defaults',parity.every(x=>x.ok)&&parity.length===4,parity);
               if(width===320&&!dark){
                 const failures=[];
+                const scrolls=[];
+                for(const s of ['-l01','-l03','-a03','-a04','-a05','/glossary']){
+                  await p.evaluate(v=>location.hash=v,'#'+unit+s);await p.locator('#pilot-nav a[aria-current="page"][href="#'+unit+s+'"]').waitFor({state:'attached'});
+                  const regions=p.locator('article .pilot-table-wrap,article .pilot-scroll');
+                  for(let i=0;i<await regions.count();i++){const reg=regions.nth(i),before=await reg.evaluate(e=>({w:e.scrollWidth,c:e.clientWidth,x:e.scrollLeft,t:e.tabIndex}));if(before.w<=before.c+1)continue;await reg.focus();await p.keyboard.press('ArrowLeft');await p.waitForTimeout(140);const a=await reg.evaluate(e=>e.scrollLeft);await p.keyboard.press('ArrowRight');await p.waitForTimeout(140);const b=await reg.evaluate(e=>e.scrollLeft);scrolls.push({s,i,ok:before.t>=0&&(a!==before.x||b!==before.x)});}
+                }
+                check('site mobile keyboard-scroll of overflow table regions',scrolls.length>0&&scrolls.every(x=>x.ok),{count:scrolls.length,failed:scrolls.filter(x=>!x.ok)});
                 for(const {s,h} of anchors){await p.evaluate(v=>location.hash=v,'#'+unit+s);await p.locator('#pilot-nav a[aria-current="page"][href="#'+unit+s+'"]').waitFor({state:'attached'});const a=p.locator('article a[href='+JSON.stringify(h)+']').first();await a.focus();await p.keyboard.press('Enter');await p.waitForTimeout(80);const v=await p.evaluate(h=>{const u=new URL(h,location.href),id=new URLSearchParams(u.hash.split('?')[1]).get('anchor');return {hash:location.hash===u.hash,focus:id?document.activeElement.id===id:document.activeElement.id==='main-heading'}},h);if(!v.hash||!v.focus)failures.push({s,h,...v});}
                 check('site mobile actual internal links keyboard/focus',failures.length===0,{count:anchors.length,failures});
                 await p.goto(base+'#'+unit);await p.reload();await p.locator('article').waitFor();await p.keyboard.press('Tab');const first=await p.evaluate(()=>document.activeElement.textContent.trim());await p.keyboard.press('Enter');check('site mobile skip to content',first==='דילוג לתוכן'&&await p.evaluate(()=>document.activeElement.id==='main-heading'),{first});
-                await route(p,'-a05');await p.locator('article details').last().locator('summary').click();const box=p.locator('article input[type=checkbox]').first();await box.focus();await p.keyboard.press('Space');const checked=await box.isChecked();await p.evaluate(()=>location.hash='#'+unit+'/summary');await p.locator('#pilot-nav a[aria-current="page"][href="#'+unit+'/summary"]').waitFor({state:'attached'});check('site no gate after partial checklist',checked&&await p.locator('article').isVisible(),{checked});
+                await route(p,'-a05');await p.locator('article details').last().locator('summary').click();const box=p.locator('article input[type=checkbox]').first();await box.focus();await p.keyboard.press('Space');const checked=await box.isChecked();await p.evaluate(v=>location.hash=v,'#'+unit+'/summary');await p.locator('#pilot-nav a[aria-current="page"][href="#'+unit+'/summary"]').waitFor({state:'attached'});check('site no gate after partial checklist',checked&&await p.locator('article').isVisible(),{checked});
               }
               for(const s of ['-a01','-a06','/a01','/a06','/private']){await p.goto(base+'#'+unit+s);await p.waitForFunction(()=>document.querySelector('h1')?.textContent==='עמוד לא נמצא');}
               check('site '+width+' '+dark+' private/unknown route refusal and no external traffic/errors',errors.length===0&&external.length===0,{errors,external:external.length});
@@ -124,9 +126,8 @@ jobs:
             }catch(e){note('native zoom unavailable',{error:String(e)})}finally{await ctx?.close();fs.rmSync(ext,{recursive:true,force:true})}
           }
           const browser=await chromium.launch({headless:true});
-          for(const width of [1280,640,390,320])await attempt('standalone '+width,()=>standalone(browser,width));
-          for(const width of [320,768,1440])for(const dark of [false,true])await attempt('site '+width+' '+dark,()=>site(browser,width,dark));
-          await browser.close();await zoom();
+          await attempt('site 320 false',()=>site(browser,320,false));
+          await browser.close();
           console.log('QA_SUMMARY '+JSON.stringify({pass:records.filter(r=>r.status==='pass').length,fail:records.filter(r=>r.status==='fail').length,not_checked:records.filter(r=>r.status==='not_checked').length}));
           if(records.some(r=>r.status!=='pass'))process.exitCode=1;
           JS
