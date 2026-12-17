@@ -84,3 +84,7 @@ No corrections requested on the presented items. Actual target access, owner acc
 
 ### 2026-12-17 — Owner visual sample approval
 Project owner explicitly approved all eight presented pilot 0.4 illustrations without correction: v01 context, v02 problem/solutions, v03 static vs interactive, v04 states, v05 review, A03 equipment, A04 park report, A05 rooms. Review scope: professional clarity and beginner suitability, not independent provenance or final website rendering. Originality relies on existing 05/06 authorship attestation and 01/03 documentary review. Separate L03 booking inference not explicitly approved as a text sample; target access or owner-approved Hebrew fallback and explicit overall P01 decision remain open. No release or gate closure.
+
+
+### 2026-12-17 — Final owner P01 approval and handoff to 00/10
+Owner explicitly approved the remaining L03 booking example (only ‘בוצע’ does not establish save failure), complete Hebrew core as fallback if optional English enrichment is inaccessible, and overall scoped professional sources/content of frozen M01-U02 0.4 (HTML blob `ff70c5216768897fc1a904cea27bd2d28976d530`). Prior 4/4 simplified content and 8/8 visual approvals retained. Actual learner-network link access remains not_checked; fallback explicitly accepted, not an access test. 01 recommends P01 pass within exact-use scope; all 01 owner confirmations complete. Handoff to 00/10 for formal gate reconciliation; P02–P05 and release/GO unaffected. No new research or tests, no corpus promotion.
