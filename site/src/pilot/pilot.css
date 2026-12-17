@@ -1,0 +1,39 @@
+/* Local pilot projection only. Use the approved app palette, typography,
+   semantic reading rules and components; preserve screen data and captions. */
+.pilot-prose{line-height:1.8}
+.pilot-prose :is(section,aside){margin-block:1.25rem;padding:0;border:0;background:transparent}
+.pilot-prose h2{font-size:1.35rem}
+.pilot-prose h3{font-size:1.15rem}
+.pilot-prose h4{font-size:1rem}
+.pilot-prose figure,.pilot-practice-visual,.pilot-example,.pilot-note{margin-block:1.25rem;padding:1rem!important;border:1px solid var(--border)!important;background:var(--background)!important;border-radius:var(--radius)}
+.pilot-prose figure figcaption{font-size:.94rem;color:var(--muted-foreground);margin-block-start:1rem}
+.pilot-visual,.pilot-views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:1rem;align-items:start}
+.pilot-panel{min-width:0;padding:.75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+.pilot-kicker,.pilot-small{font-size:.875rem;color:var(--muted-foreground)}
+.pilot-kicker,.pilot-mock-title,.pilot-fieldlabel,.pilot-big{font-weight:700}
+.pilot-mock{min-width:0;border:1px solid var(--input);border-radius:.5rem;background:var(--surface);overflow:hidden;font-size:.9rem}
+.pilot-bar{background:var(--muted);padding:.65rem;font-weight:600}
+.pilot-screen,.pilot-practice-visual .pilot-mock{padding:.75rem}
+.pilot-prose .pilot-screen p,.pilot-prose .pilot-panel p{margin-block:.4rem}
+.pilot-field{display:block;border:1px solid var(--input);border-radius:.375rem;padding:.45rem .6rem;margin-block:.45rem;background:var(--surface)}
+.pilot-selected{background:var(--primary-subtle);border:2px solid var(--primary)}
+.pilot-btn{display:block;text-align:center;padding:.5rem;background:var(--primary);color:var(--primary-foreground);border-radius:.375rem;margin-block-start:.75rem;font-weight:600}
+.pilot-status{background:var(--success-background);color:var(--success);padding:.55rem;border:1px solid var(--input);border-radius:.375rem;font-weight:600}
+.pilot-issue{background:var(--warning-background);color:var(--warning)}
+.pilot-poster{display:grid;align-content:center;gap:.5rem;text-align:center;min-height:180px;background:var(--primary-subtle);color:var(--foreground);padding:1rem;border:1px solid var(--border)}
+.pilot-action{display:inline-block;border:1px solid var(--input);padding:.2rem .45rem;border-radius:.25rem}
+.pilot-inactive{background:var(--muted)}
+.pilot-branch{color:var(--muted-foreground);font-weight:600}
+.pilot-example summary{cursor:pointer;color:var(--primary);font-weight:600;min-block-size:44px;align-content:center}
+.pilot-example[open] summary{margin-block-end:.75rem}
+.pilot-table-wrap,.pilot-scroll{overflow:auto;max-inline-size:100%;margin-block:1rem}
+.pilot-prose table{border-collapse:collapse;width:100%;font-size:.94em}
+.pilot-prose :is(th,td){border:1px solid var(--border);text-align:start;vertical-align:top;padding:.5rem;overflow-wrap:anywhere}
+.pilot-prose th{background:var(--primary-subtle);font-weight:600}
+.pilot-scroll table{min-inline-size:360px}
+.pilot-prose bdi{unicode-bidi:isolate}
+.pilot-checklist{list-style:none!important;padding-inline-start:0!important}
+.pilot-checklist label{display:flex;align-items:flex-start;gap:.75rem;padding:.5rem 0;cursor:pointer}
+.pilot-checklist input{flex:none;inline-size:1.25rem;block-size:1.25rem;margin-block-start:.35rem;accent-color:var(--primary)}
+.pilot-prose [id]{scroll-margin-block-start:1rem}
+.lesson-next a[data-slot=button],.lesson-next a[class*="inline-flex"]{height:auto;white-space:normal;text-align:center;min-height:44px}

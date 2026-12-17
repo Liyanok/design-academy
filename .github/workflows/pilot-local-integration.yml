@@ -1,0 +1,40 @@
+name: Isolated pilot website author tests
+on:
+  push:
+    branches: [dev/pilot-m01-u02]
+    paths:
+      - 'site/**'
+      - '.github/workflows/pilot-local-integration.yml'
+permissions:
+  contents: read
+concurrency:
+  group: pilot-local-author-tests
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: node scripts/check-pilot-isolation.mjs
+      - name: Materialize exact 05 learner source in runner temp (not in site or assets)
+        run: |
+          git fetch --depth 1 origin 67a9d913918474f28610ec319c06fbd71bee0850
+          git show FETCH_HEAD:content/drafts/M01-U02/learner/pilot-standalone.html > "$RUNNER_TEMP/pilot-standalone.html"
+          echo "639ba366a19cfc1b3ee56efd3e2e603d4f5e2f2c042ce8e37dc19242921cded3  $RUNNER_TEMP/pilot-standalone.html" | sha256sum -c -
+          echo "PILOT_CANDIDATE_FILE=$RUNNER_TEMP/pilot-standalone.html" >> "$GITHUB_ENV"
+      - run: npx playwright install --with-deps chromium
+      - name: Pilot author integration checks (no artifact uploads)
+        run: npm run pilot:test
+      - name: Regular demo regressions
+        run: npx playwright test tests/route-isolation.spec.ts tests/pilot-preflight.spec.ts tests/pilot-package.spec.ts tests/pilot-supplements.spec.ts tests/release-policy.spec.ts tests/foundation.spec.ts tests/font.spec.ts --workers=2
+      - name: Ordinary preview smoke
+        run: node scripts/preview-smoke.mjs
