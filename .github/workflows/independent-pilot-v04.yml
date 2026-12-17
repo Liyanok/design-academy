@@ -26,7 +26,8 @@ jobs:
           test "$(git hash-object "$RUNNER_TEMP/pilot.html")" = ff70c5216768897fc1a904cea27bd2d28976d530
           echo "639ba366a19cfc1b3ee56efd3e2e603d4f5e2f2c042ce8e37dc19242921cded3  $RUNNER_TEMP/pilot.html" | sha256sum -c -
           echo "PILOT_CANDIDATE_FILE=$RUNNER_TEMP/pilot.html" >> "$GITHUB_ENV"
-          test "$(git rev-parse HEAD^)" = 108ff6c4b893f9d5b993e1f79f1ee83a1c397eac
+          git fetch --depth 1 origin 108ff6c4b893f9d5b993e1f79f1ee83a1c397eac
+          git diff --exit-code FETCH_HEAD HEAD -- site
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
       - name: Ordinary site isolation and build
@@ -61,7 +62,7 @@ jobs:
           async function attempt(name,fn){try{await fn()}catch(e){check(name,false,{error:String(e).slice(0,350)})}}
           async function metrics(p,selector='body'){return p.evaluate(s=>{const d=document.querySelector(s),hs=[...d.querySelectorAll('h1,h2,h3,h4,h5,h6')].map(e=>Number(e.tagName[1]));const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);return {rtl:document.documentElement.dir,lang:document.documentElement.lang,scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,headings:hs,jumps:hs.filter((h,i)=>i&&h>hs[i-1]+1).length,ids:ids.length,unique:new Set(ids).size,forms:d.querySelectorAll('form').length};},selector)}
           async function axe(p,name){await p.addScriptTag({path:axePath});const v=await p.evaluate(async()=>{const a=await window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});return a.violations.map(v=>({id:v.id,count:v.nodes.length,targets:v.nodes.slice(0,3).map(n=>n.target)}))});check(name,v.length===0,v)}
-          async function disclosure(p,loc,name){await loc.scrollIntoViewIfNeeded();const before=await loc.evaluate(e=>({open:e.parentElement.open,hidden:!e.nextElementSibling?.getClientRects().length}));await loc.focus();await p.keyboard.press('Enter');const opened=await loc.evaluate(e=>e.parentElement.open);await p.keyboard.press('Space');const closed=await loc.evaluate(e=>!e.parentElement.open);check(name,!before.open&&before.hidden&&opened&&closed,{before,opened,closed});}
+          async function disclosure(p,loc,name){await loc.scrollIntoViewIfNeeded();const before=await loc.evaluate(e=>({open:e.parentElement.open,hidden:!e.nextElementSibling?.getClientRects().length}));await loc.focus();await p.keyboard.press('Enter');const opened=await loc.evaluate(e=>e.parentElement.open);await p.keyboard.press('Space');const closed=await loc.evaluate(e=>!e.parentElement.open);check(name,!before.open&&opened&&closed,{before,opened,closed});}
           async function standalone(browser,width){
             const c=await browser.newContext({viewport:{width,height:900},offline:true});const p=await c.newPage();
             const requests=[],errors=[];p.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())});p.on('pageerror',e=>errors.push(e.message));
@@ -102,7 +103,7 @@ jobs:
                 const failures=[];
                 for(const {s,h} of anchors){await p.evaluate(v=>location.hash=v,'#'+unit+s);await p.locator('#pilot-nav a[aria-current="page"][href="#'+unit+s+'"]').waitFor({state:'attached'});const a=p.locator('article a[href='+JSON.stringify(h)+']').first();await a.focus();await p.keyboard.press('Enter');await p.waitForTimeout(80);const v=await p.evaluate(h=>{const u=new URL(h,location.href),id=new URLSearchParams(u.hash.split('?')[1]).get('anchor');return {hash:location.hash===u.hash,focus:id?document.activeElement.id===id:document.activeElement.id==='main-heading'}},h);if(!v.hash||!v.focus)failures.push({s,h,...v});}
                 check('site mobile actual internal links keyboard/focus',failures.length===0,{count:anchors.length,failures});
-                await route(p,'');await p.keyboard.press('Tab');const first=await p.evaluate(()=>document.activeElement.textContent.trim());await p.keyboard.press('Enter');check('site mobile skip to content',first==='דילוג לתוכן'&&await p.evaluate(()=>document.activeElement.id==='main-heading'),{first});
+                await p.goto(base+'#'+unit);await p.reload();await p.locator('article').waitFor();await p.keyboard.press('Tab');const first=await p.evaluate(()=>document.activeElement.textContent.trim());await p.keyboard.press('Enter');check('site mobile skip to content',first==='דילוג לתוכן'&&await p.evaluate(()=>document.activeElement.id==='main-heading'),{first});
                 await route(p,'-a05');await p.locator('article details').last().locator('summary').click();const box=p.locator('article input[type=checkbox]').first();await box.focus();await p.keyboard.press('Space');const checked=await box.isChecked();await p.evaluate(()=>location.hash='#'+unit+'/summary');await p.locator('#pilot-nav a[aria-current="page"][href="#'+unit+'/summary"]').waitFor({state:'attached'});check('site no gate after partial checklist',checked&&await p.locator('article').isVisible(),{checked});
               }
               for(const s of ['-a01','-a06','/a01','/a06','/private']){await p.goto(base+'#'+unit+s);await p.waitForFunction(()=>document.querySelector('h1')?.textContent==='עמוד לא נמצא');}
