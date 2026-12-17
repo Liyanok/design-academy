@@ -52,13 +52,24 @@ export function PilotApp(){
  const [menu,setMenu]=useState(false)
  const heading=useRef<HTMLHeadingElement>(null)
  const menuTrigger=useRef<HTMLButtonElement>(null)
+ const lastLocation=useRef<string|undefined>(undefined)
  useEffect(()=>{let alive=true;fetch('/__pilot_local_candidate',{cache:'no-store'}).then(r=>{if(!r.ok||!r.headers.get('content-type')?.startsWith('text/plain'))throw Error('candidate unavailable');return r.text()}).then(t=>{if(alive)setProjection(projectCandidate(t))}).catch(()=>{if(alive)setFailed(true)});return()=>{alive=false}},[])
  useEffect(()=>{const update=()=>{setHash(location.hash);setMenu(false)};window.addEventListener('hashchange',update);return()=>window.removeEventListener('hashchange',update)},[])
  useEffect(()=>{document.documentElement.classList.toggle('dark',dark);return()=>document.documentElement.classList.remove('dark')},[dark])
  const [path,query]=hash.replace(/^#/,'').split('?')
  const selected=projection?.pages.find(p=>targetPath(p.id)===(path||unitPath))
  const anchor=new URLSearchParams(query).get('anchor')
- useEffect(()=>{document.title=(selected?.title??'Design Academy')+' | פיילוט מקומי';if(selected){const target=anchor?document.getElementById(anchor):heading.current;(target??heading.current)?.focus();(target??heading.current)?.scrollIntoView({block:'start'})}},[selected,anchor])
+ useEffect(()=>{
+  document.title=(selected?.title??'Design Academy')+' | פיילוט מקומי'
+  if(!projection)return
+  const initial=lastLocation.current===undefined
+  const changed=lastLocation.current!==hash
+  lastLocation.current=hash
+  if(!changed)return
+  const target=anchor?document.getElementById(anchor):null
+  if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'});return}
+  if(!initial){window.scrollTo({top:0,behavior:'instant'});heading.current?.focus({preventScroll:true})}
+ },[projection,hash,selected,anchor])
  const pageIndex=projection?.pages.indexOf(selected!)??-1
  const next=projection?.pages[pageIndex+1]
  const previous=pageIndex>0?projection?.pages[pageIndex-1]:undefined
@@ -68,9 +79,9 @@ export function PilotApp(){
  <div className="academy-layout" data-context="true">
  <aside className="course-context" onKeyDown={e=>{if(e.key==='Escape'&&menu){setMenu(false);menuTrigger.current?.focus()}}}><Button className="mobile-menu" variant="outline" ref={menuTrigger} aria-expanded={menu} aria-controls="pilot-nav" onClick={()=>setMenu(v=>!v)}><IconChevronDown aria-hidden size={16}/>פעילויות ביחידה</Button>
  <nav id="pilot-nav" aria-label="פעילויות ביחידה" data-open={menu}>{projection?.pages.map(p=><a href={url(p.id)} key={p.id} aria-current={p===selected?'page':undefined}>{p.title}</a>)}</nav></aside>
- <main className="academy-main" data-reading="true"><nav className="academy-breadcrumb" aria-label="מיקום במסלול"><a href={url('start')}>מגרפיקה לחשיבה מוצרית</a></nav>
+ <main className="academy-main pilot-main" data-reading="true"><nav className="academy-breadcrumb" aria-label="מיקום במסלול"><a href={url('start')}>מגרפיקה לחשיבה מוצרית</a></nav>
  <h1 id="main-heading" ref={heading} tabIndex={-1}>{selected?.title??(failed?'התוכן לא זמין':projection?'עמוד לא נמצא':'מגרפיקה לחשיבה מוצרית')}</h1>
- <p className="muted">מועמד 0.4 — לסקירה בלבד, טרם אושר למסירה.</p>
+ <p className="muted pilot-review-label">מועמד 0.4 — לסקירה בלבד, טרם אושר למסירה.</p>
  {failed?<LearningNotice tone="error" title="לא ניתן לטעון את המועמד המקומי" announce>בדוק את המקור ואת ההרצה. אין פרסום או טעינת תוכן חלופי.</LearningNotice>:!projection?<p role="status">התוכן נטען…</p>:!selected?<a href={url('start')}>חזרה ליחידה</a>:<>
  <section className="pilot-reading" aria-label="תוכן הפעילות"><ReadingBoundary key={selected.id}><PageContent page={selected} projection={projection}/></ReadingBoundary></section>
  <nav className="lesson-next" aria-label="המשך ביחידה"><a href={url('start')}>חזרה ליחידה</a>{previous&&<a href={url(previous.id)}>הקודם: {previous.title}</a>}{next&&<a className={buttonVariants({variant:'default'})} href={url(next.id)}>הבא: {next.title}</a>}</nav></>}

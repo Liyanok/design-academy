@@ -18,6 +18,12 @@ for(const width of [320,768,1440])for(const dark of [false,true]){
    expect(widthOk,path).toBe(true)
    const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()
    expect(results.violations.map(({id,nodes})=>({id,nodes:nodes.map(n=>n.target)})),path).toEqual([])
+   if(/-a0[345]$/.test(path)){
+    await page.locator('article details').evaluateAll(ds=>ds.forEach(d=>(d as HTMLDetailsElement).open=true))
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path+' expanded').toBe(true)
+    const expanded=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()
+    expect(expanded.violations.map(({id,nodes})=>({id,nodes:nodes.map(n=>n.target)})),path+' expanded').toEqual([])
+   }
   }
   expect(errors).toEqual([])
  })
@@ -72,4 +78,28 @@ test('projection matches exact learner sections, figures, practice screen data a
  expect(received.figures).toHaveLength(8)
  expect(received.links).toEqual(reference.links)
  expect(new Set(received.links).size).toBe(8)
+})
+
+
+test('keyboard entry and mobile navigation preserve focus and visible layout',async({page})=>{
+ await page.setViewportSize({width:320,height:800})
+ await page.goto('/#'+unit)
+ await expect(page.getByRole('heading',{level:1})).toHaveText('התחלת היחידה')
+ await page.keyboard.press('Tab')
+ await expect(page.getByRole('link',{name:'דילוג לתוכן'})).toBeFocused()
+ await page.keyboard.press('Enter')
+ await expect(page.getByRole('heading',{level:1})).toBeFocused()
+ const menu=page.getByRole('button',{name:'פעילויות ביחידה'})
+ await menu.click()
+ await page.getByRole('navigation',{name:'פעילויות ביחידה'}).getByRole('link',{name:/שיעור 1/}).click()
+ await expect(menu).toHaveAttribute('aria-expanded','false')
+ await expect(page.getByRole('heading',{level:1})).toBeFocused()
+ const spacing=await page.evaluate(()=>{
+  const h=document.querySelector('h1')!.getBoundingClientRect()
+  const p=document.querySelector('.pilot-review-label')!.getBoundingClientRect()
+  return p.top-h.bottom
+ })
+ expect(spacing).toBeGreaterThanOrEqual(8)
+ await page.goBack()
+ await expect(page.getByRole('heading',{level:1})).toHaveText('התחלת היחידה')
 })
