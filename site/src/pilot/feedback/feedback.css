@@ -1,0 +1,42 @@
+.feedback-completion-intro{display:flex;align-items:flex-start;gap:1rem;padding:1.25rem;border-radius:var(--radius);background:var(--primary-subtle);margin-block:1rem}
+.feedback-symbol{flex:none;display:grid;place-items:center;background:var(--surface);color:var(--primary);border-radius:var(--radius);inline-size:3rem;block-size:3rem}
+.feedback-completion-intro h2,.feedback-completion-actions h2{font-size:1.3rem;margin-block-end:.35rem}
+.feedback-completion-actions{display:grid;gap:1rem;margin-block:1.25rem}
+.feedback-next-card>svg{color:var(--primary);margin-block-end:.5rem}
+.feedback-invitation-head{display:flex;align-items:flex-start;gap:.75rem;margin-block-end:.75rem}
+.feedback-invitation-head .feedback-symbol{background:var(--primary-subtle)}
+.feedback-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-block:.75rem}
+.feedback-actions :is(a,button){white-space:normal;text-align:center;max-inline-size:100%;overflow-wrap:anywhere;min-block-size:44px}
+.feedback-actions a[data-slot=button],.feedback-actions a[class*="inline-flex"]{text-decoration:none;color:var(--foreground)}
+.feedback-actions a.feedback-primary{background:var(--primary);color:var(--primary-foreground);text-decoration:none}
+.feedback-actions a.feedback-primary:hover{background:var(--primary-hover);color:var(--primary-foreground)}
+.feedback-survey{min-inline-size:0;overflow-wrap:anywhere}
+.feedback-intro{margin-block:1rem}
+.feedback-draft{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;margin-block:1rem}
+.feedback-stage{margin-block:1.5rem 1rem}
+.feedback-stage-rail{display:flex;gap:.375rem;margin-block:.5rem 1rem}
+.feedback-stage-rail span{height:.375rem;border-radius:999px;background:var(--border);flex:1}
+.feedback-stage-rail span[data-current=true]{background:var(--primary)}
+.feedback-question{min-inline-size:0;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);padding:1rem;margin-block:1.25rem}
+.feedback-question legend{font-size:1rem;line-height:1.6;font-weight:600;padding-inline:.375rem;max-inline-size:100%}
+.feedback-options{display:grid;gap:.375rem}
+.feedback-option{display:flex;gap:.75rem;align-items:center;min-block-size:44px;padding:.5rem .75rem;border:1px solid var(--input);border-radius:.5rem;cursor:pointer}
+.feedback-option:has(input:checked){background:var(--primary-subtle);border-color:var(--primary)}
+.feedback-option:has(input:focus-visible){outline:3px solid var(--ring);outline-offset:2px}
+.feedback-option input{flex:none;inline-size:1.125rem;block-size:1.125rem;accent-color:var(--primary)}
+.feedback-question textarea{width:100%;resize:vertical;padding:.75rem;border:1px solid var(--input);border-radius:.5rem;background:var(--surface);color:var(--foreground);line-height:1.65}
+.feedback-question textarea::placeholder{color:var(--muted-foreground)}
+.feedback-question button{margin-block-start:.5rem}
+.feedback-footer{border-block-start:1px solid var(--border);padding-block:1rem}
+.feedback-navigation{justify-content:space-between}
+.feedback-footer .muted svg{display:inline-block;vertical-align:middle}
+.feedback-notice,.feedback-confirm{padding:.75rem;border-radius:var(--radius);background:var(--surface);border:1px solid var(--input);margin-block:.75rem}
+.feedback-notice[data-tone=success]{background:var(--success-background);color:var(--success)}
+.feedback-notice[data-tone=error],.feedback-confirm{background:var(--error-background);color:var(--error)}
+.feedback-review-section{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;margin-block:1rem}
+.feedback-review-heading{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.feedback-review-heading h3{font-weight:600}
+.feedback-review-section dl>div{border-block-start:1px solid var(--border);padding-block:.75rem}
+.feedback-review-section dt{font-weight:500}
+.feedback-review-section dd{color:var(--muted-foreground);white-space:pre-wrap}
+@media(max-width:480px){.feedback-completion-intro,.feedback-invitation-head{flex-direction:column}}

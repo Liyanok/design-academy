@@ -9,6 +9,10 @@ import {ReadingBoundary} from '@/components/ReadingBoundary'
 import {projectCandidate,targetPath,unitPath} from './projectCandidate'
 import type {PilotPage} from './projectCandidate'
 import './pilot.css'
+import './feedback/feedback.css'
+import {CompletionIntro,CompletionActions} from './feedback/Completion'
+import {Survey} from './feedback/Survey'
+import {pilotFeedback} from './feedback/definition'
 type Projection=ReturnType<typeof projectCandidate>
 const url=(id:string,anchor?:string)=>'#'+targetPath(id)+(anchor?'?anchor='+encodeURIComponent(anchor):'')
 function Checklist({items}:{items:string[]}){
@@ -44,7 +48,7 @@ function PageContent({page,projection}:{page:PilotPage;projection:Projection}){
   {/^a0[345]$/.test(page.id)&&<details className="pilot-example"><summary>צ׳קליסט לבדיקה עצמית</summary><Checklist items={Array.from(projection.pages.find(p=>p.id==='practice')!.nodes.find(n=>n.id==='self-check')!.querySelectorAll('li')).map(li=>li.textContent??'')}/></details>}
  </article>
 }
-export function PilotApp({sourceUrl='/__pilot_local_candidate',staticReview=false,expectedSHA}:{sourceUrl?:string;staticReview?:boolean;expectedSHA?:string}={}){
+export function PilotApp({sourceUrl='/__pilot_local_candidate',staticReview=false,expectedSHA,deliveryRevision='local-review'}:{sourceUrl?:string;staticReview?:boolean;expectedSHA?:string;deliveryRevision?:string}={}){
  const [projection,setProjection]=useState<Projection>()
  const [failed,setFailed]=useState(false)
  const [dark,setDark]=useState(false)
@@ -64,9 +68,10 @@ export function PilotApp({sourceUrl='/__pilot_local_candidate',staticReview=fals
  useEffect(()=>{document.documentElement.classList.toggle('dark',dark);return()=>document.documentElement.classList.remove('dark')},[dark])
  const [path,query]=hash.replace(/^#/,'').split('?')
  const selected=projection?.pages.find(p=>targetPath(p.id)===(path||unitPath))
+ const feedback=Boolean(projection&&path===targetPath('feedback'))
  const anchor=new URLSearchParams(query).get('anchor')
  useEffect(()=>{
-  document.title=(selected?.title??'Design Academy')+(staticReview?' | Design Academy':' | פיילוט מקומי')
+  document.title=(feedback?'משוב על יחידת הלימוד':selected?.title??'Design Academy')+(staticReview?' | Design Academy':' | פיילוט מקומי')
   if(!projection)return
   const initial=lastLocation.current===undefined
   const changed=lastLocation.current!==hash
@@ -75,7 +80,7 @@ export function PilotApp({sourceUrl='/__pilot_local_candidate',staticReview=fals
   const target=anchor?document.getElementById(anchor):null
   if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'});return}
   if(!initial){window.scrollTo({top:0,behavior:'instant'});heading.current?.focus({preventScroll:true})}
- },[projection,hash,selected,anchor,staticReview])
+ },[projection,hash,selected,anchor,staticReview,feedback])
  const pageIndex=projection?.pages.indexOf(selected!)??-1
  const next=projection?.pages[pageIndex+1]
  const previous=pageIndex>0?projection?.pages[pageIndex-1]:undefined
@@ -86,10 +91,11 @@ export function PilotApp({sourceUrl='/__pilot_local_candidate',staticReview=fals
  <aside className="course-context" onKeyDown={e=>{if(e.key==='Escape'&&menu){setMenu(false);menuTrigger.current?.focus()}}}><Button className="mobile-menu" variant="outline" ref={menuTrigger} aria-expanded={menu} aria-controls="pilot-nav" onClick={()=>setMenu(v=>!v)}><IconChevronDown aria-hidden size={16}/>פעילויות ביחידה</Button>
  <nav id="pilot-nav" aria-label="פעילויות ביחידה" data-open={menu}>{projection?.pages.map(p=><a href={url(p.id)} key={p.id} aria-current={p===selected?'page':undefined}>{p.title}</a>)}</nav></aside>
  <main className="academy-main pilot-main" data-reading="true"><nav className="academy-breadcrumb" aria-label="מיקום במסלול"><a href={url('start')}>מגרפיקה לחשיבה מוצרית</a></nav>
- <h1 id="main-heading" ref={heading} tabIndex={-1}>{selected?.title??(failed?'התוכן לא זמין':projection?'עמוד לא נמצא':'מגרפיקה לחשיבה מוצרית')}</h1>
+ <h1 id="main-heading" ref={heading} tabIndex={-1}>{feedback?'משוב על יחידת הלימוד':selected?.title??(failed?'התוכן לא זמין':projection?'עמוד לא נמצא':'מגרפיקה לחשיבה מוצרית')}</h1>
  <p className="muted pilot-review-label">{staticReview?'גרסת פיילוט 0.4':'מועמד 0.4 — לסקירה בלבד, טרם אושר למסירה.'}</p>
- {failed?<LearningNotice tone="error" title={staticReview?'לא ניתן לטעון את התוכן':'לא ניתן לטעון את המועמד המקומי'} announce>{staticReview?'נסו לרענן את העמוד. אם הבעיה נמשכת, פנו לחונכת.':'בדוק את המקור ואת ההרצה. אין פרסום או טעינת תוכן חלופי.'}</LearningNotice>:!projection?<p role="status">התוכן נטען…</p>:!selected?<a href={url('start')}>חזרה ליחידה</a>:<>
+ {failed?<LearningNotice tone="error" title={staticReview?'לא ניתן לטעון את התוכן':'לא ניתן לטעון את המועמד המקומי'} announce>{staticReview?'נסו לרענן את העמוד. אם הבעיה נמשכת, פנו לחונכת.':'בדוק את המקור ואת ההרצה. אין פרסום או טעינת תוכן חלופי.'}</LearningNotice>:!projection?<p role="status">התוכן נטען…</p>:feedback?<Survey definition={pilotFeedback} revision={deliveryRevision} returnUrl={url('summary')}/>:!selected?<a href={url('start')}>חזרה ליחידה</a>:<>
+ {selected.id==='summary'&&<CompletionIntro/>}
  <section className="pilot-reading" aria-label="תוכן הפעילות"><ReadingBoundary key={selected.id}><PageContent page={selected} projection={projection}/></ReadingBoundary></section>
- <nav className="lesson-next" aria-label="המשך ביחידה"><a href={url('start')}>חזרה ליחידה</a>{previous&&<a href={url(previous.id)}>הקודם: {previous.title}</a>}{next&&<a className={buttonVariants({variant:'default',className:'pilot-next'})} href={url(next.id)}>הבא: {next.title}</a>}</nav></>}
+ {selected.id==='summary'?<CompletionActions url={url}/>:<nav className="lesson-next" aria-label="המשך ביחידה"><a href={url('start')}>חזרה ליחידה</a>{previous&&<a href={url(previous.id)}>הקודם: {previous.title}</a>}{next&&<a className={buttonVariants({variant:'default',className:'pilot-next'})} href={url(next.id)}>הבא: {next.title}</a>}</nav>}</>}
  </main></div></DirectionProvider>
 }

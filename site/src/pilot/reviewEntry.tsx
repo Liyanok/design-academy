@@ -7,7 +7,8 @@ import '@fontsource-variable/rubik/wght-italic.css'
 import '../styles.css'
 
 declare const __PILOT_REVIEW_SHA__: string
+declare const __PILOT_REVIEW_REVISION__: string
 
 createRoot(document.getElementById('root')!).render(
- <StrictMode><PilotApp staticReview expectedSHA={__PILOT_REVIEW_SHA__} sourceUrl="./pilot-candidate.txt"/></StrictMode>
+ <StrictMode><PilotApp staticReview deliveryRevision={__PILOT_REVIEW_REVISION__} expectedSHA={__PILOT_REVIEW_SHA__} sourceUrl="./pilot-candidate.txt"/></StrictMode>
 )
