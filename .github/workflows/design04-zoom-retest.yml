@@ -52,7 +52,7 @@ jobs:
             for(const theme of ['light','dark']){
               if(theme==='dark')await p.getByRole('button',{name:'מצב כהה'}).click();
               for(const s of suffixes){
-                const h='#'+unit+s;await p.evaluate(v=>location.hash=v,h);await p.locator('#pilot-nav a[aria-current="page"][href="'+h+'"]').waitFor();await p.locator('article details').evaluateAll(ds=>ds.forEach(d=>d.open=true));await p.evaluate(()=>document.fonts.ready);
+                const h='#'+unit+s;await p.evaluate(v=>location.hash=v,h);await p.locator('#pilot-nav a[aria-current="page"][href="'+h+'"]').waitFor({state:'attached'});await p.locator('article details').evaluateAll(ds=>ds.forEach(d=>d.open=true));await p.evaluate(()=>document.fonts.ready);
                 const m=await p.evaluate(()=>{const a=document.querySelector('article'),n=document.querySelector('.pilot-next');const t=[...a.querySelectorAll('.pilot-table-wrap,.pilot-scroll')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>({tab:e.tabIndex,hint:getComputedStyle(e,'::before').content,role:e.getAttribute('role')}));return {scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,dpr:devicePixelRatio,cta:n?{w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height,color:getComputedStyle(n).color,bg:getComputedStyle(n).backgroundColor}:null,tables:t,checks:[...a.querySelectorAll('input')].length}});
                 check(theme+' '+(s||'start')+' 200% expanded reflow and affected UI',m.scroll<=m.client+1&&m.dpr>=before.dpr*1.8&&(!m.cta||m.cta.h>=44&&m.cta.color!==m.cta.bg)&&m.tables.every(t=>t.tab>=0&&t.role==='region'&&t.hint.includes('גלילה לרוחב'))&&(!/^-a0[345]$/.test(s)||m.checks===4),m);
               }
