@@ -24,13 +24,13 @@
 | QA-0020 | Suspected | P1 | Local persistence recovery and backup freshness untested | 07 + 09 | Open |
 | QA-0021 | Improvement | P2 | Recognition identity across rule versions | 07 + 06 + 09 | Open |
 | QA-0022 | Suspected | P1 | MVP implementation effort and end-to-end slice unvalidated | 07 + 09 | Open |
-| QA-0023 | Suspected | P2 | Modular learner package delivery/navigation untested | 05 + 09 | Closed (scoped exact 0.3 offline/browser/navigation retest passed; P04 manual checks pending) |
+| QA-0023 | Suspected | P2 | Modular learner package delivery/navigation untested | 05 + 09 | Closed (scoped exact 0.3 and 0.4 offline/browser/navigation retests passed; P04 manual checks pending) |
 | QA-0024 | Confirmed | P1 | Component bootstrap failed; planned component source absent | 09 | Closed (planned components and Tabler present; build/Chromium checks passed; Firefox separate) |
 | QA-0025 | Confirmed | P1 | Dependency lockfile absent; routine CI uses npm install | 09 | Closed (committed lockfile and npm ci verified at tested head) |
-| QA-0026 | Suspected | P1 | Generated-source write workflow and final-head CI provenance | 09 | Partial: current exact head CI verified; generator write workflow/merge permissions open |
-| QA-0027 | Improvement | P2 | Expand gallery tests to actual component and lesson flows | 08 + 09 + 10 | Partial: Chromium/WebKit coverage expanded; Firefox full scan and manual AT pending |
+| QA-0026 | Suspected | P1 | Generated-source write workflow and final-head CI provenance | 09 | Partial: exact isolated site tree, build/refusal/normal-dist isolation verified; generator write workflow/merge permissions open |
+| QA-0027 | Improvement | P2 | Expand gallery tests to actual component and lesson flows | 08 + 09 + 10 | Partial: exact 0.4 site Chromium independent route/reflow/keyboard/zoom checks passed; TECH-19 synthetic Firefox recovery; pilot alternate engines, manual AT/design/target review pending |
 | QA-0028 | Improvement | P2 | Reconcile design handoff with optional Figma/code-first process | 08 + 09 | Closed (DESIGN-02 code-first handoff supersedes prior Figma parity requirement; visual approval separate) |
-| QA-0029 | Confirmed | P2 | Candidate 0.3 manifest has truncated L03 learner blob SHA | 05 + 01/03 informed | Open; correct exact reference and recheck all 10 hashes |
-| QA-0030 | Confirmed | P2 | Three h2→h4 jumps in standalone lesson headings | 05 | Open; fix semantic hierarchy and retest exact candidate |
+| QA-0029 | Confirmed | P2 | Candidate 0.3 manifest has truncated L03 learner blob SHA | 05 + 01/03 informed | Closed (scoped 0.3 correction and 13/13 current 0.4 manifest pins independently verified) |
+| QA-0030 | Confirmed | P2 | Three h2→h4 jumps in standalone lesson headings | 05 | Closed (scoped exact 0.4 source and site browser heading hierarchy no jumps) |
 
-See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). See also [QA-R07](review-reports/QA-R07.md). See also [QA-R08](review-reports/QA-R08.md) and [QA-R09](review-reports/QA-R09.md) (2026-12-14). 30 total; 8 scoped closures, 22 open. No release approval. Findings recorded for owners, not automatically delivered.
+See [QA-R02](review-reports/QA-R02.md) and [QA-R03](review-reports/QA-R03.md). See also [QA-R04](review-reports/QA-R04.md). See also [QA-R05](review-reports/QA-R05.md). See also [QA-R06](review-reports/QA-R06.md). See also [QA-R07](review-reports/QA-R07.md). See also [QA-R08](review-reports/QA-R08.md), [QA-R09](review-reports/QA-R09.md) (2026-12-14) and [QA-R10](review-reports/QA-R10.md) (2026-12-17). 30 total; 10 scoped closures, 20 open/partial. No new confirmed defect in exact 0.4 independent automated scope; P04 remains partial. No release approval. Findings recorded for owners, not automatically delivered.
