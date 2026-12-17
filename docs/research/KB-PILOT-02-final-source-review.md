@@ -65,3 +65,18 @@ Review actual passages (not just this recommendation). Answer pass / fail / not_
 5. Confirm the five lesson figures and three practice visuals are original fictional teaching examples, not third-party screenshots/copies, based on review and authorship attestation; mark not_checked if unable to confirm.
 
 Owner can explicitly accept complete Hebrew core as fallback if optional links are unavailable, rather than require English enrichment for required learning. Actual learner network access remains not_checked unless 10/owner records it. Record reviewer role/date/blob and dispositions, then 00/10 reconcile P01 only; P02–P05/release unaffected. 01 professional approval is AI-assisted documentary review, not independent human signoff. No change to claim registry, learner artifact, assessment or publication. AI-EFF-01: targeted exact text review + existing evidence reuse; quota, elapsed comparison and token savings not_available. 
+
+
+### 2026-12-17 — Owner's human review of simplified content sample
+Reviewer: project owner / UX/UI product designer; exact source consulted by assistant: learner HTML blob `ff70c5216768897fc1a904cea27bd2d28976d530` (0.4). Owner explicitly approved all four chat-presented items on 17 Dec. The assistant simplified the actual learner examples into scenario, teaching point and focused approval question; this was not an independent reading of the full verbatim artifact.
+
+| Presented item | Owner disposition | Scope |
+|---|---|---|
+| Goal vs task, context and assumptions (L01) | pass | Resident, phone/interruptions, suitable appointment; calendar preference and abandonment not established. |
+| Problem vs solution (L02) | pass | Separate opening of dates, after-15:00 need; calendar/filter/visible hours as untested possibilities. |
+| Usability (L03) | pass | Task success, time/effort relative to result, satisfaction, context; speed alone insufficient. |
+| Observation vs inference (A04) | pass | Blank form after submission, no confirmation; uncertainty/repeat submission possible, actual save and confusion unknown. |
+| Separate L03 booking example with only “בוצע” | not_checked separately | General observation/inference principle accepted in A04 but this concrete original example was not presented for explicit owner approval. |
+| Five lesson figures and three practice visuals / originality | not_checked | Owner has not yet inspected these visuals; 05/06 documentary attestation retained. |
+
+No corrections requested on the presented items. Actual target access, owner acceptance of Hebrew fallback, remaining exact example and visuals and explicit overall P01 decision remain open. No new gate closure, release, or changes to learner material. 00/10 to reconcile when remaining evidence arrives.
