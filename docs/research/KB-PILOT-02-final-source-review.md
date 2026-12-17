@@ -80,3 +80,7 @@ Reviewer: project owner / UX/UI product designer; exact source consulted by assi
 | Five lesson figures and three practice visuals / originality | not_checked | Owner has not yet inspected these visuals; 05/06 documentary attestation retained. |
 
 No corrections requested on the presented items. Actual target access, owner acceptance of Hebrew fallback, remaining exact example and visuals and explicit overall P01 decision remain open. No new gate closure, release, or changes to learner material. 00/10 to reconcile when remaining evidence arrives.
+
+
+### 2026-12-17 — Owner visual sample approval
+Project owner explicitly approved all eight presented pilot 0.4 illustrations without correction: v01 context, v02 problem/solutions, v03 static vs interactive, v04 states, v05 review, A03 equipment, A04 park report, A05 rooms. Review scope: professional clarity and beginner suitability, not independent provenance or final website rendering. Originality relies on existing 05/06 authorship attestation and 01/03 documentary review. Separate L03 booking inference not explicitly approved as a text sample; target access or owner-approved Hebrew fallback and explicit overall P01 decision remain open. No release or gate closure.
