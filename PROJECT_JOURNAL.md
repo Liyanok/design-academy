@@ -1081,3 +1081,10 @@ Intake main e581fd15cdb6527450500d8fdff4ab02f7d855cf. Reviewed current PROJECT_S
 
 ## 2026-12-17 — 11 D27 measurement delta
 Prior MEASURE-01 v0.2 and toolkit v0.2 contained obsolete compulsory sampling and 0–3 wording. Updated both to v0.3, with blank private operational fields, consent/exposure, optional sampling, P03 target-device synthetic checklist and P05 owner checklist; downstream plans have D27 precedence. Evidence: ASSESS-03/04, CONTENT-03, LEARN-03, QA-R10 and 00 readiness delta. Prior protocol blob 7f242ffffc4cc004cfbd2211b9ba319aea8412d7; new protocol commit 0dd8580e8074e864819b687d391ee552f5ec72ee. Reused bounded calibration and 34/34 + 810/810 checks, no rerun. No private files opened, device test, storage approval, consent, GO or actual outcomes. 04/06/10/00 review via repository handoff; no automatic chat receipt. No new product decision.
+
+## 2026-12-17 — 00 shared project checkpoint protocol
+Owner requested cross-chat status continuity. Existing PROJECT_STATUS remains the sole current snapshot (no competing dashboard); PROJECT_JOURNAL remains the historical record. Added the AI-EFF-01 synchronization and recovery protocol (c37215d566be152526693c1bb5d69d9c4bf15f5e), AGENTS entry (30e9918d49d7c822f3f9f8578ecfb276100598b9) and workstream map reference (00802df2ed910c0875c05253f7993e0306a9fca5). Existing 00 row before scoped refresh (snapshot blob 43f1c44f63a2bce8c055d23be4c40cd3c2e23e38):
+
+| 00 | Management snapshot reconciled; prior history preserved | [Journal](PROJECT_JOURNAL.md), [decisions](DECISIONS.md), [ownership](docs/workstreams.md) |
+
+Meaningful checkpoints include date, state, scope, evidence, next action and dependencies; remote refresh and conflict-safe writes preserve concurrent owners' updates. Existing rows remain last documented state until refreshed by their owners. No new automation, live chat visibility, notification, product/assessment changes or gate closure. Project settings addendum supplied to owner for manual insertion; adoption in other sessions not yet verified. No token savings measurement.
