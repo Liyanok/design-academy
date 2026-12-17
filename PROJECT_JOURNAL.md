@@ -1102,3 +1102,7 @@ Prior 01 scoped source-use approval left all five human sample items open. Owner
 
 ### 2026-12-17 — 01 owner visual review
 Owner approved 8/8 pilot 0.4 illustrations without corrections; prior 4/4 simplified content approvals retained. [KB-PILOT-02](docs/research/KB-PILOT-02-final-source-review.md), evidence commit `435a5ae38c9307f971a114b90b5e81920c1b5da6`. Professional visual suitability only; provenance documentary, final site QA separate. P01 remains in_review pending remaining owner confirmations. No release.
+
+
+### 2026-12-17 — 01 final P01 owner approval / handoff
+Owner approved remaining L03 example, Hebrew fallback for optional English links and overall exact 0.4 professional sources/content. Prior 4/4 content and 8/8 visuals retained. [KB-PILOT-02](docs/research/KB-PILOT-02-final-source-review.md), commit `3ca8bfaf18558a9681c3ba0001bd68c6ae75f899`. 01 complete_for_scope; recommends P01 pass, 00/10 formal reconciliation next. Actual learner network access not_checked; fallback accepted. No P02–P05 or release change.
