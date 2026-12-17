@@ -59,3 +59,7 @@ Report DEP ID, owner, exact artifact/commit, status (ready/blocked/in_review/not
 
 ## Execution follow-up
 [PILOT-READY-01](pilot-readiness-plan.md) translates DEP01–05 and DEP11 into a concrete pilot-readiness action plan. No change to dependencies or gates.
+
+
+## 2026-12-17 — 00 readiness reconciliation delta
+Current gate decisions and outstanding dependencies: [PILOT-READY-01 latest reconciliation](pilot-readiness-plan.md#2026-12-17--00-current-gate-reconciliation-supersedes-earlier-status-cells) and PROJECT_STATUS. DEP01 satisfied for exact frozen 0.4 scoped source use (owner accepted Hebrew fallback; optional target link access not_checked); DEP02 satisfied for integrated frozen content/review projection (final delivery artifact check is DEP04). DEP03 existing bounded calibration/rule evidence reusable; private device/export/record/procedure and comparison limits remain. DEP04 independent original QA and corrected native zoom delta reusable; only outstanding manual/target/private/final release artifact checks remain. DEP05 owner prerequisite, availability, storage, consent/exposure process and explicit GO open. DEP11 after actual pilot only. 09 may prepare isolated nonpublic release candidate; no deploy/GO or changed dependency. Earlier status cells superseded where inconsistent; no other dependency revalidated.
