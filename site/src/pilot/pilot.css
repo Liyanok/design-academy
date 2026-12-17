@@ -40,3 +40,20 @@
 
 .pilot-main #main-heading{margin-block-end:.75rem}
 .pilot-review-label{margin-block-end:1rem}
+
+/* Mock screens are learning artifacts, not live Academy UI. Keep their
+   frozen source colors in both themes so the example doesn't change
+   visually when the surrounding Academy theme changes. */
+.pilot-mock{color-scheme:light;color:#172b3d;background:#fff;border-color:#9baebf}
+.pilot-mock .pilot-bar{background:#e8eef5}
+.pilot-mock .pilot-field{border-color:#a9b9c8;background:#fff}
+.pilot-mock .pilot-selected{border-color:#1759a4;background:#e8f0fc}
+.pilot-mock .pilot-btn{background:#1759a4;color:#fff}
+.pilot-mock .pilot-status{border-color:#779b95;background:#edf7f4;color:#172b3d}
+.pilot-mock .pilot-issue{border-color:#c29778;background:#fff4e9;color:#68320b}
+.pilot-mock .pilot-inactive{background:#eee}
+.pilot-mock .pilot-action{border-color:#72829a}
+.pilot-mock :is(th,td){border-color:#bbc9d5}
+.pilot-mock th{background:#e9f0f7}
+.pilot-poster{background:#f6f1df;color:#233e36;border-color:#b8bd9a}
+.pilot-mock :is(.pilot-small,.pilot-kicker,.pilot-branch){color:#40536b}

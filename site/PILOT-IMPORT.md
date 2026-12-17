@@ -8,7 +8,7 @@ This is a proposed technical interchange format, not an approved new content tem
 Run synthetic regression: npx playwright test tests/pilot-supplements.spec.ts. No external requests or credentials required.
 
 ## D27 candidate 0.4 — local website integration (TECH-20, 17 Dec 2026)
-The learner HTML at main `67a9d913918474f28610ec319c06fbd71bee0850` is the sole 05 frozen candidate. Do not clone its draft prose into a second published catalog. The local pilot adapter in `src/pilot/` projects that exact document into site-native reading pages with the existing brand lockup, Rubik, semantic palette, Button, notice and reading-boundary components. It requires no Firebase, gamification or new home. Not the final approved release route.
+The learner HTML at main `67a9d913918474f28610ec319c06fbd71bee0850` is the sole 05 frozen candidate. Do not clone its draft prose into a second published catalog. The local pilot adapter in `src/pilot/` projects that exact document into site-native reading pages with the existing brand lockup, Rubik, semantic palette, Button, notice and reading-boundary components. The fictional mock interfaces retain their source palette in both themes to preserve their instructional visual meaning. It requires no Firebase, gamification or new home. Not the final approved release route.
 
 With the frozen learner HTML available outside the site tree, run:
 ```sh
