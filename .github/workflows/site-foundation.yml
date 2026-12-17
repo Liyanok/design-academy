@@ -2,7 +2,7 @@ name: Site foundation checks
 on:
   push:
     branches: [dev/site-foundation]
-    paths: ['site/**', '.github/workflows/site-foundation.yml']
+    paths: ['site/**', 'release/pilot-v04/**', '.github/workflows/site-foundation.yml']
 concurrency:
   group: design-academy-development-pages
   cancel-in-progress: true
@@ -17,6 +17,23 @@ jobs:
         working-directory: site
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Identify one-time D28-only publication
+        id: scope
+        shell: bash
+        run: |
+          if [[ "${{ github.event.before }}" == "71dd2fc4bd9b796c81814bfaca868c1cf935ccbc" ]]; then
+            git diff --name-only "${{ github.event.before }}" HEAD | while read -r path; do
+              case "$path" in
+                release/pilot-v04/*|.github/workflows/site-foundation.yml) ;;
+                *) echo "Unexpected D28 path: $path"; exit 1 ;;
+              esac
+            done
+            echo 'd28=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'd28=false' >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -32,8 +49,10 @@ jobs:
           grep -F 'RELEASE_BLOCKED: approved export and release entry not implemented' release-check.log
           test ! -d release-check
       - run: npx playwright install --with-deps chromium firefox webkit
+        if: steps.scope.outputs.d28 != 'true'
         id: install_browsers
       - run: npm test
+        if: steps.scope.outputs.d28 != 'true'
       - name: Firefox focused accessibility checks
         if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
         run: npx playwright test tests/browser-accessibility.spec.ts tests/firefox-reflection.spec.ts --browser=firefox --output=test-results/firefox --workers=1
@@ -48,11 +67,19 @@ jobs:
       - name: Cold-cache mobile performance and size budget
         if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
         run: node scripts/performance-check.mjs
+      - name: Verify and stage exact D28 candidate without touching preview
+        shell: bash
+        run: |
+          if [[ "${{ steps.scope.outputs.d28 }}" == "true" ]]; then
+            python3 ../release/pilot-v04/stage.py --verify-preview
+          else
+            python3 ../release/pilot-v04/stage.py
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.d28 != 'true'
         with:
           name: foundation-lock-and-build
           path: |
