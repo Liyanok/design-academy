@@ -1088,3 +1088,9 @@ Owner requested cross-chat status continuity. Existing PROJECT_STATUS remains th
 | 00 | Management snapshot reconciled; prior history preserved | [Journal](PROJECT_JOURNAL.md), [decisions](DECISIONS.md), [ownership](docs/workstreams.md) |
 
 Meaningful checkpoints include date, state, scope, evidence, next action and dependencies; remote refresh and conflict-safe writes preserve concurrent owners' updates. Existing rows remain last documented state until refreshed by their owners. No new automation, live chat visibility, notification, product/assessment changes or gate closure. Project settings addendum supplied to owner for manual insertion; adoption in other sessions not yet verified. No token savings measurement.
+
+
+## 2026-12-17 — 01 scoped professional source-use approval (P01)
+- Prior 01 checkpoint: preliminary Skill/KB transfer evaluation, independent human/Gate C open; KB-PILOT-02 covered candidate 0.2, R01 covered 0.3 and exact 0.4 documentary delta, CONTENT-03 accepted 05 intended-use scope. Preserve all prior statuses outside this pilot scope.
+- 01 directly reviewed exact current public HTML blob `ff70c5216768897fc1a904cea27bd2d28976d530` and checked current L01–03 definitions, practice examples and checklist against existing CL/R/locator and rights evidence; confirmed 9 link occurrences/8 unique. [KB-PILOT-02 Dec 17 addendum](docs/research/KB-PILOT-02-final-source-review.md) (commit `fc52eb19a0a8d127e48dd5510d239ec78aba1971`) records bounded 01 professional approval and five-point human sample. No new material source defect; R01/CONTENT-03/QA-R10 reused by scope, no redundant source/browser runs.
+- P01 remains in_review: owner/human sample, actual target access or owner-approved complete Hebrew fallback and explicit owner decision pending; 00/10 reconcile evidence. No independent human signoff, release/export QA or actual access inferred. No Skills/corpus promotion, site publication or other gate change.
