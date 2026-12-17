@@ -1,0 +1,8 @@
+# Demo progress v2 migration candidate
+The verified v1 app and storage key remain active and unchanged. This is an isolated candidate for the next integration, not an automatic data migration.
+- Read v1 strictly and convert in memory. Keep activity versions; initialize feedback/competency/recognition empty, never infer assessment or awards. Reject future/unknown formats instead of resetting.
+- v2 distinguishes activity+content version, feedback+content version, competency target+version and recognition stable rule ID. Duplicate records and unknown fields are rejected; no notes, names, scores or private artifacts.
+- v1 backups are readable by the v2 candidate; v2 round trips all four domains. Preview replacement per domain, explicitly including removals of newer evidence when importing an older file. Unknown current data must not be described as zero. Backups are not authenticated; external assessment provenance is a learner report only.
+- Existing demo v1 parser accepts some legacy IDs that v2 rejects; conversion rejects rather than silently discards such records. No known fixture uses those IDs. v1 stores only one version per activity, so already-overwritten historical records cannot be recovered.
+- Before switching live demo storage: UI review and explicit migration preview/confirmation, compare raw snapshot, retain exportable original data, verify write/readback and rollback strategy, update backup panel for all domains, exercise concurrent tabs and quota failures. No atomic cross-tab guarantee with localStorage.
+- Real approved activity/target/rule registry, assessment criteria, goal persistence and release namespace remain pending coordination. No new real recognition rule or learner data.

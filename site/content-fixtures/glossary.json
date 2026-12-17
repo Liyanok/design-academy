@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "scope": "demo",
+  "terms": [
+    {
+      "id": "DEMO-TERM-AVAILABILITY",
+      "version": 1,
+      "he": "זמינות",
+      "en": "Availability",
+      "aliases": [
+        "פנוי",
+        "available"
+      ],
+      "topic": "השאלת ספרים",
+      "definition": "בדוגמת הספרייה, מידע המציין אם ספר פנוי להשאלה כעת.",
+      "lessonIds": [
+        "DEMO-M01-U01-L01"
+      ]
+    },
+    {
+      "id": "DEMO-TERM-CONFIRMATION",
+      "version": 1,
+      "he": "אישור פעולה",
+      "en": "Confirmation",
+      "aliases": [
+        "אישור",
+        "confirmation message"
+      ],
+      "topic": "השאלת ספרים",
+      "definition": "בדוגמה, הודעה המציינת שההשאלה בוצעה.",
+      "lessonIds": [
+        "DEMO-M01-U01-L01"
+      ]
+    },
+    {
+      "id": "DEMO-TERM-CATALOG",
+      "version": 1,
+      "he": "קטלוג",
+      "en": "Catalog",
+      "aliases": [
+        "רשימת ספרים",
+        "catalogue"
+      ],
+      "topic": "השאלת ספרים",
+      "definition": "רשימת ספרים שניתן לעיין בה בדוגמת הספרייה.",
+      "lessonIds": [
+        "DEMO-M01-U01-L01"
+      ]
+    }
+  ]
+}
