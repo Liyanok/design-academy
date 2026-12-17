@@ -16,3 +16,6 @@ QA-0001 diagnostic/post comparability -> matched evidence or separate reporting;
 Only general approved process lessons and public-safe improvement descriptions in journal. No personal data, raw submissions, private keys or identifiable individual metrics in public Git. Private storage/retention still P05 decision. Stage 5 execution blocked until actual pilot; stage 6 process approved in chat. No empirical results.
 
 See [longitudinal measurement and retrospective](feedback-longitudinal-retrospective.md) for proposed stages 7–8.
+
+## 2026-12-17 — D27 operational precedence
+[MEASURE-01 v0.3](handoffs/MEASURE-01-pilot-protocol.md) and [toolkit v0.3](feedback-measurement-toolkit.md) supersede earlier compulsory assessment/gate language for the pilot. G0–G6 are evidence milestones, not navigation locks; four professional reviews per LM01–10, no routine submission or grade. A01/A06 voluntary; no baseline after prior/unknown exposure. Local 0–2 rule, missing evidence separate, CF3 not CF4. No repeated calibration or tests without affected scope. No empirical results or GO.
