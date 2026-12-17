@@ -1,0 +1,71 @@
+name: M01-U01 isolated author review
+on:
+  push:
+    branches: [qa/u01-author-2026-12-17]
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install previously used isolated test tools
+        run: |
+          mkdir -p "$RUNNER_TEMP/u01-test"
+          cd "$RUNNER_TEMP/u01-test"
+          npm install --no-audit --no-fund --save-exact playwright@1.51.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium
+      - name: Verify frozen candidate and run browser checks
+        env:
+          CANDIDATE: ${{ github.workspace }}/content/drafts/M01-U01/learner/unit-review.html
+        run: |
+          test "$(git hash-object "$CANDIDATE")" = 74551562664d166bf71bd94738537e1bdd3dc8de
+          cd "$RUNNER_TEMP/u01-test"
+          cat > test.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const {pathToFileURL}=require('node:url');
+          (async()=>{
+           let pass=0,fail=0;
+           function ck(label,ok,detail=''){ console.log(JSON.stringify({label,ok,detail})); ok?pass++:fail++; }
+           const b=await chromium.launch({headless:true});
+           for(const width of [320,768,1280]){
+            const ctx=await b.newContext({viewport:{width,height:900},offline:true});
+            const p=await ctx.newPage(),err=[],req=[];
+            p.on('pageerror',e=>err.push(e.message));
+            p.on('request',r=>{if(/^https?:/.test(r.url()))req.push(r.url())});
+            await p.goto(pathToFileURL(process.env.CANDIDATE).href);
+            const layout=()=>p.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth);
+            ck(width+' envelope',await p.locator('html').getAttribute('lang')==='he'&&await p.locator('html').getAttribute('dir')==='rtl');
+            ck(width+' closed reflow',await layout());
+            await p.keyboard.press('Tab');
+            ck(width+' first Tab',await p.evaluate(()=>document.activeElement.classList.contains('skip')));
+            await p.keyboard.press('Enter');
+            ck(width+' skip target',await p.evaluate(()=>location.hash)==='#main');
+            const summaries=await p.locator('details summary').all();
+            ck(width+' 4 closed examples',summaries.length===4&&await p.locator('details[open]').count()===0);
+            for(let i=0;i<summaries.length;i++){
+             const s=summaries[i];await s.focus();await p.keyboard.press('Enter');
+             const opened=await s.evaluate(e=>e.parentElement.open);await p.keyboard.press('Space');
+             ck(width+' example '+i+' toggle',opened&&!(await s.evaluate(e=>e.parentElement.open)));
+            }
+            for (const id of ['l01','l02','l03','practice','glossary','a02','v03']){
+             const a=p.locator('a[href="#'+id+'"]').first();await a.focus();await p.keyboard.press('Enter');
+             ck(width+' '+id+' nav',await p.evaluate(()=>location.hash)==='#'+id);
+            }
+            ck(width+' no requests or runtime errors',err.length===0&&req.length===0,{err,req});
+            await p.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+            const scan=()=>p.evaluate(()=>axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+            const closed=await scan();ck(width+' selected axe closed',closed.violations.length===0,closed.violations.map(x=>({id:x.id,targets:x.nodes.map(n=>n.target)})));
+            await p.locator('details').evaluateAll(ds=>ds.forEach(d=>d.open=true));
+            ck(width+' expanded reflow',await layout());
+            const expanded=await scan();ck(width+' selected axe expanded',expanded.violations.length===0,expanded.violations.map(x=>({id:x.id,targets:x.nodes.map(n=>n.target)})));
+            await ctx.close();
+           }
+           await b.close(); console.log('U01_AUTHOR_CHECKS pass='+pass+' fail='+fail); if(fail)process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node test.cjs
