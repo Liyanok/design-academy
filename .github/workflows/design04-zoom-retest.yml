@@ -1,0 +1,64 @@
+name: Independent DESIGN-04 native zoom retest
+on:
+  push:
+    branches: [qa/pilot-design04-retest-2026-12-17]
+    paths: ['.github/workflows/design04-zoom-retest.yml']
+permissions:
+  contents: read
+jobs:
+  retest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact frozen content and corrected site tree
+        run: |
+          git fetch --depth 1 origin 67a9d913918474f28610ec319c06fbd71bee0850
+          git show FETCH_HEAD:content/drafts/M01-U02/learner/pilot-standalone.html > "$RUNNER_TEMP/pilot.html"
+          echo "639ba366a19cfc1b3ee56efd3e2e603d4f5e2f2c042ce8e37dc19242921cded3  $RUNNER_TEMP/pilot.html" | sha256sum -c -
+          echo "PILOT_CANDIDATE_FILE=$RUNNER_TEMP/pilot.html" >> "$GITHUB_ENV"
+          git fetch --depth 1 origin 3ac9171d9181c65f45fae506305894f17b62f589
+          git diff --exit-code FETCH_HEAD HEAD -- site
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Native Chromium 200% zoom only (no upload or publication)
+        run: |
+          npm run pilot:dev -- --port 4191 --strictPort > "$RUNNER_TEMP/qa-server.log" 2>&1 &
+          SERVER=$!
+          trap 'kill "$SERVER" 2>/dev/null || true' EXIT
+          for i in $(seq 1 40); do curl -fsS http://127.0.0.1:4191/ >/dev/null && break; sleep 1; done
+          cat > qa-design04-zoom.mjs <<'JS'
+          import {chromium} from '@playwright/test';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';
+          const ext=fs.mkdtempSync(path.join(os.tmpdir(),'qa-native-zoom-'));
+          fs.writeFileSync(path.join(ext,'manifest.json'),JSON.stringify({manifest_version:3,name:'QA zoom test',version:'1.0',permissions:['tabs'],background:{service_worker:'worker.js'}}));
+          fs.writeFileSync(path.join(ext,'worker.js'),'chrome.runtime.onInstalled.addListener(()=>{});');
+          const base='http://127.0.0.1:4191/',unit='/path/entry/m01-u02',suffixes=['','-l01','-l02','-l03','/practice','-a03','-a04','-a05','/assessment','/summary','/glossary'];
+          const rs=[];function check(name,ok,info){rs.push(!!ok);console.log('QA '+JSON.stringify({name,pass:!!ok,info}));}
+          let c;try{
+            c=await chromium.launchPersistentContext('',{channel:'chromium',headless:true,viewport:null,args:['--window-size=1280,900','--disable-extensions-except='+ext,'--load-extension='+ext]});
+            const worker=c.serviceWorkers()[0]||await c.waitForEvent('serviceworker',{timeout:10000});
+            const p=await c.newPage();await p.goto(base+'#'+unit);await p.locator('article').waitFor();
+            const before=await p.evaluate(()=>({dpr:devicePixelRatio,width:innerWidth}));
+            const scale=await worker.evaluate(async u=>{const t=(await chrome.tabs.query({})).find(x=>x.url===u);if(!t)throw Error('tab not identified');await chrome.tabs.setZoom(t.id,2);return chrome.tabs.getZoom(t.id)},p.url());await p.waitForTimeout(400);
+            const after=await p.evaluate(()=>({dpr:devicePixelRatio,width:innerWidth}));check('actual native zoom',scale===2&&after.dpr>=before.dpr*1.8&&after.width<before.width,{before,after,scale});
+            for(const theme of ['light','dark']){
+              if(theme==='dark')await p.getByRole('button',{name:'מצב כהה'}).click();
+              for(const s of suffixes){
+                const h='#'+unit+s;await p.evaluate(v=>location.hash=v,h);await p.locator('#pilot-nav a[aria-current="page"][href="'+h+'"]').waitFor();await p.locator('article details').evaluateAll(ds=>ds.forEach(d=>d.open=true));await p.evaluate(()=>document.fonts.ready);
+                const m=await p.evaluate(()=>{const a=document.querySelector('article'),n=document.querySelector('.pilot-next');const t=[...a.querySelectorAll('.pilot-table-wrap,.pilot-scroll')].filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>({tab:e.tabIndex,hint:getComputedStyle(e,'::before').content,role:e.getAttribute('role')}));return {scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,dpr:devicePixelRatio,cta:n?{w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height,color:getComputedStyle(n).color,bg:getComputedStyle(n).backgroundColor}:null,tables:t,checks:[...a.querySelectorAll('input')].length}});
+                check(theme+' '+(s||'start')+' 200% expanded reflow and affected UI',m.scroll<=m.client+1&&m.dpr>=before.dpr*1.8&&(!m.cta||m.cta.h>=44&&m.cta.color!==m.cta.bg)&&m.tables.every(t=>t.tab>=0&&t.role==='region'&&t.hint.includes('גלילה לרוחב'))&&(!/^-a0[345]$/.test(s)||m.checks===4),m);
+              }
+            }
+          }finally{await c?.close();fs.rmSync(ext,{recursive:true,force:true})}
+          console.log('QA_SUMMARY '+JSON.stringify({pass:rs.filter(Boolean).length,fail:rs.filter(x=>!x).length}));
+          if(rs.some(x=>!x))process.exitCode=1;
+          JS
+          node qa-design04-zoom.mjs
