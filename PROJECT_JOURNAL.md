@@ -1098,3 +1098,7 @@ Meaningful checkpoints include date, state, scope, evidence, next action and dep
 
 ## 2026-12-17 — 01 owner content-sample checkpoint
 Prior 01 scoped source-use approval left all five human sample items open. Owner explicitly approved four simplified content sample questions (goal/task/context, problem/solution, usability, observation/inference using A04); [review record](docs/research/KB-PILOT-02-final-source-review.md), commit `a529a59c9b2b112bf8e3bd7c7af4cf7776fb3bb2`. The original L03 booking confirmation example was not separately presented; five lesson and three practice visuals not inspected by owner. Actual access or accepted Hebrew fallback and explicit P01 decision remain open. No gate closure, release, or change to course content; no duplicate tests. 00/10 reconcile after remaining owner evidence.
+
+
+### 2026-12-17 — 01 owner visual review
+Owner approved 8/8 pilot 0.4 illustrations without corrections; prior 4/4 simplified content approvals retained. [KB-PILOT-02](docs/research/KB-PILOT-02-final-source-review.md), evidence commit `435a5ae38c9307f971a114b90b5e81920c1b5da6`. Professional visual suitability only; provenance documentary, final site QA separate. P01 remains in_review pending remaining owner confirmations. No release.
