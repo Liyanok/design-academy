@@ -1207,3 +1207,6 @@ User requested a shift from predominantly original written instruction with opti
 
 ## 2026-12-21 — 03 / owner approval of M01 integrated-source approach
 Owner approved the approach in [SRC-M01 §10](docs/handoffs/SRC-M01-integrated-learning-route.md#10-2026-12-21--אישור-בעלת-המוצר-לגישה). Scope: M01 first, existing objectives/CF/20h/D27; 04/05/15 review and targeted verification of Campus IL exact sections with authorized access, candidate preparation and QA. No approval of unverified sources, syllabus changes, publication, merge or release; formal 00 coordination remains. No learner/account data or course assets published.
+
+## 2026-12-21 — 03 / authorized Campus IL access checkpoint
+[SRC-M01 §11](docs/handoffs/SRC-M01-integrated-learning-route.md) records authorized access verified to R081 course outline, chapters 1–4 and a first lesson opening in the enrolled learning interface. Exact internal candidate locators now available; video content, captions and suitability not yet verified, no final assignment or comparative efficacy claim. UI/Figma Campus courses remain unreviewed. No private account information, raw content, quiz answers or intentional completion marks published/entered. Next targeted segment review and mapping delta to 04/05/15, no change to syllabus/learner materials/site/gates.
