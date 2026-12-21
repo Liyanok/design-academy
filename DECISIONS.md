@@ -373,3 +373,7 @@ Owner explicitly approved publishing the exact reviewed 0.4 pilot first and chec
 
 ## Workstream 14 — FEEDBACK-01 approved pilot survey and completion (2026-12-18)
 Owner explicitly approved all 19 FEEDBACK-01 questions unchanged and the professional end-of-unit screen following the independent pilot audit: reflection, return to learning and optional survey, no grade or lock. Approval covers isolated implementation and author checks, not deployment. Local-only draft/export, no identifiers/cloud/telemetry, existing D27 and P gates preserved. [FEEDBACK-01 exact implementation and handoff](docs/handoffs/FEEDBACK-01-pilot-survey.md#2026-12-18--owner-approval-and-exact-implementationauthor-qa-supersedes-v01-pending). Independent 10 validation and 00/09 release coordination remain.
+
+
+## Workstream 00/10 — D29 bounded instructional clarity trial (2026-12-21)
+Owner approved proceeding with the QA-R11 proposal and sample revisions. Scope: isolated M01-U02 0.5 source candidate, shared C1–C10 standard and existing LCD/DCR v0.1.2 candidate extensions, targeted eval and private novice verification; no new Skill, no activation, no general rollout, merge or deployment before independent exact review, reader evidence and subsequent approval. D27, approved objectives/criteria, prior frozen 0.4 and current live pilot remain unchanged. [Draft PR #5](https://github.com/Liyanok/design-academy/pull/5) and CLARITY-01 handoff. No raw personal feedback or learner records.
