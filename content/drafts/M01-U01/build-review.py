@@ -20,7 +20,7 @@ main = etree.Element("main")
 heading = etree.SubElement(main, "h1")
 heading.text = "M01-U01 · אבחון וכניסה להכשרה"
 p = etree.SubElement(main, "p", attrib={"class":"note"})
-p.text = "מועמד 0.1 — סקירת צוות בלבד. אין פרסום או מסירה מאושרת."
+p.text = "מועמד 0.2 — סקירת צוות בלבד. אין פרסום או מסירה מאושרת."
 nav = etree.SubElement(main, "nav", attrib={"aria-label":"תוכן היחידה"})
 ul = etree.SubElement(nav, "ul")
 labels = ["פתיחה","תפקידים ותהליך מוצר","אבחון ידע גרפי","הקמת סביבת Figma","תרגולי הליבה","מילון"]
@@ -74,5 +74,5 @@ for idx, table in enumerate(main.xpath(".//table"),1):
     wrap.append(table)
     parent.insert(where,wrap)
 main.set("id","main")
-out = '<!doctype html>\n<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Academy · M01-U01 · מועמד 0.1</title><style>'+css+skin+'</style></head><body><a class="skip" href="#main">דילוג לתוכן</a>'+html.tostring(main,encoding="unicode")+'</body></html>\n'
+out = '<!doctype html>\n<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Academy · M01-U01 · מועמד 0.2</title><style>'+css+skin+'</style></head><body><a class="skip" href="#main">דילוג לתוכן</a>'+html.tostring(main,encoding="unicode")+'</body></html>\n'
 (learner/"unit-review.html").write_text(out,encoding="utf-8")
