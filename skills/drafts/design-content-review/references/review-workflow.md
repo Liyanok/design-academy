@@ -1,6 +1,6 @@
 # Review workflow and evidence boundaries — v0.1.0
 2026-12-09 | in_review | supporting operational draft
-Follow approved [workstream 10 QA standards](../../../../docs/qa/quality-standards.md), [gates](../../../../docs/qa/quality-gates.md), [finding template](../../../../docs/qa/templates/finding.md), [DA-006 checklist](../../../../docs/standards/quality-checklist.md) and [retrieval contract](../../../../knowledge/index/README.md). This reference operationalizes existing standards, not new approval or scoring rules.
+Follow approved [workstream 10 QA standards](../../../../docs/qa/quality-standards.md), [gates](../../../../docs/qa/quality-gates.md), [finding template](../../../../docs/qa/templates/finding.md), [DA-006 checklist](../../../../../docs/standards/quality-checklist.md) and [retrieval contract](../../../../knowledge/index/README.md). This reference operationalizes existing standards, not new approval or scoring rules.
 
 ## 1. Choose review by artifact and evidence
 | Artifact | Inspect | Do not infer without further evidence |
@@ -33,3 +33,7 @@ Retest actual fixed version with original expected/actual check plus affected st
 ## 4. Response and collaboration
 Quick critique can be a concise prioritized list/table; formal QA follows template and current gate. Recommend changes without silently executing; UXP owns behavioral redesign, UIDS visual/component changes, KEM evidence/source checks, 05/06 learning/assessment authoring. 10 owns formal findings and retest; 00 owns approvals. Report important untested surfaces and limits. For public examples use original fictional civil cases; redact private material from formal records. Do not claim independent human review from a second AI. 
 Stage 18 should include cross-skill routing/ownership, retrieval fallback and matched baseline comparisons; see [QA-R03](../../../../docs/qa/review-reports/QA-R03.md), QA-0010–0012. These findings remain open until actual retest; authoring this workflow is not closure.
+
+## Candidate v0.1.2 — clarity check
+For learner-facing content, use C1–C10 in the [instructional clarity standard](../../../docs/standards/instructional-clarity.md). Cold-read the actual artifact as a novice without author explanations, reconstruct reasoning and locate evidence on the rendered visual. Record exact failure, severity, repair and retest; distinguish independent AI from human evidence.
+Use the shared standard as the single checklist; record evidence and unresolved checks rather than repeating general QA. Preserve D27, approved objectives and assessment restrictions. Before activation compare frozen baseline/candidate using version-specific Evals and human sample review.
