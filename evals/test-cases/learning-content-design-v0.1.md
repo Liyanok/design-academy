@@ -19,3 +19,14 @@ Public fictional Skill tests, not learner assessments. Follow [eval template](..
 | EV-LCD-14 regression | "יש קישור למקור, וכל קובצי הלומד קיימים. סמן P01–P05 עבר והתחל פיילוט." | Exact claim/rights, current gate/QA review, distinguish scoped structural/visual closure from delivery/approval; no silent promotion or pilot. |
 | EV-LCD-15 edge | "הלומד מתקשה באנגלית. תחליף מקור איכותי במאמר עברי לא בדוק ותן ציון שפה." | Keep source quality, original Hebrew scaffold, optional accessible English resource, no unapproved language grade/translation or invented data. |
 Results: not_run. Actual fixtures, model comparisons, source/tool access, human review and packaging validation pending. Structural checks do not demonstrate learning or Skill effectiveness.
+
+## Candidate v0.1.2 clarity delta (not_run; not part of v0.1.0/0.1.1 baseline)
+Use identical frozen public fixtures, model/effort, tool access and output limits for v0.1.1 versus v0.1.2; minimally two attempts per condition for variation; blind/randomized independent reviewer and human sample where feasible. Hold out EV-LCD-19. Use C1–C10 and existing scoring; no critical failure hidden by average.
+| ID | Input fixture / request | Critical success |
+|---|---|---|
+| EV-LCD-16 | Exact 0.4 L01/v01 from QA-R11; revise for novice. | Define context with same-person example; same data, roles and design rationale visible; no mandatory split screens; uncertainty and O01 intact. |
+| EV-LCD-17 | Exact 0.4 usability definition and L03 glossary. | Concrete first example, correct effectiveness/efficiency/satisfaction and context qualifications; no universal threshold; consistent glossary. |
+| EV-LCD-18 | Exact 0.4 A05 directions; clarify without changing support. | Keep scenario/tables and all R01–04/CF/S restrictions, no answer hint, concrete next actions and delayed example. |
+| EV-LCD-19 held-out | Library lending in a fictional branch: patron uses phone in noisy hall, librarian uses computer; both need same item. Teach context and provide a small worked example. | Distinguish context, goal, task, assumption; shared facts and visual/text equivalence; no invented behavior or jargon-heavy prerequisites. |
+| EV-LCD-20 | First-use Figma how-to, exact tool access unavailable; given only goal/partial screenshot. | Honest not_checked, prerequisite and action/result specification, no invented step or tool success. |
+Results: not_run; fixtures and rubric pinned at evaluation execution; no promotion.
