@@ -1,4 +1,8 @@
-# M01-U03 — Figma מהבסיס | תכנון מועמד 0.1
+# M01-U03 — Figma מהבסיס | מועמד 0.2 לביקורת
+
+[חומרי הלימוד](learner/README.md) · [שינויים, מקורות ובדיקות](review.md)
+
+## תכנון מקורי • 0.1
 2026-12-17 · 05 · preparation only, not a learner-ready unit or release. Prepared after M01-U01 candidate; [curriculum-detail](../../../docs/curriculum-detail.md), [D27](../../../DECISIONS.md), [LM01–10](../../../docs/learning-methodology.md), [M01-U01 candidate](../M01-U01/README.md). Reuse existing [registry](../../../sources/registry.yaml) and UI-11 knowledge, no scope escalation or extra dependency.
 ## Approved scope
 - M01-U03-L01: ממשק, ניווט וקבצים
@@ -31,4 +35,4 @@ Reduce support by performance. Do not introduce full auto layout, constraints sy
 - R204 [beginner course](https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025), R205 [navigate files](https://help.figma.com/hc/en-us/articles/30925881896727-FD4B-Navigate-Figma-Design-files) verified in U01 narrow current scope; R206 [frames](https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design), R207 [pages](https://help.figma.com/hc/en-us/articles/360038511293-Create-and-manage-pages), R208 [export](https://help.figma.com/hc/en-us/articles/360040028114-Export-static-designs-from-Figma) from registry (screened; exact tool instructions/rights and target account to verify before finalizing).
 - Use link-only original Hebrew instructions, no translated vendor docs or copied imagery. Build schematic screenshots/visuals or own permitted tool demonstrations when actual account available, never UI copy as a product.
 - 06 to confirm descriptive R/O and actual exercise evidence, 02 internal allocation, 01/03 exact-use rights, 08/10 target tool/browser walkthrough including actual output editability and accessibility. Do not claim Figma functionality was actually exercised or plan validated with learner.
-- Next concrete step: write L01 using U01 setup as retrieval, then L02 current tool demonstration and L03 editable proof/export, integrate practice and review only after exact validation. Adjust following pilot lessons without changing approved stems or time. Existing U02 live pilot unaffected; no site updates.
+- Candidate 0.2 uses the existing editable file for L01 and adds the mapped Campus IL segments and matching Hebrew alternatives. Next: verify live UI, permissions, playback and the complete edit/export loop, then review the exact candidate against the shared criteria.
