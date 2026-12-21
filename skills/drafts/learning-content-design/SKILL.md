@@ -2,7 +2,7 @@
 name: learning-content-design
 description: "Create and revise accessible Hebrew-first UX/UI and product-design learning materials for beginners. Use for concept explanations, how-to lessons, analysis lessons, case studies, original examples and visual demonstrations, glossaries, formative checks and learner-ready content. Align with approved curriculum, objectives, evidence and assessment support; coordinate source review, assessment and independent QA with their owners."
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -47,3 +47,6 @@ Use [content-review](../../../templates/learning/content-review.md), [DA-006 che
 - A mockup can illustrate an expected state; it cannot prove actual backend or user behavior.
 - If teaching Auto Layout for the first time, show a bounded worked example and verify actual resizing; do not assume graphic experience proves Figma proficiency.
 - For M01-U02 preserve current CF3/S4, no Figma prerequisite, O01–04 and 300 minutes; do not add a hidden exam or disclose live assessment answers.
+
+## Instructional clarity — candidate delta
+For novice materials, apply C1–C10 in the [instructional clarity standard](../../../docs/standards/instructional-clarity.md). Plan each core example with concrete facts, a reason, a boundary and a visual brief: what stays fixed, what changes, what the reader should notice, and equivalent text. Author checks are not independent human evidence.
