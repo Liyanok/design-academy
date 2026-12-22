@@ -39,6 +39,14 @@ jobs:
               esac
             done
             echo 'd28=true' >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event.before }}" == "00881e87fc89976b27d671a0e4ef47e303aa310a" ]]; then
+            git diff --name-only "${{ github.event.before }}" HEAD | while read -r path; do
+              case "$path" in
+                release/m01/stage.py|release/m01/README.md|.github/workflows/site-foundation.yml) ;;
+                *) echo "Unexpected M01 main promotion path: $path"; exit 1 ;;
+              esac
+            done
+            echo 'd28=true' >> "$GITHUB_OUTPUT"
           else
             echo 'd28=false' >> "$GITHUB_OUTPUT"
           fi
@@ -75,7 +83,7 @@ jobs:
       - name: Cold-cache mobile performance and size budget
         if: ${{ !cancelled() && steps.install_browsers.conclusion == 'success' }}
         run: node scripts/performance-check.mjs
-      - name: Verify and stage exact pilot and M01 without touching preview
+      - name: Verify preview when scoped and stage pilot, M01 and main learner entry
         shell: bash
         run: |
           if [[ "${{ steps.scope.outputs.d28 }}" == "true" ]]; then

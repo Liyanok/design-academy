@@ -1,4 +1,4 @@
-# Scoped M01 learner release; never change root or pilot.
+# Scoped M01 learner release; promote exact approved learner module to root; preserve old links.
 import hashlib,json,pathlib,shutil
 directory=pathlib.Path(__file__).resolve().parent
 dist=directory.parent.parent/'site'/'dist'
@@ -20,3 +20,38 @@ assert not target.exists(), 'M01 path collision'
 shutil.copytree(directory/'files',target)
 verify(target,m['files'])
 print('M01_LEARNER_EXACT_26')
+
+# Main entry is now the learner module, not the synthetic development preview.
+# Keep the separately staged pilot and original M01 URL byte-for-byte.
+for path in dist.iterdir():
+    if path.name in {'pilot-0.4', 'm01'}:
+        continue
+    if path.is_dir():
+        shutil.rmtree(path)
+    else:
+        path.unlink()
+for path in (directory/'files').iterdir():
+    dest=dist/path.name
+    assert not dest.exists(), f'Root path collision: {dest}'
+    if path.is_dir():
+        shutil.copytree(path,dest)
+    else:
+        shutil.copy2(path,dest)
+# Change the browser title only; do not modify JS, progress namespace or content.
+index=dist/'index.html'
+old=index.read_bytes()
+old_title='Design Academy — סביבת פיתוח'.encode()
+new_title='Design Academy — מסלול הלמידה'.encode()
+assert old.count(old_title)==1
+index.write_bytes(old.replace(old_title,new_title))
+root_files={p.relative_to(dist).as_posix() for p in dist.rglob('*') if p.is_file() and p.relative_to(dist).parts[0] not in {'pilot-0.4','m01'}}
+assert root_files=={v['path'] for v in m['files']}
+for v in m['files']:
+    p=dist/v['path']
+    if v['path']=='index.html':
+        assert p.read_bytes()==old.replace(old_title,new_title)
+        assert sha(target/'index.html')==v['sha256']
+    else:
+        assert p.stat().st_size==v['bytes'] and sha(p)==v['sha256'],v['path']
+verify(target,m['files'])
+print('M01_MAIN_EXACT_25_PLUS_TITLE')
