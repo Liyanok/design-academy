@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Academy · M01-U04 · מועמד 0.1</title><style>:root{color-scheme:light;--ink:#172b3d;--sub:#40536b;--line:#bbc9d5;--blue:#1759a4;--paper:#fff;--bg:#f3f6fa;--teal:#176a60;--warn:#8b471a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);font:17px/1.75 Arial,"Noto Sans Hebrew",sans-serif;color:var(--ink)}main{max-width:1000px;margin:auto;background:#fff;padding:clamp(16px,4vw,48px)}h1,h2,h3,h4{line-height:1.35}h1{font-size:2rem}h2{margin-top:2.2em;border-bottom:1px solid var(--line);padding-bottom:.4em}h3{margin-top:1.7em}a{color:#124b91;text-decoration:underline}a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}p,li{max-width:80ch}table{border-collapse:collapse;width:100%;font-size:.94em;margin:1em 0}th,td{padding:.65em;border:1px solid var(--line);vertical-align:top;text-align:start}th{background:#e9f0f7}.table-wrap{overflow-x:auto}figure{margin:1.5em 0;padding:clamp(12px,2vw,24px);border:1px solid var(--line);border-radius:14px;background:#f7f9fc}figcaption{font-size:.94em;margin-top:1em;color:var(--sub)}.visual{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));align-items:start}.panel{min-width:0;background:white;border:1px solid var(--line);border-radius:10px;padding:16px}.panel h4{margin:0 0 12px;font-size:1rem}.kicker{font-size:.82em;font-weight:bold;color:var(--sub);margin:0 0 6px}.mock{border:1px solid #9baebf;border-radius:10px;overflow:hidden;background:#fff;min-width:0}.bar{background:#e8eef5;padding:9px 12px;font-size:.86em;font-weight:bold}.screen{padding:14px;font-size:.9em}.screen p{margin:.4em 0}.screen h4{font-size:1em;margin:.2em 0 .8em}.field{border:1px solid #a9b9c8;border-radius:5px;padding:8px 10px;margin:7px 0;background:#fff}.selected{border:2px solid #1759a4;background:#e8f0fc}.btn{display:block;text-align:center;background:#1759a4;color:#fff;padding:9px;border-radius:6px;font-weight:bold;margin-top:12px}.status{border:1px solid #779b95;background:#edf7f4;padding:10px;border-radius:6px;font-weight:bold}.issue{border-color:#c29778;background:#fff4e9;color:#68320b}.poster{background:#f6f1df;color:#233e36;padding:24px 12px;text-align:center;border:1px solid #b8bd9a;min-height:210px;display:grid;align-content:center;gap:8px}.poster strong{font-size:1.3em}.number{display:inline-block;background:#e3ecf7;border:1px solid #8aa4be;color:#173b5b;padding:1px 9px;border-radius:20px;font-weight:bold}.big{font-size:1.3em;font-weight:bold}.rowline{display:flex;justify-content:space-between;gap:8px;align-items:center}.note{background:#eef3f8;border-inline-start:4px solid #315b85;padding:10px 14px}.draft{font-size:.87em;background:#fff5e8;padding:10px 14px;border:1px solid #bc9165;border-radius:8px}.branch{margin:10px 0;color:var(--sub);font-weight:bold}.small{font-size:.88em;color:var(--sub)}.chapter{break-before:page}.skip{position:absolute;inset-inline-start:8px;top:-100px;background:white;padding:8px}.skip:focus{top:8px}nav ul{padding-inline-start:1.4em}bdi{white-space:nowrap}@media(max-width:580px){body{font-size:16px}th,td{padding:.45em}figure{padding:12px}}@media print{body{background:white}main{max-width:none;padding:0}figure,.panel{break-inside:avoid}a{color:inherit}.skip{display:none}}.events{border:1px solid #a9b9c8;padding:16px;background:white;border-radius:8px}.events .event-title{font-weight:bold;color:#172b3d}.events .event-time{color:#40536b}.group-bad .event-time{margin-block:28px 2px}.group-good .event-time{margin-block:2px 28px}.stage{position:relative;background:#e3e8ef;padding:20px;min-height:180px;display:grid;align-items:center}.dialog{background:white;padding:16px;border:2px solid #315b85;border-radius:8px;max-width:320px;margin:auto}.dim{color:#40536b}.target-box{height:135px;border:1px solid #a9b9c8;position:relative}.target{position:absolute;border:2px solid #1759a4;background:#e8f0fc;color:#173b5b;border-radius:5px;padding:6px}.target.small-target{inset-inline-end:8px;bottom:8px;padding:1px;font-size:.75em}.target.big-target{inset-inline-start:35px;top:10px;padding:12px}.origin{position:absolute;inset-inline-start:8px;top:8px}.weak-space{margin-block:25px 1px}.clear-space{margin-block:2px 25px}
+main>section{margin-block:2rem;padding-block-start:1.25rem;border-block-start:1px solid #becbd9}
+main>section>h2{margin-block-start:0}
+h3{margin-block:1.5rem .6rem}p,ul,ol{margin-block:.75em}ul,ol{padding-inline-start:1.6rem}
+nav ul{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0}
+table{border-collapse:collapse;width:100%;font-size:.96rem}th,td{padding:.65rem;text-align:start;vertical-align:top;border:1px solid #bdcad8;overflow-wrap:anywhere}th{background:#edf3fc}
+.table-region{overflow:auto;max-width:100%;margin-block:1rem}details{border:1px solid #9eb1c7;border-radius:8px;background:white;padding:12px 16px;margin-block:1rem}summary{cursor:pointer;font-weight:650}summary:focus-visible,.table-region:focus-visible{outline:3px solid #174f92;outline-offset:3px}
+.skip{position:absolute;inset-inline-start:1rem;top:-80px;background:white;padding:10px;z-index:3}.skip:focus{top:1rem}section:target,figure:target{scroll-margin-block-start:1rem}
+</style></head><body><a class="skip" href="#main">דילוג לתוכן</a><main id="main"><h1>M01-U04 · תפיסה ושימושיות</h1><p class="note">מועמד 0.1 — סקירת צוות בלבד. אין פרסום או מסירה מאושרת.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">גשטאלט ותפיסה</a></li><li><a href="#l02">מודלים מנטליים וסימנים לפעולה</a></li><li><a href="#l03">משוב, עקביות והיוריסטיקות</a></li><li><a href="#practice">תרגולי הליבה</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-תפיסה-ושימושיות">תפיסה ושימושיות</h2>
+<blockquote>
+<p>מועמד 0.1 · לסקירת הצוות בלבד.</p>
+</blockquote>
+<p>ביחידה M01-U02 בחנת מה האדם מנסה להשיג ומה בממשק עשוי להקשות עליו.
+עכשיו נלמד מדוע פרטים חזותיים, רמזים ותגובות של המערכת יכולים להשפיע על
+הדרך שבה הוא מבין ופועל.</p>
+<p>בסיום תוכל לזהות שלושה קשיים שונים בממשק נתון, להסביר את ההשפעה
+האפשרית של כל אחד על משימת המשתמש ולהציע שינוי שאפשר לבדוק.</p>
+<ul>
+<li><a href="#l01">גשטאלט ותפיסה</a> — כיצד אנו מזהים קבוצות
+של מידע.</li>
+<li><a href="#l02">מודלים מנטליים וסימנים לפעולה</a> — כיצד
+נוצרות ציפיות לפני פעולה.</li>
+<li><a href="#l03">משוב, עקביות והיוריסטיקות</a> — כיצד הממשק
+עוזר לפעול, להבין תוצאה ולהתאושש מטעות.</li>
+</ul>
+<p>כדאי לקרוא את השיעורים לפי הסדר, לבצע את הניסיונות הקטנים לאורך הדרך
+ולסיים ב<a href="#practice">ביקורת מסך</a>. אפשר לקרוא הסבר בעברית
+במקום כל מקור חיצוני; לא צריך לבצע את שני הנתיבים. אין צורך ב-Figma,
+בהגשה או בציון. הדוגמאות דמיוניות והמסכים אינם פעילים.</p>
+<p><a href="#glossary">מילון מושגים</a></p>
+</section><section id="l01"><h2 id="l01-גשטאלט-ותפיסה">גשטאלט ותפיסה</h2>
+<h3 id="l01-למה-זה-חשוב">למה זה חשוב?</h3>
+<p>בספרייה דמיונית אדם רוצה לברר באיזה יום מתקיימת שעת סיפור והיכן. כל
+המידע נמצא במסך, אך המרווחים בין הכותרות לפרטים יכולים לגרום לו לשייך את
+השעה לאירוע הלא נכון. ידע גרפי על קומפוזיציה הופך כאן לכלי לסיוע
+במשימה.</p>
+<h3 id="l01-לראות-קבוצה">לראות קבוצה</h3>
+<p><a href="#v01">המחשה 1 — אותו מידע, מרווחים
+אחרים</a></p>
+<figure id="v01"><h3>קירבה בין כותרת לפרטים</h3><div class="visual" aria-hidden="true"><div class="panel"><h4>א׳ · המרווח מקשה על שיוך</h4><div class="events group-bad"><div class="event-title">שעת סיפור</div><div class="event-time">יום א׳ · 16:00 · חדר שקד</div><div class="event-title">סדנת בובות</div><div class="event-time">יום ב׳ · 17:00 · חדר אלון</div></div></div><div class="panel"><h4>ב׳ · מרווח בין האירועים</h4><div class="events group-good"><div class="event-title">שעת סיפור</div><div class="event-time">יום א׳ · 16:00 · חדר שקד</div><div class="event-title">סדנת בובות</div><div class="event-time">יום ב׳ · 17:00 · חדר אלון</div></div></div></div><figcaption>בשתי הגרסאות: שעת סיפור ביום א׳ 16:00 חדר שקד; סדנת בובות ביום ב׳ 17:00 חדר אלון. בא׳ מרווח גדול בין הכותרת לפרטים ומרווח קטן בין הפרטים לכותרת הבאה. בב׳ המרווח קטן בתוך הקבוצה וגדול בין קבוצות. רק המרווח השתנה. ייתכן שב׳ תקל על שיוך המידע; לא נבדק.</figcaption></figure><p>בגרסה א׳ יום ושעה קרובים לכותרת האירוע הבא; בגרסה ב׳ כל זוג פרטים
+צמוד לכותרת שלו. הטקסט, הסדר והעיצוב הכללי זהים. רק הריווח השתנה. ייתכן
+שיהיה קל יותר לשייך פרטים בגרסה ב׳. כדי לדעת אם כך קורה בפועל צריך לבדוק
+עם אנשים.</p>
+<p>בחר דרך אחת ללמוד מדוע: - <strong>מאמר באנגלית:</strong> <a href="https://www.nngroup.com/articles/principles-visual-design/">5
+Principles of Visual Design in UX</a> — קרא רק סעיף 5, Gestalt
+Principles, כולל ההמחשות. עצור לפני Why Visual-Design Principles are
+Important. חפש איך פרטים נהפכים לקבוצה. חזור ל״דמות ורקע״. -
+<strong>במקום המאמר:</strong> קרא את ההסבר בעברית.</p>
+<details>
+<summary>
+הסבר חלופי בעברית: קירבה ודמיון
+</summary>
+<p>עקרונות גשטאלט (Gestalt Principles) מתארים כיצד תפיסה מארגנת פרטים
+לכדי מערך בעל משמעות. <strong>קירבה (Proximity):</strong> פריטים קרובים
+נוטים להיתפס כשייכים יחד. למשל, כותרת ושעה שנמצאות ליד זו את זו.
+<strong>דמיון (Similarity):</strong> פריטים בעלי מאפיין חזותי משותף,
+כגון צורת תווית, נוטים להיתפס כקבוצה. אם שתי קבוצות שונות נראות זהות,
+הדמיון עלול גם להטעות. בקיבוץ ברור חשוב שמרווחים, תוויות וסגנון יתמכו
+באותה משמעות. אין ערך ריווח או צבע יחיד שעובד בכל מצב.</p>
+</details>
+<h3 id="l01-גם-דמיון-יוצר-קשר">גם דמיון יוצר קשר</h3>
+<p>נניח ששמות שני האירועים מודגשים באותו משקל, והזמנים מוצגים בסגנון
+אחר. הדמיון (Similarity) בין הכותרות עוזר לזהות שהן מאותו סוג מידע;
+הקירבה (Proximity) עוזרת לשייך כל שעה לכותרת שלה. אם הדמיון והריווח
+סותרים זה את זה, נרצה לבדוק מה האדם מבין.</p>
+<h3 id="l01-דמות-ורקע">דמות ורקע</h3>
+<p>הפרט שאנו ממקדים בו את תשומת הלב עשוי להיתפס כדמות (Figure) על פני
+רקע (Ground). חלונית שמופיעה מעל המסך, למשל, עשויה להבליט פעולה מסוימת.
+אבל הדגשה חזותית לבדה לא מבטיחה שהפעולה מובנת או נגישה.</p>
+<p><a href="#v02">המחשה 2 — חלונית מעל רקע</a></p>
+<figure id="v02"><h3>דמות ורקע</h3><div class="visual" aria-hidden="true"><div class="panel"><h4>רשימת אירועים</h4><div class="events">שעת סיפור<br>סדנת בובות<br>מפגש יצירה</div></div><div class="panel"><h4>חלונית מעל הרשימה</h4><div class="stage"><div class="dim" style="position:absolute;inset:12px">שעת סיפור<br>סדנת בובות<br>מפגש יצירה</div><div class="dialog" style="position:relative"><strong>פרטי האירוע</strong><p>יום א׳ · חדר שקד</p><div class="btn">סגירה</div></div></div></div></div><figcaption>בגרסה השנייה, רקע אפור וחלונית בהירה עם מסגרת מבליטים את פרטי האירוע. זו המחשה תפיסתית, לא בדיקה של מיקוד, מקלדת או נגישות.</figcaption></figure><p><strong>נסו:</strong> ברשימת שני אירועים, שרטטו שתי גרסאות עם אותו
+טקסט וצבע. שנו רק את המרווח שבין הכותרת לפרטים. שאלו איזו קבוצה קל לזהות
+ולמה. אם אינכם רואים את ההמחשה, השתמשו בתיאור ובדקו את היחסים המילוליים;
+אין בכך בדיקה של העיצוב החזותי בפועל.</p>
+<p>לאחר הניסיון, בדקו: האם כל פריט משויך לאירוע הנכון? האם שיניתם רק
+משתנה אחד? האם ניסחתם השפעה אפשרית ולא תוצאה מוכחת?</p>
+<p><strong>מה לקחת:</strong> קרבה ודמיון יכולים לכוון את הדרך שבה מידע
+מתארגן בתפיסה. הם עוזרים לעצב לפי משימה ולא רק לפי טעם. בשיעור הבא נראה
+כיצד אנשים גם מצפים שפרטים בממשק יפעלו בדרך מסוימת.</p>
+<p><a href="#l02">השיעור הבא</a></p>
+</section><section id="l02"><h2 id="l02-מודלים-מנטליים-וסימנים-לפעולה">מודלים מנטליים וסימנים
+לפעולה</h2>
+<h3 id="l02-מה-המשתמש-חושב-שיקרה">מה המשתמש חושב שיקרה?</h3>
+<p>נניח שאדם בחר אירוע בספרייה. הוא רוצה לראות את הפרטים לפני הרשמה. הוא
+רואה כרטיס עם שם האירוע. באחת הגרסאות יש קישור ״לפרטי האירוע״; באחרת אין
+שום רמז שאפשר לפתוח את הכרטיס.</p>
+<p><a href="#v03">המחשה 3 — אותו כרטיס, רמז
+אחר</a></p>
+<figure id="v03"><h3>סימן לפעולה</h3><div class="visual" aria-hidden="true"><div class="panel"><h4>אין רמז ברור</h4><div class="events"><strong>שעת סיפור</strong><p>יום א׳ · 16:00</p></div></div><div class="panel"><h4>רמז מפורש</h4><div class="events"><strong>שעת סיפור</strong><p>יום א׳ · 16:00</p><p style="color:#124b91;text-decoration:underline">לפרטי האירוע</p></div></div></div><figcaption>אותו שם ואותה שעה. בגרסה השנייה נוסף כיתוב המדגיש מעבר לפרטים. ייתכן שיקל לזהות אפשרות פעולה. שני המסכים סטטיים, והתנהגות אינה נבדקת כאן.</figcaption></figure><p>כשהאדם רואה את הקישור, ייתכן שיצפה להגיע לפרטים. הכרטיס האחר עשוי
+להיראות כמו טקסט קבוע. לא בדקנו אם אדם מסוים אכן הבין כך.</p>
+<h3 id="l02-ציפייה-מול-רמז">ציפייה מול רמז</h3>
+<p><strong>מודל מנטלי (Mental Model)</strong> הוא ההבנה או האמונה שאדם
+בנה לגבי אופן הפעולה של דבר. היא נשענת על ניסיון קודם, ולעיתים אינה
+מתאימה לאופן הפעולה בפועל. למשל, אדם עשוי לצפות שכפתור ״חזרה״ יחזיר אותו
+למסך הקודם בלי למחוק בחירה, כי כך פעלו מערכות אחרות שבהן השתמש.</p>
+<p><strong>סימן לפעולה (Signifier)</strong> הוא רמז שאפשר להבחין בו,
+למשל כיתוב ״לפרטי האירוע״, שמצביע על פעולה אפשרית. אפשרות הפעולה עצמה
+(Affordance) והרמז לכך אינם אותו דבר: רכיב יכול להיות לחיץ בלי שהאדם
+יבין זאת, ורכיב עשוי להיראות לחיץ בלי לפעול.</p>
+<p>המודל המנטלי נמצא אצל האדם; הרמז נמצא בממשק. כשנוצר פער בין ציפייה
+לתגובה בפועל, נרצה להבין אם ההסבר, הרמז או ההתנהגות דורשים שינוי. לא כל
+המשתמשים מצפים לאותו דבר.</p>
+<p>אם תרצה לעיין ברעיון באנגלית במקום לחזור על ההסבר: <a href="https://www.nngroup.com/articles/mental-models/">Mental Models</a>
+— What Are Mental Models?, A Mental Model Is Based on Belief, Not Facts
+ודוגמת Back Button בלבד. השאלה היא מה המשתמש מצפה שיקרה; חזור לתרגול.
+אין צורך לקרוא את כל המאמר.</p>
+<h3 id="l02-ניסיון-קצר">ניסיון קצר</h3>
+<p>במסך דמיוני, פעולה בשם ״חזרה״ מוחקת בחירת אירוע שלא אושרה. נסה
+להסביר: למה עשוי לצפות האדם? מה קורה לפי התרחיש? איזה רמז או שינוי
+התנהגות היית בודק?</p>
+<details>
+<summary>
+כיוון להשוואה אחרי ניסיון
+</summary>
+<p>אדם עשוי לצפות לחזור למסך קודם בלי לאבד מידע. אפשר לבחון שימור הבחירה
+או להבהיר לפני יציאה שהיא תימחק. ההחלטה תלויה בצרכים ובמידע שאפשר לשמור.
+לא ידוע אם משתמשים מצפים לשימור או אם מחיקה היא הכרחית; כדאי לברר.</p>
+</details>
+<p><strong>מה לקחת:</strong> לפני לחיצה הממשק יוצר ציפייה. בשיעור הבא
+נלמד מה עליו לספר אחרי הלחיצה ומה עוזר לזהות ולתקן שגיאות.</p>
+<p><a href="#l03">השיעור הבא</a></p>
+</section><section id="l03"><h2 id="l03-משוב-עקביות-והיוריסטיקות">משוב, עקביות והיוריסטיקות</h2>
+<h3 id="l03-אחרי-שאדם-פועל">אחרי שאדם פועל</h3>
+<p>אדם שולח בקשה להירשם למפגש בספרייה. אם המסך אינו משתנה, קשה לדעת אם
+הבקשה בתהליך, נשלחה או נכשלה. כבר ראינו ביחידה הקודמת שממשק יכול להשתנות
+אחרי פעולה; עכשיו נלמד איך לבקר שינוי כזה.</p>
+<p>בחר דרך אחת: - <strong>סרטון בעברית:</strong> <a href="https://www.youtube.com/watch?v=S0UzCUi1VC0">עקרונות מפתח לעיצוב
+ממשק מוצלח — קמפוס IL</a>. צפה בסרטון הזה בלבד, מתחילתו עד סופו. חפש
+כיצד עקביות ומשוב עוזרים להבין מה לעשות ומה קרה. חזור ל״מחברים לביקורת״.
+אין צורך לענות על בחני הקורס. - <strong>במקום הסרטון:</strong> קרא את
+ההסבר הבא.</p>
+<details>
+<summary>
+הסבר חלופי בעברית: ממשק שמסביר מה קורה
+</summary>
+<p>כאשר אדם שולח בקשה, המערכת יכולה להציג שהבקשה נבדקת. אחרי הצלחה
+מאומתת אפשר להציג אישור ברור עם הפרטים; אם יש בעיה, להסביר מה ניתן
+לעשות. זהו <strong>משוב (Feedback)</strong>: תגובה שנותנת מידע על הפעולה
+או מצב המערכת. <strong>עקביות (Consistency)</strong> פירושה שדפוס בעל
+אותה משמעות מתנהג ומוצג באופן דומה במקומות שבהם אותה משמעות נדרשת.
+לדוגמה, ״שלח בקשה״ לא אמור לאשר פעולה אחת ולמחוק בחירה אחרת בלי הסבר.
+פשטות, נגישות ושיפור בעקבות בדיקות יכולים לסייע לאנשים שונים לבצע
+משימות. אין תמונת מסך אחת שמוכיחה שמוצר נגיש או שימושי.</p>
+</details>
+<h3 id="l03-מחברים-לביקורת">מחברים לביקורת</h3>
+<p>היוריסטיקות (Heuristics) הן כללי אצבע שעוזרים לזהות קשיים אפשריים
+ולחשוב על שיפור. הן אינן בדיקת משתמשים או תקן. נתרכז בכמה שמתחברות
+למשימה: משוב הוא מידע על הפעולה או מצב המערכת; עקביות מסייעת לאדם להבין
+שמשמעות ותגובה מוכרות נשמרות במקומות רלוונטיים. לדוגמה, אם ״שליחה״ משמעה
+בקשה ולא אישור מיידי במסך אחד, כדאי להבחין באותה צורה גם במסך אחר שבו זה
+המצב.</p>
+<div class="table-region" role="region" aria-label="טבלת מידע 1" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>רגע</th>
+<th>שאלה מנחה</th>
+<th>דוגמה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>לפני שליחה</td>
+<td>אפשר לזהות את הבחירה בלי לזכור פרטים ממסך קודם?</td>
+<td>הצגת שם האירוע והמועד לפני אישור (Recognition rather than
+recall).</td>
+</tr>
+<tr class="even">
+<td>לפני שליחה</td>
+<td>אפשר למנוע טעות צפויה?</td>
+<td>אם נבחר מועד שכבר אינו זמין, להסביר ולהציע בחירה מחדש (Error
+prevention).</td>
+</tr>
+<tr class="odd">
+<td>אחרי שליחה</td>
+<td>האם ברור מה מצב הפעולה?</td>
+<td>״הבקשה נבדקת״ מול ״ההרשמה אושרה״ רק אם אושרה.</td>
+</tr>
+<tr class="even">
+<td>אם נכשל</td>
+<td>האם אפשר להבין מה קרה ולהתאושש?</td>
+<td>״אין מקומות במועד הזה. בחר מועד אחר״ במקום קוד שגיאה בלבד.</td>
+</tr>
+</tbody>
+</table>
+</div><p><a href="#v04">המחשה 4 — משוב מעורפל לעומת מצב
+מפורש</a></p>
+<figure id="v04"><h3>משוב לאחר כשל</h3><div class="visual" aria-hidden="true"><div class="panel"><h4>הודעה שאינה מסבירה</h4><div class="mock"><div class="bar">הרשמה</div><div class="screen"><div class="status issue">שגיאה</div></div></div></div><div class="panel"><h4>הודעה המסבירה איך להמשיך</h4><div class="mock"><div class="bar">הרשמה</div><div class="screen"><div class="status issue">אין מקום במועד הזה</div><div class="btn">בחר מועד אחר</div></div></div></div></div><figcaption>באותו מצב כשל דמיוני: בא׳ כתוב שגיאה. בב׳ מצוין שאין מקום ומוצעת דרך להמשיך. אין ראיה שהשינוי עוזר בפועל.</figcaption></figure><p>שני מסכים מציגים הודעות שונות לאותה תוצאה בתרחיש. הודעה מדויקת יכולה
+להסביר מה לא קרה ומה אפשר לעשות, אבל לא נצפה משתמש בפועל. עקביות, מניעה,
+זיהוי ותיקון אינם תירוצים להוסיף עוד רכיבים ללא צורך.</p>
+<h3 id="l03-גודל-יעד-ומרחק-מספר-בחירות-והקשר">גודל יעד ומרחק, מספר בחירות
+והקשר</h3>
+<p>שני רעיונות נוספים מתחום האינטראקציה מסייעים לשאול שאלות, לא לקבוע
+מידות קבועות:</p>
+<ul>
+<li>חוק פיטס (Fitts’s Law): כשהאדם מצביע על יעד באמצעות אמצעי קלט מתאים,
+גודל היעד ומרחק התנועה אליו משפיעים על קושי הפגיעה בו. למשל, כפתור קטן
+ורחוק מאזור הפעולה הקודם עשוי לדרוש יותר דיוק. תלוי במכשיר, במשתמש
+ובמשימה; זה אינו סף נגישות.</li>
+<li>חוק היק (Hick’s Law): במשימות בחירה מסוימות, זמן הבחירה מושפע מהיקף
+האפשרויות וממידת הוודאות לגביהן. למשל, רשימת סוגי מפגשים ללא סדר או הסבר
+עשויה להכביד יותר מרשימה מאורגנת. לא נובע מכך שתמיד צריך להסתיר
+אפשרויות; לפעמים אפשרויות רבות וארגון טוב חיוניים.</li>
+</ul>
+<p><a href="#v05">המחשה 5 — מטרה קטנה ורחוקה;
+אפשרויות מאורגנות</a></p>
+<figure id="v05"><h3>מטרות בחירה ולחיצה</h3><div class="visual" aria-hidden="true"><div class="panel"><h4>מרחק וגודל יעד</h4><div class="target-box"><span class="origin">נקודת התחלה</span><span class="target small-target">אישור א׳</span><span class="target big-target">אישור ב׳</span></div></div><div class="panel"><h4>אפשרויות מאורגנות</h4><div class="events"><strong>ילדים</strong><p>סיפור · יצירה</p><strong>מבוגרים</strong><p>בישול · אפייה</p></div></div></div><figcaption>מצד אחד שני יעדי לחיצה דמיוניים שונים בגודל ובמרחק מנקודת ההתחלה; יעד ב׳ גדול וקרוב יותר. אי אפשר לבודד איזה גורם משפיע בלי לשנות אחד בכל פעם. מצד שני ארבע אפשרויות, מאורגנות לפי סוג קהל. לא נובע מכך שיש להפחית אפשרויות או לקבוע כלל גודל מוחלט.</figcaption></figure><p><strong>בדוק את עצמך:</strong> רשום שינוי אחד שיכול להקל על בחירת סוג
+אירוע בלי להסתיר אפשרויות נחוצות, ושינוי אחד שיכול לעזור להגיע לפעולת
+אישור. הסבר למה עשוי לעזור ומה היית בודק במכשיר המתאים.</p>
+<p><strong>מה לקחת:</strong> השתמש בעקרונות כדי לזהות נקודה לבדיקה,
+לקשור אותה למשימה ולהציע שיפור; לא כדי להוכיח שמוצר נכשל. כעת תיישם את
+ההבחנות ב<a href="#practice">ביקורת מסך חדש</a>.</p>
+</section><section id="practice"><h2 id="practice-ביקורת-מסך-תרגול-ליבה">ביקורת מסך — תרגול ליבה</h2>
+<p><strong>תרחיש דמיוני:</strong> אדם מחפש סדנת בישול ביום ג׳ אחרי 17:00
+במרכז שכונתי. הוא משתמש בטלפון; הוא רוצה לראות את הפרטים לפני שיבצע
+הרשמה ולהבין אם היא הושלמה.</p>
+<p><a href="#v06">מסך ומצב אחרי פעולה — כולל תיאור
+טקסטואלי שקול</a></p>
+<figure id="v06"><h3>מסך לתרגול — סדנאות</h3><div class="visual" aria-hidden="true"><div class="panel"><h4>רשימה</h4><div class="mock"><div class="bar">סדנאות</div><div class="screen"><strong>סדנת בישול　→</strong><div class="weak-space">יום ג׳ · 18:00</div><strong>סדנת אפייה　→</strong><div class="clear-space">יום ג׳ · 16:00</div></div></div></div><div class="panel"><h4>פרטים והתגובה שניתנה</h4><div class="mock"><div class="bar">פרטים</div><div class="screen"><div class="btn">המשך</div><p>לאחר לחיצה:</p><div class="status">בוצע</div></div></div></div></div><figcaption><p>בתרחיש הזה לחיצה על החץ פותחת פרטים. לאחר לחיצה על ״המשך״ מוצג ״בוצע״ בלבד. לא ידוע אם ההרשמה נשמרה או אם נשלח אישור נוסף.</p><details><summary>תיאור טקסטואלי שקול</summary><p>המסך מציג כותרת ״סדנאות״. ברשימה: סדנת בישול, יום ג׳ 18:00; סדנת אפייה, יום ג׳ 16:00. השעה 18:00 ממוקמת קרוב יותר לכותרת ״סדנת אפייה״ מאשר לכותרת ״סדנת בישול״. ליד כל סדנה מופיע ״→״ ללא כיתוב. במסך הפרטים יש כפתור ״המשך״.</p></details></figcaption></figure><p>בחר ייצוג אחד. התיאור הטקסטואלי מאפשר ניתוח של אותם נתונים ויחסים;
+הוא אינו ראיה לגילוי חזותי עצמאי.</p>
+<p><a id="criteria"></a></p>
+<h3 id="practice-בדיקה-עצמית">בדיקה עצמית</h3>
+<ul>
+<li>שלוש התצפיות מבוססות על פרטים שונים, ולא על טעם בלבד.</li>
+<li>בכל תצפית קישרתי את ההשפעה האפשרית להקשר ולמשימת האדם.</li>
+<li>לכל תצפית הצעתי שינוי אפשרי ובדיקה רלוונטית.</li>
+<li>סימנתי היטב מה נתון ומה השערה, ולא טענתי שתיקון בהכרח משפר
+שימושיות.</li>
+</ul>
+<h3 id="practice-המשימה">המשימה</h3>
+<p>לפני שמתחילים, קרא את ארבע הנקודות לבדיקה עצמית שמעל המשימה. נסה
+תחילה לבד, עם חומר הלימוד וללא פתרון פתוח. אפשר לתאר במילים או לסמן
+בצילום הדמיוני; אין צורך לעצב. בחר שלוש תצפיות שונות המבוססות על המסך או
+על ההתנהגות הנתונה. לכל אחת משלוש התצפיות כתוב בשורה נפרדת: פרט שנתון |
+השפעה אפשרית על המשימה | שינוי אפשרי ובדיקה.</p>
+<ul>
+<li>מה בדיוק רואים או נמסר?</li>
+<li>איך ולמה זה עלול להקשות על משימת האדם?</li>
+<li>מה היית משנה ומה היית בודק כדי לברר אם השינוי עוזר?</li>
+</ul>
+<p>שתי תצפיות יכולות להתייחס לאותו רכיב אם מדובר בשני קשיים שונים באמת,
+ולא בחזרה על אותו קושי. בנפרד משלוש שורות התצפית, ציין פרט שעשוי לעזור
+ומה עוד לא ידוע. השתמש בשמות העקרונות כשזה מחדד את ההסבר, לא במקום
+נימוק. לאחר ניסיון, אפשר לבקש ביקורת על התשובה או רמז לשיפור, גם מ-AI על
+הדוגמה הדמיונית בלבד. אין צורך לשלוח את התוצר.</p>
+<details>
+<summary>
+דוגמה חלקית לאחר ניסיון
+</summary>
+<p>הכיתוב ״בוצע״ אינו מציין אם נקבעה הרשמה ובאיזה מועד. האדם עלול לא
+לדעת אם הפעולה הסתיימה ולהתחיל מחדש. אם אכן נשמרה הרשמה, אפשר להציג
+אישור עם שם ומועד; אם אינה סופית, לסמן במפורש שהיא ממתינה. הייתי בודק עם
+אנשים האם הם מבינים מה קרה ומה הצעד הבא, ומשווה לנתון על מה שנשמר בפועל.
+״הכיתוב לא טוב״ אינו מספיק: מה חסר בהודעה ואיך זה מקשה על ההחלטה אם
+להמשיך? ״ההרשמה נכשלה״ היא השערה שלא הוכחה. השינוי תלוי במצב שנשמר,
+והבדיקה עוסקת במה שהאדם מבין. השווה גם את שתי התצפיות האחרות שכבר כתבת;
+אם הן חסרות, חזור לניסיון שלך. בחר תצפית אחת וחדד פרט, השפעה או דרך
+בדיקה, ואז חזור ל<a href="#criteria">ארבע נקודות הבדיקה העצמית</a>. אין
+כאן פתרון מלא.</p>
+</details>
+<h3 id="practice-לפני-שממשיכים">לפני שממשיכים</h3>
+<p>נסה להסביר בלי להסתכל: כיצד קיבוץ חזותי עוזר לקרוא מידע? מה ההבדל בין
+ציפייה לרמז? כיצד בוחנים תגובה לפעולה בלי לטעון שראינו משתמש? בחר תצפית
+אחת מהתרגול וחזק את הנימוק. אפשר להביא אותה לשיחה מקצועית עם החונכת,
+לבקש משוב ולתקן. אפשר להתקדם ליחידת הקומפוזיציה והפריסה לאחר שנלמדה גם
+יחידת Figma מהבסיס; אם משהו חסר, חזור לנקודה המתאימה.</p>
+<p><a href="#start">חזרה ליחידה</a></p>
+</section><section id="glossary"><h2 id="glossary-מילון-מושגים">מילון מושגים</h2>
+<div class="table-region" role="region" aria-label="טבלת מידע 2" tabindex="0"><table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>מונח</th>
+<th>English</th>
+<th>הסבר</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>גשטאלט</td>
+<td>Gestalt</td>
+<td>אופן ארגון תפיסתי של פרטים לכדי קבוצות וצורות.</td>
+</tr>
+<tr class="even">
+<td>קירבה</td>
+<td>Proximity</td>
+<td>פריטים קרובים נוטים להיתפס כשייכים יחד.</td>
+</tr>
+<tr class="odd">
+<td>דמיון</td>
+<td>Similarity</td>
+<td>מאפיין חזותי משותף עשוי לסמן שייכות.</td>
+</tr>
+<tr class="even">
+<td>דמות ורקע</td>
+<td>Figure–Ground</td>
+<td>הפרדה תפיסתית בין הדבר הממוקד לרקע שסביבו.</td>
+</tr>
+<tr class="odd">
+<td>מודל מנטלי</td>
+<td>Mental Model</td>
+<td>ההבנה או הציפייה של אדם לגבי אופן פעולה.</td>
+</tr>
+<tr class="even">
+<td>סימן לפעולה</td>
+<td>Signifier</td>
+<td>רמז המצביע על פעולה אפשרית.</td>
+</tr>
+<tr class="odd">
+<td>אפשרות פעולה</td>
+<td>Affordance</td>
+<td>אפשרות של האדם לפעול ביחס לדבר, לא הרמז עצמו.</td>
+</tr>
+<tr class="even">
+<td>משוב</td>
+<td>Feedback</td>
+<td>מידע שהמערכת נותנת על פעולה או מצב.</td>
+</tr>
+<tr class="odd">
+<td>עקביות</td>
+<td>Consistency</td>
+<td>דפוסים דומים למשמעות דומה במצבים רלוונטיים.</td>
+</tr>
+<tr class="even">
+<td>היוריסטיקה</td>
+<td>Heuristic</td>
+<td>כלל אצבע שמכוון ביקורת, לא הוכחת קושי.</td>
+</tr>
+<tr class="odd">
+<td>חוק פיטס</td>
+<td>Fitts’s Law</td>
+<td>קשר בין גודל ומרחק של יעד לבין קושי/זמן הצבעה בהקשר מתאים.</td>
+</tr>
+<tr class="even">
+<td>חוק היק</td>
+<td>Hick’s Law</td>
+<td>קשר בין אפשרויות ומידת ודאות לבין זמן בחירה בתנאים מסוימים.</td>
+</tr>
+</tbody>
+</table>
+</div></section></main></body></html>
