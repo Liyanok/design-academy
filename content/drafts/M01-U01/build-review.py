@@ -40,8 +40,8 @@ for i, (fn, sid) in enumerate(sections.items()):
             target = href.split("#",1)[1]
             assert target in figures
             a.set("href","#"+target)
-            # Place corresponding illustration immediately after first lesson reference.
-            if sid.startswith("l") and target not in seen:
+            # Place v03 only in A02 before instruction; other figures follow first lesson reference.
+            if target not in seen and ((target == "v03" and sid == "practice") or (target != "v03" and sid.startswith("l"))):
                 parent = a.getparent()
                 assert parent.tag == "p"
                 f = copy.deepcopy(figures[target])

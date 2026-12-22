@@ -14,7 +14,7 @@ sections = {
     "README.md":"start", "M01-U04-L01.md":"l01", "M01-U04-L02.md":"l02",
     "M01-U04-L03.md":"l03", "practice.md":"practice", "glossary.md":"glossary",
 }
-preserve = {"a01", "a02", "a03", "reflect"}
+preserve = {"a01", "a02", "a03", "reflect", "criteria"}
 seen = set()
 main = etree.Element("main")
 heading = etree.SubElement(main, "h1")
