@@ -1,0 +1,6 @@
+# DESIGN-PEX-02 — Calm & Playful review branch
+2026-12-23 | 08 | in_progress · checkpoint 1
+
+Owner requests calmer, cleaner, more experiential direction inspired by Brilliant; original visual design, not a replica. D25/PROD-02/D27, approved purple/Rubik, free learning navigation, privacy and professional evidence semantics remain. Previous standalone PEX-01 (PR #7, 85f6522) is historical review evidence, not visual approval. The exact available integrated source branch is PR #6 0e9c28f467806087a34f806c0092f27f36730eed; main is documentation-only. Owner reports M01 published; do not touch live or deploy this review branch. Reuse M01 React components, real learner projections, semantic tokens and local assets, not new content. Isolate all demo storage; no reading/importing original storage. M02 parallel authoring untouched.
+
+Checkpoint 1: branch created from exact M01 source; next retrieve/build isolated source, implement home/route/progress/completion and lighter reading shell; test in Chromium, save focused commits, present private review artifact. No new content/source research, no cloud, no merge or publish. Current source is review RC, not a verified byte-identical live release. Remaining production migration/independent QA/owner approval are explicitly outside this review.
