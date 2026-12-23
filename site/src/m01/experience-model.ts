@@ -1,6 +1,6 @@
 // Review-only state: deliberately separate from all live/candidate storage keys.
-export type Scenario='returning'|'guest'|'revision'|'pending'|'unknown'|'save-error'|'goal-missed'|'near-end'
-export const scenarios: {id:Scenario;label:string}[]=[{id:'returning',label:'לומד חוזר'},{id:'guest',label:'כניסה ראשונה'},{id:'revision',label:'נדרש תיקון'},{id:'pending',label:'משוב ממתין'},{id:'unknown',label:'מידע לא זמין'},{id:'save-error',label:'שמירה נכשלת'},{id:'goal-missed',label:'יעד שלא הושלם'},{id:'near-end',label:'לקראת סיום מודול'}]
+export type Scenario='returning'|'guest'|'revision'|'pending'|'unknown'|'save-error'|'goal-missed'|'near-end'|'strengthen'
+export const scenarios: {id:Scenario;label:string}[]=[{id:'returning',label:'לומד חוזר'},{id:'guest',label:'כניסה ראשונה'},{id:'revision',label:'נדרש תיקון'},{id:'pending',label:'משוב ממתין'},{id:'unknown',label:'מידע לא זמין'},{id:'save-error',label:'שמירה נכשלת'},{id:'goal-missed',label:'יעד שלא הושלם'},{id:'near-end',label:'לקראת סיום מודול'},{id:'strengthen',label:'כשירות דורשת חיזוק'}]
 export const REVIEW_KEY='design-academy:pex-v2:review:20261223'
 export type DemoState={scenario:Scenario;done:string[];goal:string;artifact:boolean;revised:boolean;started:string|null}
 export function seed(scenario:Scenario,all:string[]):DemoState{
