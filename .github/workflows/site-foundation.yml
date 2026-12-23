@@ -47,6 +47,14 @@ jobs:
               esac
             done
             echo 'd28=true' >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event.before }}" == "041bdf449e784412e5225d7a3ca50dd037bdd76e" ]]; then
+            git diff --name-only "${{ github.event.before }}" HEAD | while read -r path; do
+              case "$path" in
+                release/m01/pex-v2/*|release/m01/stage.py|release/m01/README.md|.github/workflows/site-foundation.yml) ;;
+                *) echo "Unexpected PEX learner publication path: $path"; exit 1 ;;
+              esac
+            done
+            echo 'd28=true' >> "$GITHUB_OUTPUT"
           else
             echo 'd28=false' >> "$GITHUB_OUTPUT"
           fi
