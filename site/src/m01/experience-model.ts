@@ -1,18 +1,34 @@
-// Review-only state: deliberately separate from all live/candidate storage keys.
-export type Scenario='returning'|'guest'|'revision'|'pending'|'unknown'|'save-error'|'goal-missed'|'near-end'|'strengthen'
-export const scenarios: {id:Scenario;label:string}[]=[{id:'returning',label:'לומד חוזר'},{id:'guest',label:'כניסה ראשונה'},{id:'revision',label:'נדרש תיקון'},{id:'pending',label:'משוב ממתין'},{id:'unknown',label:'מידע לא זמין'},{id:'save-error',label:'שמירה נכשלת'},{id:'goal-missed',label:'יעד שלא הושלם'},{id:'near-end',label:'לקראת סיום מודול'},{id:'strengthen',label:'כשירות דורשת חיזוק'}]
-export const REVIEW_KEY='design-academy:pex-v2:review:20261223'
-export type DemoState={scenario:Scenario;done:string[];goal:string;artifact:boolean;revised:boolean;started:string|null}
-export function seed(scenario:Scenario,all:string[]):DemoState{
- const done=all.slice(0,scenario==='guest'||scenario==='unknown'?0:scenario==='near-end'?all.length-1:scenario==='revision'||scenario==='pending'?8:5)
- return {scenario,done,goal:scenario==='goal-missed'?'לסיים את ניתוח הממשק ולבדוק מה ניתן לשפר':scenario==='guest'||scenario==='unknown'?'':'לתרגל זיהוי בעיות בממשק',artifact:scenario==='revision'||scenario==='pending',revised:false,started:null}
-}
-export function loadReview(all:string[]):DemoState{
- try{const raw=localStorage.getItem(REVIEW_KEY);if(raw===null)return seed('returning',all);const x=JSON.parse(raw) as DemoState
-  if(!scenarios.some(s=>s.id===x.scenario)||!Array.isArray(x.done)||new Set(x.done).size!==x.done.length||x.done.some(p=>!all.includes(p))||typeof x.goal!=='string'||x.goal.length>160||typeof x.artifact!=='boolean'||typeof x.revised!=='boolean'||!(x.started===null||all.includes(x.started)))return seed('unknown',all)
+// Learner release: use the exact existing M01 station-array contract.
+// Extra preferences never replace or migrate the completion array.
+export const PROGRESS_KEY='design-academy:m01-learner:65a8449-a216c5f6'
+export const PREFS_KEY='design-academy:m01-learner:pex-v2:prefs'
+export type LearnerState={scenario:'guest'|'returning'|'unknown';done:string[]|null;goal:string;started:string|null}
+type Prefs={goal:string;started:string|null}
+export function readProgress(all:string[]):string[]|null{
+ try{const raw=localStorage.getItem(PROGRESS_KEY);if(raw===null)return [];const x:unknown=JSON.parse(raw)
+  if(!Array.isArray(x)||x.some(p=>typeof p!=='string'||!all.includes(p))||new Set(x).size!==x.length)return null
   return x
- }catch{return seed('unknown',all)}
+ }catch{return null}
 }
-export function saveReview(next:DemoState):boolean{
- try{const raw=JSON.stringify(next);localStorage.setItem(REVIEW_KEY,raw);return localStorage.getItem(REVIEW_KEY)===raw}catch{return false}
+function readPrefs(all:string[]):Prefs|null{
+ try{const raw=localStorage.getItem(PREFS_KEY);if(raw===null)return {goal:'',started:null};const x=JSON.parse(raw) as Prefs
+  if(typeof x.goal!=='string'||x.goal.length>160||!(x.started===null||all.includes(x.started)))return null
+  return x
+ }catch{return null}
+}
+export function loadLearner(all:string[]):LearnerState{
+ const done=readProgress(all),prefs=readPrefs(all)
+ return {scenario:done===null?'unknown':done.length||prefs?.started||prefs?.goal?'returning':'guest',done,goal:prefs?.goal??'',started:prefs?.started??null}
+}
+function write(key:string,value:unknown):boolean{
+ try{const raw=JSON.stringify(value);localStorage.setItem(key,raw);return localStorage.getItem(key)===raw}catch{return false}
+}
+export function setMark(all:string[],route:string,marked:boolean):boolean{
+ const latest=readProgress(all);if(latest===null||!all.includes(route))return false
+ const updated=marked?[...new Set([...latest,route])]:latest.filter(p=>p!==route)
+ return write(PROGRESS_KEY,updated)
+}
+export function savePrefs(all:string[],patch:Partial<Prefs>):boolean{
+ const latest=readPrefs(all);if(latest===null)return false
+ return write(PREFS_KEY,{...latest,...patch})
 }
