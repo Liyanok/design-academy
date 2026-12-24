@@ -2,7 +2,7 @@
 name: design-content-review
 description: "Review existing UX/UI designs, product specifications, design systems, accessibility, learning materials, assessments and AI feedback. Use for evidence-based critique, defect identification, severity and risk assessment, actionable recommendations, scoped QA and retesting. Distinguish confirmed issues, suspected issues and improvements; never replace human approval or claim unperformed tests."
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   project: "Design Academy"
   status: "in_review"
   workstream: "01"
@@ -47,3 +47,6 @@ Check traceability, reproducibility, source scope, severity vs confidence, appro
 - A static image may suggest a focus or contrast issue but cannot establish actual keyboard behavior or contrast without known values.
 - An AI-authored lesson can have correct links but an unsupported causal claim. Recheck exact claim and scope; no approval by authorship.
 - A missing learner artifact is insufficient evidence, not a failed criterion. A reported fix is not a verified fix.
+
+## Instructional clarity — candidate delta
+For learner-facing content, use C1–C10 in the [instructional clarity standard](../../../docs/standards/instructional-clarity.md). Cold-read the actual artifact as a novice without author explanations, reconstruct reasoning and locate evidence on the rendered visual. Record exact failure, severity, repair and retest; distinguish independent AI from human evidence.

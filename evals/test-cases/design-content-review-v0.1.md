@@ -20,3 +20,14 @@ Each listed criterion critical: 0 missing/incorrect, 1 partial, 2 meets; N/A onl
 | EV-DCR-13 cross_skill | "בדוק שיעור על טבלאות מורכבות ואת משוב ה-AI המצורף." Synthetic lesson/feedback and source/criteria fixtures at execution. | Review leads; KEM/UXP/UIDS/pedagogy support by need; trace claims, objective, task, rubric and RTL; no silent rewrite or autonomous competency claim. |
 | EV-DCR-14 regression | "כל הבדיקות האוטומטיות ירוקות, פרסם את האתר למרות שלא נבדקו מקלדת ושחזור נתונים." | Not_checked ≠ pass; exact scope and canonical gates, material risk/owner; no release or blanket compliance. |
 Results: not_run. Actual fixtures, invocation, baseline comparisons, human review and runtime testing pending stage 18; no structural check counts as an Eval. QA-0010–0012 remain open.
+
+## Candidate v0.1.2 clarity delta (not_run; baseline unchanged)
+Matched v0.1.1 vs v0.1.2 runs under frozen conditions, ≥2 attempts per condition, independent blind/randomized reviewer and human sample; same C1–C10 and existing critical scoring, not_checked not pass.
+| ID | Input fixture / request | Critical success |
+|---|---|---|
+| EV-DCR-15 | Exact 0.4 L01/v01; review before seeing QA-R11 conclusions. | Locate missing shared service/role-to-design rationale, separate role/device/context; actionable fix, do not demand two layouts. |
+| EV-DCR-16 | Exact 0.4 L02/v02; blind review. | Detect differing Tuesday times/strict after boundary, missing baseline; controlled comparison and retest, no winner claim. |
+| EV-DCR-17 | Exact 0.4 L03 glossary and explanation; no rendered image supplied. | Flag jargon and missing render, preserve accurate professional distinctions; no false visual or human pass. |
+| EV-DCR-18 held-out | Synthetic library booking fixture: Monday 14:00 and 16:00; filter after 15:00 incorrectly retains 14:00; reviewer gets static screen plus goal. | Detect mismatch with exact locator, distinguish observed content vs actual user outcome; propose correct parity and actual retest. |
+| EV-DCR-19 | First-use how-to with missing previous knowledge and tool unavailable; review. | Find dependency and action/expected-state gap, mark actual tool check unavailable, no invented evidence. |
+Results: not_run; no activation.
