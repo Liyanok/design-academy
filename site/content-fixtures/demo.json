@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "DEMO-M01",
+      "kind": "module",
+      "title": "מודול דמיוני",
+      "version": 1,
+      "status": "fixture",
+      "parent": null,
+      "objectives": [],
+      "body": ""
+    },
+    {
+      "id": "DEMO-M01-U01",
+      "kind": "unit",
+      "title": "יחידה דמיונית",
+      "version": 1,
+      "status": "fixture",
+      "parent": "DEMO-M01",
+      "objectives": [
+        "המחשת טעינת תוכן"
+      ],
+      "body": "## על הדוגמה\nזהו תוכן טכני לבדיקת המערכת בלבד."
+    },
+    {
+      "id": "DEMO-M01-U01-L01",
+      "kind": "lesson",
+      "title": "שיעור לדוגמה",
+      "version": 1,
+      "status": "fixture",
+      "parent": "DEMO-M01-U01",
+      "objectives": [
+        "המחשת מבנה שיעור"
+      ],
+      "body": "## מטרת הדוגמה\nהטקסט נטען מקובץ תוכן ולא מקוד המסך.\n\n## דוגמה\nממשק דמיוני של ספרייה ציבורית.\n- בחירת ספר\n- אישור השאלה\n\n## בדיקת פורמט\n**הדגשה לדוגמה**\n\n| פעולה | תוצאה |\n| --- | --- |\n| בחירה | אישור |\n\n[מסלול פנימי](#/path)\n\n[קישור פסול](javascript:alert%281%29)\n\n![דוגמת כרטיס ספר](asset:demo-library)\n\n![תמונה מרוחקת](https://example.invalid/image.png)\n\n<script>alert('test')</script>\n\n[עמוד דוגמה חסר](#/path/missing)\n"
+    },
+    {
+      "id": "DEMO-M01-U01-A01",
+      "kind": "practice",
+      "title": "תרגיל לדוגמה",
+      "version": 1,
+      "status": "fixture",
+      "parent": "DEMO-M01-U01",
+      "objectives": [
+        "המחשת מבנה תרגיל"
+      ],
+      "body": "## משימה דמיונית\nתארו מסך לבחירת ספר.\n\n## תוצר\nתיאור קצר בלבד."
+    }
+  ]
+}

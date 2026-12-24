@@ -1,0 +1,13 @@
+import {ActivityStatus,CompletionMeter,LearningCard,LearningNotice,StatusLabel,ActionLink} from './LearningUI'
+import type {JourneyState} from '../progress/journey'
+import {BrandArt,BrandLockup} from './BrandAssets'
+const states:JourneyState[]=['unknown','unavailable','historical','not_recorded','in_progress','completed']
+export function LearningGallery(){
+ return <>
+ <section aria-labelledby="gallery-activity"><h2 id="gallery-activity">מצבי פעילות</h2><p className="muted">דוגמאות קבועות בלבד. אינן מתארות התקדמות של לומד אמיתי.</p><div className="gallery-samples">{states.map(state=><LearningCard key={state}><ActivityStatus state={state}/></LearningCard>)}</div></section>
+ <section aria-labelledby="gallery-notices"><h2 id="gallery-notices">הודעות מערכת</h2><div className="gallery-samples"><LearningNotice tone="info" title="מידע">אפשר להמשיך לקרוא.</LearningNotice><LearningNotice tone="success" title="הדיווח נשמר">דוגמה סטטית לאישור פעולה.</LearningNotice><LearningNotice tone="warning" title="נדרשת בדיקה">בדקו את גרסת התוכן.</LearningNotice><LearningNotice tone="error" title="הטעינה לא הצליחה">אפשר לנסות שוב.</LearningNotice></div><p className="muted">הודעות בקטלוג אינן מוכרזות כהתראות חיות. הכרזה מיועדת לשינוי שמתרחש בפועל.</p></section>
+ <section aria-labelledby="gallery-progress"><h2 id="gallery-progress">התקדמות</h2><div className="gallery-samples"><LearningCard><CompletionMeter completed={0} total={4}/></LearningCard><LearningCard><CompletionMeter completed={2} total={4}/></LearningCard><LearningCard><CompletionMeter completed={4} total={4}/></LearningCard><LearningCard><CompletionMeter completed={null} total={4}/></LearningCard><LearningCard><CompletionMeter completed={0} total={0}/></LearningCard></div></section>
+ <section aria-labelledby="gallery-composition"><h2 id="gallery-composition">כרטיס תוכן ופעולת ניווט</h2><LearningCard><h3 className="font-semibold">שיעור לדוגמה</h3><StatusLabel tone="info">דוגמה בלבד</StatusLabel><p>כרטיס עם כותרת, תיאור ופעולת מעבר לעמוד קיים.</p><div className="actions"><ActionLink path="/path/demo/lesson">פתיחת השיעור לדוגמה</ActionLink></div></LearningCard></section>
+ <section aria-labelledby="gallery-brand"><h2 id="gallery-brand">נכסי מותג</h2><p className="muted">הקבצים המקוריים מ־DESIGN-03. הצגה לצורכי השוואה בלבד; אינה אישור עיצוב סופי.</p><div className="gallery-samples"><div className="gallery-lockup gallery-lockup-light"><BrandLockup darkMode={false}/></div><div className="gallery-lockup gallery-lockup-dark"><BrandLockup darkMode/></div><BrandArt kind="hero"/><BrandArt kind="module"/><BrandArt kind="recognition"/></div></section>
+ </>
+}

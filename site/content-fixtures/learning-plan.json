@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "DEMO-M01-U01-L01",
+      "version": 1,
+      "classification": "core",
+      "available": true,
+      "feedbackRequired": false,
+      "recommendedBefore": []
+    },
+    {
+      "id": "DEMO-M01-U01-A01",
+      "version": 1,
+      "classification": "core",
+      "available": true,
+      "feedbackRequired": true,
+      "recommendedBefore": [
+        "DEMO-M01-U01-L01"
+      ]
+    }
+  ]
+}
