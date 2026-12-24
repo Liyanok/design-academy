@@ -1,0 +1,41 @@
+{
+  "unit": "M02-U02",
+  "version": "0.1",
+  "base": "9f107f7000cd0d0299c1a29b9522271e1cd6a2e5",
+  "branch": "content/m02-u02",
+  "status": "ready_for_review_static_scope",
+  "lesson_ids": [
+    "M02-U02-L01",
+    "M02-U02-L02",
+    "M02-U02-L03"
+  ],
+  "hours_internal": {
+    "learn": 3,
+    "practice": 5,
+    "feedback": 2
+  },
+  "cf": "CF4",
+  "source_locator_and_criteria": "review.md",
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "8469b7d1418e44234a06cf7322bb3613261cc6bc3c116b61b1883926051b42b4",
+    "build-review.py": "8f741a1187ad06c065fea1ec7991ee6b7536dd9e214b8cfad95c2f4ba421199c",
+    "illustrations.html": "8d445cbd2a8b237e65da910016a5fa64e984a1ade5c3bab460acd0e7829d2897",
+    "learner/M02-U02-L01.md": "4ba3efeffcdfbef6512d4e997acdd23e0ab6fb70c82a026c88a8c4f13e28c307",
+    "learner/M02-U02-L02.md": "23ec002d251883920bcb5d602ce7d23863f18a88fe70bd799aa70033b48eaa37",
+    "learner/M02-U02-L03.md": "ce3d9039e145051a3c8b333e8e510623dddf6a3f76607dfa0db7cbc1e24c729c",
+    "learner/README.md": "a43131418f367e47299973338a62527b369cd9216301662c3c95555cda1558b0",
+    "learner/glossary.md": "129c8ae48d17b34ea193cf0575a8a35d7bdea52f00e601004ede3278dce20f85",
+    "learner/practice.md": "9381858d4fe82ab168147a55fe389eace0872dbd4a88e40b3656e3c1425c6648",
+    "learner/unit-review.html": "0f55f32a08304ddb170bc166d49e4c4d6c9309a6dd26b8ec13c824a73644104a",
+    "review.md": "1ceef582c2c66318ec4810bfc9a6f42e8def5eb1720b1d58536183281203c872"
+  },
+  "not_checked": [
+    "actual browser rendering",
+    "Figma account",
+    "target environment",
+    "learner outcomes"
+  ]
+}
