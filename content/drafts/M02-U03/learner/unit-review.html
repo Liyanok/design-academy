@@ -1,0 +1,533 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M02-U03 — סקירה</title><style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f6f8fb;color:#14243b;font:16px/1.65 Arial,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(12px,3vw,36px)}h1,h2,h3,h4{line-height:1.35}h1{font-size:clamp(25px,4vw,36px)}h2{font-size:25px}h3{font-size:20px}a{color:#154b97}figure{margin:24px 0;padding:clamp(12px,2vw,24px);border:1px solid #c1cedc;border-radius:16px;background:#fff}figcaption{margin-top:16px;color:#34465e}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:16px}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-block:16px}.panel{min-width:0;padding:14px;background:#eaf0f6;border-radius:12px}.panel h4{margin:0 0 12px}.mock{background:white;border:1px solid #c2cfdd;border-radius:12px;padding:16px;min-width:0;color:#17243a;line-height:1.5;overflow-wrap:anywhere}.mock p{margin:0}.over{font-size:13px;color:#475569;font-weight:bold}.head{font-size:22px;font-weight:bold;line-height:1.3;margin:4px 0 12px!important}.sub{font-size:14px;color:#475569}.action{display:inline-block;background:#174b94;color:white;padding:9px 14px;border-radius:8px;text-align:center;font-weight:bold}.tag{display:inline-block;background:#e7f4eb;color:#166534;padding:3px 8px;border-radius:6px;font-weight:bold;font-size:13px}.muted{color:#475569}.note{background:#edf4ff;padding:10px 12px;border-inline-start:3px solid #3977ad;border-radius:6px}.measure{font-size:13px;color:#254c78}.demo-controls{display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin:12px 0}.demo-controls label{display:block;font-weight:bold}.demo-controls input,.demo-controls select{font:inherit;max-width:100%;padding:7px;border:1px solid #64748b;border-radius:6px;background:#fff;color:#17243a}.demo-controls input[type=text]{width:100%;max-width:26rem}.demo-controls button{font:inherit;background:#174b94;color:white;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}.demo-controls output{font-weight:bold}.lesson-status{font-size:14px;color:#34465e}.demo-stage{padding:12px;background:#e6edf6;border:1px dashed #7890aa;border-radius:10px;min-width:0}.frame-demo{max-width:100%;border:2px dashed #668db5;padding:12px;background:#f8fbff;border-radius:9px;min-width:0}.card-list{display:flex;flex-direction:column;gap:12px}.card{display:flex;flex-direction:column;gap:12px;padding:16px;border:1px solid #c2cfdd;border-radius:10px;background:white;min-width:0}.header-row{display:flex;gap:8px;align-items:center;min-width:0}.header-row .title{font-weight:bold;font-size:18px;line-height:1.35;min-width:0;overflow-wrap:anywhere}.square{width:24px;height:24px;border-radius:6px;background:#175da8;flex:none}.info{display:flex;flex-direction:column;gap:4px;min-width:0;overflow-wrap:anywhere}.mini-tag{align-self:flex-start;max-width:100%;overflow-wrap:anywhere}.tree{direction:ltr;text-align:left;background:#10263d;color:white;padding:14px;border-radius:9px;font:14px/1.7 monospace;white-space:pre-wrap;overflow-wrap:anywhere}.hstack{display:flex;gap:12px;align-items:flex-start;min-width:0}.fill{flex:1;min-width:0;overflow-wrap:anywhere}.badfixed{width:230px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;border:2px solid #a34134;padding:3px}.warning{color:#8b3027;font-size:14px;font-weight:bold}.success{color:#166534;font-size:14px;font-weight:bold}.constraint-board{height:110px;background:white;border:2px dashed #527ca6;position:relative;max-width:100%;border-radius:6px}.constraint-dot{position:absolute;top:16px;width:24px;height:24px;background:#175da8;border-radius:5px}.constraint-right{right:16px}.constraint-left{left:16px}.static-wide{width:640px;max-width:100%}.static-narrow{width:360px;max-width:100%}.rules{display:flex;flex-wrap:wrap;gap:8px}.rule{font-size:13px;padding:5px 8px;background:#e0edf9;color:#1d4d7c;border-radius:6px}.overlay{border-inline-start:2px dashed #16709b;padding-inline-start:10px}.measure-line{border-block-start:2px dashed #16709b;font-size:12px;color:#1e5578;padding-top:4px;margin:5px 0}.infogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px}.summary-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;gap:10px;align-items:start;border-bottom:1px solid #cbd5e1;padding:10px 0;overflow-wrap:anywhere}.summary-row .linklike{color:#174b94;text-decoration:underline;font-size:14px}.fixture{max-width:760px;margin:auto;background:white;padding:clamp(12px,4vw,32px);border:1px solid #9eafc5;border-radius:12px}.fixture h4{font-size:18px;border-bottom:2px solid #2d637e;padding-bottom:6px;margin:24px 0 6px}.license{border:1px solid #97b8aa;padding:12px;background:#edf6f1;border-radius:8px;color:#184b37}.badge{font-size:12px;border:1px solid #bed0e0;padding:2px 7px;border-radius:5px;color:#334d68}.measure-box{border:1px solid #88a7c5;background:#f0f6fc;padding:8px;border-radius:6px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:start;padding:8px;border:1px solid #bdcbd8;overflow-wrap:anywhere}details{background:#eef4fa;border:1px solid #cedae6;padding:12px;border-radius:8px;margin:12px 0}summary{cursor:pointer;font-weight:bold}nav ul{display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;list-style:none}main>section{border-top:1px solid #b9cadb;margin-top:32px;padding-top:12px}code{direction:ltr;unicode-bidi:isolate}:focus-visible{outline:3px solid #b06000;outline-offset:3px}@media(max-width:680px){.pair,.trio{grid-template-columns:1fr}.mock,.card{padding:12px}figure{padding:10px}th,td{padding:5px}.summary-row{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.summary-row .linklike{grid-column:2}.head{font-size:20px}}
+</style></head><body><main><h1>M02-U03 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">שיעור ראשון</a></li><li><a href="#l02">שיעור שני</a></li><li><a href="#l03">שיעור שלישי</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-m02-u03-figma-לפריסה-גמישה">M02-U03 — Figma לפריסה גמישה</h2>
+<p>בסיום היחידה תבנה מסך עריך שנשאר שימושי בשני רוחבים ובתוכן משתנה.</p>
+<p>מומלץ להכיר את M02-U01; זו המלצה ולא נעילה. השתמש בקובץ Figma אישי
+עריך במושב הקיים ובנתוני דמה בלבד. אם אין גישת עריכה, אפשר להתכונן
+באמצעות ההמחשות, אך נדרשת חזרה לתוצר עריך לצורך ראיית ביצוע.</p>
+<h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
+<ol type="1">
+<li><a href="#l01">שיעור 1</a> ו<a href="#a01">תרגול 1</a>.</li>
+<li><a href="#l02">שיעור 2</a> ו<a href="#a02">תרגול 2</a>.</li>
+<li><a href="#l03">שיעור 3</a> ו<a href="#a03">תרגול 3</a>.</li>
+</ol>
+<p>בחר מקטע מקור או חלופה בעברית, לא שניהם. פתח משוב אחרי ניסיון. אין
+ציון, חובת הגשה או נעילה.</p>
+<p><a href="#glossary">מילון מונחים</a> · <a href="#reflect">רפלקציה</a></p>
+</section><section id="l01"><h2 id="l01-auto-layout-וקינון-לבנות-מבנה-שמגיב-לתוכן">Auto Layout וקינון —
+לבנות מבנה שמגיב לתוכן</h2>
+<p>כרטיס פעילות נראה מסודר כשהנתונים קצרים. מה קורה כשנוסיף פעילות
+נוספת? אם כל מרכיב עומד בפני עצמו, נצטרך להזיז ידנית כל מה שמתחתיו.
+ב-Figma אפשר לתכנן את היחסים, ולא רק את המיקום.</p>
+<p><strong>בסיום:</strong> תוכל לבנות רשימה עם כרטיס מקונן, להבדיל בין
+כיוון הזרימה ליישור, ולהוסיף או להסיר פריט בלי לסדר את כל הרשימה
+מחדש.</p>
+<p><a href="#nesting">המחשה: שלוש שכבות ארגון
+בכרטיס פעילות</a>. שים לב למה שקורה לכרטיס השני כשגוף הראשון מתארך.
+ההמחשה היא דגם מקומי של התוצאה, לא צילום של ממשק Figma.</p>
+<figure id="nesting" aria-labelledby="nesting-t"><h3 id="nesting-t">רשימה, כרטיס וקבוצות ילדים</h3><div class="pair"><div class="panel"><h4>עץ השכבות</h4><pre class="tree">Activities · V
+  Card · V
+    Header · H
+      Square · Fixed
+      Title
+    Info · V
+      Date
+      Place
+    Availability
+  Card · V</pre><p class="measure">V = זרימה אנכית; H = אופקית</p></div><div class="panel"><h4>דגם עריך של התוצאה</h4><div class="frame-demo card-list" id="nested-list"><div class="card"><div class="header-row"><span class="square" aria-hidden="true"></span><span class="title">סדנת צילום</span></div><div class="info"><div>יום שני · <bdi>16:00</bdi></div><div>מרכז קהילתי נחל</div><div id="nested-extra" hidden>מתאים למתחילים</div></div><span class="tag mini-tag">יש מקום</span></div><div class="card"><div class="header-row"><span class="square" aria-hidden="true"></span><span class="title">סדנת גינון</span></div><div class="info"><div>יום רביעי · <bdi>18:00</bdi></div><div>גינה קהילתית</div></div><span class="tag mini-tag">יש מקום</span></div></div><div class="demo-controls"><label><input type="checkbox" id="add-info"> להוסיף שורה לכרטיס הראשון</label><button type="button" id="add-card">הוסף כרטיס</button><button type="button" id="remove-card">הסר כרטיס נוסף</button></div><p id="nest-status" class="lesson-status" role="status">2 כרטיסים ברשימה</p></div></div><figcaption>כל מסגרת מנהלת את הילדים הישירים שלה. הוספת שורה לכרטיס הראשון מאריכה את גוף הכרטיס; הרשימה דוחפת את הבא. השכבות והשמות הם המחשה מושגית, לא תצוגת לוח Figma.</figcaption></figure><h3 id="l01-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>פתח את <a href="https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma">Guide
+to auto layout — Figma</a>. בחר Choose an auto layout flow והתמקד רק
+בכיוון horizontal ו-vertical. אם נדרש, חזור ל-How to add auto layout.
+עצור לפני grid או sizing. שאל: מה נשאר בשורה ומה צריך להופיע מתחת? אפשר
+לבחור בחלופה בעברית במקום הקריאה.</p>
+<h3 id="l01-החלופה-בעברית-להבין-את-המשפחה">החלופה בעברית — להבין את
+המשפחה</h3>
+<p>Frame הוא מסגרת שאפשר לארגן בתוכה שכבות. ב-Auto Layout המסגרת
+(Parent) קובעת סידור של הילדים הישירים (Children). כל ילד יכול להיות
+טקסט, צורה, או Parent נוסף. זהו קינון (Nesting).</p>
+<ul>
+<li><strong>Horizontal:</strong> הילדים בשורה. למשל ריבוע סימון
+וכותרת.</li>
+<li><strong>Vertical:</strong> הילדים בטור. למשל כותרת, תוכן
+ופעולה.</li>
+<li><strong>Alignment:</strong> מיקום הילדים לרוחב או לאורך השטח הזמין.
+יישור לימין אינו משנה בעצמו את סדר הילדים; כיוון הזרימה אינו זהה לכיוון
+הטקסט.</li>
+<li><strong>Padding / Gap:</strong> חוזרים מהיחידה הקודמת — מרווח בתוך
+המסגרת, ורווח בין ילדים.</li>
+</ul>
+<p>בנה עץ קטן: רשימת פעילויות (טור) ← כרטיס (טור) ← שורת כותרת (שורה),
+גוף (טור). שורת הכותרת מכילה סימון וכותרת. הגוף מכיל מקום ומועד. אין
+צורך לעטוף כל שכבה סתם; צור Frame כשיש קבוצת ילדים שהקשר ביניהם
+נדרש.</p>
+<h3 id="l01-גשר-ל-figma-בנה-כרטיס-מודרך">גשר ל-Figma — בנה כרטיס מודרך</h3>
+<ol type="1">
+<li>צור קובץ Design אישי שהגישה אליו עריכה. צור שכבות נפרדות: ריבוע
+16×16, טקסט „סדנת צילום”, „יום שני · 16:00”, „מרכז קהילתי נחל”.</li>
+<li>בחר את הריבוע והכותרת, הפעל Add auto layout (Shift+A), ובחר זרימה
+אופקית באזור Auto layout בלוח המאפיינים. קרא למסגרת Header. הגדר gap 8.
+סדר את הילדים לפי התוצאה הרצויה על הקנבס: סימון מימין לכותרת. אם הסדר
+הפוך, סדר את השכבות מחדש ובדוק שוב. אין להסתמך על פקודת RTL כללית.</li>
+<li>בחר את שני הטקסטים של המידע, החל Auto Layout אנכי. קרא למסגרת Info,
+gap 4. בחר יישור לימין. בדוק גם שהטקסט עצמו מיושר לימין ונקרא נכון.</li>
+<li>בחר Header ו-Info, הפעל Auto Layout אנכי, קרא Card, קבע padding 16
+ו-gap 12. אפשר להוסיף מילוי ומסגרת עדינה להבחנה. בחר את הכרטיס כולו, לא
+את הטקסט, ושכפל.</li>
+<li>בחר את שני הכרטיסים והפעל Auto Layout אנכי עם gap 12. קרא למסגרת
+Activities. שנה את שם הפעילות השנייה ל„סדנת גינון”. הוסף עוד כרטיס על
+ידי שכפול ואז הסר אותו. בדוק שהרווחים נשמרים ושאין שטח ריק בגובה הפריט
+שהוסר.</li>
+</ol>
+<p>המיקומים והמספרים בדוגמה נועדו להמחיש, לא לקבוע תקן. שמות ותצוגת
+הפקדים עשויים להשתנות; אם אינך רואה Auto layout, בדוק שנבחר Frame או
+אוסף שכבות ולא טקסט לעריכה. אין צורך ב-Grid או ביכולות מתקדמות.</p>
+<h3 id="l01-עצור-ונסה">עצור ונסה</h3>
+<p>אם רק שורת Header אופקית, מה יקרה כשתוסיף עוד שורת מידע תחת המועד
+בתוך Info?</p>
+<details>
+<summary>
+משוב אחרי מחשבה
+</summary>
+<p>Info אנכי, ולכן השורה נוספת מתחת למועד; Header נשאר שורה נפרדת. אם
+הגובה של ההורה גדל, הכרטיס הבא יזוז בעקבותיו. אם התוכן חופף, בדוק את
+מבנה הקינון ואת הגובה של המסגרות ולא רק את המרווח. בשיעור הבא תלמד מה
+קובע את הגודל.</p>
+</details>
+<p>המשך ל<a href="#a01">תרגול א׳</a>. זכור: כל מסגרת אחראית
+לסידור הילדים הישירים שלה.</p>
+</section><section id="l02"><h2 id="l02-hug-fill-fixed-ו-constraints-מי-קובע-את-הגודל">Hug, Fill, Fixed
+ו-Constraints — מי קובע את הגודל?</h2>
+<p>יצרת את מבנה הכרטיס. עכשיו שם הפעילות מתארך והמידע צריך להישאר קריא.
+האם הילד קובע את גודל ההורה, או שההורה קובע את השטח לילד?</p>
+<p><strong>בסיום:</strong> תוכל לבחור גודל לפי תפקיד, לחזות תוצאה של
+שינוי רוחב, ולהבחין בין sizing ב-Auto Layout לבין constraints במסגרת
+רגילה.</p>
+<p><a href="#sizing">המחשה: גודל לפי תוכן, שטח
+וקיבוע</a>. שנה רוחב וטקסט בדגם. שים לב מי מתרחב עם מי.</p>
+<figure id="sizing" aria-labelledby="sizing-t"><h3 id="sizing-t">Hug, Fill ו-Fixed — שלוש החלטות</h3><div class="demo-controls"><div><label for="size-width">רוחב הדגם</label><input type="range" id="size-width" min="260" max="440" step="20" value="360"> <output id="size-out" for="size-width">360px</output></div><div><label for="badge-edit">טקסט תגית</label><input type="text" id="badge-edit" value="יש מקום" maxlength="65"></div></div><div class="demo-stage"><div id="size-frame" class="frame-demo" style="width:360px"><div class="hstack"><span class="square" aria-hidden="true"></span><div class="fill"><div class="over">Fill · אזור תוכן</div><b>סדנת צילום דיגיטלית</b><div class="sub">יום שני · <bdi>16:00</bdi></div><span id="badge-preview" class="tag mini-tag">יש מקום</span></div></div></div></div><div class="rules"><span class="rule">Fixed · ריבוע 24×24</span><span class="rule">Fill · התוכן מנצל מקום זמין</span><span class="rule">Hug · תגית קצרה לפי טקסט</span></div><div class="pair"><div class="panel"><h4>טעות מכוונת: רוחב קבוע</h4><div class="mock"><div class="badfixed" aria-label="כותרת מלאה: סדנת צילום דיגיטלית למתחילים ולמשפחות">סדנת צילום דיגיטלית למתחילים ולמשפחות</div><p class="warning">טקסט נחתך</p></div></div><div class="panel"><h4>תיקון: רוחב מוגבל להורה וגובה גדל</h4><div class="mock"><div class="fill">סדנת צילום דיגיטלית למתחילים ולמשפחות</div><p class="success">הכותרת נשארת זמינה</p></div></div></div><figcaption>שינוי רוחב מדגים תלות בשטח. ריבוע שומר גודל, התוכן גמיש, תגית מתאימה לתוכן כל עוד יש שטח. קיטום בדגם התקול מסומן בכוונה. הרוחב בפועל לא עולה על שטח התצוגה.</figcaption></figure><h3 id="l02-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<ol type="1">
+<li><a href="https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma">Guide
+to auto layout — Figma</a> — Use hug contents, fill container, and fixed
+sizing בלבד. חפש מה קובע את הרוחב בכל מצב. עצור לפני נושאים
+מתקדמים.</li>
+<li><a href="https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize">Apply
+constraints — Figma</a> — Horizontal/Vertical constraints ו-Apply
+constraints. חפש כיצד עצם נשאר מוצמד לקצה בזמן שינוי גודל Parent רגיל.
+עצור לאחר הדוגמה הבסיסית. התנסה בשני המצבים בנפרד. החלופה המקומית הבאה
+מכסה את שניהם.</li>
+</ol>
+<h3 id="l02-החלופה-בעברית-לבחור-כלל-לפי-מטרה">החלופה בעברית — לבחור כלל לפי
+מטרה</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>כלל</th>
+<th>משמעות</th>
+<th>דוגמה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hug contents</td>
+<td>גודל המסגרת מתאים לתוכן, כולל padding ו-gap</td>
+<td>תגית „יש מקום” מתרחבת כשכותבים „נותרו שני מקומות”</td>
+</tr>
+<tr class="even">
+<td>Fill container</td>
+<td>ילד מנצל את השטח הזמין בכיוון שנבחר בתוך Parent מסוג Auto
+Layout</td>
+<td>אזור המידע מתרחב עם הכרטיס</td>
+</tr>
+<tr class="odd">
+<td>Fixed</td>
+<td>ממד נשאר לפי ערך שהוגדר</td>
+<td>ריבוע סימון בגודל 24×24</td>
+</tr>
+</tbody>
+</table>
+<p>כל ממד נקבע בנפרד. כרטיס יכול להיות Fixed ברוחב ו-Hug בגובה; גוף
+הטקסט יכול להיות Fill ברוחב וגובה מותאם לטקסט. Fill תלוי בהורה שמספק
+שטח. אם ההורה מתרחב לפי הילד באותו ממד, אין בסיס יציב למילוי; בדוק איזו
+מסגרת קובעת את הרוחב. אם Fill אינו זמין, בדוק את סוג ההורה, מיקום הילד
+והממד — לא מדובר בתקלה שחייבים לפתור בכוח.</p>
+<h3 id="l02-גשר-ניסוי-auto-layout-ב-figma">גשר — ניסוי Auto Layout
+ב-Figma</h3>
+<ol type="1">
+<li>צור Frame עם Auto Layout אופקי, רוחב 360 קבוע, גובה Hug, padding 16
+ו-gap 12. בחר את המסגרת בכל שינוי רוחב.</li>
+<li>צור ריבוע סימון 24×24 Fixed, וטקסט „סדנת צילום”. הכנס אותם למסגרת.
+ודא שהסימון מימין ושהטקסט נקרא כראוי.</li>
+<li>הוסף מסגרת תוכן אנכית עם הכותרת ושורת מידע. מיין את הילדים לפי סדר
+הקריאה. בחר את מסגרת התוכן בתוך ההורה האופקי: הגדר רוחב Fill, גובה Hug.
+בחר בטקסט עצמו, הגדר רוחב התואם לשטח התוכן (Fill אם זמין), וגובה טקסט
+שמתאים את עצמו לשורות (Auto height / Text resizing לפי הממשק). ודא שאין
+קיטום.</li>
+<li>בנה תגית בנפרד: טקסט „יש מקום”, הוסף Auto Layout עם padding אופקי 8
+ואנכי 4 ו-Hug בשני הממדים; לטקסט עצמו אפשר רוחב אוטומטי. מקם בתוך אזור
+המידע. שנה ל„נותרו שני מקומות”. אם היא אינה נכנסת בשטח הזמין, בדוק אותה
+בשיעור השלישי.</li>
+<li>לפני גרירה, רשום מה אתה מצפה שיקרה לסימון, לתגית ולתוכן. שנה את רוחב
+ההורה מ-360 ל-280 ואחר כך ל-440 דרך שדה Width או ידית שינוי גודל. אל
+תשתמש ב-Scale. השווה לחיזוי. נסה זמנית רוחב Fixed שאינו מתאים לאזור
+הטקסט; אם המידע נחתך או חורג, החזר Fill, בדוק שוב את גובה הטקסט.</li>
+</ol>
+<h3 id="l02-גשר-ניסוי-constraints-בנפרד">גשר — ניסוי Constraints בנפרד</h3>
+<p><a href="#constraints">המחשה: עצם מוצמד במסגרת
+רגילה</a>. כאן ההורה אינו Auto Layout.</p>
+<figure id="constraints" aria-labelledby="constraints-t"><h3 id="constraints-t">Constraints במסגרת רגילה</h3><div class="demo-controls"><div><label for="constraint-width">רוחב ההורה</label><input type="range" id="constraint-width" min="240" max="420" step="20" value="320"> <output id="constraint-out" for="constraint-width">320px</output></div><div><label for="constraint-side">הצמדה אופקית</label><select id="constraint-side"><option value="right">Right</option><option value="left">Left</option></select></div></div><div class="demo-stage"><div id="constraint-frame" class="constraint-board" style="width:320px"><span id="constraint-dot" class="constraint-dot constraint-right" aria-hidden="true"></span></div><p class="measure" id="constraint-label">16px מהקצה הימני ו-16px מלמעלה</p></div><figcaption>שנה רוחב בלבד או החלף את צד ההצמדה. המרחק מהקצה שנבחר נשמר; אין כאן זרימה או שינוי סדר. זהו דגם מסגרת רגילה, לא Auto Layout.</figcaption></figure><ol type="1">
+<li>צור Frame רגיל 320×120 (לא Auto Layout), ובתוכו מלבן 24×24 במרחק 16
+מהקצה הימני והעליון. ודא שהמלבן ילד ישיר של ה-Frame.</li>
+<li>בחר את המלבן והגדר באזור Constraints את ההצמדה האופקית Right והאנכית
+Top. שנה רק את רוחב ה-Frame ל-400; בדוק שהמרחק מהקצה הימני נשאר 16.</li>
+<li>נסה Left במקום Right וחזור לרוחב 320, ואז שנה שוב ל-400. שים לב:
+הפעם המרחק מהצד השמאלי נשמר. התוצאה אינה תלויה ב-RTL.</li>
+<li>החזר Right. ב-Auto Layout ילד רגיל נשלט בעיקר דרך flow, alignment
+ו-sizing. אל תבחר Ignore auto layout כפתרון שגרתי.</li>
+</ol>
+<h3 id="l02-עצור-ונסה">עצור ונסה</h3>
+<p>למה לא להגדיר Fixed לכל מה שנראה כרגע במידה הנכונה?</p>
+<details>
+<summary>
+משוב אחרי מחשבה
+</summary>
+<p>גודל קבוע יכול להתאים לסימון, אך טקסט ותוכן שמשתנים עלולים לצאת
+מהשטח. אם משאירים כרטיס בגובה Fixed, אפשר להסתיר שורה נוספת בלי לשים לב;
+הגודל צריך לקיים את תפקיד הילד ואת גבולות ההורה. לא כל Fill רצוי: תגית
+קצרה שממלאת את הכרטיס כולו עשויה לפגוע בהבחנה בין מידע לפעולה.</p>
+</details>
+<p>המשך ל<a href="#a02">תרגול ב׳</a>. זכור: מצב גודל הוא כלל
+ביחסים, לא רק מספר.</p>
+</section><section id="l03"><h2 id="l03-שינוי-רוחב-תוכן-ארוך-ו-overflow-לבדוק-את-התוצאה">שינוי רוחב,
+תוכן ארוך ו-Overflow — לבדוק את התוצאה</h2>
+<p>Auto Layout אינו מבטיח שהמסך מתאים לכל רוחב. התוצאה תלויה בכללים
+שבחרנו ובתוכן אמיתי. במקום להסתפק בדוגמה שנראית טוב, ננסה לשבור אותה
+ולתקן.</p>
+<p><strong>בסיום:</strong> תוכל לבדוק שלושה מצבי רוחב ותוכן, להבדיל בין
+שבירת שורה לגלישה, ולתקן אובדן מידע בלי להקטין את הטקסט רק כדי
+שייכנס.</p>
+<p><a href="#responsive">המחשה: רחב, צר וצר עם טקסט
+ארוך</a>. נסה לשנות את הרוחב והתוכן בדגם המקומי. מה נשאר קריא? איפה
+נדרשת החלטת פריסה?</p>
+<figure id="responsive" aria-labelledby="responsive-t"><h3 id="responsive-t">שלושה מצבי בדיקה ודגם שניתן לערוך</h3><div class="panel"><h4>A · רחב, תוכן רגיל</h4><div class="static-wide"><div class="card"><span class="over">פעילות קהילתית</span><div class="fill" style="font-size:18px;font-weight:bold">סדנת צילום</div><div class="info"><div>יום שני · <bdi>16:00</bdi></div><div>מרכז קהילתי <bdi>Studio B</bdi></div></div><div><span class="tag">נותרו 4 מקומות</span></div><div><span class="action">פרטים</span></div></div></div></div><div class="pair"><div class="panel"><h4>B · צר, תוכן רגיל</h4><div class="static-narrow"><div class="card"><span class="over">פעילות קהילתית</span><div class="fill" style="font-size:18px;font-weight:bold">סדנת צילום</div><div class="info"><div>יום שני · <bdi>16:00</bdi></div><div>מרכז קהילתי <bdi>Studio B</bdi></div></div><div><span class="tag">נותרו 4 מקומות</span></div><div><span class="action">פרטים</span></div></div></div></div><div class="panel"><h4>C · צר, תוכן ארוך</h4><div class="static-narrow"><div class="card"><span class="over">פעילות קהילתית</span><div class="fill" style="font-size:18px;font-weight:bold">סדנת צילום דיגיטלית למתחילים ולמשפחות</div><div class="info"><div>יום שני · <bdi>16:00</bdi></div><div>מרכז קהילתי <bdi>Studio B</bdi></div></div><div><span class="tag">נותרו 4 מקומות</span></div><div><span class="action">פרטים</span></div></div></div></div></div><p class="measure">דגמים ברוחבים 640/360 ככל ששטח המסך מאפשר; אין מדובר בנקודות מעבר מחייבות.</p><div class="demo-controls"><div><label for="resp-state">מצב הדוגמה</label><select id="resp-state"><option value="A">A — רחב רגיל</option><option value="B">B — צר רגיל</option><option value="C">C — צר ארוך</option></select></div><div><label for="resp-edit">עריכת כותרת</label><input type="text" id="resp-edit" value="סדנת צילום" maxlength="150"></div><label><input type="checkbox" id="resp-bad"> הדגם התקול (קיטום מכוון)</label></div><div class="demo-stage"><div class="frame-demo" id="resp-frame" style="width:640px"><div class="card"><span class="over">פעילות קהילתית</span><b id="resp-title">סדנת צילום</b><div class="info">יום שני · <bdi>16:00</bdi><div>מרכז קהילתי <bdi>Studio B</bdi></div></div><span class="tag mini-tag">נותרו 4 מקומות</span><div><span class="action">פרטים</span></div></div></div><p class="lesson-status" id="resp-note" role="status">A · רוחב מבוקש 640px · גובה מותאם לתוכן</p></div><figcaption>שלושת המצבים שומרים אותה מטרה ומידע. החלף מצבים, ערוך את הכותרת ובדוק דגם תקול ומתוקן. בדגם המקומי מופעלת פריסת CSS; יש לבצע את בדיקת Figma בנפרד. הדגם אינו בודק נגישות אתר.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>פתח <a href="https://help.figma.com/hc/en-us/articles/18894664907287-Create-a-responsive-card-with-auto-layout-and-constraints">Create
+a responsive card with auto layout and constraints — Figma</a>. התמקד
+ב-Add auto layout to album art and metadata וב-Apply minimum and maximum
+dimensions ובהדגמת שינוי הרוחב. דלג על עיצוב תמונה, gradient, כפתור
+ניגון והקמת component. שאל: איזה תוכן צריך מינימום שטח, ומתי הוא יכול
+להתכווץ? הגובה בדוגמת המקור אינו כלל לתוכן ארוך בעברית. אם המקטע אינו
+נגיש, השתמש בניסוי המקומי.</p>
+<h3 id="l03-החלופה-בעברית-מה-נשבר-כשאין-מקום">החלופה בעברית — מה נשבר כשאין
+מקום?</h3>
+<ul>
+<li><strong>Wrap (שבירת שורה):</strong> טקסט עובר לשורה הבאה כשהרוחב
+מוגבל; גובהו צריך לאפשר את כל השורות. אפשר גם לקבוע שבירת ילדים בשורה
+ב-Auto Layout כשזה נדרש, אך לא חייבים להשתמש בפיצ’ר Wrap כדי לבנות פריסה
+אנכית טובה.</li>
+<li><strong>Overflow (גלישה):</strong> תוכן יוצא מגבולות השטח. לפעמים
+גלילה היא החלטה מתוכננת; הסתרת מידע חיוני אינה פתרון. Clip content יכול
+להסתיר חלק שיוצא מה-Frame, אבל אינו מתקן אותו.</li>
+<li><strong>Min/Max:</strong> גבולות ממד מתאימים לתוכן ולמטרה. אם
+מינימום לילד גדול מהשטח הזמין של ההורה, הוא עלול לחרוג. ערך מרבי יכול
+למנוע שורת טקסט ארוכה מדי. הם אינם נקודת מעבר כללית.</li>
+<li><strong>נקודת מעבר (Breakpoint):</strong> החלטה לשנות מבנה כשאין
+מקום לתוכן באופן שימושי; לא מספר קסם. ב-Figma אפשר להציג שני מצבי פריסה
+או להשתנות בעזרת wrap וכללי sizing. שינוי כיוון ידני בין שני Frames אינו
+הוכחה לשינוי אוטומטי.</li>
+</ul>
+<h3 id="l03-גשר-שלוש-בדיקות-ב-figma">גשר — שלוש בדיקות ב-Figma</h3>
+<ol type="1">
+<li>בנה כרטיס פעילות אנכי עם רוחב שניתן לשנות וגובה Hug. בתוך הכרטיס:
+כותרת, פרטי מועד ומקום, מצב זמינות, פעולה. הגדר רוחב Fill לילדים רחבים
+וגובה מותאם לתוכן. יישר את הילדים והטקסט לימין, וודא שכל שורה נקראת
+נכון, גם אם יש מספרים ואנגלית.</li>
+<li>עטוף שני כרטיסים ברשימה אנכית עם Padding ו-Gap מבוקרים. הגדר לרשימה
+רוחב 640 ולכרטיסים Fill. זהו A. ודא שהכרטיסים אינם מתרחבים מעבר
+להורה.</li>
+<li>שכפל את הרשימה, וקרא לה B. שנה רק את רוחבה ל-360. בדוק אם כל הטקסטים
+והפעולות נראים. אל תקטין את הגופן כדי לעבור את הבדיקה.</li>
+<li>שכפל את B ל-C. החלף את הכותרת ב„סדנת אנימציה דיגיטלית למתחילים
+ולמשפחות”, ואת המועד ב„יום חמישי · 18:30 · Studio B”. בדוק את סדר הטקסט
+בפועל; אין להפוך אותיות או ספרות ידנית. ודא ששורות מתווספות וגובה הרשימה
+גדל.</li>
+<li>אם דרוש, בחר מסגרת או ילד שתומך ב-Min/Max dimensions, ונסה גבול
+מינימום או מקסימום דרך הגדרות הרוחב/גובה הזמינות בלוח המאפיינים. בדוק
+מול רוחב ההורה. אם השדה אינו זמין, בחן קודם את סוג השכבה וההורה; ניתן
+להגיע לתוצאה בעזרת רוחב מוגדר להורה, Fill לילדים וגובה Hug. אל תאלץ
+מינימום שרחב מההורה.</li>
+<li>תקן כשל אחד, חזור על A–C ותעד אם השינוי פתר את הכשל בלי ליצור אחר.
+בדוק גם את הסטטוס והפעולה, לא רק את הכותרת.</li>
+</ol>
+<h3 id="l03-עצור-ונסה">עצור ונסה</h3>
+<p>ברוחב צר נראה רק חצי מהכותרת. האם להפעיל Clip content?</p>
+<details>
+<summary>
+משוב אחרי מחשבה
+</summary>
+<p>לא כתיקון ראשון. בדוק אם הטקסט במצב שמאפשר שורות, את רוחבו ביחס להורה
+ואת הגובה של ההורים. נסה Fill לרוחב וגובה מותאם לתוכן, או שינוי מבנה
+מנומק. רק כשגלילה או קיטום מכוון מתאים למטרה, תעד אותו ובדוק איך יגיע
+המשתמש למידע.</p>
+</details>
+<p>המשך ל<a href="#a03">תרגול ג׳</a>, על מסך חדש ולא על
+הדוגמה. דגם HTML עוזר להבין את הרעיון, אך מסך עריך ב-Figma ובדיקת שלושת
+המצבים הם הראיה ליישום עצמאי. התאמה ב-Figma עדיין אינה בדיקת נגישות או
+התנהגות אתר.</p>
+</section><section id="practice"><h2 id="practice-תרגול-ומשוב-עצמי">תרגול ומשוב עצמי</h2>
+<p>השתמש בקובץ Figma אישי עריך ובנתוני דמה. שמור גרסאות לפני ואחרי
+תיקון. אין צורך להגיש או לקבל ציון. אם אין גישה לעריכה, <a href="#nesting">דגמי ההמחשה</a> מאפשרים לתרגל חיזוי
+ובחירה בינתיים; הם אינם ראיה שהצלחת לבנות תוצר ב-Figma.</p>
+<p><a id="a01"></a></p>
+<h3 id="practice-א-מודרך-רשימת-פעילויות-מקוננת">א׳ — מודרך: רשימת פעילויות
+מקוננת</h3>
+<p>תושב מחפש פעילות במרכז קהילתי. צור כרטיסי דמה: „סדנת פיסול”, יום
+שלישי · 17:00, אולם רקפת; „סדנת תיפוף”, יום רביעי · 18:00, אולם נחל. בכל
+כרטיס סימון מרובע ליד הכותרת ושתי שורות מידע. בנה רשימה לפי שלבי שיעור
+1, עם שני Frames בתוך כרטיס וכמה כרטיסים ברשימה.</p>
+<ol type="1">
+<li>תן שמות לרשימה, לכרטיס, לשורת הכותרת ולמידע. בדוק את עץ השכבות.</li>
+<li>הוסף לכרטיס הראשון שורת מידע „מגיל 12 ומעלה”. חזה מה יזוז. ודא שאין
+חפיפה.</li>
+<li>שכפל את הכרטיס השני ואז הסר את הכרטיס החדש. השווה את מרווחי
+הרשימה.</li>
+</ol>
+<p><strong>לפני ניסיון — מה לבדוק</strong></p>
+<ul>
+<li>הכרטיסים ילדים של רשימה אנכית; Header ו-Info ילדים של הכרטיס.</li>
+<li>שורת הכותרת אופקית, המידע אנכי; סדר התוכן מימין וקריאות הטקסט נכונים
+בפועל.</li>
+<li>הוספה והסרה משנות את הזרימה; המרווחים נשארים עקביים.</li>
+<li>השכבות עריכות ובעלות שמות מובנים.</li>
+</ul>
+<details>
+<summary>
+משוב אחרי ניסיון
+</summary>
+<p><a href="#nesting">נסה את הדגם המקביל</a>. כאשר
+מוסיפים מידע בכרטיס הראשון, התוצאה הרצויה היא שהגוף מתרחב והכרטיס הבא
+יורד בלי חפיפה. אם הטקסט החדש מופיע לצד הכותרת, ייתכן שהוספת אותו
+ל-Header האופקי במקום ל-Info האנכי. בדוק את עץ השכבות לפני שתשנה פקדים.
+אם יש חפיפה בגובה, בדוק אם גוף או הורה קובעים גובה שלא מאפשר גדילה. תעד
+מה תיקנת.</p>
+</details>
+<p><a id="a02"></a></p>
+<h3 id="practice-ב-חלקי-חיזוי-גודל-ובדיקת-עיגון">ב׳ — חלקי: חיזוי גודל ובדיקת
+עיגון</h3>
+<p>המשך בכרטיסים מתרגול א׳. הוסף לכל אחד תגית זמינות „יש מקום” או „אין
+מקום”. בחר את ההגדרות בעצמך; דרוש שהכותרת תוכל להתארך, שסימון יישאר קבוע
+ושתגית קצרה תתאים לתוכן.</p>
+<ol type="1">
+<li>רשום מראש טבלה: רכיב | ממד רוחב | ממד גובה | מי קובע | מה יקרה
+כשההורה קטן.</li>
+<li>שנה את רוחב הרשימה מ-440 ל-280, והחלף את הזמינות ב„נותרו שני מקומות
+בלבד”. בדוק מה קרה לחיזוי.</li>
+<li>צור כשל מכוון בעותק: רוחב Fixed שאינו מתאים לתוכן, וכתוב מה נשבר.
+תקן לפי הגודל והתפקיד.</li>
+<li>בפריים רגיל נפרד, מקם צורה בפינה ימנית עליונה, הגדל את ההורה, ובדוק
+הצמדה לימין ולמעלה. נסה גם הצמדת Left והשווה.</li>
+</ol>
+<p><strong>לפני ניסיון — מה לבדוק</strong></p>
+<ul>
+<li>רוחב/גובה נבחרים בנפרד לפי התפקיד; אין דרישה ל-Fill ללא הורה
+מתאים.</li>
+<li>יש חיזוי והשוואה אחרי שינוי רוחב וטקסט; כשל מתועד ותיקון נבדק.</li>
+<li>דוגמת Constraints במסגרת רגילה, לא בתור תחליף ל-sizing של ילד Auto
+Layout.</li>
+<li>סימון קבוע ותגית קצרה אינם מעוותים; מידע חיוני נשאר קריא.</li>
+</ul>
+<details>
+<summary>
+משוב אחרי ניסיון
+</summary>
+<p><a href="#sizing">ראה דגם sizing</a> ו<a href="#constraints">דגם constraints</a>. אם תגית
+קצרה תופסת את כל השורה, ייתכן ש-Fill נבחר במקום Hug. אם תוכן רחב לא
+מתכווץ, בדוק איזה ממד של ההורה קבוע, את רוחב הילד ואת הגובה המותאם של
+הטקסט. בפריים רגיל, Right אמור לשמור את מרחק הקצה הימני כאשר הרוחב
+משתנה. אם שינית את גודל הצורה במקום את ההורה, לא בדקת את ההצמדה. תקן את
+ההגדרה ובדוק שוב.</p>
+</details>
+<p><a id="a03"></a></p>
+<h3 id="practice-ג-עצמאי-רשימה-גמישה-בהקשר-חדש">ג׳ — עצמאי: רשימה גמישה בהקשר
+חדש</h3>
+<p>תושבת בוחרת פעילות לחופשת בית הספר לפי מקום, מועד וזמינות ורוצה לפתוח
+פרטים. בנה מסך רשימה חדש, לא עותק של הכרטיס המודרך.</p>
+<table>
+<thead>
+<tr class="header">
+<th>פעילות</th>
+<th>מועד</th>
+<th>מקום</th>
+<th>מצב</th>
+<th>פעולה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>תיאטרון בובות</td>
+<td>ראשון · 10:30</td>
+<td>בית התרבות</td>
+<td>נותרו 3 מקומות</td>
+<td>פרטים</td>
+</tr>
+<tr class="even">
+<td>מדע בגינה</td>
+<td>שני · 09:00</td>
+<td>גינת השכונה</td>
+<td>אין מקום</td>
+<td>פרטים</td>
+</tr>
+<tr class="odd">
+<td>קצב וכלי הקשה</td>
+<td>שלישי · 12:30</td>
+<td>Studio A</td>
+<td>נותר מקום אחד</td>
+<td>פרטים</td>
+</tr>
+</tbody>
+</table>
+<p>בנה מסך עריך עם כותרת ומידע קריא. תכנן יחסי Parent/Child, sizing
+ומרווחים לפי המשימה. לא נדרש עיצוב יחיד. צור שלוש גרסאות: - A — רוחב
+רחב, תוכן רגיל. - B — רוחב צר, אותו תוכן. - C — אותו רוחב צר, החלף את
+אחת הכותרות ב„סדנת מדע וניסויים בגינה לילדים ולמשפחות לקראת החופש”, ואת
+המקום ב„מרכז קהילתי Studio B · קומה 2”.</p>
+<p>אפשר לבחור 640 ו-360 יחידות לצורך הבדיקה; אלה ערכי הדגמה, לא תקן. תעד
+את הרוחבים שבחרת. בדוק כל מצב בפועל ושמור Before/After של תיקון אחד
+לפחות. אם אין פער נראה, בדוק גם שינוי זמני של הגדרה אחת ותעד מדוע החזרת
+אותה.</p>
+<table>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>מצב</th>
+<th>רוחב שנבדק</th>
+<th>מה בדקתי</th>
+<th>תצפית (חפיפה/קיטום/תקין)</th>
+<th>תיקון ובדיקה נוספת</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>לפני ניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>יש מסך עריך עם שלושה פריטים, שמות מסגרות ויחסי קינון ברורים.</li>
+<li>נבדקו שלושה מצבים בפועל, לא רק שלוש תמונות ידניות. אם נדרש שינוי
+מבנה ידני, הוא מתועד ולא נטען שהוא אוטומטי.</li>
+<li>אין חפיפה או קיטום לא מתוכנן; תוכן מעורב, סטטוס ופעולה קריאים.</li>
+<li>החלטות sizing נומקו; תיקון אחד נבדק מחדש בלי לפגוע במצבים
+אחרים.</li>
+<li>התוצאה עצמאית; נשמרה הבחנה בין מה שבוצע לבד לבין מה שבוצע
+בסיוע.</li>
+</ul>
+<details>
+<summary>
+משוב אחרי ניסיון — בדיקה על דוגמה אחרת
+</summary>
+<p><a href="#responsive">בדוק את דגם הגמישות של
+סדנת צילום</a>. בדגם התקול הכותרת נשארת בשורה ברוחב קבוע והמשך המידע
+מוסתר. בדגם המתוקן רוחב התוכן מוגבל לשטח ההורה וגובהו יכול לגדול. אם
+אצלך מופיע אותו סוג פער, בחר שכבת טקסט, בדוק את ההורה ואת גובה הטקסט,
+תקן — ואז בדוק מחדש A, B ו-C. אם הפער דווקא בעומס הפעולות, בדוק מבנה
+וזרימה. אין כאן פתרון למסך החופשה שלך.</p>
+</details>
+<p><a id="reflect"></a></p>
+<h3 id="practice-רפלקציה">רפלקציה</h3>
+<p>מה גילית שלא היה אפשר לראות ברוחב הרחב? מהו הילד שקובע את גודלו ומהו
+הילד שתלוי בהורה? כתוב תיקון אחד והראיה שהוא עובד. אם נדרש סיוע, אפשר
+לאחר ניסיון לבקש מהחונכת או מ-AI לבחון נימוק או להציע בדיקה אחת — בלי
+לשתף מידע אישי או ארגוני. אין צורך להגיש. ב-M02-U04 תנתח כללים במקור
+פתוח ותיישם אותם בעיצוב אחר.</p>
+</section><section id="glossary"><h2 id="glossary-מילון-קצר">מילון קצר</h2>
+<table>
+<thead>
+<tr class="header">
+<th>מונח</th>
+<th>פירוש</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Auto Layout</td>
+<td>פריסה אוטומטית לפי יחסי הילדים</td>
+</tr>
+<tr class="even">
+<td>Parent / Child</td>
+<td>מסגרת הורה / שכבה ילד ישיר</td>
+</tr>
+<tr class="odd">
+<td>Nesting</td>
+<td>קינון מסגרות</td>
+</tr>
+<tr class="even">
+<td>Flow / Alignment</td>
+<td>כיוון זרימה / יישור</td>
+</tr>
+<tr class="odd">
+<td>Hug / Fill / Fixed</td>
+<td>גודל לפי תוכן / מילוי שטח / גודל קבוע</td>
+</tr>
+<tr class="even">
+<td>Constraints</td>
+<td>הצמדה ביחס למסגרת רגילה</td>
+</tr>
+<tr class="odd">
+<td>Wrap / Overflow</td>
+<td>מעבר שורה / גלישה</td>
+</tr>
+<tr class="even">
+<td>Min / Max</td>
+<td>גבולות ממד</td>
+</tr>
+<tr class="odd">
+<td>Breakpoint</td>
+<td>נקודת שינוי מבנה לפי צורך</td>
+</tr>
+</tbody>
+</table>
+</section></main><script>
+(()=>{const q=id=>document.getElementById(id);const list=q('nested-list'),extra=q('nested-extra');
+function count(){q('nest-status').textContent=list.children.length+' כרטיסים ברשימה';q('remove-card').disabled=list.children.length<=2;q('add-card').disabled=list.children.length>=5;}
+q('add-info').addEventListener('change',()=>extra.hidden=!q('add-info').checked);
+q('add-card').addEventListener('click',()=>{if(list.children.length>=5)return;const card=list.children[1].cloneNode(true);card.querySelector('.title').textContent='פעילות נוספת '+(list.children.length-1);list.appendChild(card);count()});
+q('remove-card').addEventListener('click',()=>{if(list.children.length>2)list.lastElementChild.remove();count()});count();
+function width(input,frame,out){q(frame).style.width=q(input).value+'px';q(out).textContent=q(input).value+'px'}
+q('size-width').addEventListener('input',()=>width('size-width','size-frame','size-out'));
+q('badge-edit').addEventListener('input',()=>q('badge-preview').textContent=q('badge-edit').value);
+q('constraint-width').addEventListener('input',()=>width('constraint-width','constraint-frame','constraint-out'));
+q('constraint-side').addEventListener('change',()=>{const r=q('constraint-side').value==='right';q('constraint-dot').className='constraint-dot '+(r?'constraint-right':'constraint-left');q('constraint-label').textContent='16px מהקצה '+(r?'הימני':'השמאלי')+' ו-16px מלמעלה';});
+function responsive(){let state=q('resp-state').value,w=state==='A'?640:360,bad=q('resp-bad').checked;q('resp-frame').style.width=w+'px';q('resp-title').textContent=q('resp-edit').value;q('resp-title').className=bad?'badfixed':'';q('resp-note').textContent=state+' · רוחב מבוקש '+w+'px · '+(bad?'קיטום מכוון; השווה לכותרת הקלט':'גובה מותאם לתוכן');}
+q('resp-state').addEventListener('change',()=>{q('resp-edit').value=q('resp-state').value==='C'?'סדנת צילום דיגיטלית למתחילים ולמשפחות':'סדנת צילום';responsive()});
+q('resp-edit').addEventListener('input',responsive);q('resp-bad').addEventListener('change',responsive);responsive();
+})();
+</script></body></html>
