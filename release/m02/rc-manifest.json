@@ -1,0 +1,528 @@
+{
+  "status": "NONPUBLIC_M01_M02_RC",
+  "publicationAuthorized": false,
+  "sources": {
+    "content/drafts/M01-U01/learner/unit-review.html": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "385bc87f8ce89be3db6cdd2b7e7c161f50ca79eb208cb5afa59f82d241b80602"
+    },
+    "content/drafts/M01-U01/learner/README.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "4d82c3321e7cf2328cb22bfd29fbab8611dceb5d05008742361e123611c314f4"
+    },
+    "content/drafts/M01-U01/learner/practice.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "5bb86c4ddd6ab390ced88dbfdf788fed215e333bd896324b02cce676155159fb"
+    },
+    "content/drafts/M01-U01/learner/glossary.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "f2be8c55a3c5a0de66a4ef5859cdc96180a6e4281dc010b0ad2f2f948aa5035d"
+    },
+    "content/drafts/M01-U01/learner/M01-U01-L01.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "b59f7f15746ee1736bc5f70bbfe4ebf97c9969792681d516695ff434b8ae9df2"
+    },
+    "content/drafts/M01-U01/learner/M01-U01-L02.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "8fbf86acb93c2a684e9a01dd695097ac6ba95162465f66780cf29a78a7a0b86b"
+    },
+    "content/drafts/M01-U01/learner/M01-U01-L03.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "cb97193b966770f1d78db0cab796272ae8512c19677ca8519381f26e4eaeca4d"
+    },
+    "content/drafts/M01-U02/learner/pilot-standalone.html": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "86c6ab23ebff6796ea4eb7f473d7804aebfc8aa162747a0fb644604480c166c3"
+    },
+    "content/drafts/M01-U02/learner/README.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "10d8185caf7f0b08c4100ec0b4455e872e0454b596a980972cffdfe99a68277b"
+    },
+    "content/drafts/M01-U02/learner/practice.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "f6b97f822a5e9929c6fc3f0abd66e2d322901a4e4efe790d09ea21b263544acc"
+    },
+    "content/drafts/M01-U02/learner/glossary.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "7a796524712551365235fc49ff4cd6e2307a10a94540d6c14c5a6e2fb284a369"
+    },
+    "content/drafts/M01-U02/learner/M01-U02-L01.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "354a890874534d0b1b9f06c8432bd6a56581625ebd53206ae88ff3c345fc6f1d"
+    },
+    "content/drafts/M01-U02/learner/M01-U02-L02.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "50a159f1e8caef9555be5874fac9e4cf3af27f89e7bbb00a0d961396c83248c7"
+    },
+    "content/drafts/M01-U02/learner/M01-U02-L03.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "d72e5f746a7e51f4e01bd66ed64c528de44cf664db93051a63e83915749a89a4"
+    },
+    "content/drafts/M01-U03/learner/README.md": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "c297f37221bcf2ef2d9869bb2fe70887ca926189379657e887c5e2ae0324bbed"
+    },
+    "content/drafts/M01-U03/learner/M01-U03-L01.md": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "17bff059119ac1788c4afafa741f4927e804816adda206b9a0904fa6aedb8d30"
+    },
+    "content/drafts/M01-U03/learner/M01-U03-L02.md": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "b026113926db3d6400b6b6bf3aabb4eae3cdb86e236061bb372b155b2a31f5ae"
+    },
+    "content/drafts/M01-U03/learner/M01-U03-L03.md": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "4f2e15fc66f2066c4c346f0c6f248d684be6f0775eb714bb777376349cc4f786"
+    },
+    "content/drafts/M01-U03/learner/practice.md": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "47741f099b4fd161e8c316e24a451e689aec9b38f92756fec8b201dc9caa3740"
+    },
+    "content/drafts/M01-U03/learner/glossary.md": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "2938aac0d3f30f0407aa7bc11559c6cec06bfc8cce0af6ec7a40e08e41c88eeb"
+    },
+    "content/drafts/M01-U03/learner/comparison.html": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "8875a7f458a9efe991399bdb0d7b6f5258f959781a670171bb961b15690e0fa7"
+    },
+    "content/drafts/M01-U03/learner/build.png": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "5d25c844dfcf762eebe24defada29cd61e999ddc0920cae8017b2ea9c57e47f5"
+    },
+    "content/drafts/M01-U03/learner/export.png": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "c46b79066e81b3b828ab3306f6d2d182ef4075b6d5397747ca0f2653be9407b0"
+    },
+    "content/drafts/M01-U03/learner/nesting.png": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "2317b9a2d1ac95ba64a0533cb4eec7e68d1a263125fc9c1d219db521df1c2aba"
+    },
+    "content/drafts/M01-U03/learner/where.png": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "0fbe2d2d034794bf4c5aa4e78f7733aea99dc07e7bea4aba3fe79f1cd8bbd95a"
+    },
+    "content/drafts/M01-U03/learner/wrap.png": {
+      "commit": "a216c5f651b33cdf45f207254ea6be1717545197",
+      "sha256": "7df515a43006c0d269c9b87b425a0cb431896e6a2b1460c61956f90cd1b895fd"
+    },
+    "content/drafts/M01-U04/learner/unit-review.html": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "18e736cb00fa1f37addbefdbd9174e087601399106296b03350b3b28444f4c0b"
+    },
+    "content/drafts/M01-U04/learner/README.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "0646edba4ab0d11c71b4cb760dd77dee99bca5fc916f926a84b2b620cbe7f2c8"
+    },
+    "content/drafts/M01-U04/learner/practice.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "b889227fb5e3a3214ffa0bafdc9ac105d4373b8c6441df8c9ca79f1222f9a14c"
+    },
+    "content/drafts/M01-U04/learner/glossary.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "57e9e15735920bc5f7b4127eac14130b855e0ef51fe12c75ad3a70dec1a4a475"
+    },
+    "content/drafts/M01-U04/learner/M01-U04-L01.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "a3570d6b769b6f1e0e67b08afa92b51aff4bb2319fedce9619fa4ce621e61594"
+    },
+    "content/drafts/M01-U04/learner/M01-U04-L02.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "f09c7bdfab6475fd1c6252215e7cf3d6d24a31af0c62bd56ab3ad2fdcc0bc8c2"
+    },
+    "content/drafts/M01-U04/learner/M01-U04-L03.md": {
+      "commit": "65a8449a454a6fa5f8a39ae21ed46104782e25aa",
+      "sha256": "359a7284fff879bdb6db712519e3d3f4373a1a37dc5500471c4fffd136b5108c"
+    },
+    "content/drafts/M02-U01/manifest.json": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "ae927bc709a90162b3c35de478a2522884ef0fb4b16d5a567608b5d314840475"
+    },
+    "content/drafts/M02-U01/learner/README.md": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "0dbd0c2b01b170c0c1d110a8903509ddab99408bac78e4ede706b4467431f126"
+    },
+    "content/drafts/M02-U01/learner/glossary.md": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "f4fce6187558f4e4bf31856d19eb3c720818a1086450ce4cffef8757190b7941"
+    },
+    "content/drafts/M02-U01/learner/practice.md": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "34af5efe768f8323711326282d7187d2aedb79af418d2b99f7d3fce8d7576577"
+    },
+    "content/drafts/M02-U01/learner/M02-U01-L01.md": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "2ce53675813255ff0728d63f37e5dac5512cc44bf009b563c95a70f950a70187"
+    },
+    "content/drafts/M02-U01/learner/M02-U01-L02.md": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "094a43f8e55ae6a7dfdfeb09b2685998eb07513d014d60b2d56416e9e116f76b"
+    },
+    "content/drafts/M02-U01/learner/M02-U01-L03.md": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "00ab21a81629b064c630906d9ade3ab51a72556e8612f94acb65c79897f94e74"
+    },
+    "content/drafts/M02-U01/learner/unit-review.html": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "8f2af44e56569a4468b9547cc44be1364731f2abaaec5d520d7e3ae9745a112d"
+    },
+    "content/drafts/M02-U01/illustrations.html": {
+      "commit": "c18048093370333f5bf02656a67d9ab7d57d59c3",
+      "sha256": "b881898f2ecdfdc87366ec2474535290b70c86f03bd7b55c8aa86ea59a37016e"
+    },
+    "content/drafts/M02-U02/manifest.json": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "6b25bfb1ac9cb422ea53374de462e0ae817b3d9fb61731ec91b66b9e3f47ae5d"
+    },
+    "content/drafts/M02-U02/learner/README.md": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "6fc835e85bf6da6ac49bca3c1dc7ab98753ec71b4ed8dfd6dfaeeeca963b67cc"
+    },
+    "content/drafts/M02-U02/learner/glossary.md": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "129c8ae48d17b34ea193cf0575a8a35d7bdea52f00e601004ede3278dce20f85"
+    },
+    "content/drafts/M02-U02/learner/practice.md": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "3733f66b786c0ceef9ab2bbb3e100cb54bb1706b4e22e7c680330060778d6de3"
+    },
+    "content/drafts/M02-U02/learner/M02-U02-L01.md": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "145f345446f28bf069ecba061a873e4428e215548e27bee56f6365f84adf0510"
+    },
+    "content/drafts/M02-U02/learner/M02-U02-L02.md": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "9f3506a24389aaa454ee05d9c5fbac1c49fbd3dae2db37902cc967bba96b0353"
+    },
+    "content/drafts/M02-U02/learner/M02-U02-L03.md": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "81f758e45067b64cc1f6e72b257b9e708535a6f92e255862619deeaffe8e4b0b"
+    },
+    "content/drafts/M02-U02/learner/unit-review.html": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "f84c906063324c83197bb63cb13fcc3ecb3fbddb106aa22789b3a0a0bf87aa44"
+    },
+    "content/drafts/M02-U02/illustrations.html": {
+      "commit": "9c5c7c422cc807010dc93579feb98ad3e32b6301",
+      "sha256": "8d445cbd2a8b237e65da910016a5fa64e984a1ade5c3bab460acd0e7829d2897"
+    },
+    "content/drafts/M02-U03/manifest.json": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "d049fc4961ac5adc8c31186b22b929ce6466ec1e43b92a45f39ba0a077aaf99b"
+    },
+    "content/drafts/M02-U03/learner/README.md": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "012834e8d5c054e500a9bf3ec47cfe81519dd4bb6f7e243e3ebd634f94f17834"
+    },
+    "content/drafts/M02-U03/learner/glossary.md": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "b3ff3dcd86748736e58eab1c0f215013248a7e9ea4c22eca06f2c3133f560a9d"
+    },
+    "content/drafts/M02-U03/learner/practice.md": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "ad7c1b830aca5dc277eda805cfcc63ba510fdabae20d7760a7a078add35d6270"
+    },
+    "content/drafts/M02-U03/learner/M02-U03-L01.md": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "7112f13b3d94d55fbd822b885b7066c59092a7599cc66a7be19cd025099fb680"
+    },
+    "content/drafts/M02-U03/learner/M02-U03-L02.md": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "b22ead7d72cfe20eee38e556bc7540ae0f6911e1202c94f4db9e09fe7df62255"
+    },
+    "content/drafts/M02-U03/learner/M02-U03-L03.md": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "b1a077984d63804131c6cd3f65a60bc197df8155b6f7e0010b316d76645ac9d6"
+    },
+    "content/drafts/M02-U03/learner/unit-review.html": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "b0e9cbb39172b105f3c09a63846bd2fdcfc548caacca2c06ed7d409bb7e5d111"
+    },
+    "content/drafts/M02-U03/illustrations.html": {
+      "commit": "ec943afbba4edfa056a3c1fb92226805834f2eb2",
+      "sha256": "31366b2ea67b875df3fc1e0c5660bc8148b936d7f72050c7804b8ad847add392"
+    },
+    "content/drafts/M02-U04/manifest.json": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "1b9f31160e1aff4008a6f632469ebb3f325b31ec4b2c774c3a9303637f89965c"
+    },
+    "content/drafts/M02-U04/learner/README.md": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "c660149bef72f7d426cb4ee3b13d8035d01190e8335dde66aded9ec3cb0f806b"
+    },
+    "content/drafts/M02-U04/learner/glossary.md": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "083e1b3d5464d2d540c577bbdd7ced719c27bacf543f7d197fcad4d93d4ed6ee"
+    },
+    "content/drafts/M02-U04/learner/practice.md": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "c1853f0a296d620e40d0cefb7023b39ef0fb32a5df5c0904808efb3b836efba4"
+    },
+    "content/drafts/M02-U04/learner/M02-U04-L01.md": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "9036448bc17df0ac5562b7c4d78a13bff9dac751d3266cb68b8e21ab367ad517"
+    },
+    "content/drafts/M02-U04/learner/M02-U04-L02.md": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "a5bfe6924890a6c7969955eec38160ec093889e66a7a7efbc61f27d6a4c38194"
+    },
+    "content/drafts/M02-U04/learner/M02-U04-L03.md": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "b4b53cdaf5085a3abdc89371624de4e8703b03e49dbcfd8da1cf1cf1b19ac409"
+    },
+    "content/drafts/M02-U04/learner/unit-review.html": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "bf7fa6fb4346f38d11f46341a6203d8d7baf4266323620ac0faf1de38af60c16"
+    },
+    "content/drafts/M02-U04/illustrations.html": {
+      "commit": "b83e5dc98074def3d07eee8695986adc84b51829",
+      "sha256": "bdba8bf830a52ea4780e917900084dd8d84b5073d42866c0bc88ee4980214c7b"
+    }
+  },
+  "routes": [
+    "/",
+    "/progress",
+    "/path",
+    "/path/entry/m01-u01",
+    "/path/entry/m01-u01/l01",
+    "/path/entry/m01-u01/l02",
+    "/path/entry/m01-u01/l03",
+    "/path/entry/m01-u01/practice",
+    "/path/entry/m01-u01/glossary",
+    "/path/entry/m01-u02",
+    "/path/entry/m01-u02/l01",
+    "/path/entry/m01-u02/l02",
+    "/path/entry/m01-u02/l03",
+    "/path/entry/m01-u02/practice",
+    "/path/entry/m01-u02/assessment",
+    "/path/entry/m01-u02/summary",
+    "/path/entry/m01-u02/glossary",
+    "/path/entry/m01-u03",
+    "/path/entry/m01-u03/l01",
+    "/path/entry/m01-u03/l02",
+    "/path/entry/m01-u03/l03",
+    "/path/entry/m01-u03/practice",
+    "/path/entry/m01-u03/glossary",
+    "/path/entry/m01-u03/comparison",
+    "/path/entry/m01-u04",
+    "/path/entry/m01-u04/l01",
+    "/path/entry/m01-u04/l02",
+    "/path/entry/m01-u04/l03",
+    "/path/entry/m01-u04/practice",
+    "/path/entry/m01-u04/glossary",
+    "/path/entry/m02-u01",
+    "/path/entry/m02-u01/l01",
+    "/path/entry/m02-u01/l02",
+    "/path/entry/m02-u01/l03",
+    "/path/entry/m02-u01/practice",
+    "/path/entry/m02-u01/glossary",
+    "/path/entry/m02-u02",
+    "/path/entry/m02-u02/l01",
+    "/path/entry/m02-u02/l02",
+    "/path/entry/m02-u02/l03",
+    "/path/entry/m02-u02/practice",
+    "/path/entry/m02-u02/glossary",
+    "/path/entry/m02-u03",
+    "/path/entry/m02-u03/l01",
+    "/path/entry/m02-u03/l02",
+    "/path/entry/m02-u03/l03",
+    "/path/entry/m02-u03/practice",
+    "/path/entry/m02-u03/glossary",
+    "/path/entry/m02-u04",
+    "/path/entry/m02-u04/l01",
+    "/path/entry/m02-u04/l02",
+    "/path/entry/m02-u04/l03",
+    "/path/entry/m02-u04/practice",
+    "/path/entry/m02-u04/glossary"
+  ],
+  "implementation": [
+    {
+      "path": "src/m01/ModuleApp.tsx",
+      "sha256": "ccf84192b501b5b702bb1619f9220e59e68c83184655f03d892dfa16b5a0dceb"
+    },
+    {
+      "path": "src/m01/module.css",
+      "sha256": "a390500c570e2e1f85f2f6778df6be93b2cb331b19c7c6f0dd0a943bf53cc2ed"
+    },
+    {
+      "path": "src/m01/Experience.tsx",
+      "sha256": "4a5503e2ecda9601c2a4f0eed36d1282edf24d888d2ca2a3743fc5d995d6ca49"
+    },
+    {
+      "path": "src/m01/experience-model.ts",
+      "sha256": "db2da09ee70df5cab1346761005e67279763e5c4694e77f8e9b4678ce2a51a70"
+    },
+    {
+      "path": "src/m01/experience.css",
+      "sha256": "61df28204439c2f35a873f09bb13bcd98a41b384dd8fd3720083ace9d7f78b5f"
+    },
+    {
+      "path": "src/m01/reviewEntry.tsx",
+      "sha256": "9b7e9dd5bdce5b16308c8ccc9cc991975e8f36937cc796916610a41177238b70"
+    },
+    {
+      "path": "scripts/project-m01-learner.py",
+      "sha256": "430f12a919107054690bf8bd20e969804790d082a3d9c734fd9828801a623c46"
+    },
+    {
+      "path": "scripts/m01-campus-links.json",
+      "sha256": "a7a3f4567ebc50ce16bd34056d8efcbd64bb290380851b6239bbe1af7d904363"
+    },
+    {
+      "path": "scripts/build-m01-m02-review.mjs",
+      "sha256": "e2a212f736bf4a6bb1eb46db62849520478c21c7ca34360a96414d06ce19ae27"
+    },
+    {
+      "path": "scripts/project-m02.py",
+      "sha256": "3d22b84d95995882a7cb2d5ab1b531eeae1e1bcf1379c4813e7e8951a5f18ae9"
+    },
+    {
+      "path": "src/m01/M02Reading.tsx",
+      "sha256": "e1613b1274c391ba2b155096fe706743b7a90b6f77c9e0337f517c2922d5905d"
+    },
+    {
+      "path": "src/m01/m02-illustrations.css",
+      "sha256": "4fe38fbd3eca62a35c4a130e11814df80a0a59823e3c7b5261ef32b2c919fc76"
+    },
+    {
+      "path": "src/m01/m02-reading.css",
+      "sha256": "838d035069f21798bf544017b11eebc73e8e903c7c344fdf0933a5773bf33869"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "20ed191d8b57c35d5d803c8dd2a4ba6a777c0aa4b12225cecb7973ee56171f9a"
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/hero-frame-DIuGQGQr.webp",
+      "sha256": "639d5ee0841ba5542e29b01c7049520ed31efab5810994c45892987326d1f4d1",
+      "bytes": 85496
+    },
+    {
+      "path": "assets/index-BfnZwExL.js",
+      "sha256": "d99453e06c6e7c60c94249b055fb35f795925546c87a2c1415c135ed3929f5b6",
+      "bytes": 659293
+    },
+    {
+      "path": "assets/index-CkCfNJRX.css",
+      "sha256": "7e293e371f22e484a746569b655b130935b897bf10366c13afb2709f0506d375",
+      "bytes": 114823
+    },
+    {
+      "path": "assets/module-paper-Biy1VfH3.webp",
+      "sha256": "d5690c41075f51e7269344b0a77a91f3d96c11d437e9c8e43cf63738a76e9886",
+      "bytes": 50600
+    },
+    {
+      "path": "assets/prototype-lockup-dark-DOVF9EiV.png",
+      "sha256": "e0c3831a215a81ab82edcf6f9421082c99ce6d7b3da6a38c7f2fa98c8be883db",
+      "bytes": 65804
+    },
+    {
+      "path": "assets/prototype-lockup-light-Dntn-XHT.png",
+      "sha256": "b7b025405ca28c345c83fb971d2a0d9c21a7b288dac510cfd161673212408346",
+      "bytes": 68761
+    },
+    {
+      "path": "assets/recognition-lens-ZnDsEgXf.webp",
+      "sha256": "a872090e366da247ee536a3b1ea6c4758f9934c94f4ce2cdcb90ca91d3b81a36",
+      "bytes": 33792
+    },
+    {
+      "path": "assets/rubik-arabic-wght-italic-DWPcQDwX.woff2",
+      "sha256": "d64df39f7e37d0cfbfa2cbbc6c534d485273bb4d59c51dcfe5878b83e9e05764",
+      "bytes": 32620
+    },
+    {
+      "path": "assets/rubik-arabic-wght-normal-CGnJ-sf6.woff2",
+      "sha256": "f5052e4870bf211fc22df5b85e791a292a77b9baef8cef1dc5a8e62a783ea1e0",
+      "bytes": 32468
+    },
+    {
+      "path": "assets/rubik-cyrillic-ext-wght-italic-D6GrQ2Z2.woff2",
+      "sha256": "86b49c65aab61a0aa22e180c532c038f01cae4f1fc06a0801ddbb3c06ae10ce5",
+      "bytes": 13676
+    },
+    {
+      "path": "assets/rubik-cyrillic-ext-wght-normal-BjodpZir.woff2",
+      "sha256": "35e30483bb79be6fd8de0fec4e038fda9e637fc7337f6ff61418c7d08077878b",
+      "bytes": 12388
+    },
+    {
+      "path": "assets/rubik-cyrillic-wght-italic-Bvmh_w8I.woff2",
+      "sha256": "e9f7ede725761fea79102f5256a581eb4693dbaff21e61db15974eec2dfb226a",
+      "bytes": 16488
+    },
+    {
+      "path": "assets/rubik-cyrillic-wght-normal-DveCct9I.woff2",
+      "sha256": "bdb2b33ab916e9e7b42edb61f8aea5f5dd83ad773d6ee4e9b55665daf8954ce8",
+      "bytes": 15112
+    },
+    {
+      "path": "assets/rubik-hebrew-wght-italic-CY6H6RI2.woff2",
+      "sha256": "8f5e07ecc6ab0058087b174d3275528bee0418a3f01204f5082552a3f020dc0e",
+      "bytes": 9764
+    },
+    {
+      "path": "assets/rubik-hebrew-wght-normal-BIkpbuMU.woff2",
+      "sha256": "197b6dbe5c6bec7276c59b02d70a16ee6acd44322fc2f8d0226c07f8d57976c2",
+      "bytes": 9348
+    },
+    {
+      "path": "assets/rubik-latin-ext-wght-italic-CvT2ySUa.woff2",
+      "sha256": "51999fc7e45d93d8d34d3c0f1c32e58f85ae6e69d8dfb700771062e5c3945e49",
+      "bytes": 21152
+    },
+    {
+      "path": "assets/rubik-latin-ext-wght-normal-OacczzuJ.woff2",
+      "sha256": "09472f217ad1ebb61a7669cf532f9f2f80685e07652ee862fde9a79665aef479",
+      "bytes": 19400
+    },
+    {
+      "path": "assets/rubik-latin-wght-italic-BSFEwDWV.woff2",
+      "sha256": "4d9f552c4b0a7f02f231e56198d80aed8550bdfb7e7541260b2b20455b14fb88",
+      "bytes": 36616
+    },
+    {
+      "path": "assets/rubik-latin-wght-normal-CnQIisVs.woff2",
+      "sha256": "691cd1d9b4c0cdf31a1dcf04259c86f92c85e69f6622abab7964d81e36890691",
+      "bytes": 35348
+    },
+    {
+      "path": "index.html",
+      "sha256": "8bfc62a2f703534291728a88da7ed618e99b5f4b003e183425b0e0fe7d0ac759",
+      "bytes": 441
+    },
+    {
+      "path": "licenses/rubik.txt",
+      "sha256": "46a250495a963b0b84f2736c0185d0e3af8df9d23427bd425b92a8ece020283c",
+      "bytes": 4486
+    },
+    {
+      "path": "m01-assets/build.png",
+      "sha256": "5d25c844dfcf762eebe24defada29cd61e999ddc0920cae8017b2ea9c57e47f5",
+      "bytes": 80949
+    },
+    {
+      "path": "m01-assets/export.png",
+      "sha256": "c46b79066e81b3b828ab3306f6d2d182ef4075b6d5397747ca0f2653be9407b0",
+      "bytes": 80852
+    },
+    {
+      "path": "m01-assets/nesting.png",
+      "sha256": "2317b9a2d1ac95ba64a0533cb4eec7e68d1a263125fc9c1d219db521df1c2aba",
+      "bytes": 63747
+    },
+    {
+      "path": "m01-assets/where.png",
+      "sha256": "0fbe2d2d034794bf4c5aa4e78f7733aea99dc07e7bea4aba3fe79f1cd8bbd95a",
+      "bytes": 77298
+    },
+    {
+      "path": "m01-assets/wrap.png",
+      "sha256": "7df515a43006c0d269c9b87b425a0cb431896e6a2b1460c61956f90cd1b895fd",
+      "bytes": 62192
+    }
+  ]
+}
