@@ -20,7 +20,7 @@ main = etree.Element("main")
 heading = etree.SubElement(main, "h1")
 heading.text = "M01-U01 · אבחון וכניסה להכשרה"
 p = etree.SubElement(main, "p", attrib={"class":"note"})
-p.text = "מועמד 0.1 — סקירת צוות בלבד. אין פרסום או מסירה מאושרת."
+p.text = "מועמד 0.2 — סקירת צוות בלבד. אין פרסום או מסירה מאושרת."
 nav = etree.SubElement(main, "nav", attrib={"aria-label":"תוכן היחידה"})
 ul = etree.SubElement(nav, "ul")
 labels = ["פתיחה","תפקידים ותהליך מוצר","אבחון ידע גרפי","הקמת סביבת Figma","תרגולי הליבה","מילון"]
@@ -40,8 +40,8 @@ for i, (fn, sid) in enumerate(sections.items()):
             target = href.split("#",1)[1]
             assert target in figures
             a.set("href","#"+target)
-            # Place corresponding illustration immediately after first lesson reference.
-            if sid.startswith("l") and target not in seen:
+            # Place v03 only in A02 before instruction; other figures follow first lesson reference.
+            if target not in seen and ((target == "v03" and sid == "practice") or (target != "v03" and sid.startswith("l"))):
                 parent = a.getparent()
                 assert parent.tag == "p"
                 f = copy.deepcopy(figures[target])
@@ -74,5 +74,5 @@ for idx, table in enumerate(main.xpath(".//table"),1):
     wrap.append(table)
     parent.insert(where,wrap)
 main.set("id","main")
-out = '<!doctype html>\n<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Academy · M01-U01 · מועמד 0.1</title><style>'+css+skin+'</style></head><body><a class="skip" href="#main">דילוג לתוכן</a>'+html.tostring(main,encoding="unicode")+'</body></html>\n'
+out = '<!doctype html>\n<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Design Academy · M01-U01 · מועמד 0.2</title><style>'+css+skin+'</style></head><body><a class="skip" href="#main">דילוג לתוכן</a>'+html.tostring(main,encoding="unicode")+'</body></html>\n'
 (learner/"unit-review.html").write_text(out,encoding="utf-8")

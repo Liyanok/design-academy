@@ -1,6 +1,6 @@
 # Learning content authoring workflow — v0.1.0
 2026-12-09 | in_review | supporting reference, not new pedagogy or approved content.
-Follow [learning templates](../../../../templates/learning/README.md), [methodology](../../../../docs/learning-methodology.md), [DA-006](../../../../docs/standards/quality-checklist.md) and current owners. This is a practical authoring method, not empirical proof of efficacy.
+Follow [learning templates](../../../../templates/learning/README.md), [methodology](../../../../docs/learning-methodology.md), [DA-006](../../../../../docs/standards/quality-checklist.md) and current owners. This is a practical authoring method, not empirical proof of efficacy.
 
 ## 1. Select lesson type and evidence
 Use [lesson-base](../../../../templates/learning/lesson-base.md) and one main extension:
@@ -28,3 +28,7 @@ For pilot follow [LEARN-01](../../../../docs/handoffs/LEARN-01-pilot.md), [CONTE
 
 ## 5. Before handoff
 Use [content-review](../../../../templates/learning/content-review.md). Verify actual wording against claims (not just links), source/asset rights, learner level, objective–activity–evidence–criteria, current procedural tool access, meaningful examples and media alternatives, glossary consistency, no extra required hours, no sensitive data or keys, author/learner projection parity. Check rendered/interactive behavior only when accessible and record version/environment; no inferred WCAG or learning result. Keep blocking items explicit with owners. Formal QA/human review and release approval separate from this author's review.
+
+## Candidate v0.1.2 — clarity check
+For novice materials, apply C1–C10 in the [instructional clarity standard](../../../docs/standards/instructional-clarity.md). Plan each core example with concrete facts, a reason, a boundary and a visual brief: what stays fixed, what changes, what the reader should notice, and equivalent text. Author checks are not independent human evidence.
+Use the shared standard as the single checklist; record evidence and unresolved checks rather than repeating general QA. Preserve D27, approved objectives and assessment restrictions. Before activation compare frozen baseline/candidate using version-specific Evals and human sample review.

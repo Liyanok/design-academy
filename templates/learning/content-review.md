@@ -18,5 +18,6 @@ Reviewer / scope / date: [values]
 | חומרים/תוכנה זמינים בחינם או חלופה שקולה, הוראות כלי נבדקו | כן | [ ] |
 | משוב/תיקון/חזרה ופעולה הבאה ברורים | כן אם חלק מהיעד | [ ] |
 | אין placeholders בגרסה ללומד; הפרדת authoring/learner/reviewer | כן | [ ] |
+| איכות הסבר והמחשה C1–C10 לפי [הסטנדרט המועמד](../../docs/standards/instructional-clarity.md); תיעוד ראיה נפרד לכל סעיף, כולל אימות אנושי | כן אם פוגע ביעד; אין להמיר not_checked ל-pass | [ ] |
 ## תוצאה
 [blocked / revision_required / ready_for_approval / approved_by_user; scope, blockers, owner, next check, reference. אין הכרזה על נגישות מלאה, תוקף או למידה ללא ראיות.]
