@@ -1,0 +1,43 @@
+name: M02 isolated review checks
+on:
+  push:
+    branches: [dev/m02-integrated-review-20261231]
+permissions:
+  contents: read
+jobs:
+  targeted-review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Projection prerequisites
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y pandoc python3-lxml
+          python -m pip install lxml
+      - name: Build exact nonpublic review candidate
+        working-directory: site
+        run: |
+          npm ci --no-audit --no-fund
+          npx tsc --noEmit
+          node scripts/build-m01-m02-review.mjs | tee /tmp/da-build.log
+          echo "RC_DIR=$(sed -n 's/^M01_M02_REVIEW_BUILT //p' /tmp/da-build.log)" >> "$GITHUB_ENV"
+      - name: Verify exact compiled projections
+        working-directory: site
+        run: python scripts/verify-m01-m02-review.py "$RC_DIR"
+      - name: New integration runtime
+        working-directory: site
+        run: |
+          npx playwright install --with-deps chromium
+          node tests/m01-m02-runtime.mjs "$RC_DIR/site"
+      - uses: actions/upload-artifact@v4
+        if: always() && env.RC_DIR != ''
+        with:
+          name: M01-M02-NONPUBLIC-RC
+          path: ${{ env.RC_DIR }}
+          retention-days: 7
