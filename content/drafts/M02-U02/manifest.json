@@ -1,0 +1,54 @@
+{
+  "unit": "M02-U02",
+  "version": "0.1",
+  "base": "9f107f7000cd0d0299c1a29b9522271e1cd6a2e5",
+  "branch": "content/m02-u02",
+  "status": "ready_for_review_static_scope",
+  "lesson_ids": [
+    "M02-U02-L01",
+    "M02-U02-L02",
+    "M02-U02-L03"
+  ],
+  "hours_internal": {
+    "learn": 3,
+    "practice": 5,
+    "feedback": 2
+  },
+  "cf": "CF4",
+  "source_locator_and_criteria": "review.md",
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "8469b7d1418e44234a06cf7322bb3613261cc6bc3c116b61b1883926051b42b4",
+    "build-review.py": "a351286cc875f3d476c2a75b32a6b8f1cc72dcca81c9f921c4a63b4e4b9d207b",
+    "illustrations.html": "8d445cbd2a8b237e65da910016a5fa64e984a1ade5c3bab460acd0e7829d2897",
+    "learner/M02-U02-L01.md": "145f345446f28bf069ecba061a873e4428e215548e27bee56f6365f84adf0510",
+    "learner/M02-U02-L02.md": "9f3506a24389aaa454ee05d9c5fbac1c49fbd3dae2db37902cc967bba96b0353",
+    "learner/M02-U02-L03.md": "81f758e45067b64cc1f6e72b257b9e708535a6f92e255862619deeaffe8e4b0b",
+    "learner/README.md": "6fc835e85bf6da6ac49bca3c1dc7ab98753ec71b4ed8dfd6dfaeeeca963b67cc",
+    "learner/glossary.md": "129c8ae48d17b34ea193cf0575a8a35d7bdea52f00e601004ede3278dce20f85",
+    "learner/practice.md": "3733f66b786c0ceef9ab2bbb3e100cb54bb1706b4e22e7c680330060778d6de3",
+    "learner/unit-review.html": "f84c906063324c83197bb63cb13fcc3ecb3fbddb106aa22789b3a0a0bf87aa44",
+    "review.md": "e659816882ffc4e7db6256ad1d4a8a55829a663ba95ad48e68ec8f070d0673e8"
+  },
+  "not_checked": [
+    "actual browser rendering",
+    "Figma account",
+    "target environment",
+    "learner outcomes"
+  ],
+  "review_delta": {
+    "date": "2026-12-31",
+    "reviewed_parent": "03149233c757f79668cf96cc1644a29faac95f68",
+    "findings": [
+      "F1",
+      "F2",
+      "QA-0041",
+      "QA-0042"
+    ],
+    "focused_assertions_pass": 16,
+    "runtime": "not_checked",
+    "prior_qa_reused": true
+  }
+}
