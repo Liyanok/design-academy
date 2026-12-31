@@ -1,0 +1,25 @@
+/* Dedicated teaching artifact scope: source visual comparisons stay light
+   and unchanged in both Academy themes. The learning shell remains themed. */
+.m02-prose{container-type:inline-size;min-width:0}
+.m02-prose[data-unit] figure{color-scheme:light;color:#17243a;background:#fff!important;border:1px solid #c1cedc!important;max-width:100%;overflow-wrap:anywhere}
+.m02-prose[data-unit] figure figcaption{color:#34465e}
+.m02-prose[data-unit] figure .panel{color:#17243a}
+.m02-prose[data-unit] figure :is(.mock,.fixture,.card){color:#17243a}
+.m02-prose[data-unit] figure .action{color:#fff}
+.m02-prose[data-unit] figure .tool{color:#17243a}
+.m02-prose[data-unit] figure .tool input{background:#fff;color:#17243a}
+.m02-prose[data-unit] figure :is(input,button,select){min-height:44px}
+.m02-prose[data-unit] figure input[type=checkbox]{min-height:0}
+.m02-prose[data-unit] figure [hidden]{display:none!important}
+.m02-prose[data-unit] figure button:disabled{opacity:.55;cursor:not-allowed}
+.m02-prose[data-unit] figure :focus-visible{outline:3px solid #b06000;outline-offset:2px}
+.m02-prose .pilot-table-region{overflow-x:auto;max-width:100%;min-width:0;margin-block:1rem}
+.m02-prose .pilot-table-region table{min-width:22rem}
+.m02-prose details{border:1px solid var(--border);border-radius:var(--radius);padding:12px;margin-block:12px}
+.m02-prose summary{min-height:44px;align-content:center;cursor:pointer;color:var(--primary);font-weight:600}
+.m02-prose .pilot-checklist input{min-height:0}
+.pex-module-stack{display:grid;gap:20px;min-width:0}
+.pex-module-progress-group{margin-block:1.5rem .5rem}
+.m02-prose[data-unit] figure{font-family:Arial,sans-serif;font-size:16px;line-height:1.65}
+.m02-prose[data-unit] figure :is(h2,h3,h4){line-height:1.35}
+.m02-prose[data-unit] figure .demo-controls output{color:#17243a}

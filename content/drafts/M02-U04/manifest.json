@@ -1,0 +1,96 @@
+{
+  "unit": "M02-U04",
+  "version": "0.1",
+  "base": "9f107f7000cd0d0299c1a29b9522271e1cd6a2e5",
+  "branch": "content/m02-u04",
+  "status": "ready_for_review_static_scope",
+  "lesson_ids": [
+    "M02-U04-L01",
+    "M02-U04-L02",
+    "M02-U04-L03"
+  ],
+  "cf": "CF4",
+  "hours_internal": {
+    "learn": 2,
+    "practice": 8,
+    "feedback": 3
+  },
+  "sources": [
+    {
+      "lesson": "L01",
+      "source": "R275",
+      "url": "https://design-system.service.gov.uk/patterns/check-answers/",
+      "locator": "Open this example in a new tab; תחום תוכן בלבד",
+      "local_bridge": "analysis; תצפית/השערה/ראיה; licensed-fixture אם אין גישה"
+    },
+    {
+      "lesson": "L01/L02",
+      "source": "R275",
+      "url": "https://design-system.service.gov.uk/patterns/check-answers/default/",
+      "locator": "אותו אזור תוכן; מקור אחד; רוחב קבוע",
+      "local_bridge": "reconstruction; השוואה ללא פתיחת קוד/העתקת מותג"
+    },
+    {
+      "lesson": "L03",
+      "source": "local",
+      "url": "",
+      "locator": "ללא מקור חיצוני חדש",
+      "local_bridge": "transfer; דוגמת משוב סגורה על הקשר אחר"
+    }
+  ],
+  "criteria_to_evidence": [
+    {
+      "activity": "A01",
+      "criterion": "4 כללים לפחות, עם ראיה ואי-ודאות",
+      "evidence": "טבלה ריקה שמולאה, מקור ורוחב צפייה"
+    },
+    {
+      "activity": "A02",
+      "criterion": "שחזור פריסה מורשית עריך ודיוק יחסים",
+      "evidence": "Before/After, 4 כללים נבדקו, תיקון/סטייה מנומקת"
+    },
+    {
+      "activity": "A03 (CF4)",
+      "criterion": "העברה עצמאית למסך אחר; ≥4 כללים",
+      "evidence": "מסך חדש, טבלת נימוק/ראיות, RTL, רוחב נוסף, תוכן ארוך, ניגודיות ותיקון"
+    }
+  ],
+  "author_qa": {
+    "static": 88,
+    "interaction_mock_dom": null,
+    "browser": "not_checked",
+    "figma": "not_checked",
+    "learner_outcomes": "not_checked"
+  },
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "311869504f4d549b4c249bee3dd88ada696d816b1dd59b51e70fd2028af2391d",
+    "build-review.py": "5fcadd9d2a612c6449efbb00e0c2fc1c2e006fc259c692b13b268704a9222db2",
+    "illustrations.html": "bdba8bf830a52ea4780e917900084dd8d84b5073d42866c0bc88ee4980214c7b",
+    "learner/M02-U04-L01.md": "9036448bc17df0ac5562b7c4d78a13bff9dac751d3266cb68b8e21ab367ad517",
+    "learner/M02-U04-L02.md": "a5bfe6924890a6c7969955eec38160ec093889e66a7a7efbc61f27d6a4c38194",
+    "learner/M02-U04-L03.md": "b4b53cdaf5085a3abdc89371624de4e8703b03e49dbcfd8da1cf1cf1b19ac409",
+    "learner/README.md": "c660149bef72f7d426cb4ee3b13d8035d01190e8335dde66aded9ec3cb0f806b",
+    "learner/glossary.md": "083e1b3d5464d2d540c577bbdd7ced719c27bacf543f7d197fcad4d93d4ed6ee",
+    "learner/practice.md": "c1853f0a296d620e40d0cefb7023b39ef0fb32a5df5c0904808efb3b836efba4",
+    "learner/unit-review.html": "bf7fa6fb4346f38d11f46341a6203d8d7baf4266323620ac0faf1de38af60c16",
+    "qa-static.py": "3326963106aad8e189c75af5c327b5d8cd01c6dc28644c89814196a762d338b0",
+    "review.md": "ffcea460463be8cbdd85cbcc26df2a125ed9269a9dd60885d3df7b11d3999c67"
+  },
+  "review_delta": {
+    "date": "2026-12-31",
+    "reviewed_parent": "9b4983537f153e2b0d8ac066f288dcd16d63b454",
+    "findings": [
+      "F1",
+      "F4",
+      "QA-0041",
+      "QA-0042",
+      "QA-0045"
+    ],
+    "focused_assertions_pass": 21,
+    "runtime": "not_checked",
+    "prior_qa_reused": true
+  }
+}
