@@ -74,17 +74,32 @@
   "generated_projection": "learner/unit-review.html",
   "sha256": {
     "README.md": "107df04c59e79e31ad45064aed9d8074337facd2e9cd43d37e808bbd84e44a8c",
-    "build-review.py": "f535326a67da79d48f7cb19603aa8d277e29d76757d3285e2d6f8c7d3451318b",
+    "build-review.py": "2873fffdcd5adc0c8c1f6d98141dbd042a47b6a729daa1e5b3e2cc7005f785b0",
     "illustrations.html": "31366b2ea67b875df3fc1e0c5660bc8148b936d7f72050c7804b8ad847add392",
-    "learner/M02-U03-L01.md": "81d013a04526cd420cb662fafd00b6c0257f1b2520536532eb4da604bd6d4bee",
-    "learner/M02-U03-L02.md": "50bb796ae00232a3519e999248b82e5a7efba37be2fa0e1eb89c68871531882a",
-    "learner/M02-U03-L03.md": "c16e15cfbd69cf558ba9c8ea895485bb4407cfa9eebdbe55c8b663e8371db3d5",
-    "learner/README.md": "036e5a30ad294e3534039701efa31a1732a845570e7d7ca45e8b00cb72518cb5",
+    "learner/M02-U03-L01.md": "7112f13b3d94d55fbd822b885b7066c59092a7599cc66a7be19cd025099fb680",
+    "learner/M02-U03-L02.md": "b22ead7d72cfe20eee38e556bc7540ae0f6911e1202c94f4db9e09fe7df62255",
+    "learner/M02-U03-L03.md": "b1a077984d63804131c6cd3f65a60bc197df8155b6f7e0010b316d76645ac9d6",
+    "learner/README.md": "012834e8d5c054e500a9bf3ec47cfe81519dd4bb6f7e243e3ebd634f94f17834",
     "learner/glossary.md": "b3ff3dcd86748736e58eab1c0f215013248a7e9ea4c22eca06f2c3133f560a9d",
-    "learner/practice.md": "1b01394ff0720ceefea80a9c04ec8fad9828f9349f6c827c577d08533e115d4a",
-    "learner/unit-review.html": "fe5dce16681a095524eccb3d95b89289e79824bcac175a80f7adb469e987b7d5",
+    "learner/practice.md": "ad7c1b830aca5dc277eda805cfcc63ba510fdabae20d7760a7a078add35d6270",
+    "learner/unit-review.html": "b0e9cbb39172b105f3c09a63846bd2fdcfc548caacca2c06ed7d409bb7e5d111",
     "qa-interaction.cjs": "b9ff4e2b1af463e18a2687cd4f382556c4a41249871180d3926fb935f9afb5ea",
     "qa-static.py": "3326963106aad8e189c75af5c327b5d8cd01c6dc28644c89814196a762d338b0",
-    "review.md": "ec74b126dc52f0e94431be640ce25315e85ad80e9fd59ac9d8bcf8a0f1a289e9"
+    "review.md": "a15f8569bea0bf5108d23827320aa0e2b100079758855ab8b3843c0d614f845c"
+  },
+  "review_delta": {
+    "date": "2026-12-31",
+    "reviewed_parent": "62698b316e40559578c7013e2049271ffd8f63fb",
+    "findings": [
+      "F1",
+      "F3",
+      "F4",
+      "QA-0041",
+      "QA-0042",
+      "QA-0044"
+    ],
+    "focused_assertions_pass": 18,
+    "runtime": "not_checked",
+    "prior_qa_reused": true
   }
 }
