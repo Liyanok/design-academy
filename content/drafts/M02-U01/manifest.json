@@ -21,21 +21,34 @@
   "generated_projection": "learner/unit-review.html",
   "sha256": {
     "README.md": "655102ea5957b40330a35f1ec70d2cea478e5206204f387c7a23d0ea8aab6409",
-    "build-review.py": "8f741a1187ad06c065fea1ec7991ee6b7536dd9e214b8cfad95c2f4ba421199c",
-    "illustrations.html": "75ad3215ec2b5b811c46c1b5799a29c5afac05ad2f3e0cca8562858fbfa4bfbc",
-    "learner/M02-U01-L01.md": "2df5144126e2a2c40b66a4c70c0ecd063b0dba0e8e4f3b7c5eceb4f48b72cb88",
-    "learner/M02-U01-L02.md": "a5f9ff005b6cb0f029a6043dd7d41a9508814dc6b918fd4a87d2d46602c50546",
+    "build-review.py": "4c85752cee15f943d0b36564ca871cc8257c572408888b71440f2bebb6783434",
+    "illustrations.html": "b881898f2ecdfdc87366ec2474535290b70c86f03bd7b55c8aa86ea59a37016e",
+    "learner/M02-U01-L01.md": "2ce53675813255ff0728d63f37e5dac5512cc44bf009b563c95a70f950a70187",
+    "learner/M02-U01-L02.md": "094a43f8e55ae6a7dfdfeb09b2685998eb07513d014d60b2d56416e9e116f76b",
     "learner/M02-U01-L03.md": "00ab21a81629b064c630906d9ade3ab51a72556e8612f94acb65c79897f94e74",
-    "learner/README.md": "c4bb3b54384ff51c40b085ff103e0907f5767da3a43cbb5862272a0051de8ae2",
+    "learner/README.md": "0dbd0c2b01b170c0c1d110a8903509ddab99408bac78e4ede706b4467431f126",
     "learner/glossary.md": "f4fce6187558f4e4bf31856d19eb3c720818a1086450ce4cffef8757190b7941",
-    "learner/practice.md": "3d85e6aeed72a348eaa7b8f72f4927213c4348304c56a107a835dfa3cbc8d8bc",
-    "learner/unit-review.html": "1fb3cf52a492bbb50c5d54e3bc14d21188e08b4185aae195cc95787f93bd4f9a",
-    "review.md": "f380d111daa23c0833b84265af383c2cad003aa9d566e1618443717e6c7e0d69"
+    "learner/practice.md": "34af5efe768f8323711326282d7187d2aedb79af418d2b99f7d3fce8d7576577",
+    "learner/unit-review.html": "8f2af44e56569a4468b9547cc44be1364731f2abaaec5d520d7e3ae9745a112d",
+    "review.md": "35153082e2bdb37c90f7803dfaa610b94afe7e3932a5483ee6b83d10e200148e"
   },
   "not_checked": [
     "actual browser rendering",
     "Figma account",
     "target environment",
     "learner outcomes"
-  ]
+  ],
+  "review_delta": {
+    "date": "2026-12-31",
+    "reviewed_parent": "6dac011d073d751464927dd2764e16cb8f1ce3aa",
+    "findings": [
+      "F1",
+      "QA-0041",
+      "QA-0042",
+      "QA-0043"
+    ],
+    "focused_assertions_pass": 16,
+    "runtime": "not_checked",
+    "prior_qa_reused": true
+  }
 }
