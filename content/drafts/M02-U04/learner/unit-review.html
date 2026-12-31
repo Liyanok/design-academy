@@ -1,0 +1,487 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M02-U04 — סקירה</title><style>
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f6f8fb;color:#14243b;font:16px/1.65 Arial,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(12px,3vw,36px)}h1,h2,h3,h4{line-height:1.35}h1{font-size:clamp(25px,4vw,36px)}h2{font-size:25px}h3{font-size:20px}a{color:#154b97}figure{margin:24px 0;padding:clamp(12px,2vw,24px);border:1px solid #c1cedc;border-radius:16px;background:#fff}figcaption{margin-top:16px;color:#34465e}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:16px}.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-block:16px}.panel{min-width:0;padding:14px;background:#eaf0f6;border-radius:12px}.panel h4{margin:0 0 12px}.mock{background:white;border:1px solid #c2cfdd;border-radius:12px;padding:16px;min-width:0;color:#17243a;line-height:1.5;overflow-wrap:anywhere}.mock p{margin:0}.over{font-size:13px;color:#475569;font-weight:bold}.head{font-size:22px;font-weight:bold;line-height:1.3;margin:4px 0 12px!important}.sub{font-size:14px;color:#475569}.action{display:inline-block;background:#174b94;color:white;padding:9px 14px;border-radius:8px;text-align:center;font-weight:bold}.tag{display:inline-block;background:#e7f4eb;color:#166534;padding:3px 8px;border-radius:6px;font-weight:bold;font-size:13px}.muted{color:#475569}.note{background:#edf4ff;padding:10px 12px;border-inline-start:3px solid #3977ad;border-radius:6px}.measure{font-size:13px;color:#254c78}.demo-controls{display:flex;align-items:end;flex-wrap:wrap;gap:10px;margin:12px 0}.demo-controls label{display:block;font-weight:bold}.demo-controls input,.demo-controls select{font:inherit;max-width:100%;padding:7px;border:1px solid #64748b;border-radius:6px;background:#fff;color:#17243a}.demo-controls input[type=text]{width:100%;max-width:26rem}.demo-controls button{font:inherit;background:#174b94;color:white;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}.demo-controls output{font-weight:bold}.lesson-status{font-size:14px;color:#34465e}.demo-stage{padding:12px;background:#e6edf6;border:1px dashed #7890aa;border-radius:10px;min-width:0}.frame-demo{max-width:100%;border:2px dashed #668db5;padding:12px;background:#f8fbff;border-radius:9px;min-width:0}.card-list{display:flex;flex-direction:column;gap:12px}.card{display:flex;flex-direction:column;gap:12px;padding:16px;border:1px solid #c2cfdd;border-radius:10px;background:white;min-width:0}.header-row{display:flex;gap:8px;align-items:center;min-width:0}.header-row .title{font-weight:bold;font-size:18px;line-height:1.35;min-width:0;overflow-wrap:anywhere}.square{width:24px;height:24px;border-radius:6px;background:#175da8;flex:none}.info{display:flex;flex-direction:column;gap:4px;min-width:0;overflow-wrap:anywhere}.mini-tag{align-self:flex-start;max-width:100%;overflow-wrap:anywhere}.tree{direction:ltr;text-align:left;background:#10263d;color:white;padding:14px;border-radius:9px;font:14px/1.7 monospace;white-space:pre-wrap;overflow-wrap:anywhere}.hstack{display:flex;gap:12px;align-items:flex-start;min-width:0}.fill{flex:1;min-width:0;overflow-wrap:anywhere}.badfixed{width:230px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;border:2px solid #a34134;padding:3px}.warning{color:#8b3027;font-size:14px;font-weight:bold}.success{color:#166534;font-size:14px;font-weight:bold}.constraint-board{height:110px;background:white;border:2px dashed #527ca6;position:relative;max-width:100%;border-radius:6px}.constraint-dot{position:absolute;top:16px;width:24px;height:24px;background:#175da8;border-radius:5px}.constraint-right{right:16px}.constraint-left{left:16px}.static-wide{width:640px;max-width:100%}.static-narrow{width:360px;max-width:100%}.rules{display:flex;flex-wrap:wrap;gap:8px}.rule{font-size:13px;padding:5px 8px;background:#e0edf9;color:#1d4d7c;border-radius:6px}.analysis-guides{position:relative;--guide-pad:16px}.analysis-guides::before{content:"";position:absolute;inset-block:var(--guide-pad);inset-inline-start:var(--guide-pad);border-inline-start:2px dashed #16709b;transform:translateX(4px);pointer-events:none}.analysis-guides .measurement-gap{position:relative}.analysis-guides .measurement-gap::before{content:"";position:absolute;inset-inline-start:0;top:-16px;height:16px;border-inline-start:2px solid #16709b;pointer-events:none}@media(max-width:680px){.analysis-guides{--guide-pad:12px}}.infogrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px}.summary-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;gap:10px;align-items:start;border-bottom:1px solid #cbd5e1;padding:10px 0;overflow-wrap:anywhere}.summary-row .linklike{color:#174b94;text-decoration:underline;font-size:14px}.fixture{max-width:760px;margin:auto;background:white;padding:clamp(12px,4vw,32px);border:1px solid #9eafc5;border-radius:12px}.fixture h4{font-size:18px;border-bottom:2px solid #2d637e;padding-bottom:6px;margin:24px 0 6px}.license{border:1px solid #97b8aa;padding:12px;background:#edf6f1;border-radius:8px;color:#184b37}.badge{font-size:12px;border:1px solid #bed0e0;padding:2px 7px;border-radius:5px;color:#334d68}.measure-box{border:1px solid #88a7c5;background:#f0f6fc;padding:8px;border-radius:6px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:start;padding:8px;border:1px solid #bdcbd8;overflow-wrap:anywhere}details{background:#eef4fa;border:1px solid #cedae6;padding:12px;border-radius:8px;margin:12px 0}summary{cursor:pointer;font-weight:bold}nav ul{display:flex;flex-wrap:wrap;gap:10px 22px;padding:0;list-style:none}main>section{border-top:1px solid #b9cadb;margin-top:32px;padding-top:12px}code{direction:ltr;unicode-bidi:isolate}:focus-visible{outline:3px solid #b06000;outline-offset:3px}@media(max-width:680px){.pair,.trio{grid-template-columns:1fr}.mock,.card{padding:12px}figure{padding:10px}th,td{padding:5px}.summary-row{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.summary-row .linklike{grid-column:2}.head{font-size:20px}}
+</style></head><body><main><h1>M02-U04 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">פירוק מסך והסקת כללים</a></li><li><a href="#l02">שחזור מדויק וביקורת</a></li><li><a href="#l03">העברת ידע לעיצוב עצמאי</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-m02-u04-reverse-engineering-והעברת-ידע">M02-U04 — Reverse
+Engineering והעברת ידע</h2>
+<p>בסיום היחידה תפרק ותשחזר פריסת תוכן ממקור מורשה, ותיישם לפחות ארבעה
+כללים על מסך אחר.</p>
+<p>מומלץ להכיר את M02-U02 ו-M02-U03; זו המלצה ולא נעילה. השתמש בקובץ
+Figma אישי עריך במושב הקיים ובנתוני דמה בלבד. אם אין גישת עריכה, אפשר
+להתכונן באמצעות ההמחשות, אך נדרשת חזרה לתוצר עריך לצורך ראיית ביצוע.</p>
+<h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
+<ol type="1">
+<li><a href="#l01">פירוק מסך והסקת כללים</a> ו<a href="#a01">תרגול 1</a>.</li>
+<li><a href="#l02">שחזור מדויק וביקורת</a> ו<a href="#a02">תרגול 2</a>.</li>
+<li><a href="#l03">העברת ידע לעיצוב עצמאי</a> ו<a href="#a03">תרגול 3</a>.</li>
+</ol>
+<p>בשיעורים 1–2 בחר מקור תצפית אחד: הדוגמה הציבורית המורשית או החלופה
+המקורית. בשני המסלולים קרא את שיטת ההתבוננות, קריטריוני השחזור והגשר
+המשותפים, ובצע את התרגול. שיעור 3 הוא מקומי. פתח משוב אחרי ניסיון. אין
+ציון, חובת הגשה או נעילה.</p>
+<p><a href="#glossary">מילון מונחים</a> · <a href="#reflect">רפלקציה</a></p>
+</section><section id="l01"><h2 id="l01-reverse-engineering-לפרק-מסך-כדי-להבין-כללים">Reverse
+Engineering — לפרק מסך כדי להבין כללים</h2>
+<p>מעצב מקצועי יכול ללמוד ממסך קיים בלי להעתיק את המוצר. ננסה להבין אילו
+החלטות הופכות מידע לקל לקריאה, ונבדוק אם אפשר להעביר את העקרונות להקשר
+חדש.</p>
+<p><strong>בסיום:</strong> תוכל להבחין בין תצפית להשערה, למדוד יחסים
+חזותיים ולנסח לפחות ארבעה כללים אפשריים עם ראיה.</p>
+<p><a href="#analysis">המחשה מודרכת: שכבת מדידה על
+כרטיס ספרייה דמיוני</a>. כרטיס זה אינו המקור לתרגיל. הסתכל על קצה הכותרת
+וקצה התיאור: מה אפשר למדוד? מה לא ניתן לדעת רק מהתמונה?</p>
+<figure id="analysis" aria-labelledby="analysis-t"><h3 id="analysis-t">מדידה על כרטיס דמה נפרד</h3><div class="pair"><div class="panel"><h4>כרטיס המקור הדמיוני</h4><div class="mock"><p class="over">ספרייה קהילתית</p><p class="head">פגישת היכרות</p><p><b>יום שני · <bdi>16:00</bdi></b></p><p class="sub">חדר קריאה 2</p><div style="margin-top:16px"><span class="action">שמירת תור</span></div></div></div><div class="panel"><h4>שכבת קווי עזר</h4><div class="mock analysis-guides"><p class="over">ספרייה קהילתית</p><p class="head">פגישת היכרות</p><p><b>יום שני · <bdi>16:00</bdi></b></p><p class="sub">חדר קריאה 2</p><div class="measurement-gap" style="margin-top:16px"><span class="action">שמירת תור</span></div></div></div></div><div class="rules"><span class="rule">תצפית · קצה משותף</span><span class="rule">כלל משוער · יישור וקיבוץ</span><span class="rule">ראיה · קווי העזר</span><span class="rule">מגבלה · מסך יחיד</span></div><figcaption>הקו הכחול המקווקו לצד הקצה המשותף והסימון האנכי של 16 היחידות לפני הפעולה אינם מזיזים את התוכן; מרחק נמדד בין גבולות. האיור מסביר את השיטה על דוגמה אחרת, ואינו מספק את ניתוח המקור הנבחר.</figcaption></figure><h3 id="l01-ללמוד-מהמקור-התבוננות-בפועל">ללמוד מהמקור — התבוננות בפועל</h3>
+<p>פתח את <a href="https://design-system.service.gov.uk/patterns/check-answers/">GOV.UK
+— Check answers</a>, ובחר Open this example in a new tab, או היכנס ל<a href="https://design-system.service.gov.uk/patterns/check-answers/default/">דוגמה
+המדויקת</a>. התבונן <strong>רק באזור התוכן</strong> של מסך בדיקת תשובות:
+כותרת, קבוצות מידע, שורות ערך ופעולה, ופעולה מסכמת. אל תנתח
+header/footer או מותג, ואל תפתח HTML/CSS או כלי מפתחים כדי למצוא את
+הערכים לפני ניסיון.</p>
+<p>זהו מקור ציבורי פתוח שנבחר לתרגיל: דף הדוגמה נושא הודעת Open
+Government Licence v3.0 למעט חריגים; קוד מערכת העיצוב פתוח MIT. איננו
+משכפלים את האתר, הלוגו, הגופן או נתוני הדוגמה. התרגיל הוא פרטי ותחום
+לפריסת תוכן.</p>
+<p>אם הדוגמה לא נפתחת בקלות או אין גישה, השתמש רק ב<a href="#licensed-fixture">מסך המקורי המורשה — בדיקת
+פרטי השתתפות</a> במקום המקור. הוא מסך בדיוני שנוצר כאן, עם היתר מפורש
+לשחזור לימודי. אל תעבוד על שניהם. שמור אותו מקור לשני השיעורים הראשונים.
+אין צורך בתשלום או בהרשמה למקור. בכל בחירה קרא את השיטה המשותפת
+הבאה.</p>
+<figure id="licensed-fixture" aria-labelledby="licensed-fixture-t"><h3 id="licensed-fixture-t">חלופה מקורית מורשית — בדיקת פרטי השתתפות</h3><div class="license"><b>היתר לימודי מפורש:</b> הדוגמה והטקסט הבדיוני נוצרו עבור Design Academy. מותר לצפות בהם ולשחזר את אזור התוכן לצורך התרגול האישי, להשוות ולשנות. אין כאן נכסים, לוגו או נתונים של צד שלישי. מותר להציג את השחזור לחונכת באופן פרטי; אין צורך בפרסום.</div><div class="fixture"><p class="over">מרכז פעילות דמיוני</p><p class="head">בדיקת פרטי השתתפות</p><p>לפני אישור, בדקו שהפרטים מתאימים לבקשה.</p><h4>הפעילות</h4><div class="summary-row"><b>שם הפעילות</b><span>סדנת אריגה על נול קטן</span><span class="linklike">עריכה</span></div><div class="summary-row"><b>מועד</b><span>שלישי · <bdi>15:30</bdi></span><span class="linklike">עריכה</span></div><div class="summary-row"><b>מקום</b><span>סטודיו שכונתי, חדר תכלת</span><span class="linklike">עריכה</span></div><h4>פרטי הבקשה</h4><div class="summary-row"><b>משתתפים</b><span>שני מבוגרים</span><span class="linklike">עריכה</span></div><div class="summary-row"><b>אופן הגעה</b><span>ברגל</span><span class="linklike">עריכה</span></div><div class="summary-row"><b>ציוד</b><span>ערכת אריגה בהשאלה</span><span class="linklike">עריכה</span></div><h4>אישור הפרטים</h4><p>אפשר לעדכן את הפרטים לפני אישור.</p><div style="margin-top:14px"><span class="action">אישור והמשך</span></div></div><figcaption>זהו מקור עצמאי מורשה לתרגיל, לא צילום של GOV.UK ולא שחזור של מוצר קיים. השתמש בו רק אם המקור הרשמי אינו זמין. מדוד בעצמך והתבונן באותו רוחב בשני השלבים. אין כאן כללים מסומנים או פתרון.</figcaption></figure><h3 id="l01-לשני-המקורות-שיטת-ההתבוננות">לשני המקורות — שיטת ההתבוננות</h3>
+<p>Reverse Engineering עיצובי הוא פירוק של תוצר נצפה כדי להציע כללים
+שאפשר לבחון. זהו לא גילוי ודאי של הכוונות או הקוד של המעצב.</p>
+<table>
+<thead>
+<tr class="header">
+<th>שלב</th>
+<th>דוגמה נפרדת: כרטיס ספרייה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>תצפית</td>
+<td>כותרת ופרטי זמן מתחילים באותו קצה</td>
+</tr>
+<tr class="even">
+<td>השערת כלל</td>
+<td>קצה משותף עוזר לסרוק מידע קשור</td>
+</tr>
+<tr class="odd">
+<td>ראיה</td>
+<td>סמן קו עזר; מדוד את מיקום שני הקצוות ביחס למסגרת</td>
+</tr>
+<tr class="even">
+<td>ביטחון וחריגה</td>
+<td>גבוה לגבי המיקום הנראה; לא ידוע אם זה כלל בכל המערכת</td>
+</tr>
+</tbody>
+</table>
+<p>כדי למדוד מרווח, בחר שתי קצוות נראות וסמן את המרחק ביניהן. כדי לבחון
+היררכיה, השווה גודל, משקל ומיקום. כדי לזהות קיבוץ, השווה מרווח בתוך
+קבוצה ומרווח בין קבוצות. אין צורך לנחש ערך „אמיתי” של token: אפשר לציין
+אומדן וטווח. בדיקה חזותית מעלה השערה על שימושיות; היא אינה מחקר
+משתמשים.</p>
+<h3 id="l01-גשר-לפני-שמתחילים">גשר — לפני שמתחילים</h3>
+<p>קבע רוחב תצוגה אחד וחזור אליו בבדיקה. אפשר להשתמש בקווים ובמלבנים
+שקופים על שכבת עבודה פרטית ב-Figma או לסמן על נייר. אם בחרת במקור
+הציבורי, תעד שם וקישור; אין להעלות צילום שלו לריפו. אם משתמשים בחומר
+ברישיון מעבר להתבוננות, יש לשמור ייחוס והודעות רישיון רלוונטיות; אין
+לטעון לבעלות עליו.</p>
+<h3 id="l01-עצור-ונסה">עצור ונסה</h3>
+<p>אם בשתי שורות המרווח נראה דומה, האם זה מוכיח שמערכת העיצוב משתמשת
+באותו token?</p>
+<details>
+<summary>
+משוב אחרי מחשבה
+</summary>
+<p>לא. אפשר לתעד דמיון ולהציע שימוש במרווח עקבי; דרך צילום בלבד אי אפשר
+לזהות בהכרח את הטוקן, תלות במידע או כלל של המערכת כולה. ציין את הרוחב
+שבו צפית ואת אי-הוודאות.</p>
+</details>
+<p>המשך ל<a href="#a01">תרגול א׳</a> עם טבלת תצפיות ריקה. אל
+תפתח את דוגמת המשוב לפני ניסיון.</p>
+<p>בשיעור הבא נבדוק את הכללים שהסקנו באמצעות שחזור.</p>
+</section><section id="l02"><h2 id="l02-שחזור-מדויק-וביקורת-לבדוק-את-ההשערות-דרך-בנייה">שחזור מדויק
+וביקורת — לבדוק את ההשערות דרך בנייה</h2>
+<p>אחרי שמזהים כללים, קל לחשוב שהבנו אותם. רק כאשר בונים מחדש ומנסים
+להשוות, מתגלים פערים: כותרת דומה אבל קבוצות צפופות מדי, או קווים מיושרים
+אך פעולות בולטות מדי.</p>
+<p><strong>בסיום:</strong> תוכל ליצור שחזור עריך של אזור תוכן מורשה,
+להשוות לפי ארבעה כללים שניסחת, לתקן אי-התאמה ולהסביר סטייה מכוונת.</p>
+<p><a href="#reconstruction">המחשה: שלושה כרטיסי
+תור לספרייה — מקור בדיוני, ניסיון ותיקון</a>. זו הדגמה נפרדת ולא פתרון
+של המקור שבחרת.</p>
+<figure id="reconstruction" aria-labelledby="reconstruction-t"><h3 id="reconstruction-t">מקור דמה, ניסיון ותיקון</h3><div class="trio"><div class="panel"><h4>מקור הדגמה</h4><div class="mock"><p class="over">ספרייה קהילתית</p><p class="head">פגישת היכרות</p><p><b>יום שני · <bdi>16:00</bdi></b></p><p class="sub">חדר קריאה 2</p><div style="margin-top:16px"><span class="action">שמירת תור</span></div></div></div><div class="panel"><h4>ניסיון: קצוות ומרווחים לא תואמים</h4><div class="mock"><p class="over">ספרייה קהילתית</p><p class="head" style="text-align:center">פגישת היכרות</p><p style="margin-right:12px"><b>יום שני · <bdi>16:00</bdi></b></p><p class="sub" style="margin:22px 0 3px">חדר קריאה 2</p><div><span class="action">שמירת תור</span></div></div></div><div class="panel"><h4>תיקון: קצה וקבוצות</h4><div class="mock"><p class="over">ספרייה קהילתית</p><p class="head">פגישת היכרות</p><p><b>יום שני · <bdi>16:00</bdi></b></p><p class="sub">חדר קריאה 2</p><div style="margin-top:16px"><span class="action">שמירת תור</span></div></div></div></div><figcaption>אותו תוכן בשלוש תצוגות. הניסיון מפצל את הקצוות ומרחיק את המקום מהזמן; התיקון משיב קשר ואחידות. זו המחשה של ביקורת לפי ראיה, לא הפתרון לתרגיל המקור.</figcaption></figure><h3 id="l02-לחזור-למקור-לא-לקרוא-שיעור-נוסף">לחזור למקור, לא לקרוא שיעור
+נוסף</h3>
+<p>השתמש באותו מקור משיעור 1: <a href="https://design-system.service.gov.uk/patterns/check-answers/default/">דוגמת
+Check answers</a> או <a href="#licensed-fixture">החלופה המורשית</a>. שמור
+את אותו רוחב צפייה שרשמת. התבונן באזור התוכן בלבד, לפני ואחרי הבנייה.
+אין להשתמש בקוד האתר, צילום שהודבק כשכבת השחזור, תוסף שממיר אתר לעיצוב,
+או AI שיוצר את השחזור במקומך. בשתי האפשרויות קרא את קריטריוני הדיוק
+והגשר הבאים.</p>
+<h3 id="l02-לשני-המקורות-מה-נחשב-דיוק">לשני המקורות — מה נחשב דיוק?</h3>
+<p>הדיוק הוא ביחסים שאפשר לבחון:</p>
+<ul>
+<li><strong>היררכיה:</strong> מהו המידע הראשי, ואילו גדלים ומשקלים
+יחסיים מבדילים אותו?</li>
+<li><strong>יישור וגריד:</strong> האם קצוות מרכזיים נפגשים גם כשערכים
+שונים באורכם?</li>
+<li><strong>קצב ריווח:</strong> האם קשרים דומים מקבלים מרווחים דומים?
+האם חלוקה לקבוצות ניכרת?</li>
+<li><strong>עקביות:</strong> האם רכיבים בתפקיד זהה מקבלים טיפול
+דומה?</li>
+</ul>
+<p>דיוק אינו שווה זהות פיקסל-לפיקסל. כאן משחזרים פריסה מורשית, לא את
+המותג. השתמש בגופן חופשי רגיל ובנתוני דמה חדשים בעלי אורכים דומים.
+מכיוון שהחלפת תוכן וגופן משפיעה על מדידה, הסבר סטייה ולא „הכרח” את התוכן
+להיכנס.</p>
+<h3 id="l02-גשר-תהליך-עבודה">גשר — תהליך עבודה</h3>
+<ol type="1">
+<li>ב-Figma צור Frame ברוחב התצפית, בחר את הכותרות, הקבוצות, השורות
+והפעולות שזיהית, ורק אז בנה. שמור שכבות עריכות ושמות לפי תפקיד. אם
+הדוגמה באנגלית, אפשר לבנות את השחזור באותו כיוון כדי לבחון את היחסים; אם
+החלופה בעברית, שמור RTL. את מסך ההעברה הבא בנה בעברית.</li>
+<li>השתמש בטבלת הכללים שלך. בחר ערכים משוערים שמייצרים את אותם יחסים. אל
+תחליף את היעד בעיצוב חדש בשלב זה.</li>
+<li>שמור עותק Before. השווה ליד המקור או בעזרת קווי מדידה על שכבה פרטית
+נפרדת (Overlay). יישר את מסגרות ההשוואה לרוחב זהה, לא תוך מתיחה. בדוק
+ארבעה כללים בפועל, למשל קצוות, יחס גדלים, מרווחים בין קבוצות וטיפול
+בפעולה.</li>
+<li>תקן לפחות פער אחד שמצאת ושמור After. תעד מה היה שונה, מה תיקנת ומה
+השארת במכוון. אם לא מצאת פער, שנה תכונה אחת באופן ניסויי, השווה והסבר
+למה החזרת אותה או אימצת אותה.</li>
+</ol>
+<h3 id="l02-עצור-ונסה">עצור ונסה</h3>
+<p>במקור ובשחזור הכותרת באותו גודל, אך הערכים בשורות קצרים אצלך. האם זו
+בהכרח טעות?</p>
+<details>
+<summary>
+משוב אחרי מחשבה
+</summary>
+<p>לא בהכרח. אם החלפת נתונים אישיים או תוכן מקור בדמה, אורכי השורות
+עשויים להשתנות בכוונה. בדוק שהטיפול ביחסי גודל, סדר וקצוות נשמר, ותעד את
+ההחלפה. לעומת זאת, אם פעולות באותו תפקיד מיושרות במקור ובשחזור כל פעולה
+מתחילה במקום מקרי, יש פער שאפשר לתקן.</p>
+</details>
+<p>המשך ל<a href="#a02">תרגול ב׳</a>. זכור: השחזור נועד לבחון
+את הכללים שהסקת, לא לקבל ציון על העתקה.</p>
+<p>בשיעור הבא נשתמש בכללים כדי לפתור משימה אחרת.</p>
+</section><section id="l03"><h2 id="l03-העברת-ידע-לעצב-פתרון-עצמאי-לא-לשכפל-תבנית">העברת ידע — לעצב
+פתרון עצמאי, לא לשכפל תבנית</h2>
+<p>אם הבנת עיקרון, הוא אמור לעזור לך גם כשמשימת המשתמש משתנה. נניח שבמסך
+אחד משתמש צריך לוודא פרטים לפני שליחה, ובמסך אחר הוא צריך להבין החלטה
+שכבר התקבלה. אלה מטרות שונות; אין סיבה שהפריסות יהיו זהות.</p>
+<p><strong>בסיום:</strong> תוכל להחיל לפחות ארבעה כללים שניסחת על מסך
+אחר, להבחין בין מה לשמר למה לשנות, ולבדוק את העיצוב לפי המשימה
+החדשה.</p>
+<h3 id="l03-לומדים-מקומית-ללא-מקור-חיצוני-חדש">לומדים מקומית — ללא מקור
+חיצוני חדש</h3>
+<p>בשלב זה אין קריאה נוספת או חזרה על דוגמת GOV.UK. פתח רק את טבלת
+הכללים האישית שלך מתרגול א׳. כתוב מהו הצורך שהכלל עשוי לשרת, לא רק איך
+הוא נראה. אל תפתח עדיין את דוגמת המשוב.</p>
+<ul>
+<li><strong>עיקרון שניתן להעברה:</strong> החלטה המשרתת מטרה חוזרת, כגון
+הפחתת מאמץ בסריקה.</li>
+<li><strong>פרט תלוי הקשר:</strong> החלטת מראה או מבנה שמשרתת תוכן, שפה,
+מותג או פעולה מסוימת.</li>
+<li><strong>העברה (Transfer):</strong> שימוש בעיקרון כדי לקבל החלטות
+חדשות, לא החלפת מלל וצבע בתבנית ישנה.</li>
+</ul>
+<h3 id="l03-גשר-לבנות-מסך-חדש">גשר — לבנות מסך חדש</h3>
+<p>התחל ממטרת המשתמש ומהנתונים בתרגיל ג׳. בחר מה יופיע ראשון, מה צריך
+להיות קרוב, איזו פעולה נדרשת, ואילו כללים מהתצפית ישימים. אין צורך
+להכריח כלל שלא מתאים להקשר; בחר לפחות ארבעה כללים שתוכל ליישם בפועל
+ולהסביר.</p>
+<p>בנה מסך עריך ב-Figma ב-RTL. השתמש במה שלמדת על קריאות, ניגודיות
+ופריסה גמישה. בדוק רוחב נוסף ותוכן ארוך, ומדוד ניגודיות של טקסט ורכיב
+נחוץ לפי U02. אם אין לך גישת עריכה, אפשר לתכנן את ההחלטות זמנית, אבל זה
+אינו תחליף לתוצר עריך ולבדיקה בפועל.</p>
+<h3 id="l03-עצור-ונסה">עצור ונסה</h3>
+<p>מה ההבדל בין נימוק „עשיתי כך כי ראיתי את זה במקור” לבין נימוק שמראה
+הבנה? הצע נימוק במילים שלך, לאחר מכן המשך לתרגול.</p>
+<p>המשך ל<a href="#a03">תרגול ג׳</a>. אל תבקש פתרון מ-AI או
+מהחונכת לפני הניסיון העצמאי. אחרי התרגיל, פתח את דוגמת המשוב הסגורה,
+השווה לקריטריונים ותקן. את המחשת ההעברה הנפרדת תמצא בתוך המשוב הסגור של
+התרגול.</p>
+<p>זכור: תוצר שנראה כמו המקור אינו מוכיח הבנה. תוצר אחר עם כללים
+שמותאמים למטרתו, ראיות ונימוק — הוא עדות שימושית יותר להעברה.</p>
+</section><section id="practice"><h2 id="practice-תרגול-ומשוב-עצמי">תרגול ומשוב עצמי</h2>
+<p>עבוד על חומר פתוח או מקורי מורשה בלבד. את התוצר העריך, קווי ההשוואה
+והמסכים הפרטיים שמור לעצמך. אין להעלות צילומי מקור, קוד מקור, מותגים,
+תוצרים אישיים או נתונים מזהים לריפו. אין חובה להגיש או לקבל ציון.</p>
+<p><a id="a01"></a></p>
+<h3 id="practice-א-מודרך-לפרק-מקור-מורשה">א׳ — מודרך: לפרק מקור מורשה</h3>
+<p>בחר פעם אחת: <a href="https://design-system.service.gov.uk/patterns/check-answers/default/">GOV.UK
+Check answers — הדוגמה המדויקת</a> (אזור התוכן בלבד) או, אם אינה זמינה,
+<a href="#licensed-fixture">החלופה המקורית
+המורשית</a>. תעד שם, מקור ורוחב צפייה. אל תפתח קוד או פתרון לפני
+ניסיון.</p>
+<ol type="1">
+<li>צייר קווי עזר לקצוות, סמן קבוצות מידע והערך מרווחים יחסיים. השתמש
+בשיטת הדוגמה המודרכת של שיעור 1, לא בתוכן שלה.</li>
+<li>מלא לפחות ארבע שורות עם תצפיות שונות. כלל משוער צריך להישען על מה
+שנראה, לא על ניחוש של כוונה או token.</li>
+<li>לכל שורה בחר ראיה: זוג קצוות/יחס/מרחק/דפוס חוזר. רשום אומדן אם
+מתאים, ביטחון וחריגה אפשרית.</li>
+</ol>
+<table>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>תצפית</th>
+<th>כלל משוער</th>
+<th>ראיה/מיקום</th>
+<th>ערך משוער (אם רלוונטי)</th>
+<th>ביטחון/חריגה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>לפני ניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>נבחר מקור אחד מורשה, אזור תוכן ורוחב קבוע.</li>
+<li>ארבעה כללים שונים לפחות, עם תצפית, ראיה והסתייגות.</li>
+<li>לא הצגתי אומדן כטוקן מוכח או השערת שימושיות כעובדה.</li>
+</ul>
+<details>
+<summary>
+משוב אחרי ניסיון
+</summary>
+<p><a href="#analysis">השווה לשכבת המדידה על כרטיס
+הספרייה הדמיוני</a>. אם רשמת „הם משתמשים ב-16”, חסר מיקום וראיה. נסח
+למשל „בדוגמה המודרכת מרחק בין קצוות נראה דומה בשתי שורות, ולכן כלל אפשרי
+הוא מרווח חוזר; נמדד ברוחב אחד”. אם כתבת „המסך נגיש”, זה אינו דבר שניתן
+להסיק מפריסה יחידה. החלף זאת בתצפית שאפשר לבדוק.</p>
+</details>
+<p><a id="a02"></a></p>
+<h3 id="practice-ב-חלקי-לשחזר-ולתקן">ב׳ — חלקי: לשחזר ולתקן</h3>
+<p>השתמש במקור ובטבלה מתרגול א׳. צור Frame עריך ברוחב התצפית. שחזר את
+אזור התוכן בלבד; אין צורך בעיצוב המעטפת. השתמש בנתוני דמה חדשים באורכים
+דומים ובגופן רגיל חופשי. שמור את כיוון המקור. אל תשתמש בצילומים כשכבת
+פתרון או בקוד האתר. השווה מול המקור באותו רוחב בעזרת קווים או מדידה.
+שמור שתי גרסאות.</p>
+<table>
+<thead>
+<tr class="header">
+<th>כלל מהטבלה</th>
+<th>ראיה בהשוואה</th>
+<th>פער/סטייה מכוונת</th>
+<th>תיקון ובדיקה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>לפני ניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>שחזור עריך, מבנה תוכן בלבד, ללא העתקת branding, גופן או נתוני
+מקור.</li>
+<li>ארבעה כללים נבדקו מול המקור ברוחב זהה.</li>
+<li>תוקן פער מבוסס אחד לפחות, או נבדקה ונומקה חלופה זמנית שלא
+שיפרה.</li>
+<li>סטייה מכוונת מתועדת; לא טענתי זהות מוחלטת או גילוי טוקנים.</li>
+</ul>
+<details>
+<summary>
+משוב אחרי ניסיון
+</summary>
+<p><a href="#reconstruction">שלוש גרסאות של כרטיס
+ספרייה נפרד</a> מציגות תיקון אחד: קצה משותף של טקסטים וקיבוץ זמן ומקום.
+אם בשחזור שלך נוצר קצב ריווח אחר מהמקור, התאם את המרווח ביחס לקבוצות ולא
+בהכרח את כל המידות. אם יש הבדל מכוון בגופן או בתוכן, תעד למה. השווה שוב
+באותו רוחב; אם התיקון פוגע בקריאות הוא אינו בהכרח שיפור.</p>
+</details>
+<p><a id="a03"></a></p>
+<h3 id="practice-ג-עצמאי-מסך-חדש-לאישור-השאלת-ציוד">ג׳ — עצמאי: מסך חדש לאישור
+השאלת ציוד</h3>
+<p>בתרגול העצמאי אפשר להיעזר בחומר הלימוד, בתיעוד הכלים ובכללים שכבר
+ניסחת. נסה לבנות ולבדוק את התוצר בעצמך, ללא רמזים לעיצוב או פתרון מותאם
+מ-AI או מהחונכת. שמור את הניסיון הראשון לפני פתיחת המשוב. אם נתקעת, אפשר
+לעצור ולבקש עזרה; סמן לעצמך מה טרם הושלם ומה נעשה בסיוע. תיקון לאחר
+המשוב אינו מחליף את הניסיון העצמאי. סיוע נגישות או טכני שאינו פותר את
+המשימה מותר.</p>
+<p>תושב כבר קיבל אישור להשאלת ציוד מהמתנ״ס. עליו להבין מה אושר, מתי
+והיכן לאסוף, מה נדרש בהגעה, ומה אפשר לעשות אם אינו יכול להגיע.</p>
+<p><strong>נתוני דמה:</strong></p>
+<ul>
+<li>פריט: ערכת כלי גינון משפחתית.</li>
+<li>מצב: אושר להשאלה.</li>
+<li>תקופה: 8–10 בינואר.</li>
+<li>איסוף: מרכז קהילתי נחל, מחסן ציוד; יום חמישי · 16:30.</li>
+<li>להביא אישור השאלה דיגיטלי.</li>
+<li>פעולה: שינויים באיסוף.</li>
+</ul>
+<p>תכנן מסך אישור חדש ב-Figma ב-RTL. אל תעתיק את פריסת בדיקת התשובות ואל
+תבקש פתרון לפני הניסיון. בחר ארבעה כללים לפחות מהטבלה שלך והחל אותם לפי
+המטרה החדשה. שמור תוצר עריך. תעד מה שמרת, מה שינית ולמה, ובדוק בפועל
+רוחב נוסף ותוכן ארוך (למשל שם מקום מורחב). מדוד ניגודיות לטקסט רגיל
+ולרכיב חזותי נחוץ בהתאם ל-U02. תקן לפחות פער אחד ובדוק מחדש; אם לא מצאת
+פער, בדוק חלופה ונמק מדוע השארת את העיצוב. אם אין גישת עריכה, תכנון זמני
+אינו ראיה ל-CF4.</p>
+<table>
+<thead>
+<tr class="header">
+<th>כלל שבחרתי</th>
+<th>כיצד יישמתי במסך החדש</th>
+<th>מה השתנה ולמה</th>
+<th>ראיה מהמסך</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>לפני ניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>עיצוב חדש לפי מטרה שונה, ולא תבנית המקור עם טקסט או צבע אחרים.</li>
+<li>ארבעה כללים לפחות הוחלו ונומקו עם ראיה.</li>
+<li>מצב, מידע חיוני ופעולה מובנים גם בלי צבע; RTL וטקסט מעורב
+נבדקו.</li>
+<li>תועדה בדיקת רוחב/תוכן ארוך וניגודיות של זוגות רלוונטיים.</li>
+<li>תועד שינוי לפני/אחרי; הבחנתי במה שעשיתי עצמאית ומה נעשה בסיוע.</li>
+</ul>
+<details>
+<summary>
+משוב אחרי ניסיון — דוגמת העברה על הקשר אחר
+</summary>
+<p><a href="#transfer">ראה דוגמת העברה מכרטיס
+ספרייה למסך הודעה על איסוף מארז זרעים</a>. הדוגמה אינה מסך השאלת ציוד.
+כלל של קצוות משותפים נשמר אך סדר המידע משתנה בגלל מטרה חדשה. אם אצלך
+נשמרה תבנית בדיקת תשובות רק מפני שהמקור נראה מסודר, חזור למטרה והסבר מהו
+המסר הראשי; תקן את הארגון ובדוק שוב ברוחב צר. אם כלל ישים אבל הנימוק הוא
+„ככה המקור עשה”, החלף בנימוק הקשור למשימה וראיה.</p>
+<figure id="transfer" aria-labelledby="transfer-t"><h3 id="transfer-t">להעביר עיקרון, לא את המבנה</h3><div class="pair"><div class="panel"><h4>דוגמת המקור הנפרדת</h4><div class="mock"><p class="over">ספרייה קהילתית</p><p class="head">פגישת היכרות</p><p><b>יום שני · <bdi>16:00</bdi></b></p><p class="sub">חדר קריאה 2</p><div style="margin-top:16px"><span class="action">שמירת תור</span></div></div></div><div class="panel"><h4>משימה חדשה — הודעת איסוף מארז זרעים</h4><div class="mock"><span class="tag">המארז מוכן</span><p class="head">מארז זרעים לבית</p><div class="measure-box"><p><b>יום שישי · <bdi>09:00–12:00</bdi></b></p><p>גינה קהילתית, שער מערבי</p></div><p class="sub" style="margin:10px 0">יש להביא שקית נשיאה.</p><span class="action">פרטי הגעה</span></div></div></div><figcaption>הקצה המשותף והקיבוץ נשמרים; מצב האיסוף מודגש ראשון כי המשימה השתנתה. הערכים, הפעולה והמבנה מתאימים להקשר החדש. זו דוגמה אחרי ניסיון בלבד, לא מסך השאלת ציוד.</figcaption></figure></details>
+<p><a id="reflect"></a></p>
+<h3 id="practice-רפלקציה-וצעד-הבא">רפלקציה וצעד הבא</h3>
+<p>איזה כלל גילית במקור? מה יכולת להעביר, ואיזו החלטה השתנתה בגלל המשימה
+או השפה? באיזה חלק נזקקת לסיוע? אפשר אחרי ניסיון לבקש מהחונכת או מ-AI
+לשאול שאלה על הנימוק או להציע בדיקה אחת נוספת, בלי להעביר צילומי מקור או
+מידע אישי. צ׳קליסט הוא כלי שיפור ולא מדידת יכולת אוטומטית. ביחידות הבאות
+תשתמש בעקרונות במצבי מוצר נוספים.</p>
+</section><section id="glossary"><h2 id="glossary-מילון-קצר">מילון קצר</h2>
+<table>
+<thead>
+<tr class="header">
+<th>מונח</th>
+<th>פירוש</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reverse Engineering</td>
+<td>פירוק תוצר קיים כדי להבין כללים</td>
+</tr>
+<tr class="even">
+<td>Observation</td>
+<td>תצפית נראית</td>
+</tr>
+<tr class="odd">
+<td>Hypothesis</td>
+<td>השערה לבחינה</td>
+</tr>
+<tr class="even">
+<td>Evidence</td>
+<td>ראיה המבססת טענה</td>
+</tr>
+<tr class="odd">
+<td>Overlay</td>
+<td>שכבת קווי עזר מעל תצוגה</td>
+</tr>
+<tr class="even">
+<td>Viewport</td>
+<td>שטח התצוגה ברוחב נתון</td>
+</tr>
+<tr class="odd">
+<td>Reconstruction</td>
+<td>שחזור עריך בתחום ההיתר</td>
+</tr>
+<tr class="even">
+<td>Transfer</td>
+<td>יישום ידע בהקשר אחר</td>
+</tr>
+<tr class="odd">
+<td>Before / After</td>
+<td>גרסה לפני תיקון / אחרי תיקון</td>
+</tr>
+</tbody>
+</table>
+</section></main></body></html>
