@@ -1,0 +1,105 @@
+{
+  "unit": "M02-U03",
+  "version": "0.1",
+  "base": "9f107f7000cd0d0299c1a29b9522271e1cd6a2e5",
+  "branch": "content/m02-u03",
+  "status": "ready_for_review_static_scope",
+  "lesson_ids": [
+    "M02-U03-L01",
+    "M02-U03-L02",
+    "M02-U03-L03"
+  ],
+  "cf": "CF4",
+  "hours_internal": {
+    "learn": 3,
+    "practice": 7,
+    "feedback": 2
+  },
+  "sources": [
+    {
+      "lesson": "L01",
+      "source": "R039",
+      "url": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma",
+      "locator": "Choose an auto layout flow: horizontal/vertical; How to add auto layout as refresh",
+      "local_bridge": "nesting; hierarchy of frames, directions, RTL actual inspection"
+    },
+    {
+      "lesson": "L02",
+      "source": "R039",
+      "url": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma",
+      "locator": "Use hug contents, fill container, and fixed sizing",
+      "local_bridge": "sizing; parent/child size choices"
+    },
+    {
+      "lesson": "L02",
+      "source": "R209",
+      "url": "https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize",
+      "locator": "Horizontal/Vertical constraints; Apply constraints",
+      "local_bridge": "constraints; plain frame experiment"
+    },
+    {
+      "lesson": "L03",
+      "source": "R210",
+      "url": "https://help.figma.com/hc/en-us/articles/18894664907287-Create-a-responsive-card-with-auto-layout-and-constraints",
+      "locator": "Add auto layout to album art and metadata; Apply minimum and maximum dimensions",
+      "local_bridge": "responsive; A/B/C and overflow"
+    }
+  ],
+  "criteria_to_evidence": [
+    {
+      "activity": "A01",
+      "criterion": "קינון, כיוון, קשרים ועריכות",
+      "evidence": "עץ שכבות; הוספה/הסרה; ריווח וסדר RTL"
+    },
+    {
+      "activity": "A02",
+      "criterion": "חיזוי Hug/Fill/Fixed, constraints בהורה רגיל",
+      "evidence": "טבלת בחירה ורוחבים, כשל/תיקון, עיגון בקצה"
+    },
+    {
+      "activity": "A03 (CF4)",
+      "criterion": "מסך עצמאי עריך וגמיש, שלושה מצבים",
+      "evidence": "A רחב, B צר, C צר/ארוך; ללא חפיפה וקיטום לא מתוכננים; תיקון ותיעוד סיוע"
+    }
+  ],
+  "author_qa": {
+    "static": 117,
+    "interaction_mock_dom": 48,
+    "browser": "not_checked",
+    "figma": "not_checked",
+    "learner_outcomes": "not_checked"
+  },
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "107df04c59e79e31ad45064aed9d8074337facd2e9cd43d37e808bbd84e44a8c",
+    "build-review.py": "2873fffdcd5adc0c8c1f6d98141dbd042a47b6a729daa1e5b3e2cc7005f785b0",
+    "illustrations.html": "31366b2ea67b875df3fc1e0c5660bc8148b936d7f72050c7804b8ad847add392",
+    "learner/M02-U03-L01.md": "7112f13b3d94d55fbd822b885b7066c59092a7599cc66a7be19cd025099fb680",
+    "learner/M02-U03-L02.md": "b22ead7d72cfe20eee38e556bc7540ae0f6911e1202c94f4db9e09fe7df62255",
+    "learner/M02-U03-L03.md": "b1a077984d63804131c6cd3f65a60bc197df8155b6f7e0010b316d76645ac9d6",
+    "learner/README.md": "012834e8d5c054e500a9bf3ec47cfe81519dd4bb6f7e243e3ebd634f94f17834",
+    "learner/glossary.md": "b3ff3dcd86748736e58eab1c0f215013248a7e9ea4c22eca06f2c3133f560a9d",
+    "learner/practice.md": "ad7c1b830aca5dc277eda805cfcc63ba510fdabae20d7760a7a078add35d6270",
+    "learner/unit-review.html": "b0e9cbb39172b105f3c09a63846bd2fdcfc548caacca2c06ed7d409bb7e5d111",
+    "qa-interaction.cjs": "b9ff4e2b1af463e18a2687cd4f382556c4a41249871180d3926fb935f9afb5ea",
+    "qa-static.py": "3326963106aad8e189c75af5c327b5d8cd01c6dc28644c89814196a762d338b0",
+    "review.md": "a15f8569bea0bf5108d23827320aa0e2b100079758855ab8b3843c0d614f845c"
+  },
+  "review_delta": {
+    "date": "2026-12-31",
+    "reviewed_parent": "62698b316e40559578c7013e2049271ffd8f63fb",
+    "findings": [
+      "F1",
+      "F3",
+      "F4",
+      "QA-0041",
+      "QA-0042",
+      "QA-0044"
+    ],
+    "focused_assertions_pass": 18,
+    "runtime": "not_checked",
+    "prior_qa_reused": true
+  }
+}
