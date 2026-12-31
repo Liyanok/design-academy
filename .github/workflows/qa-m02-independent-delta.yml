@@ -1,0 +1,71 @@
+name: M02 independent QA delta (nonpublic)
+on:
+  push:
+    branches: [qa/m02-independent-delta-20261231]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  delta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: M01-M02-NONPUBLIC-RC
+          run-id: 52960860684
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/m02rc
+      - name: Confirm exact CI artifact inventory
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, os
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'m02rc'
+          m=json.loads((root/'manifest.json').read_text())
+          assert m['publicationAuthorized'] is False
+          assert len(m['files'])==26
+          for f in m['files']:
+              p=root/'site'/f['path']
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==f['sha256']
+          print('EXACT_ARTIFACT_26_PASS')
+          PY
+      - name: Targeted independent checks only
+        working-directory: site
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          cat > qa-independent-delta.mjs <<'JS'
+          import {chromium} from 'playwright';
+          import {createServer} from 'node:http';
+          import {readFile} from 'node:fs/promises';
+          import {join,resolve,extname} from 'node:path';
+          const root=resolve(process.env.RUNNER_TEMP,'m02rc/site');
+          const mime={'.html':'text/html','.css':'text/css','.js':'application/javascript','.woff2':'font/woff2','.png':'image/png','.webp':'image/webp'};
+          const server=createServer(async(req,res)=>{try{const path=join(root,decodeURIComponent(new URL(req.url,'http://localhost').pathname).replace(/^\/design-academy\//,'')||'index.html');if(!path.startsWith(root+'/'))throw Error('path');res.setHeader('Content-Type',mime[extname(path)]||'application/octet-stream');res.end(await readFile(path))}catch{res.statusCode=404;res.end()}});
+          await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port+'/design-academy/';
+          const browser=await chromium.launch({headless:true,args:['--no-sandbox']});const context=await browser.newContext({viewport:{width:1440,height:900}});await context.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+          const page=await context.newPage();let failed=0,passed=0;const check=(ok,name,detail='')=>{console.log((ok?'PASS ':'FAIL ')+name+' '+JSON.stringify(detail));ok?passed++:failed++};
+          const go=async(path)=>{await page.goto(base+'#'+path);await page.locator('#main-heading').waitFor();if(path.includes('/entry/')){const [u,slot='start']=path.split('/').slice(3);await page.locator('article[data-unit="'+u.toUpperCase()+'"][data-pilot-page="'+slot+'"]').waitFor()}};
+          const u=(id,slot='')=>'/path/entry/'+id+(slot?'/'+slot:'');
+          const group=async(label,fn)=>{try{await fn()}catch(e){check(false,label,String(e).slice(0,800))}};
+          try{
+          for(const width of [1440,375]){
+           await page.setViewportSize({width,height:900});
+           await group('padding '+width,async()=>{await go(u('m02-u01','l03'));const v=await page.locator('#padding .annotated').evaluate(e=>{const r=e.getBoundingClientRect(),c=[...e.children].map(x=>x.getBoundingClientRect()),s=getComputedStyle(e.children[0],'::after');return {count:c.length,gaps:c.slice(1).map((x,i)=>x.top-c[i].bottom),padding:c[0].top-r.top,overlay:[s.position,s.height],dir:getComputedStyle(e).direction}});check(v.count===3&&v.gaps.every(x=>Math.abs(x-12)<1)&&Math.abs(v.padding-22)<1&&v.overlay[0]==='absolute'&&v.dir==='rtl','QA-0043 exact spacing '+width,v)});
+           for(const [slot,id,idx] of [['l01','analysis',1],['l02','reconstruction',2]])await group(id+' '+width,async()=>{await go(u('m02-u04',slot));const v=await page.locator('#'+id+' .mock').evaluateAll((els)=>els.map(e=>{const r=e.getBoundingClientRect();return {width:r.width,children:[...e.children].map(n=>{const t=n.getBoundingClientRect();return [t.x-r.x,t.y-r.y,t.width,t.height]}),guide:getComputedStyle(e,'::before').position}}));const a=v[0],b=v[idx],delta=Math.max(Math.abs(a.width-b.width),...a.children.flatMap((x,i)=>x.map((n,j)=>Math.abs(n-b.children[i][j]))));check(delta<=1&&(id!=='analysis'||b.guide==='absolute'),'QA-0045 matching relative geometry '+id+' '+width,{delta,a,b})});
+          }
+          await page.setViewportSize({width:1440,height:900});
+          await group('keyboard and contrast status',async()=>{await go(u('m02-u02','l02'));await page.locator('#fg').focus();await page.keyboard.press('Tab');check(await page.evaluate(()=>document.activeElement.id)==='bg','contrast keyboard order fg-bg');await page.keyboard.press('Tab');check(await page.evaluate(()=>document.activeElement.id)==='calc','contrast keyboard order bg-calc');await page.keyboard.press('Enter');check((await page.locator('#result').innerText()).includes('יחס:'),'keyboard activation');check(await page.locator('#result').evaluate(e=>!!e.closest('[aria-live],[role=status],output')),'contrast status announced structurally');check(await page.locator('#calc').evaluate(e=>getComputedStyle(e).outlineStyle!=='none'),'visible keyboard focus')});
+          await group('native range physical RTL controls',async()=>{await go(u('m02-u03','l02'));await page.locator('#size-width').focus();const before=await page.locator('#size-width').inputValue();await page.keyboard.press('Home');const after=await page.locator('#size-width').inputValue();check(before!==after&&after==='260'&&(await page.locator('#size-out').innerText()).includes('260'),'range via keyboard');const sel=page.locator('#constraint-side');await sel.focus();await page.keyboard.press('End');await page.keyboard.press('Enter');const v=await page.locator('#constraint-frame').evaluate(e=>{const r=e.getBoundingClientRect(),dot=e.querySelector('#constraint-dot').getBoundingClientRect();return {left:dot.left-r.left,right:r.right-dot.right,side:document.querySelector('#constraint-side').value}});check(v.side==='left'?Math.abs(v.left-17)<=2:Math.abs(v.right-17)<=2,'physical constraint side',v)});
+          await group('responsive width and narrow long text',async()=>{await go(u('m02-u03','l03'));const select=page.locator('#resp-state');await select.selectOption('A');const a=(await page.locator('#resp-frame').boundingBox()).width;await select.selectOption('B');const b=(await page.locator('#resp-frame').boundingBox()).width;check(a>b,'wide vs narrow visual actual widths',{a,b});await select.selectOption('C');await page.locator('#resp-edit').fill('סדנת צילום דיגיטלית למתחילים ולמשפחות עם כותרת ארוכה במיוחד');const v=await page.locator('#resp-title').evaluate(e=>({scroll:e.scrollHeight,client:e.clientHeight,overflow:e.scrollWidth-e.clientWidth}));check(v.scroll<=v.client+1&&v.overflow<=1,'long title untruncated normal state',v)});
+          await group('keyboard feedback and local checklist',async()=>{await go(u('m02-u04','practice'));const summary=page.locator('article details summary').last();await summary.focus();await page.keyboard.press('Enter');check(await summary.evaluate(e=>e.parentElement.open),'native feedback keyboard opens');await page.keyboard.press('Space');check(!(await summary.evaluate(e=>e.parentElement.open)),'native feedback keyboard closes');const cb=page.locator('article .pilot-checklist input').first();await cb.focus();await page.keyboard.press('Space');check(await cb.isChecked(),'self-check keyboard toggles');await page.reload();await cb.waitFor();check(!(await cb.isChecked()),'self-check intentionally not persisted')});
+          await group('cross-module actual click and focused destination',async()=>{await go(u('m01-u04','practice'));await page.locator('.lesson-next a').last().focus();await page.keyboard.press('Enter');await page.locator('article[data-unit="M02-U01"][data-pilot-page="start"]').waitFor();check(await page.evaluate(()=>document.activeElement.id)==='main-heading','M01→M02 actual keyboard transition and focus');await page.locator('.lesson-next a').nth(1).click();await page.locator('article[data-unit="M01-U04"][data-pilot-page="practice"]').waitFor();check(await page.evaluate(()=>document.activeElement.id)==='main-heading','M02→M01 return focus')});
+          await group('cross-module resume and corrupt storage safety',async()=>{await go(u('m02-u03','l02'));await page.waitForFunction(()=>localStorage.getItem('design-academy:learner:m01-m02:resume:v1')?.includes('m02-u03/l02'));await go('/');check(await page.locator('a[href="#/path/entry/m02-u03/l02"]').count()>0,'home resume link to last M02 station');await page.reload();check(await page.locator('a[href="#/path/entry/m02-u03/l02"]').count()>0,'resume survives reload');await page.evaluate(()=>localStorage.setItem('design-academy:m02-learner:v1','bad'));await page.reload();await go(u('m02-u01','l01'));check(await page.locator('#pex-mark').count()===0&&await page.locator('article').count()===1,'corrupt progress read-only learning still available');check(await page.evaluate(()=>localStorage.getItem('design-academy:m02-learner:v1'))==='bad','corrupt state not silently overwritten')});
+          await group('mobile menu keyboard Escape',async()=>{await page.setViewportSize({width:375,height:850});await go(u('m02-u01','l01'));const nav=page.getByRole('button',{name:'מסלול היחידה'});await nav.focus();await page.keyboard.press('Enter');check(await nav.getAttribute('aria-expanded')==='true','mobile unit nav keyboard opens');await page.keyboard.press('Escape');check(await nav.getAttribute('aria-expanded')==='false'&&await nav.evaluate(e=>document.activeElement===e),'mobile unit nav Escape and restores focus')});
+          }finally{await browser.close();await new Promise(r=>server.close(r));console.log('INDEPENDENT_DELTA_RESULT '+passed+' pass '+failed+' fail');if(failed)process.exitCode=1}
+          JS
+          node qa-independent-delta.mjs
