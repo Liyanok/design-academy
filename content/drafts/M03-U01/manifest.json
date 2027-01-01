@@ -28,9 +28,9 @@
     "learner/M03-U01-L03.md": "146cde9274903945ffa8e82b76fd773444cf49f5e2b2535344d24753eecb91d2",
     "learner/README.md": "8505a61305bd6534a9cbcfcae39d41147ca076088f65d8ca57f4313d4fcb06cb",
     "learner/glossary.md": "10ae8690b2ae94121c8518092885c3aa1971cf9a3d7f12469b8c85021db073a2",
-    "learner/practice.md": "3a999b8b7c88724a0f1fdb3c1259a4244b0cabb0dca96e323c3a3d5f1a2e420c",
-    "learner/unit-review.html": "a2bf94985a063561e63daae42d799652c637a54671839547429eef3ec87794aa",
-    "review.md": "61d0474344348c0ffc9efa3d932e22644eb79dbf39d13de269a9c31daf258aff"
+    "learner/practice.md": "4bbf89fa09bb82b41a55cb6e47bc57b9cd65d4455050cc8d26699f41bd1c0c2a",
+    "learner/unit-review.html": "7f2e5d7f9006af8c5ad988e8c36199baec197bc032023ce2bb066505a855088a",
+    "review.md": "77658684778c84926c66f6eb53246ed661c4f6dbd08715117e8e0012a92be5c2"
   },
   "not_checked": [
     "Figma editor",
@@ -58,7 +58,13 @@
   "evidence_by_activity": {
     "A01": "מסך פעולות + נימוק button/link ועדיפות",
     "A02": "ארבעה סוגי קלט + מצב בחירה",
-    "A03": "רכיב עריך, שני מופעים, שינוי מקור, override ומצבים"
+    "A03": "Component set עריך עם State, שני Instances של אותו Variant, שינוי מקור ו-override, מעבר Variant באותו Instance ללא Detach; expected/not_checked בהיעדר עורך"
   },
-  "author_static_pass": 16
+  "author_static_pass": 16,
+  "review_delta": {
+    "finding": "M03-F1",
+    "scope": "A03 source/projection, evidence",
+    "status": "author_corrected_pending_06_verification",
+    "checks": "required criteria in projection, unchanged A01/A02/reflection and non-practice sections, closed feedback, deterministic rebuild"
+  }
 }

@@ -8,7 +8,7 @@
 |---|---|---|
 | M03-U01-L01 / A01 | R180 | מסך פעולות + נימוק button/link ועדיפות |
 | M03-U01-L02 / A02 | G1a, G1b, G1c, R181 | ארבעה סוגי קלט + מצב בחירה |
-| M03-U01-L03 / A03 | R211, R213 | רכיב עריך, שני מופעים, שינוי מקור, override ומצבים |
+| M03-U01-L03 / A03 | R211, R213 | Component set עריך עם State, שני Instances של אותו Variant, שינוי מקור ו-override, מעבר Variant באותו Instance ללא Detach; expected/not_checked בהיעדר עורך |
 
 אין להציג מפתחות אבחון פרטיים באתר. בדיקות עצמאיות וראיות לומד נשארות לפי D27. מקור SRC-M03 הוא הסמכות; לא בוצעה פתיחה מחדש של מקורות או כיול. הכותרות והתרגולים מכסים שלושה עוגנים בסילבוס.
 
@@ -34,3 +34,7 @@
 - match figure text/source IDs
 
 Visual examples reviewed at source level; actual browser geometry/keyboard not_checked: Playwright installed but browser executable missing (Chromium wrapper points to absent binary). Figma editor, native AT, target device and learner outcome not_checked. Local demo has no data transmission. 06/15 independent reviews and 10 actual browser/Figma validation remain.
+
+## 2027-01-01 — M03-F1 (06 delta)
+
+A03 בלבד: Component set עריך עם State, שני Instances של אותו Variant, שינוי מקור ו-override, מעבר Variant באותו Instance ללא Detach; expected/not_checked בהיעדר עורך. בדיקת מקור ותצוגת HTML ממוקדת עברה: הנחיה וקריטריונים מופיעים בתצוגה; A01/A02, רפלקציה, שיעורים ומילון לא השתנו; פרטי המשוב סגורים; הפקה חוזרת דטרמיניסטית. ראיות 05 הקודמות נשמרו ולא הורצו מחדש. Figma/דפדפן/AT ולומד לא נבדקו. אימות מקצועי של 06 עדיין נדרש.
