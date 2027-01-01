@@ -3,7 +3,7 @@
   "version": "0.1",
   "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
   "branch": "content/m03-u04",
-  "status": "ready_for_review_pending_author_qa",
+  "status": "ready_for_professional_review_static_scope",
   "lesson_ids": [
     "M03-U04-L01",
     "M03-U04-L02",
@@ -21,21 +21,45 @@
   "generated_projection": "learner/unit-review.html",
   "sha256": {
     "README.md": "0cebf913d47222e050107cd062c860282d6a5660dc5b1694905206a680d503cd",
-    "build-review.py": "51566caf19c23ead2194bfb5a31e7de9bb51ae42a17a594a217c466502d2b8e6",
-    "illustrations.html": "351d235b5192c58b7890ff5bac889f12e700cd97451ca65ecbf7f9736abc8e35",
-    "learner/M03-U04-L01.md": "0b843dd2ebebb954ec73a1b85827f84b5103a57ea6d839c2f19102559007063a",
-    "learner/M03-U04-L02.md": "dcc4c138a6c56bdaebe0865782e9c5923ceb9da8afb0c8a17081ed73d29507ff",
+    "build-review.py": "00554b6c2d150303bda277539d4a2bf74bf125564c74dff8e9fb0f4f2ba0bd11",
+    "illustrations.html": "d9d020420b65f8622faa30436f5e8461ff7d663b0747ce9f7c0d715f5c7f57ec",
+    "learner/M03-U04-L01.md": "6b88f151b511faae65bbbaa3332b733143373fba902e74ce424f0d84a2a1b36f",
+    "learner/M03-U04-L02.md": "2290d70b51767037b7d9aa25a7092a689e4079a15f7e0b0973cdd05c5c864b86",
     "learner/M03-U04-L03.md": "3a6ac4a21f44e414284addd6a063873b63e8f8c149eb3b1b9b7e48cd17427a42",
-    "learner/README.md": "4e357178160b4a26e5aa82f40f08fbbdfc66715a87a6f431954f893f61b82c98",
+    "learner/README.md": "bf0b30303231c19682999845ebcc183c1480ae3bbb6736d0dc02028d50f3817d",
     "learner/glossary.md": "a1d3d8ab3291fbf1a12a18ad6d82c23aeba3048a5999a936dbe95b8234b953b3",
-    "learner/practice.md": "ac04c6961011287fe40cc4fad90124aadd5050d1cc5ea4e491a7f239233fa3d8",
-    "learner/unit-review.html": "d87140abd54085653021d5420e354d84eed6ca1d81a61d8f62ede227f26bf8c5",
-    "review.md": "72e4dfe9aefb13a8533abd7f36a3aac6980d020ccace52030b4ccb867192830f"
+    "learner/practice.md": "b115f6222f878ef013c63f409c10ece602118f835ab35d9d2b9ef047ea6f855b",
+    "learner/unit-review.html": "4504ddf48c7b3f8076f3936234fa68d40c6fd4a323077dc85f9dcc07c00ce685",
+    "review.md": "e8fa752c23371677f4dda3f65d519b665f64388aca91ae94f3f8552bcc6a3229"
   },
   "not_checked": [
     "Figma editor",
     "native AT",
     "target environment",
-    "learner outcomes"
-  ]
+    "learner outcomes",
+    "actual browser rendering/keyboard (executable missing)",
+    "external source availability/replay"
+  ],
+  "sources_by_lesson": {
+    "M03-U04-L01": [
+      "R148",
+      "R155",
+      "R153"
+    ],
+    "M03-U04-L02": [
+      "R153",
+      "R289"
+    ],
+    "M03-U04-L03": [
+      "R025",
+      "R026",
+      "R290"
+    ]
+  },
+  "evidence_by_activity": {
+    "A01": "Audit כותרות/alt/label/contrast ומיון ראיות",
+    "A02": "סדר מקלדת/name/role/state/target ומפרט",
+    "A03": "RTL/LTR, מצב צר, תיקון + מטריצת actual/expected/not_checked"
+  },
+  "author_static_pass": 18
 }

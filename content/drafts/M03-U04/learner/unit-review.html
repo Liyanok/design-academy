@@ -8,9 +8,11 @@
 <h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
 <ol type="1">
 <li><a href="#l01">WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות
-טקסט וגבולות בדיקה</a> — <a href="#a01">תרגול 1</a></li>
-<li><a href="#l02">מקלדת, focus, מטרות לחיצה וסמנטיקה</a> — <a href="#a02">תרגול 2</a></li>
-<li><a href="#l03">RTL/LTR, טקסט מעורב ו-reflow</a> — <a href="#a03">תרגול 3</a></li>
+טקסט וגבולות בדיקה</a> — איתור חסמים וסיווג ראיות; <a href="#a01">תרגול 1</a></li>
+<li><a href="#l02">מקלדת, focus, מטרות לחיצה וסמנטיקה</a> —
+רצף מיקוד ומפרט מטרות; <a href="#a02">תרגול 2</a></li>
+<li><a href="#l03">RTL/LTR, טקסט מעורב ו-reflow</a> — כיוון,
+תוכן ארוך ורוחב צר; <a href="#a03">תרגול 3</a></li>
 </ol>
 <p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
 </section><section id="l01"><h2 id="l01-wcag-ו-pour-ברמת-מעצב-כולל-כותרות-חלופות-טקסט-וגבולות-בדיקה">WCAG
@@ -81,8 +83,10 @@ AA, AAA הן רמות דרישות מצטברות; רשימת בדיקות קצ�
 <h3 id="l01-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
 הנתיבים</h3>
 <p>בדוק זוג צבעים אחד בעיצוב החדש בעזרת שיטת M02: טקסט רגיל לפחות 4.5:1
-לפי WCAG AA (טקסט גדול 3:1 לפי הגדרת התקן, בכפוף לחריגים). אין צורך
-לשחזר את שיעור הצבע. רשום בנפרד מה נראה בעיצוב (טקסט/ניגודיות), מהו מפרט
+לפי WCAG AA (טקסט גדול 3:1 לפי הגדרת התקן, בכפוף לחריגים). בדוגמה,
+#BFC7D1 על #FFFFFF נותן יחס 1.71:1 ולכן אינו מתאים לטקסט רגיל; #182C40
+על #FFFFFF נותן 14.26:1. הבדיקה מתייחסת לזוג הצבעים בלבד. אין צורך לשחזר
+את שיעור הצבע. רשום בנפרד מה נראה בעיצוב (טקסט/ניגודיות), מהו מפרט
 (heading level, name, alt, order), ומה ידרוש בדפדפן ובטכנולוגיה מסייעת.
 לא כל חסם נגישות ניתן למדידה אוטומטית. זכור: עיצוב נגיש הוא החלטות
 ובדיקות, לא תווית תאימות.</p>
@@ -150,16 +154,16 @@ Space ב-checkbox ו-Enter בקישור; אל תכניס מידע אמיתי. ש
 <h3>
 דמו מקומי — בחירת פעילות
 </h3>
-<label for="demo-name">שם פעילות (חובה)</label>
+<label for="l02-demo-name">שם פעילות (חובה)</label>
 <input id="l02-demo-name" class="field" type="text" required placeholder="לדוגמה: צילום" autocomplete="off">
 <label><input type="checkbox"> קבלת תזכורת (דמה)</label>
 <div class="bar">
-<button type="button" id="l02-demo-save">
+<button type="button" id="l02-demo-save" onclick="this.closest('.screen').querySelector('[role=status]').textContent='בוצעה לחיצה בדמו; לא נשלח דבר.'">
 בדיקת כפתור
 </button>
 <a href="#a02">מעבר לתרגול</a>
 </div>
-<p>
+<p role="status">
 כפתור דמה אינו שומר נתונים ואינו שולח דבר.
 </p>
 </div>
@@ -174,7 +178,7 @@ Space ב-checkbox ו-Enter בקישור; אל תכניס מידע אמיתי. ש
 דו-כיווני ובדיקות reflow, ולהפריד בין צפוי לנבדק.</p>
 <p><a href="#example-3">התבונן בהמחשה
 המקורית</a>.</p>
-<figure id="example-3"><div class="compare"><div class="sample bad"><h4>לקוי — RTL מהופך</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div class="field">321-AD · 03:51</div><div style="white-space:nowrap;overflow:hidden">פרטים נוספים לצורך התאמת המקום למשתתפים</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — RTL</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div>פעילות <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>פרטים נוספים לצורך התאמת המקום למשתתפים</b><div class="field">—</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — LTR</h4><div class="screen" dir="ltr" lang="en"><h3>Activity booking</h3><div>Activity <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>Additional details to adapt the venue for participants</b><div class="field">—</div><span class="act secondary">← Back</span></div></div></div><figcaption>השוואה באותה מסגרת פריסה: התווים בגרסה הלקויה הפוכים בכוונה, ובמתוקנת נשמרים הקוד והשעה. התווית יכולה להישבר לשורות. גרסת LTR שומרת משמעות; החץ משתנה לפי ניווט. דמו זה אינו אישור reflow של מוצר אמיתי.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<figure id="example-3"><div class="compare"><div class="sample bad"><h4>לקוי — RTL מהופך</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div class="field">321-AD · 03:51</div><div style="white-space:nowrap;overflow:hidden">פרטים נוספים לצורך התאמת המקום למשתתפים</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — RTL</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div>פעילות <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>פרטים נוספים לצורך התאמת המקום למשתתפים</b><div class="field">—</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — LTR</h4><div class="screen" dir="ltr" lang="en"><h3>Activity booking</h3><div>Activity <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>Additional details to adapt the venue for participants</b><div class="field">—</div><span class="act secondary">← Back</span></div></div></div><figcaption>השוואה באותו רוחב של חלונית בגרסאות ברוחב נתון: התווים בגרסה הלקויה הפוכים בכוונה, ובמתוקנת נשמרים הקוד והשעה. התווית יכולה להישבר לשורות. גרסת LTR שומרת משמעות; החץ משתנה לפי ניווט. דמו זה אינו אישור reflow של מוצר אמיתי.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
 <p>ב-<a href="https://www.w3.org/International/questions/qa-html-dir">W3C
 Structural markup RTL (R025)</a> קרא Quick answer ופתיחת Setting
 direction at document level / Base direction. ב-<a href="https://www.w3.org/International/articles/inline-bidi-markup/">Inline
@@ -258,6 +262,24 @@ Label. סמן לפחות כותרת, חלופת טקסט לפי תפקיד, תו
 דקורטיבי כשיש טקסט מקביל. אם זה כפתור פותח מידע, תן שם לפעולה במקום.
 בדוק ששני המשתמשים יקבלו אותה משמעות; הקראה בפועל דורשת מימוש ובדיקה, לא
 רק Figma.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+השאלת ציוד · לפני
+</h4>
+<div class="screen">
+(!) ללא טקסט
+</div>
+</div>
+<div class="sample good">
+<h4>
+השאלת ציוד · אחרי
+</h4>
+<div class="screen">
+נדרש אישור
+</div>
+</div>
+</div>
 </details>
 <p><a id="a02"></a></p>
 <h3 id="practice-תרגול-2-חלקי">תרגול 2 — חלקי</h3>
@@ -283,6 +305,24 @@ name/role/state לכל יעד, והצע אזור מטרה 32×32 לאייקון 
 היא ש-Tab הבא מתחיל בראש ולא ליד הכפתור שהפעיל אותו. במפרט הגדר חזרה
 לטריגר או יעד הגיוני אם נמחק. נסה מחדש עם Tab ו-Shift+Tab במימוש. אם יש
 רק Figma, סמן זאת כ-expected וציין מה עוד לא נבדק.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+הזמנת אולם · לפני
+</h4>
+<div class="screen">
+סגירה → ראש הדף
+</div>
+</div>
+<div class="sample good">
+<h4>
+הזמנת אולם · אחרי
+</h4>
+<div class="screen">
+סגירה → חזרה לכפתור הפתיחה
+</div>
+</div>
+</div>
 </details>
 <p><a id="a03"></a></p>
 <h3 id="practice-תרגול-3-עצמאי">תרגול 3 — עצמאי</h3>
@@ -317,6 +357,24 @@ RTL/LTR (מקבילה באנגלית, אותם פרטים ומשמעות). הצ�
 המתאים. בדוק גם שעה, תאריך וכתובת דמה עם סוגריים. אם תווית ארוכה נחתכת
 ברוחב צר, אפשר לה לארוז לשורה נוספת בלי להסתיר את הפעולה. מדוד שוב באותו
 רוחב. קורא מסך, Zoom ומקלדת במימוש נותרים not_checked עד בדיקה.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+השאלת כלי עבודה · לפני
+</h4>
+<div class="screen">
+024-BA
+</div>
+</div>
+<div class="sample good">
+<h4>
+השאלת כלי עבודה · אחרי
+</h4>
+<div class="screen">
+AB-420
+</div>
+</div>
+</div>
 </details>
 <p><a id="reflect"></a></p>
 <h3 id="practice-רפלקציה">רפלקציה</h3>
