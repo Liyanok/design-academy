@@ -5,7 +5,8 @@
   "branch": "content/m03-u03",
   "status": "in_progress",
   "lesson_ids": [
-    "M03-U03-L01"
+    "M03-U03-L01",
+    "M03-U03-L02"
   ],
   "hours_internal": {
     "learn": 2,
@@ -18,16 +19,19 @@
   "visual_source": "illustrations.html",
   "generated_projection": "learner/unit-review.html",
   "sha256": {
-    "README.md": "ef9d9fa2f60b9c94d04bd9e5401a9c87657ee6f5d0ead0590a51b9bbbc8ab716",
-    "build-review.py": "a2e343be9dc3f66bd80c86ae0577b5bcd95deaac1cd10f227dfc849c07e29430",
-    "illustrations.html": "cf37f1fb8730b5f2160bdbc4c1ae516c28a2d1b54b69550a5d7c8040ed5a4236",
+    "README.md": "c4fd154e793e7b21d94baca9a6f93bc69c7d5e4c8fa466af063f0922db2d8939",
+    "build-review.py": "6ba02fab021140ff2eab324cb7f20945e9ac20eb6656db57307f436150910c8e",
+    "illustrations.html": "aa172b31153c8b47b8ed4c7160b14b0802134ddb35663bc97858c295b7916f62",
     "learner/M03-U03-L01.md": "7533308cc0a692997cf1fb76b60b0f5ecc2990a2429c1d01fc5a097f1085add7",
-    "learner/README.md": "c66a06a71f75f95e68329769b86bbbcb780a8e1697959dc9ea07bcc4e31266e6",
+    "learner/M03-U03-L02.md": "d1efd39caec2d0fe4a3dc2ec120ff1e07e12c82f01bde6a2d4dc5cc8f9cf6603",
+    "learner/README.md": "b07b7b4750cc6453d635b962145faed65f2f036ab82987519933ec71b6a612cb",
     "learner/glossary.md": "2c5ce191592dcf79343b000e41536282a64ed2bebf36e32ee223732f12ff2ca5",
-    "learner/practice.md": "e94bccd5c9833fddcd39360b4628e5198179fcc9785e9e1a18abcfdabe2af754",
-    "learner/unit-review.html": "e3c94f0812e6c82ce167f4116ae30fe0a5aa8940fc49c5a5f004b2aff7802673",
+    "learner/practice.md": "53d5e5c860db8c929cac507c36775bb7784561eb70e9bfa1955b410eb25d5a6e",
+    "learner/unit-review.html": "be9c69871fcdb51a57eef3a2fff8b7d6d65fcf54bf609d9d6133825db47c6237",
     "practice-parts/a01.md": "6ad3138a99fedb15888197fe4dd97893f62a0d3234c0cc24cc7ae98467373b27",
+    "practice-parts/a02.md": "5cbf5725aa6e66b2662b45a212add491d3ca23d17775e3490828b7de820a1af7",
     "practice-parts/f01.html": "a5a93166f66350c8d36b0e45f01106b2225f1489f67a8280a6f1e5b318b6ab49",
+    "practice-parts/f02.html": "e3dc548aa61d2ddfa92208fdb4997badee6e2c0b677bfafe26a62a86c1840682",
     "review.md": "db8b787155a9ccbc49300c439b44404a95fd8a2b7bf7013e6dec3e88cd410678"
   },
   "not_checked": [

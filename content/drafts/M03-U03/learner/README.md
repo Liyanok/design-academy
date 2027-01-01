@@ -7,5 +7,6 @@
 ## מסלול הלמידה
 
 1. [Tabs, תפריטים וניווט](M03-U03-L01.md) — [תרגול 1](practice.md#a01)
+2. [Modal/Drawer/Popover ומתי להשתמש](M03-U03-L02.md) — [תרגול 2](practice.md#a02)
 
 [תרגולים ורפלקציה](practice.md) · [מילון](glossary.md)
