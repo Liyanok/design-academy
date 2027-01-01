@@ -1,0 +1,39 @@
+{
+  "unit": "M03-U04",
+  "version": "0.1",
+  "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
+  "branch": "content/m03-u04",
+  "status": "in_progress",
+  "lesson_ids": [
+    "M03-U04-L01"
+  ],
+  "hours_internal": {
+    "learn": 2,
+    "practice": 4,
+    "feedback": 2
+  },
+  "cf": "CF3–4",
+  "source_locator_and_criteria": "review.md + learner lesson/practice",
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "975df6e2a148f16c12cd05702f7bb25d5afae08f1728d225573ca81470498949",
+    "build-review.py": "2379f34ec8ad24b2d70be9f299eb3a8fdb983be5671880dd1cd55eb99454d87d",
+    "illustrations.html": "3d69888c9ca6bfb421f1834c78067ee3cea488a3e1c067f3f4522a2a17e1f8ed",
+    "learner/M03-U04-L01.md": "0b843dd2ebebb954ec73a1b85827f84b5103a57ea6d839c2f19102559007063a",
+    "learner/README.md": "f6ab9a2f28990870cd4e796d0704ddf11b7f77b190c457981815803b27eab54d",
+    "learner/glossary.md": "a1d3d8ab3291fbf1a12a18ad6d82c23aeba3048a5999a936dbe95b8234b953b3",
+    "learner/practice.md": "c0c399efc14077d602000f2d3d0e2eab65e4040aed37684b5d850960a5e5a1c2",
+    "learner/unit-review.html": "f41550cbb116aeb7b2b37acaf9613c73cde2e4e05e2bf178ea55da1126f65773",
+    "practice-parts/a01.md": "718be7df1d0b62f5b88e020cbc896ea34dbf07641752c3a64c174b69ffb8d5e7",
+    "practice-parts/f01.html": "d513133b8e861bb07385a467f088aa84d808fd7171579f01b5e065f4c7fc45b4",
+    "review.md": "72e4dfe9aefb13a8533abd7f36a3aac6980d020ccace52030b4ccb867192830f"
+  },
+  "not_checked": [
+    "Figma editor",
+    "native AT",
+    "target environment",
+    "learner outcomes"
+  ]
+}

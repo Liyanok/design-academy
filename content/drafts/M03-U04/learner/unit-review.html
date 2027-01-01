@@ -1,0 +1,137 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M03-U04 — סקירה</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182c40;font:17px/1.7 Arial,sans-serif}main{max-width:1050px;margin:auto;padding:28px 20px}section{margin:32px 0}h1,h2,h3{line-height:1.35}a{color:#174d8b;overflow-wrap:anywhere}nav ul{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}nav a{background:#fff;padding:6px 12px;border-radius:8px}figure{margin:20px 0;padding:18px;background:white;border:1px solid #d9e2ec;border-radius:14px}figcaption{font-size:15px;color:#34475b;margin-top:10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sample{border:1px solid #b8c8da;border-radius:12px;padding:14px;background:#f7f9fc;min-width:0;overflow-wrap:anywhere}.sample h4{margin:0 0 8px;font-size:15px}.bad{border-top:4px solid #a33336}.good{border-top:4px solid #237454}.screen{background:#fff;border:1px solid #d2dce7;border-radius:9px;padding:12px;min-width:0}.screen h3{font-size:18px;margin:0 0 10px}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.act{display:inline-block;padding:8px 12px;background:#174d8b;color:white;border-radius:6px;font-weight:bold}.secondary{background:#eef2f7;color:#26445d;border:1px solid #bccad7}.danger{background:#99343a}.field{display:block;background:#fff;border:1px solid #9aaec2;border-radius:6px;padding:6px 9px;margin:4px 0 10px;min-height:36px}.hint{font-size:14px;color:#456078}.err{color:#943239;font-size:14px}.tag{display:inline-block;background:#e7eef7;padding:2px 8px;border-radius:6px}.focus{outline:3px solid #145dc4;outline-offset:2px}.disabled{background:#e0e5eb;color:#45576a}.divider{border-top:1px solid #ccd7e4;margin:12px 0}.dim{background:#d8e1ec;padding:12px;border-radius:8px}.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.steps span{padding:8px;border:1px solid #a5b9ce;border-radius:8px;background:#fff}details{background:#eef3f8;border:1px solid #b9ccdf;padding:12px;border-radius:9px;margin:12px 0}summary{cursor:pointer;font-weight:bold}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #165bb4;outline-offset:3px}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere}th,td{border:1px solid #cdd8e2;padding:8px;text-align:start}code{overflow-wrap:anywhere} @media(max-width:650px){main{padding:14px}figure{padding:10px}.compare{grid-template-columns:1fr}}</style></head><body><main><h1>M03-U04 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות טקסט וגבולות בדיקה</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-נגישות-וrtl-בפועל">נגישות ו־RTL בפועל</h2>
+<p>בסיום היחידה: מתקן טופס בשני כיוונים ומפריד ראיה חזותית ממפרט ובדיקת
+מימוש.</p>
+<p>קדם מומלץ: M03-U02/U03; אין נעילת ניווט. נשתמש בשירות פעילויות קהילתי
+דמיוני, ובתרגול החדש נעביר את העיקרון להקשר אזרחי אחר. בכל שיעור בחר
+מקור או חלופה מקומית, קרא את הגשר המשותף, נסה את התרגול ורק אז פתח
+משוב.</p>
+<h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
+<ol type="1">
+<li><a href="#l01">WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות
+טקסט וגבולות בדיקה</a> — <a href="#a01">תרגול 1</a></li>
+</ol>
+<p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
+</section><section id="l01"><h2 id="l01-wcag-ו-pour-ברמת-מעצב-כולל-כותרות-חלופות-טקסט-וגבולות-בדיקה">WCAG
+ו-POUR ברמת מעצב, כולל כותרות, חלופות טקסט וגבולות בדיקה</h2>
+<p>בטופס רישום לפעילות נראית כותרת גדולה, סמל לוח שנה ללא שם ושדה שקשה
+לקרוא. אדם עם קורא מסך או ראייה מוגבלת עלול לפגוש מסך שונה לחלוטין
+מהמראה ב-Figma.</p>
+<p><strong>בסיום:</strong> תוכל להבחין בין ארבעת עקרונות הנגישות, לבדוק
+כמה חסמים חזותיים ולנסח דרישות מימוש בלי להכריז תאימות.</p>
+<p><a href="#example-1">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-1"><div class="compare"><div class="sample bad"><h4>לקוי — מידע תלוי במראה</h4><div class="screen"><p style="font-size:21px;font-weight:bold">רישום לפעילות</p><div style="background:#dce8f2;height:35px;border-radius:6px">▧</div><p style="color:#bfc7d1">צילום</p><div class="field">—</div><span class="tag">▣</span><p style="color:#bfc7d1">נדרש אישור</p></div></div><div class="sample good"><h4>מוצלח — מידע ודרישה</h4><div class="screen"><h3>רישום לפעילות</h3><div style="background:#dce8f2;height:35px;border-radius:6px">▧ תמונת מקום</div><p>צילום</p><b>תאריך הפעילות</b><div class="field">—</div><span class="tag">▣ בחירת תאריך</span><p>נדרש אישור</p></div></div></div><figcaption>בגרסה המתוקנת מידע קריא ותווית קבועה; במפרט קבע H1 למסך, תמונה דקורטיבית או תיאור מידע לפי תפקידה, ושם ״בחירת תאריך״. המחשה אינה ראיה לסמנטיקה אמיתית.</figcaption></figure><h3 id="l01-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>ב-<a href="https://www.w3.org/WAI/fundamentals/accessibility-principles/">W3C
+Accessibility Principles (R148)</a> קרא Web accessibility standards
+ופתיחת ארבעה סעיפי POUR, דוגמה מכל סעיף ובפרט Text alternatives for
+non-text content. ב-<a href="https://www.w3.org/WAI/tutorials/images/decision-tree/">WAI alt
+Decision Tree (R155)</a> עבור על עץ ההחלטה בלבד. ב-<a href="https://www.w3.org/WAI/test-evaluate/preliminary/">Easy Checks
+(R153)</a> קרא Introduction, Headings ו-Image text alternatives, לא
+הוראות ישנות לתוספים. שאל: מה אפשר להבין בלי לראות תמונה? מה צריך להגדיר
+מעבר לציור? עצור אחרי הדוגמאות.</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l01-חלופה-בעברית">חלופה בעברית</h3>
+<p>WCAG 2.2 ברמה AA הוא יעד הפרויקט, לא אישור משפטי או הצהרת התאמה. A,
+AA, AAA הן רמות דרישות מצטברות; רשימת בדיקות קצרה אינה מכסה את התקן
+כולו.</p>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>עיקרון</th>
+<th>פירוש</th>
+<th>דוגמה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Perceivable — ניתן לתפיסה</td>
+<td>מידע מגיע גם בדרך חלופית</td>
+<td>טקסט ״מלא״ לצד צבע</td>
+</tr>
+<tr class="even">
+<td>Operable — ניתן להפעלה</td>
+<td>ניתן להגיע ולפעול</td>
+<td>פקד פתיחת תאריך נגיש במקלדת</td>
+</tr>
+<tr class="odd">
+<td>Understandable — ניתן להבנה</td>
+<td>תפקיד והתנהגות צפויים</td>
+<td>תווית ״תאריך פעילות״, לא ״כאן״</td>
+</tr>
+<tr class="even">
+<td>Robust — איתן</td>
+<td>מידע סמנטי ניתן לפירוש במימוש</td>
+<td>שם, תפקיד ומצב לפקד</td>
+</tr>
+</tbody>
+</table>
+<p>כותרת סמנטית אינה רק טקסט גדול; דרגה וסדר נקבעים לפי מבנה המסמך.
+לתמונה מידעית ספק משמעות, לתמונה דקורטיבית אין צורך בהקראה (ב-HTML
+לעיתים alt ריק), ולסמל שהוא פעולה ספק שם לפעולה (למשל ״בחירת תאריך״); אל
+תכפיל אותו עם תווית סמוכה. תרשים מורכב עשוי לדרוש תיאור מפורט או נתונים
+מקבילים, מדיה חלופות לפי סוגה.</p>
+<h3 id="l01-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>בדוק זוג צבעים אחד בעיצוב החדש בעזרת שיטת M02: טקסט רגיל לפחות 4.5:1
+לפי WCAG AA (טקסט גדול 3:1 לפי הגדרת התקן, בכפוף לחריגים). אין צורך
+לשחזר את שיעור הצבע. רשום בנפרד מה נראה בעיצוב (טקסט/ניגודיות), מהו מפרט
+(heading level, name, alt, order), ומה ידרוש בדפדפן ובטכנולוגיה מסייעת.
+לא כל חסם נגישות ניתן למדידה אוטומטית. זכור: עיצוב נגיש הוא החלטות
+ובדיקות, לא תווית תאימות.</p>
+<p>עבור ל<a href="#a01">תרגול 1</a> לפני ההמשך.</p>
+<p>בשיעור הבא: מקלדת, focus, מטרות לחיצה וסמנטיקה.</p>
+</section><section id="practice"><h2 id="practice-תרגול-ומשוב-עצמי">תרגול ומשוב עצמי</h2>
+<p>בצע תרגולים בקובץ דמה אישי, ללא הגשה או ציון. השתמש בנתוני הדמה
+בלבד.</p>
+<p><a id="a01"></a></p>
+<h3 id="practice-תרגול-1-מודרך">תרגול 1 — מודרך</h3>
+<p>נסה את הפעולה לפי ההנחיה; אפשר להיעזר ברמזים שבשיעור. שמור את הניסיון
+לפני פתיחת הדוגמה.</p>
+<p>צור מסך Audit על סמך החלק הלקוי בהמחשה: ״רישום לפעילות״, צילום תמונת
+מקום דמיונית, שם פעילות אפור בהיר #BFC7D1 על לבן, סמל לוח שנה, שדה ללא
+Label. סמן לפחות כותרת, חלופת טקסט לפי תפקיד, תווית וניגודיות. הצע תיקון
+לכל אחד וסווג: אפשר לבדוק בעיצוב / דורש מימוש / דורש AT או אדם. השתמש
+בנתוני דמה בלבד.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>הוגדרה היררכיית כותרות ושם לפקד לפי פעולה.</li>
+<li>החלופה מתאימה לתפקיד התמונה, לא תיאור קישוט אוטומטי.</li>
+<li>נמדד זוג צבעים אחד ותועד תיקון, ואין הצהרת תאימות.</li>
+<li>נבדק מה ניתן להוכיח ומה לא.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>בקטלוג השאלת ציוד, אייקון מידע לבדו מסמן ״נדרש אישור״. קורא שאינו
+רואה את הסמל לא מקבל את התנאי. הוסף טקסט ״נדרש אישור״ ובמפרט הגדר סמל
+דקורטיבי כשיש טקסט מקביל. אם זה כפתור פותח מידע, תן שם לפעולה במקום.
+בדוק ששני המשתמשים יקבלו אותה משמעות; הקראה בפועל דורשת מימוש ובדיקה, לא
+רק Figma.</p>
+</details>
+<p><a id="reflect"></a></p>
+<h3 id="practice-רפלקציה">רפלקציה</h3>
+<p>מה הייתה הראיה שהובילה לשינוי? מה עוד לא נבדק? תעד מה עצמאי ומה
+בסיוע, ומה תבדוק מחדש. אפשר לבקש ביקורת אחרי ניסיון, בלי לשתף מידע אישי
+או ארגוני.</p>
+</section><section id="glossary"><h2 id="glossary-מילון-בהקשר">מילון בהקשר</h2>
+<ul>
+<li><strong>WCAG / POUR</strong> — הנחיות נגישות וארבעת עקרונותיהן.</li>
+<li><strong>Heading / Alt</strong> — כותרת סמנטית / חלופת טקסט לפי תפקיד
+התמונה.</li>
+<li><strong>Accessible name / Role / State</strong> — שם, סוג ומצב
+שנחשפים לטכנולוגיה מסייעת.</li>
+<li><strong>Focus / Target size</strong> — יעד מקלדת נוכחי / אזור קלט
+מצביע.</li>
+<li><strong>RTL/LTR / Bidi</strong> — כיוון בסיס מימין לשמאל או משמאל
+לימין / טקסט דו-כיווני.</li>
+<li><strong>Reflow</strong> — התאמת התוכן לשטח תצוגה בלי אובדן או גלילה
+דו-ממדית מיותרת.</li>
+</ul>
+</section></main></body></html>
