@@ -1,0 +1,87 @@
+{
+  "unit": "M03-U01",
+  "version": "0.1",
+  "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
+  "branch": "content/m03-u01",
+  "status": "ready_for_professional_review_static_scope",
+  "lesson_ids": [
+    "M03-U01-L01",
+    "M03-U01-L02",
+    "M03-U01-L03"
+  ],
+  "hours_internal": {
+    "learn": 3,
+    "practice": 4,
+    "feedback": 2
+  },
+  "cf": "CF4",
+  "source_locator_and_criteria": "review.md + learner lesson/practice",
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "3c89195815bf6e7c6cd96c13b057f821b380582c9a7cdce2ccee236a6ad4ab10",
+    "build-review.py": "b4b3f303be42bc437a8e4d2aee6def41d9424be4a771da3eaa48c7125de92cdc",
+    "illustrations.html": "e430c2f27b01b3fec525b792608c4c209e36b4e547256d030be7f145647e4b5f",
+    "learner/M03-U01-L01.md": "b66e4b608bc7491b56c33f9ddd4cc280ef2fa26e230cce1d6f370ef843269f44",
+    "learner/M03-U01-L02.md": "8f4477c4aa7245a7b40fde7dcbdeafa7ad05e69ca191901ada10184743cf2851",
+    "learner/M03-U01-L03.md": "146cde9274903945ffa8e82b76fd773444cf49f5e2b2535344d24753eecb91d2",
+    "learner/README.md": "8505a61305bd6534a9cbcfcae39d41147ca076088f65d8ca57f4313d4fcb06cb",
+    "learner/glossary.md": "10ae8690b2ae94121c8518092885c3aa1971cf9a3d7f12469b8c85021db073a2",
+    "learner/practice.md": "4bbf89fa09bb82b41a55cb6e47bc57b9cd65d4455050cc8d26699f41bd1c0c2a",
+    "learner/unit-review.html": "c9328d5db1d24460b8631ee551a9522ee540509550f962620b3ef1929828d9ae",
+    "review.md": "b1c555cf4af363a70fdf99510c4953152787c8e09430657113d569306819e4e4"
+  },
+  "not_checked": [
+    "Figma editor",
+    "native AT",
+    "target environment",
+    "learner outcomes",
+    "actual browser rendering/keyboard (executable missing)",
+    "external source availability/replay"
+  ],
+  "sources_by_lesson": {
+    "M03-U01-L01": [
+      "R180"
+    ],
+    "M03-U01-L02": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "R181"
+    ],
+    "M03-U01-L03": [
+      "R211",
+      "R213"
+    ]
+  },
+  "evidence_by_activity": {
+    "A01": "מסך פעולות + נימוק button/link ועדיפות",
+    "A02": "ארבעה סוגי קלט + מצב בחירה",
+    "A03": "Component set עריך עם State, שני Instances של אותו Variant, שינוי מקור ו-override, מעבר Variant באותו Instance ללא Detach; expected/not_checked בהיעדר עורך"
+  },
+  "author_static_pass": 16,
+  "review_delta": {
+    "finding": "M03-F1",
+    "scope": "A03 source/projection, evidence",
+    "status": "author_corrected_pending_06_verification",
+    "checks": "required criteria in projection, unchanged A01/A02/reflection and non-practice sections, closed feedback, deterministic rebuild"
+  },
+  "qa_r17_delta": {
+    "findings": [
+      "QA-0046"
+    ],
+    "author_static_pass": 7,
+    "checks": [
+      "practice source bytes unchanged (06)",
+      "all unaffected projected sections unchanged",
+      "unaffected illustration source unchanged",
+      "L01 shared כפתור (Button) מפעיל פעולה",
+      "L01 shared קישור (Link) מוביל ליעד",
+      "L02 shared Switch יכול לשמש הפעלה/כיבוי",
+      "deterministic projection"
+    ],
+    "status": "author_corrected_pending_15_verification",
+    "runtime": "not_checked"
+  }
+}

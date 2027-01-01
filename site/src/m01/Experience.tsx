@@ -8,7 +8,7 @@ export type Station={unit:string;unitTitle:string;title:string;slot:string;route
 const href=(p:Station)=>'#'+p.route
 const names=['מקצוע, מעבר מגרפיקה, אבחון, Figma בסיס','Visual craft ו-Figma גמיש','דפוסי ממשק, אינטראקציה, נגישות וכתיבה','מחקר, סינתזה והגדרת בעיה','IA, flows, חלופות ואבטיפוס','Design Systems, רכיבים וטוקנים','חשיבה מערכתית וישויות, הרשאות וסטטוסים','Data UX וממשקים מורכבים','פרויקט מסכם, בדיקות ומסירה']
 const moduleId=(u:Station)=>u.unit.slice(0,3)
-const moduleTitle=(id:string)=>id==='M01'?'יסודות UX/UI ועיצוב מוצר':'עיצוב חזותי ו-Figma לפריסה גמישה'
+const moduleTitle=(id:string)=>id==='M01'?'יסודות UX/UI ועיצוב מוצר':id==='M02'?'עיצוב חזותי ו-Figma לפריסה גמישה':'UI ועיצוב אינטראקציה'
 const availableModules=(units:Station[])=>[...new Set(units.map(moduleId))]
 const countModule=(done:string[]|null,stations:Station[])=>done?.filter(r=>stations.some(s=>s.route===r)).length??null
 const unitShort=['אבחון וכניסה להכשרה','מגרפיקה לחשיבה מוצרית','Figma מהבסיס','תפיסה ושימושיות']

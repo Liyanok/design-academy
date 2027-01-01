@@ -1,0 +1,358 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M03-U03 — סקירה</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182c40;font:17px/1.7 Arial,sans-serif}main{max-width:1050px;margin:auto;padding:28px 20px}section{margin:32px 0}h1,h2,h3{line-height:1.35}a{color:#174d8b;overflow-wrap:anywhere}nav ul{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}nav a{background:#fff;padding:6px 12px;border-radius:8px}figure{margin:20px 0;padding:18px;background:white;border:1px solid #d9e2ec;border-radius:14px}figcaption{font-size:15px;color:#34475b;margin-top:10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sample{border:1px solid #b8c8da;border-radius:12px;padding:14px;background:#f7f9fc;min-width:0;overflow-wrap:anywhere}.sample h4{margin:0 0 8px;font-size:15px}.bad{border-top:4px solid #a33336}.good{border-top:4px solid #237454}.screen{background:#fff;border:1px solid #d2dce7;border-radius:9px;padding:12px;min-width:0}.screen h3{font-size:18px;margin:0 0 10px}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.act{display:inline-block;padding:8px 12px;background:#174d8b;color:white;border-radius:6px;font-weight:bold}.secondary{background:#eef2f7;color:#26445d;border:1px solid #bccad7}.danger{background:#99343a}.field{display:block;background:#fff;border:1px solid #9aaec2;border-radius:6px;padding:6px 9px;margin:4px 0 10px;min-height:36px}.hint{font-size:14px;color:#456078}.err{color:#943239;font-size:14px}.tag{display:inline-block;background:#e7eef7;padding:2px 8px;border-radius:6px}.focus{outline:3px solid #145dc4;outline-offset:2px}.disabled{background:#e0e5eb;color:#45576a}.divider{border-top:1px solid #ccd7e4;margin:12px 0}.dim{background:#d8e1ec;padding:12px;border-radius:8px}.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.steps span{padding:8px;border:1px solid #a5b9ce;border-radius:8px;background:#fff}details{background:#eef3f8;border:1px solid #b9ccdf;padding:12px;border-radius:9px;margin:12px 0}summary{cursor:pointer;font-weight:bold}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #165bb4;outline-offset:3px}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere}th,td{border:1px solid #cdd8e2;padding:8px;text-align:start}code{overflow-wrap:anywhere} @media(max-width:650px){main{padding:14px}figure{padding:10px}.compare{grid-template-columns:1fr}}</style></head><body><main><h1>M03-U03 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">Tabs, תפריטים וניווט</a></li><li><a href="#l02">Modal/Drawer/Popover ומתי להשתמש</a></li><li><a href="#l03">Loading/Empty/Error/Success</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-ניווט-ודפוסי-משוב">ניווט ודפוסי משוב</h2>
+<p>בסיום היחידה: בוחר דפוס ומפרט מעבר בין מצבים באמצעות אבטיפוס קצר.</p>
+<p>קדם מומלץ: M03-U01; אין נעילת ניווט. נשתמש בשירות פעילויות קהילתי
+דמיוני, ובתרגול החדש נעביר את העיקרון להקשר אזרחי אחר. בכל שיעור בחר
+מקור או חלופה מקומית, קרא את הגשר המשותף, נסה את התרגול ורק אז פתח
+משוב.</p>
+<h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
+<ol type="1">
+<li><a href="#l01">Tabs, תפריטים וניווט</a> — מיקום והקשר; <a href="#a01">תרגול 1</a></li>
+<li><a href="#l02">Modal/Drawer/Popover ומתי להשתמש</a> —
+הפרעה מול המשך משימה; <a href="#a02">תרגול 2</a></li>
+<li><a href="#l03">Loading/Empty/Error/Success</a> — אירועים,
+מצבים ו-Recovery; <a href="#a03">תרגול 3</a></li>
+</ol>
+<p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
+</section><section id="l01"><h2 id="l01-tabs-תפריטים-וניווט">Tabs, תפריטים וניווט</h2>
+<p>רכז פעילות רוצה לראות את פרטי הסדנה ואת רשימת המשתתפים, לעבור לפעילות
+אחרת ולבטל פרסום. אם כל האפשרויות מופיעות כטאבים, קשה להבין מהו מקום
+ומהי פעולה.</p>
+<p><strong>בסיום:</strong> תוכל להבדיל ניווט, Tabs ותפריט פעולות ולהראות
+מצב נוכחי ונקודת חזרה.</p>
+<p><a href="#example-1">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-1"><div class="compare"><div class="sample bad"><h4>לקוי — פעולות מתחזות ליעדים</h4><div class="screen"><h3>סדנת גינון</h3><div class="bar"><span class="tag">פרטים</span><span class="tag">משתתפים</span><span class="tag">כל הפעילויות</span><span class="tag">ביטול פרסום</span></div><p>יום ב׳ · 17:00 · 8 משתתפים</p></div></div><div class="sample good"><h4>מוצלח — הקשר ותפקיד</h4><div class="screen"><div class="hint">‹ כל הפעילויות</div><h3>סדנת גינון</h3><div class="bar"><span style="border-bottom:3px solid #174d8b;font-weight:bold">פרטים</span><span>משתתפים</span><span class="tag">⋯ פעולות</span></div><div class="divider"></div><p>יום ב׳ · 17:00 · 8 משתתפים</p></div></div></div><figcaption>אותם יעדים ופעולות; בגרסה המוצלחת אפשר לזהות הקשר, מצב נוכחי ותפריט משני. התרשים אינו אבטיפוס פעיל.</figcaption></figure><h3 id="l01-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>ב-<a href="https://design-system.service.gov.uk/components/tabs/">GOV.UK Tabs
+(G2a)</a> קרא When to use / When not to use ו-Decide between tabs,
+accordion and details. ב-<a href="https://design-system.service.gov.uk/components/service-navigation/">Service
+navigation (G2b)</a> קרא When to use ופתיחת How it works, עד דוגמה
+ראשונה. <a href="https://www.w3.org/WAI/ARIA/apg/patterns/tabs/">APG
+Tabs (G2c)</a> ו-<a href="https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/">Menu Button
+(G2d)</a> — About This Pattern בלבד לעיון קצר. עצור לפני מקלדת וקוד.
+שאל: מתי חלופה מוסתרת מפריעה להשוואה, ומתי המשתמש עובר ליעד חדש?</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l01-חלופה-בעברית">חלופה בעברית</h3>
+<p>ניווט ראשי או מקומי מחבר בין מקומות: ״לוח פעילויות״, ״הזמנות״. Tabs
+מחליפים אזור תוכן בתוך הקשר שמור, למשל פרטים ומשתתפים של אותה סדנה. אם
+על המשתמש להשוות זמינות מול רשימת המשתתפים בו זמנית, שני אזורים גלויים
+יכולים להתאים יותר. שלבים שחייבים לקרות בסדר אינם בהכרח Tabs.</p>
+<p>תפריט פעולות (Menu) מרכז פקודות משניות כמו שכפול והסרה; ניווט קישורים
+גם יכול להיפתח ברשימה, אך לא כל dropdown הוא ARIA menu. בדפוס ממשי יש
+לבחור סמנטיקה בהתאמה להתנהגות. אין מספר טאבים שחייבים לעבור בו
+לתפריט.</p>
+<h3 id="l01-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>מיקום נוכחי (Current או Selected) שונה מ-Focus. הצג טקסט ברור,
+סימן/קו וגם משקל, ולא צבע בלבד. ודא שהכותרת מתאימה לתוכן שנפתח, והקישור
+חזרה מביא להקשר הגיוני (למשל הרשימה עם המסנן). בדוק מה קורה אם חוזרים
+מהפרטים: האם ברור איזו פעילות נבחרה? זכור: ניווט עונה ״איפה אני״, Tabs
+מחליפים תוכן, תפריט פעולות מפעיל פקודה.</p>
+<p>עבור ל<a href="#a01">תרגול 1</a> לפני ההמשך.</p>
+<p>בשיעור הבא: Modal/Drawer/Popover ומתי להשתמש.</p>
+</section><section id="l02"><h2 id="l02-modaldrawerpopover-ומתי-להשתמש">Modal/Drawer/Popover ומתי
+להשתמש</h2>
+<p>מנהל לוח פעילויות רוצה לדעת למה סדנה סומנה ״מלאה״, לערוך שעה, ואולי
+למחוק פעילות. שלוש משימות שונות אינן דורשות אותו חלון.</p>
+<p><strong>בסיום:</strong> תוכל לבחור Modal, Drawer, Popover או מסך מלא
+לפי צורך, ולצייר התנהגות פתיחה וסגירה.</p>
+<p><a href="#example-2">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-2"><div class="compare"><div class="sample"><h4>Popover · בירור קצר</h4><div class="screen"><p>צילום <span class="tag">מלא ⓘ</span></p><div class="sample"><b>לא נותרו מקומות</b><p>אפשר להצטרף לרשימת המתנה.</p><span class="act secondary">סגירה</span></div><p>גינון · פנוי</p></div></div><div class="sample"><h4>Drawer · עריכת שעה</h4><div class="screen" style="display:grid;grid-template-columns:1fr 1.4fr;gap:8px"><div class="hint">צילום<br>גינון<br>ציור</div><div class="screen"><b>עריכת שעה ×</b><div class="field">18:00</div><span class="act">שמירה</span></div></div></div><div class="sample"><h4>Modal · החלטה קשה להפיכה</h4><div class="dim"><div class="screen"><b>מחיקת פעילות?</b><p>אי אפשר לשחזר אותה.</p><div class="bar"><span class="act secondary focus">ביטול</span><span class="act danger">מחיקה</span></div></div></div></div><div class="sample"><h4>עמוד מלא · עריכה מורכבת</h4><div class="screen"><p class="hint">‹ רשימת פעילויות</p><h3>עריכת פעילות</h3><div class="field">פרטים כלליים</div><div class="field">מועדים ומיקום</div><span class="act">שמירה</span></div></div></div><figcaption>ארבעה דפוסים מקוריים מאותו שירות. מיקוד מסומן ב-Modal, וההבדלים הבדלים בהקשר ובחסימה; התנהגות בפועל דורשת מימוש.</figcaption></figure><h3 id="l02-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>ב-<a href="https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/">APG Dialog
+(Modal) (R152)</a> קרא About This Pattern ו-Keyboard Interaction, רק
+פתיחה, מיקוד, סגירה וחזרה. ב-<a href="https://ant.design/components/drawer/">Ant Drawer (G3a)</a> ו-<a href="https://ant.design/components/popover/">Ant Popover (G3b)</a> קרא
+When To Use ו-Basic example אם זמין, ללא API או קוד. שאל: מה נשאר ברקע
+ואילו פעולות זמינות בו? הדוגמאות אינן בחירת ספרייה או הוכחת נגישות.</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l02-חלופה-בעברית">חלופה בעברית</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>צורך</th>
+<th>דפוס אפשרי</th>
+<th>התנהגות</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>בירור קצר ״למה מלא?״</td>
+<td>Popover מעוגן</td>
+<td>מידע/פעולה קצרה ליד הטריגר</td>
+</tr>
+<tr class="even">
+<td>עריכת פרטים בהקשר רשימה</td>
+<td>Drawer</td>
+<td>פנל צדדי; הגדר אם הרקע פעיל</td>
+</tr>
+<tr class="odd">
+<td>אישור פעולה קשה להפיכה</td>
+<td>Modal</td>
+<td>חוסם אינטראקציה ברקע עד סיום או סגירה</td>
+</tr>
+<tr class="even">
+<td>תהליך עריכה ארוך</td>
+<td>מסך מלא</td>
+<td>מרחב נפרד, חזרה ברורה</td>
+</tr>
+</tbody>
+</table>
+<p>Drawer אינו בהכרח Modal; מה שמבדיל הוא התנהגות, לא הצורה. Tooltip הוא
+תיאור קצר ולא מקום לפעולה או מידע חיוני התלוי ב-hover בלבד.</p>
+<h3 id="l02-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>לכל דפוס רשום trigger, מה נפתח, היכן Initial focus (לפי תוכן וסיכון;
+לפעולה קשה להפיכה אפשר למקד בביטול), מה עושה Escape, דרך סגירה גלויה ומה
+קורה אחרי סגירה. Modal צריך להגביל Tab לרכיבים בתוכו עד יציאה נגישה;
+החזרה בדרך כלל לטריגר, או ליעד הגיוני אם הטריגר נעלם. ב-Drawer לא חוסם
+אין מלכודת כזו. ב-Popover עם פעולה צריך דרך גישה גם במקלדת. בתוכן לא
+שמור, השתמש בהחלטה מ-U02. מפרט זה עדיין אינו בדיקת runtime. זכור: הפרעה
+מוצדקת לפי המשימה.</p>
+<p>עבור ל<a href="#a02">תרגול 2</a> לפני ההמשך.</p>
+<p>בשיעור הבא: Loading/Empty/Error/Success.</p>
+</section><section id="l03"><h2 id="l03-loadingemptyerrorsuccess">Loading/Empty/Error/Success</h2>
+<p>משתמש פותח רשימת פעילויות ורואה מסך לבן. האם הרשימה נטענת, אין
+פעילויות, מסנן הסתיר אותן או שהשירות נכשל? כל מצב דורש מסר ופעולה
+אחרים.</p>
+<p><strong>בסיום:</strong> תוכל לבנות מפת מצבים ולהדגים נתיב תקין
+וכשל/התאוששות באבטיפוס קצר.</p>
+<p><a href="#example-3">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-3"><div class="compare"><div class="sample"><h4>Loading</h4><div class="screen"><h3>פעילויות</h3><p class="hint">◌ טוען פעילויות…</p><div style="height:12px;background:#dae4ef;border-radius:5px"></div></div></div><div class="sample"><h4>Empty · אין נתונים</h4><div class="screen"><h3>פעילויות</h3><p>אין פעילויות עדיין.</p><span class="act secondary">יצירת פעילות (אם מורשה)</span></div></div><div class="sample"><h4>Empty · אין תוצאות מסנן</h4><div class="screen"><h3>פעילויות</h3><span class="tag">מסנן: צילום</span><p>אין תוצאות לצילום.</p><span class="act secondary">ניקוי מסנן</span></div></div><div class="sample"><h4>Error</h4><div class="screen"><h3>פעילויות</h3><p class="err">לא הצלחנו לטעון את הרשימה.</p><span class="act">נסה שוב</span></div></div><div class="sample"><h4>Success</h4><div class="screen"><h3>פעילויות</h3><p style="color:#237454">✓ הפעילות נשמרה</p><span class="act secondary">חזרה לרשימה</span></div></div></div><div class="steps" dir="rtl" style="display:flex;flex-direction:row;flex-wrap:wrap"><span>כשל</span> ← <span>נסה שוב</span> ← <span>טעינה</span></div><figcaption>מצבים שונים באותו הקשר. תרשים Retry חוזר לטעינה, לא להצלחה אוטומטית. הדגמה חזותית אינה אבטיפוס פעיל.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>ב-<a href="https://www.carbondesignsystem.com/building-blocks/core/patterns/empty-states">Carbon
+Empty states (R179)</a> קרא Type/use cases, No data ו-error management.
+ב-<a href="https://www.carbondesignsystem.com/building-blocks/core/patterns/notifications">Carbon
+Notifications (R177)</a> קרא Notification priority, General user action,
+Notification message; ב-<a href="https://www.nngroup.com/articles/designing-for-waits-and-interruptions/">NN/g
+waits (R131)</a> פתיחה וחמש ההנחיות רק בקשר להמתנה ולשמירת הקשר. עצור
+לאחריהם, בלי סקירת העמודים המלאים. איזה מסר שייך להמתנה, ואיזה לפעולה
+שאושרה? <a href="https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma">Figma
+Guide to prototyping (R217)</a> — Create connections ו-Create
+interactions and animations רק hotspot, trigger/action, preview. דלג על
+אנימציה ולוגיקה מורכבת.</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l03-חלופה-בעברית">חלופה בעברית</h3>
+<table>
+<thead>
+<tr class="header">
+<th>מצב</th>
+<th>משמעות</th>
+<th>מסר/פעולה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Loading</td>
+<td>הבקשה עדיין בתהליך</td>
+<td>״טוען פעילויות״, לא ETA מומצא</td>
+</tr>
+<tr class="even">
+<td>Empty</td>
+<td>אין פעילויות</td>
+<td>״אין פעילויות עדיין״ + יצירה אם מורשה</td>
+</tr>
+<tr class="odd">
+<td>Filter empty</td>
+<td>אין התאמה למסנן</td>
+<td>״אין תוצאות״ + שינוי/ניקוי מסנן</td>
+</tr>
+<tr class="even">
+<td>Error</td>
+<td>השירות נכשל</td>
+<td>״לא הצלחנו לטעון״ + Retry/חזרה</td>
+</tr>
+<tr class="odd">
+<td>Success</td>
+<td>הפעולה אושרה</td>
+<td>״הפעילות נשמרה״ + יעד מתאים</td>
+</tr>
+</tbody>
+</table>
+<p>הצג התקדמות אמיתית כשיש מדד אמין, אחרת אינדיקציה לא קצובה. אל תחשוף
+מידע שאין הרשאה לראות. משוב קצר מתאים לפעולה קלה עם תוצאה גלויה; תקלה
+שדורשת טיפול עדיף שתישאר גלויה. אין חובה לאיור או Toast.</p>
+<h3 id="l03-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>צור מפת מעבר: רשימה בטעינה → (התקבלו נתונים) רשימה → (מסנן) ריק מסונן
+→ ניקוי → רשימה; או טעינה → (כשל) שגיאה → Retry → טעינה; פעולה → תשובה
+מאושרת → הצלחה. שמור את המסנן והקשר לפי הצורך.</p>
+<h3 id="l03-הכנה-מעשית-prototype-ב-figma">הכנה מעשית: Prototype ב-Figma</h3>
+<p>נדרשת הרשאת עריכה לקובץ Design. ההוראות מבוססות על המקור שנבחר; הממשק
+לא אומת בפועל בעורך. אם אין גישה, סדר כרטיסים עם חצים ידנית; זה מכין
+לתרגיל אך אינו אבטיפוס עריך.</p>
+<ol type="1">
+<li>צור Frames נפרדים בשמות Loading, List, Empty, Filter empty, Error,
+Success. העתק את כותרת הרשימה והמסנן למצבים שבהם הם רלוונטיים; הוסף
+מסרים ופעולות. סמן ״הדמיה״ ליד בקרים שמייצגים תשובת שרת.</li>
+<li>בחר שכבת פעולה בתוך Loading (למשל ״הדמיית תשובה תקינה״). עבור
+ללשונית Prototype. צור חיבור מה-handle של השכבה לפריים List. בחלונית
+Interaction בחר On click / Navigate to ואת היעד; בלי אנימציה
+מיוחדת.</li>
+<li>שחזר ל״הדמיית כשל״→Error, ״נסה שוב״→Loading, מסנן→Filter empty,
+ניקוי→List, הדמיית ״אין נתונים״→Empty, ופעולה עם תגובה מאושרת→Success.
+צור חזרה לרשימה. בדוק כל יעד בשמות הפריימים.</li>
+<li>בחר Loading כנקודת התחלה של flow (אם נדרש) ופתח Present/Preview
+באמצעות כפתור ההצגה. הפעל כל קישור לפי הרצף; אם לחיצה לא עובדת, חזור
+ובדוק את השכבה, ה-trigger והיעד. אין backend או טיימר: אתה מדמה אירועים
+ידנית.</li>
+</ol>
+<p>זכור: מסר מספר מה קרה, פעולה מאפשרת להמשיך, ופרוטוטייפ מציג קשרי
+מסכים בלבד.</p>
+<p>עבור ל<a href="#a03">תרגול 3</a> לפני ההמשך.</p>
+<p>ביחידה הבאה: נגישות ו־RTL בפועל.</p>
+</section><section id="practice"><h2 id="practice-תרגול-ומשוב-עצמי">תרגול ומשוב עצמי</h2>
+<p>בצע תרגולים בקובץ דמה אישי, ללא הגשה או ציון. השתמש בנתוני הדמה
+בלבד.</p>
+<p><a id="a01"></a></p>
+<h3 id="practice-תרגול-1-מודרך">תרגול 1 — מודרך</h3>
+<p>נסה את הפעולה לפי ההנחיה; אפשר להיעזר ברמזים שבשיעור. שמור את הניסיון
+לפני פתיחת הדוגמה.</p>
+<p>צור מסך ״סדנת גינון״ עם שם פעילות, שעה, מספר משתתפים וסטטוס. הראה
+מעבר לרשימת פעילויות, Tabs לפרטים ומשתתפים, ותפריט לפעולות שכפול וביטול
+פרסום. צור גרסה חלופית שבה המשתמש חייב להשוות שעת פעילות למשתתפים יחד.
+סמן מצב נוכחי וחזרה.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>אפשר למצוא את המיקום הנוכחי גם בלי צבע.</li>
+<li>Tabs שומרים הקשר; מעבר לרשימה מובחן מפעולה.</li>
+<li>צורך בהשוואה מטופל; יש נקודת חזרה ברורה.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>בניהול ספרייה, ״פרטים״, ״קוראים״ ו״מחיקת ספר״ באותה שורת Tabs מרמזים
+שכל השלוש מציגות תוכן. העבר מחיקה לפעולת תפריט והגדר תגובה וסיכון. אם
+זמינות וקוראים נדרשים להשוואה, הצג שניהם יחד. בדוק את הכותרת והנתיב
+חזרה. זו בדיקה עצמית, לא מחקר שימושיות.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+קטלוג ספרייה · לפני
+</h4>
+<div class="screen">
+פרטים | קוראים | מחיקה
+</div>
+</div>
+<div class="sample good">
+<h4>
+קטלוג ספרייה · אחרי
+</h4>
+<div class="screen">
+פרטים | קוראים | ⋯ פעולות
+</div>
+</div>
+</div>
+</details>
+<p><a id="a02"></a></p>
+<h3 id="practice-תרגול-2-חלקי">תרגול 2 — חלקי</h3>
+<p>נסה את הפעולה לפי ההנחיה; אפשר להיעזר ברמזים שבשיעור. שמור את הניסיון
+לפני פתיחת הדוגמה.</p>
+<p>בנה שלושה מצבי פתיחה מעל רשימת פעילויות: מידע קצר על זמינות, עריכת
+שעה ומחיקה שאינה הפיכה. בחר דפוס לכל אחד ונמק למה לא חלופה. סמן בחצים
+trigger→פתיחה→מיקוד→סגירה→חזרה. ציין האם הרקע זמין ואיך נוהגים בשינוי לא
+שמור. עבור עריכה ארוכה שקול מסך מלא.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>חסימה רק כשהיא מוצדקת; דרך סגירה גלויה.</li>
+<li>סדר מיקוד וחזרה מפורשים, Escape לפי התנהגות.</li>
+<li>שינויים לא שמורים מטופלים; מפרט רקע עקבי.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>במערכת השאלת ציוד, פרטי ״זמינות״ מוצגים בתוך Modal שמונע השוואה
+לשורות אחרות. הפוך למידע מעוגן קצר או פנל לא חוסם; בדוק שהטריגר נשאר
+מזוהה, שהמידע נגיש גם בלי hover, ושסגירה מחזירה למקום הגיוני. לחלופין
+פעולה בלתי הפיכה יכולה להצדיק Modal; בדוק מה קורה לרקע וליציאה.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+השאלת ציוד · לפני
+</h4>
+<div class="screen">
+חלון חוסם: זמינות
+</div>
+</div>
+<div class="sample good">
+<h4>
+השאלת ציוד · אחרי
+</h4>
+<div class="screen">
+מידע מעוגן: זמינות · סגירה
+</div>
+</div>
+</div>
+</details>
+<p><a id="a03"></a></p>
+<h3 id="practice-תרגול-3-מודרך">תרגול 3 — מודרך</h3>
+<p>נסה את הפעולה לפי ההנחיה; אפשר להיעזר ברמזים שבשיעור. שמור את הניסיון
+לפני פתיחת הדוגמה.</p>
+<p>הכן פרוטוטייפ מודרך לרשימת פעילויות לפי מפת המצבים למעלה. נתוני דמה:
+יוגה, קרמיקה, גינון. מסנן ״צילום״ אינו מחזיר תוצאות. בחר ״גינון״ והדגם
+תשובת הצלחה לאחר שמירה. לפני חיבור קישורים אפשר לבקש רמז לבניית חיבור;
+תעד אם נעזרת בו. נסה נתיב תקין ונתיב כשל→Retry→הצלחה; רשום מאיזה Frame
+לאיזה Frame עבר כל אירוע ומצב שלא נבדק.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>טעינה, ריק ראשוני וריק מסונן מובחנים.</li>
+<li>כשל מסביר מה אפשר לעשות; אין הצלחה מזויפת.</li>
+<li>מעבר תקין וחזרה אחת לפחות, ובדיקת קישורים בעורך אם זמין.</li>
+<li>סימון Simulation; לא לטעון שזה מימוש או בדיקת משתמשים.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>בדוגמת קטלוג ספרים, חיפוש שאין לו התאמה מוצג ״אין ספרים״, ופעולת
+היצירה אינה רלוונטית לקורא. הראיה: הסרת מסנן מחזירה עשרה ספרים. שנה
+ל״אין תוצאות לחיפוש״ והוסף ניקוי חיפוש. בדוק גם מסלול שבו בקשת השירות
+נכשלת; שם Retry מתאים. הצג הצלחה רק לאחר אירוע דמה מאושר, ואז בדוק את
+החזרה.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+קטלוג ספרים · לפני
+</h4>
+<div class="screen">
+אין ספרים
+</div>
+</div>
+<div class="sample good">
+<h4>
+קטלוג ספרים · אחרי
+</h4>
+<div class="screen">
+אין תוצאות לחיפוש · ניקוי
+</div>
+</div>
+</div>
+</details>
+<p><a id="reflect"></a></p>
+<h3 id="practice-רפלקציה">רפלקציה</h3>
+<p>מה הייתה הראיה שהובילה לשינוי? מה עוד לא נבדק? תעד מה עצמאי ומה
+בסיוע, ומה תבדוק מחדש. אפשר לבקש ביקורת אחרי ניסיון, בלי לשתף מידע אישי
+או ארגוני.</p>
+</section><section id="glossary"><h2 id="glossary-מילון-בהקשר">מילון בהקשר</h2>
+<ul>
+<li><strong>Tabs</strong> — אזורים חלופיים בתוך הקשר אחד.</li>
+<li><strong>Menu</strong> — רשימת פעולות או אפשרויות; לא כל dropdown הוא
+תפריט סמנטי.</li>
+<li><strong>Modal / Drawer</strong> — חלון חוסם רקע / פנל צדדי שיכול
+לחסום או לא.</li>
+<li><strong>Popover / Tooltip</strong> — מידע או פעולה מעוגנים / תיאור
+קצר בלבד.</li>
+<li><strong>Loading / Empty / Error / Success</strong> — המתנה, ריק,
+תקלה, הצלחה מאושרת.</li>
+<li><strong>Prototype / Hotspot</strong> — הדמיית מעברים / אזור שמתחיל
+אינטראקציה.</li>
+</ul>
+</section></main></body></html>
