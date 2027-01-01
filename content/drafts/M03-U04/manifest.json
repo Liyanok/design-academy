@@ -22,15 +22,15 @@
   "sha256": {
     "README.md": "0cebf913d47222e050107cd062c860282d6a5660dc5b1694905206a680d503cd",
     "build-review.py": "00554b6c2d150303bda277539d4a2bf74bf125564c74dff8e9fb0f4f2ba0bd11",
-    "illustrations.html": "d9d020420b65f8622faa30436f5e8461ff7d663b0747ce9f7c0d715f5c7f57ec",
-    "learner/M03-U04-L01.md": "6b88f151b511faae65bbbaa3332b733143373fba902e74ce424f0d84a2a1b36f",
-    "learner/M03-U04-L02.md": "2290d70b51767037b7d9aa25a7092a689e4079a15f7e0b0973cdd05c5c864b86",
-    "learner/M03-U04-L03.md": "3a6ac4a21f44e414284addd6a063873b63e8f8c149eb3b1b9b7e48cd17427a42",
+    "illustrations.html": "f1034473db7150522dc3f3ed2a8bcf9a1b878e08aa195506b796d5aa6a115585",
+    "learner/M03-U04-L01.md": "e3fd572e7810d29d90abd1c68dcbe7f3d6ca1dbecfbafa671529d43e9e731e3b",
+    "learner/M03-U04-L02.md": "7ac798ccc2544a6c9bad1b703c7f1268ad4c0324c1f653171e2f057d1e9ff768",
+    "learner/M03-U04-L03.md": "6b6870454f5f028fc1d355df17a76521b3480033f4c9785b7c9d7f4cd916a07b",
     "learner/README.md": "bf0b30303231c19682999845ebcc183c1480ae3bbb6736d0dc02028d50f3817d",
     "learner/glossary.md": "a1d3d8ab3291fbf1a12a18ad6d82c23aeba3048a5999a936dbe95b8234b953b3",
     "learner/practice.md": "092be0331996722cf82aa9d8115e1ee91fd5f5bad614ee4fb27ce638bfb21f94",
-    "learner/unit-review.html": "79d788817f79d2cf0412edd51f65e823d0a4ffee9fe4091716d964eaf18c9fc9",
-    "review.md": "8f88b35be40de8179a0f5c00b59c24a38ee2357f4b1e4d981807ccda561a72ce"
+    "learner/unit-review.html": "94a5f1418a95d2b36b29239cd047fc9dc7e3aa30e37dc8a5b13139cc5abd1e26",
+    "review.md": "e262693619577ac27bcde6d7aa368b0b10078b8a8450012b450c8577be3318ae"
   },
   "not_checked": [
     "Figma editor",
@@ -67,5 +67,31 @@
     "scope": "A03 source/projection, evidence",
     "status": "author_corrected_pending_06_verification",
     "checks": "required criteria in projection, unchanged A01/A02/reflection and non-practice sections, closed feedback, deterministic rebuild"
+  },
+  "qa_r17_delta": {
+    "findings": [
+      "QA-0046",
+      "QA-0049",
+      "QA-0050"
+    ],
+    "author_static_pass": 14,
+    "checks": [
+      "practice source bytes unchanged (06)",
+      "all unaffected projected sections unchanged",
+      "unaffected illustration source unchanged",
+      "L01 shared WCAG 2.2 ברמה AA הוא יעד הפרויקט",
+      "L02 shared 2.4.7 AA",
+      "L02 shared 2.4.11 AA",
+      "L02 shared הרכיב שמקבל מיקוד במקלדת אינו יכול להיות מוסתר כולו",
+      "L03 shared סמל מידע, לוגו או ניגון אינם בהכרח משוקפים",
+      "changed illustration 3 projection parity",
+      "three equal narrow boxes",
+      "same underlying data and input",
+      "same Save Back controls, wrap fixed",
+      "bidi isolated without manual reversal",
+      "deterministic projection"
+    ],
+    "status": "author_corrected_pending_15_verification",
+    "runtime": "not_checked"
   }
 }

@@ -40,3 +40,24 @@ Visual examples reviewed at source level; actual browser geometry/keyboard not_c
 ## 2027-01-01 — M03-F2 (06 delta)
 
 A03 בלבד: RTL/LTR באותה משמעות, כלל שעה ושגיאה/תיקון, סדר קריאה ו-Tab/Shift+Tab מסומן, name/role/state, Modal אם רלוונטי, מצב צר + מטריצת actual/expected/not_checked. בדיקת מקור ותצוגת HTML ממוקדת עברה: הנחיה וקריטריונים מופיעים בתצוגה; A01/A02, רפלקציה, שיעורים ומילון לא השתנו; פרטי המשוב סגורים; הפקה חוזרת דטרמיניסטית. ראיות 05 הקודמות נשמרו ולא הורצו מחדש. Figma/דפדפן/AT ולומד לא נבדקו. אימות מקצועי של 06 עדיין נדרש.
+
+## 2027-01-01 — QA-R17 targeted pedagogical delta
+
+QA-0046, QA-0049, QA-0050: source/projection only; 14 focused static checks PASS:
+
+- practice source bytes unchanged (06)
+- all unaffected projected sections unchanged
+- unaffected illustration source unchanged
+- L01 shared WCAG 2.2 ברמה AA הוא יעד הפרויקט
+- L02 shared 2.4.7 AA
+- L02 shared 2.4.11 AA
+- L02 shared הרכיב שמקבל מיקוד במקלדת אינו יכול להיות מוסתר כולו
+- L03 shared סמל מידע, לוגו או ניגון אינם בהכרח משוקפים
+- changed illustration 3 projection parity
+- three equal narrow boxes
+- same underlying data and input
+- same Save Back controls, wrap fixed
+- bidi isolated without manual reversal
+- deterministic projection
+
+Prior evidence retained; no general review/research or repeated prior QA. Practice source and projection unchanged (06 F1/F2 retained). Actual browser layout, keyboard, Figma, AT and learner outcomes not_checked. 15 verifies affected delta only; 10 verifies actual rendering.

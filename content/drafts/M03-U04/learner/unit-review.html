@@ -36,9 +36,8 @@ Decision Tree (R155)</a> עבור על עץ ההחלטה בלבד. ב-<a href="h
 <p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
 הקריאה בלבד.</p>
 <h3 id="l01-חלופה-בעברית">חלופה בעברית</h3>
-<p>WCAG 2.2 ברמה AA הוא יעד הפרויקט, לא אישור משפטי או הצהרת התאמה. A,
-AA, AAA הן רמות דרישות מצטברות; רשימת בדיקות קצרה אינה מכסה את התקן
-כולו.</p>
+<p>A, AA, AAA הן רמות דרישות מצטברות; רשימת בדיקות קצרה אינה מכסה את
+התקן כולו.</p>
 <table>
 <colgroup>
 <col style="width: 33%">
@@ -82,6 +81,7 @@ AA, AAA הן רמות דרישות מצטברות; רשימת בדיקות קצ�
 מקבילים, מדיה חלופות לפי סוגה.</p>
 <h3 id="l01-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
 הנתיבים</h3>
+<p>WCAG 2.2 ברמה AA הוא יעד הפרויקט, לא אישור משפטי או הצהרת התאמה.</p>
 <p>בדוק זוג צבעים אחד בעיצוב החדש בעזרת שיטת M02: טקסט רגיל לפחות 4.5:1
 לפי WCAG AA (טקסט גדול 3:1 לפי הגדרת התקן, בכפוף לחריגים). בדוגמה,
 #BFC7D1 על #FFFFFF נותן יחס 1.71:1 ולכן אינו מתאים לטקסט רגיל; #182C40
@@ -114,9 +114,8 @@ after survey</a> אם נפתח; המקור לא נבדק בפועל בעורך �
 <h3 id="l02-חלופה-בעברית">חלופה בעברית</h3>
 <p>Tab ו-Shift+Tab עוברים בין יעדי מיקוד; Enter/Space וחיצים לפי סוג
 הרכיב (למשל בחירות בתוך קבוצת Radio או Tabs). לא כל פריט ב-widget הוא
-תחנת Tab. Focus ניכר ואינו מוסתר כולו על ידי תוכן שנוצר בידי המערכת (AA
-2.4.11). אין מלכודת מקלדת; ב-Modal המיקוד מוגבל זמנית לחלון עם דרך סגירה
-נגישה וחזרה הגיונית. מצביע ומקלדת אינם תחליפים זה לזה.</p>
+תחנת Tab. אין מלכודת מקלדת; ב-Modal המיקוד מוגבל זמנית לחלון עם דרך
+סגירה נגישה וחזרה הגיונית. מצביע ומקלדת אינם תחליפים זה לזה.</p>
 <table>
 <colgroup>
 <col style="width: 50%">
@@ -144,6 +143,10 @@ equivalent, inline, user-agent, essential). אין כלל שכל כפתור הו
 Figma אינו מודד CSS בפועל.</p>
 <h3 id="l02-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
 הנתיבים</h3>
+<p>מיקוד המקלדת חייב להיות נראה (WCAG 2.4.7 AA). בנוסף, הרכיב שמקבל
+מיקוד במקלדת אינו יכול להיות מוסתר כולו על ידי תוכן שיצר מחבר האתר
+(2.4.11 AA); אין זו דרישה לנראות מלאה של הרכיב. אלו שתי בדיקות נפרדות,
+ומצב Focus מצויר אינו הוכחה לעמידה באחת מהן במימוש הסופי.</p>
 <p>Accessible name / Role / State הם מאפייני המימוש: ״קבלת תזכורת״,
 Checkbox, מסומן או לא מסומן; תווית חזותית בלבד אינה הוכחה. עדכוני סטטוס
 דינמיים צריכים להיחשף לפי צורך בלי העברת Focus מיותרת. תרשים הסדר מציע
@@ -178,7 +181,7 @@ Space ב-checkbox ו-Enter בקישור; אל תכניס מידע אמיתי. ש
 דו-כיווני ובדיקות reflow, ולהפריד בין צפוי לנבדק.</p>
 <p><a href="#example-3">התבונן בהמחשה
 המקורית</a>.</p>
-<figure id="example-3"><div class="compare"><div class="sample bad"><h4>לקוי — RTL מהופך</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div class="field">321-AD · 03:51</div><div style="white-space:nowrap;overflow:hidden">פרטים נוספים לצורך התאמת המקום למשתתפים</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — RTL</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div>פעילות <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>פרטים נוספים לצורך התאמת המקום למשתתפים</b><div class="field">—</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — LTR</h4><div class="screen" dir="ltr" lang="en"><h3>Activity booking</h3><div>Activity <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>Additional details to adapt the venue for participants</b><div class="field">—</div><span class="act secondary">← Back</span></div></div></div><figcaption>השוואה באותו רוחב של חלונית בגרסאות ברוחב נתון: התווים בגרסה הלקויה הפוכים בכוונה, ובמתוקנת נשמרים הקוד והשעה. התווית יכולה להישבר לשורות. גרסת LTR שומרת משמעות; החץ משתנה לפי ניווט. דמו זה אינו אישור reflow של מוצר אמיתי.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<figure id="example-3"><p><strong>אותו טופס בכל חלונית — 220 CSS px (כולל שוליים פנימיים ומסגרת).</strong></p><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start"><div class="sample bad" style="flex:0 0 auto;width:250px;max-width:100%;padding:14px"><h4>לקוי — RTL</h4><div class="screen" dir="rtl" lang="he" style="box-sizing:border-box;width:220px;overflow:hidden"><h3>הזמנת פעילות</h3><div>פעילות <bdo dir="rtl">DA-123</bdo> — <bdo dir="rtl">15:30</bdo></div><div><bdi dir="ltr">demo@example.org</bdi></div><b style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">פרטים נוספים לצורך התאמת המקום למשתתפים</b><div class="field">—</div><div class="bar" style="display:flex;flex-wrap:nowrap;overflow:hidden;gap:8px"><span class="act secondary" style="flex:0 0 100%;white-space:nowrap">חזרה →</span><span class="act" style="flex-shrink:0;white-space:nowrap">שמירה</span></div></div><p class="hint">תווית נחתכת וחזרה דוחקת את השמירה מעבר לשטח הגלוי.</p></div><div class="sample good" style="flex:0 0 auto;width:250px;max-width:100%;padding:14px"><h4>מתוקן — RTL</h4><div class="screen" dir="rtl" lang="he" style="box-sizing:border-box;width:220px;overflow:hidden"><h3>הזמנת פעילות</h3><div>פעילות <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b style="display:block;white-space:normal;overflow-wrap:anywhere">פרטים נוספים לצורך התאמת המקום למשתתפים</b><div class="field">—</div><div class="bar" style="display:flex;flex-wrap:wrap;gap:8px"><span class="act secondary" style="white-space:nowrap">חזרה →</span><span class="act" style="flex-shrink:0;white-space:nowrap">שמירה</span></div></div><p class="hint">התווית נעטפת; שתי הפעולות גלויות.</p></div><div class="sample good" style="flex:0 0 auto;width:250px;max-width:100%;padding:14px"><h4>מתוקן — LTR</h4><div class="screen" dir="ltr" lang="en" style="box-sizing:border-box;width:220px;overflow:hidden"><h3>Activity booking</h3><div>Activity <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b style="display:block;white-space:normal;overflow-wrap:anywhere">Additional details to adapt the venue for participants</b><div class="field">—</div><div class="bar" style="display:flex;flex-wrap:wrap;gap:8px"><span class="act secondary" style="white-space:nowrap">← Back</span><span class="act" style="flex-shrink:0;white-space:nowrap">Save</span></div></div><p class="hint">התווית נעטפת; שתי הפעולות גלויות.</p></div></div><figcaption>אותם נתונים, אותה תווית ואותן פעולות בכל חלונית צרה. בגרסה הלקויה כיוון הקוד והשעה נכפה בכוונה, הטקסט נחתך וכפתור השמירה נמצא מחוץ לאזור הגלוי. בגרסאות המתוקנות מבודדים את כיוון הקוד, השעה והכתובת (לא הופכים תווים ידנית), מאפשרים גלישה לשורות ומשאירים שמירה וחזרה נגישות חזותית. זו השוואה מבוקרת להמחשה, לא בדיקת reflow או הצהרת תאימות WCAG של מוצר אמיתי.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
 <p>ב-<a href="https://www.w3.org/International/questions/qa-html-dir">W3C
 Structural markup RTL (R025)</a> קרא Quick answer ופתיחת Setting
 direction at document level / Base direction. ב-<a href="https://www.w3.org/International/articles/inline-bidi-markup/">Inline
@@ -197,10 +200,10 @@ Reflow (R290)</a> קרא SC ו-Intent/exception. עצור לפני קוד מור
 21.01.2027 אינם נהפכים. בדוק גם מקפים, סוגריים ונקודות. במפרט דרוש כיוון
 מוצהר של מסמך ובידוד מקטעים בעלי כיוון עצמאי (למשל bdi במימוש); אל תפתור
 על ידי היפוך ידני של תווים.</p>
-<p>חץ ״חזרה״ עשוי להשתנות לפי כיוון ניווט; סמל מידע, לוגו או ניגון אינם
-בהכרח משוקפים. ההחלטה מבוססת משמעות, לא שיקוף גורף.</p>
 <h3 id="l03-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
 הנתיבים</h3>
+<p>חץ ״חזרה״ עשוי להשתנות לפי כיוון ניווט; סמל מידע, לוגו או ניגון אינם
+בהכרח משוקפים. ההחלטה מבוססת משמעות, לא שיקוף גורף.</p>
 <p>WCAG 2.2 reflow (1.4.10): לתוכן אנכי רוחב שקול 320 CSS px, ולתוכן
 אופקי גובה שקול 256 CSS px, ללא אובדן מידע/תפקוד וללא גלילה בשני ממדים,
 למעט חלקים שמחייבים פריסה דו-ממדית למשמעות או שימוש. לא פטור גורף
