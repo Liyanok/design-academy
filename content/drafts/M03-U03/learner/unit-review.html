@@ -6,9 +6,11 @@
 משוב.</p>
 <h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
 <ol type="1">
-<li><a href="#l01">Tabs, תפריטים וניווט</a> — <a href="#a01">תרגול 1</a></li>
-<li><a href="#l02">Modal/Drawer/Popover ומתי להשתמש</a> — <a href="#a02">תרגול 2</a></li>
-<li><a href="#l03">Loading/Empty/Error/Success</a> — <a href="#a03">תרגול 3</a></li>
+<li><a href="#l01">Tabs, תפריטים וניווט</a> — מיקום והקשר; <a href="#a01">תרגול 1</a></li>
+<li><a href="#l02">Modal/Drawer/Popover ומתי להשתמש</a> —
+הפרעה מול המשך משימה; <a href="#a02">תרגול 2</a></li>
+<li><a href="#l03">Loading/Empty/Error/Success</a> — אירועים,
+מצבים ו-Recovery; <a href="#a03">תרגול 3</a></li>
 </ol>
 <p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
 </section><section id="l01"><h2 id="l01-tabs-תפריטים-וניווט">Tabs, תפריטים וניווט</h2>
@@ -56,7 +58,7 @@ Tabs (G2c)</a> ו-<a href="https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/
 לפי צורך, ולצייר התנהגות פתיחה וסגירה.</p>
 <p><a href="#example-2">התבונן בהמחשה
 המקורית</a>.</p>
-<figure id="example-2"><div class="compare"><div class="sample"><h4>Popover · בירור קצר</h4><div class="screen"><p>צילום <span class="tag">מלא ⓘ</span></p><div class="sample"><b>לא נותרו מקומות</b><p>אפשר להצטרף לרשימת המתנה.</p><span class="act secondary">סגירה</span></div><p>גינון · פנוי</p></div></div><div class="sample"><h4>Drawer · עריכת שעה</h4><div class="screen" style="display:grid;grid-template-columns:1fr 1.4fr;gap:8px"><div class="hint">צילום<br>גינון<br>ציור</div><div class="screen"><b>עריכת שעה ×</b><div class="field">18:00</div><span class="act">שמירה</span></div></div></div><div class="sample"><h4>Modal · החלטה קשה להפיכה</h4><div class="dim"><div class="screen"><b>מחיקת פעילות?</b><p>אי אפשר לשחזר אותה.</p><div class="bar"><span class="act secondary focus">ביטול</span><span class="act danger">מחיקה</span></div></div></div></div><div class="sample"><h4>עמוד מלא · עריכה מורכבת</h4><div class="screen"><p class="hint">‹ רשימת פעילויות</p><h3>עריכת פעילות</h3><div class="field">פרטים כלליים</div><div class="field">מועדים ומיקום</div><span class="act">שמירה</span></div></div></div><figcaption>ארבעה דפוסים מקוריים מאותו שירות. מיקוד מסומן ב-Modal, והוהים הבדלים בהקשר ובחסימה; התנהגות בפועל דורשת מימוש.</figcaption></figure><h3 id="l02-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<figure id="example-2"><div class="compare"><div class="sample"><h4>Popover · בירור קצר</h4><div class="screen"><p>צילום <span class="tag">מלא ⓘ</span></p><div class="sample"><b>לא נותרו מקומות</b><p>אפשר להצטרף לרשימת המתנה.</p><span class="act secondary">סגירה</span></div><p>גינון · פנוי</p></div></div><div class="sample"><h4>Drawer · עריכת שעה</h4><div class="screen" style="display:grid;grid-template-columns:1fr 1.4fr;gap:8px"><div class="hint">צילום<br>גינון<br>ציור</div><div class="screen"><b>עריכת שעה ×</b><div class="field">18:00</div><span class="act">שמירה</span></div></div></div><div class="sample"><h4>Modal · החלטה קשה להפיכה</h4><div class="dim"><div class="screen"><b>מחיקת פעילות?</b><p>אי אפשר לשחזר אותה.</p><div class="bar"><span class="act secondary focus">ביטול</span><span class="act danger">מחיקה</span></div></div></div></div><div class="sample"><h4>עמוד מלא · עריכה מורכבת</h4><div class="screen"><p class="hint">‹ רשימת פעילויות</p><h3>עריכת פעילות</h3><div class="field">פרטים כלליים</div><div class="field">מועדים ומיקום</div><span class="act">שמירה</span></div></div></div><figcaption>ארבעה דפוסים מקוריים מאותו שירות. מיקוד מסומן ב-Modal, וההבדלים הבדלים בהקשר ובחסימה; התנהגות בפועל דורשת מימוש.</figcaption></figure><h3 id="l02-ללמוד-מהמקור">ללמוד מהמקור</h3>
 <p>ב-<a href="https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/">APG Dialog
 (Modal) (R152)</a> קרא About This Pattern ו-Keyboard Interaction, רק
 פתיחה, מיקוד, סגירה וחזרה. ב-<a href="https://ant.design/components/drawer/">Ant Drawer (G3a)</a> ו-<a href="https://ant.design/components/popover/">Ant Popover (G3b)</a> קרא
@@ -230,6 +232,24 @@ Interaction בחר On click / Navigate to ואת היעד; בלי אנימציה
 שכל השלוש מציגות תוכן. העבר מחיקה לפעולת תפריט והגדר תגובה וסיכון. אם
 זמינות וקוראים נדרשים להשוואה, הצג שניהם יחד. בדוק את הכותרת והנתיב
 חזרה. זו בדיקה עצמית, לא מחקר שימושיות.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+קטלוג ספרייה · לפני
+</h4>
+<div class="screen">
+פרטים | קוראים | מחיקה
+</div>
+</div>
+<div class="sample good">
+<h4>
+קטלוג ספרייה · אחרי
+</h4>
+<div class="screen">
+פרטים | קוראים | ⋯ פעולות
+</div>
+</div>
+</div>
 </details>
 <p><a id="a02"></a></p>
 <h3 id="practice-תרגול-2-חלקי">תרגול 2 — חלקי</h3>
@@ -253,6 +273,24 @@ trigger→פתיחה→מיקוד→סגירה→חזרה. ציין האם הר�
 לשורות אחרות. הפוך למידע מעוגן קצר או פנל לא חוסם; בדוק שהטריגר נשאר
 מזוהה, שהמידע נגיש גם בלי hover, ושסגירה מחזירה למקום הגיוני. לחלופין
 פעולה בלתי הפיכה יכולה להצדיק Modal; בדוק מה קורה לרקע וליציאה.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+השאלת ציוד · לפני
+</h4>
+<div class="screen">
+חלון חוסם: זמינות
+</div>
+</div>
+<div class="sample good">
+<h4>
+השאלת ציוד · אחרי
+</h4>
+<div class="screen">
+מידע מעוגן: זמינות · סגירה
+</div>
+</div>
+</div>
 </details>
 <p><a id="a03"></a></p>
 <h3 id="practice-תרגול-3-מודרך">תרגול 3 — מודרך</h3>
@@ -279,6 +317,24 @@ trigger→פתיחה→מיקוד→סגירה→חזרה. ציין האם הר�
 ל״אין תוצאות לחיפוש״ והוסף ניקוי חיפוש. בדוק גם מסלול שבו בקשת השירות
 נכשלת; שם Retry מתאים. הצג הצלחה רק לאחר אירוע דמה מאושר, ואז בדוק את
 החזרה.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+קטלוג ספרים · לפני
+</h4>
+<div class="screen">
+אין ספרים
+</div>
+</div>
+<div class="sample good">
+<h4>
+קטלוג ספרים · אחרי
+</h4>
+<div class="screen">
+אין תוצאות לחיפוש · ניקוי
+</div>
+</div>
+</div>
 </details>
 <p><a id="reflect"></a></p>
 <h3 id="practice-רפלקציה">רפלקציה</h3>

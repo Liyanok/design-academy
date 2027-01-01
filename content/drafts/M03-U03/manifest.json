@@ -3,7 +3,7 @@
   "version": "0.1",
   "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
   "branch": "content/m03-u03",
-  "status": "ready_for_review_pending_author_qa",
+  "status": "ready_for_professional_review_static_scope",
   "lesson_ids": [
     "M03-U03-L01",
     "M03-U03-L02",
@@ -21,21 +21,48 @@
   "generated_projection": "learner/unit-review.html",
   "sha256": {
     "README.md": "a696ec71e78dcde3ef934b7bf0e7eb466810b2bc3bef4f152f2da0b48a71d29a",
-    "build-review.py": "388f9303dae9800b0f4a275570608c72bc78ba5f2f774e3e8b00f5cb064f044a",
-    "illustrations.html": "1022de589cf1ac4974e9ca9b80c7ad837975275a97fb9696953379c7e2068b52",
+    "build-review.py": "5cf02dc09db2f4c549682380a526b71e3468e28027b90f26da10627a90fbf801",
+    "illustrations.html": "d8e6025113fac6c2a1fca129fc9cc4457fa0ae22f6a65ed441b8a12e69c36c7f",
     "learner/M03-U03-L01.md": "7533308cc0a692997cf1fb76b60b0f5ecc2990a2429c1d01fc5a097f1085add7",
     "learner/M03-U03-L02.md": "d1efd39caec2d0fe4a3dc2ec120ff1e07e12c82f01bde6a2d4dc5cc8f9cf6603",
     "learner/M03-U03-L03.md": "007b4080e5ec4f1c5f88434ee9003d2f21d74a034e815cab905343aeb96a0c6a",
-    "learner/README.md": "01c0398f0fea0fb38fa753dae9062e562888c2b14c55b720384a45fd24a7880d",
+    "learner/README.md": "af58f8f5b9e5367b744f4c89337e9c034df8070f6a5d9d8aeefde36a21aaea02",
     "learner/glossary.md": "2c5ce191592dcf79343b000e41536282a64ed2bebf36e32ee223732f12ff2ca5",
-    "learner/practice.md": "ded346940f7726edb6c7b277b7ca3232dc64746211c3d96af4260a3f3784edc6",
-    "learner/unit-review.html": "52d57749f2034452b3b533d7410a80767ac9f8c713bdf687ae161c9a98a764c9",
-    "review.md": "db8b787155a9ccbc49300c439b44404a95fd8a2b7bf7013e6dec3e88cd410678"
+    "learner/practice.md": "b63f66db5cf45a90b2c73bbaa1dfac5207c21bfedfadbfbb3f4c9bf8a1dad498",
+    "learner/unit-review.html": "565885799cebd8e08958a20386d900af2323bbe2dd10a28183b2453660698e96",
+    "review.md": "6124ebe215eb43782566b57ee5741a360d57e2f5a1accee872d19e508b0de805"
   },
   "not_checked": [
     "Figma editor",
     "native AT",
     "target environment",
-    "learner outcomes"
-  ]
+    "learner outcomes",
+    "actual browser rendering/keyboard (executable missing)",
+    "external source availability/replay"
+  ],
+  "sources_by_lesson": {
+    "M03-U03-L01": [
+      "G2a",
+      "G2b",
+      "G2c",
+      "G2d"
+    ],
+    "M03-U03-L02": [
+      "R152",
+      "G3a",
+      "G3b"
+    ],
+    "M03-U03-L03": [
+      "R179",
+      "R177",
+      "R131",
+      "R217"
+    ]
+  },
+  "evidence_by_activity": {
+    "A01": "מיקום, הקשר, תפריט וחזרה",
+    "A02": "שלושה דפוסים ומפרט focus/פתיחה/סגירה",
+    "A03": "מפת מצבים ופרוטוטייפ עריך תקין/כשל/התאוששות"
+  },
+  "author_static_pass": 16
 }

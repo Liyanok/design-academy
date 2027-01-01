@@ -6,8 +6,8 @@
 
 ## מסלול הלמידה
 
-1. [Tabs, תפריטים וניווט](M03-U03-L01.md) — [תרגול 1](practice.md#a01)
-2. [Modal/Drawer/Popover ומתי להשתמש](M03-U03-L02.md) — [תרגול 2](practice.md#a02)
-3. [Loading/Empty/Error/Success](M03-U03-L03.md) — [תרגול 3](practice.md#a03)
+1. [Tabs, תפריטים וניווט](M03-U03-L01.md) — מיקום והקשר; [תרגול 1](practice.md#a01)
+2. [Modal/Drawer/Popover ומתי להשתמש](M03-U03-L02.md) — הפרעה מול המשך משימה; [תרגול 2](practice.md#a02)
+3. [Loading/Empty/Error/Success](M03-U03-L03.md) — אירועים, מצבים ו-Recovery; [תרגול 3](practice.md#a03)
 
 [תרגולים ורפלקציה](practice.md) · [מילון](glossary.md)
