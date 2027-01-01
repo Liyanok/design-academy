@@ -34,3 +34,17 @@
 - match figure text/source IDs
 
 Visual examples reviewed at source level; actual browser geometry/keyboard not_checked: Playwright installed but browser executable missing (Chromium wrapper points to absent binary). Figma editor, native AT, target device and learner outcome not_checked. Local demo has no data transmission. 06/15 independent reviews and 10 actual browser/Figma validation remain.
+
+## 2027-01-01 — QA-R17 targeted pedagogical delta
+
+QA-0048: source/projection only; 7 focused static checks PASS:
+
+- practice source bytes unchanged (06)
+- all unaffected projected sections unchanged
+- unaffected illustration source unchanged
+- changed illustration 3 projection parity
+- separate Empty causes and actions
+- RTL failure retry loading order
+- deterministic projection
+
+Prior evidence retained; no general review/research or repeated prior QA. Practice source and projection unchanged (06 F1/F2 retained). Actual browser layout, keyboard, Figma, AT and learner outcomes not_checked. 15 verifies affected delta only; 10 verifies actual rendering.

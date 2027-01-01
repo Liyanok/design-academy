@@ -22,15 +22,15 @@
   "sha256": {
     "README.md": "a696ec71e78dcde3ef934b7bf0e7eb466810b2bc3bef4f152f2da0b48a71d29a",
     "build-review.py": "5cf02dc09db2f4c549682380a526b71e3468e28027b90f26da10627a90fbf801",
-    "illustrations.html": "d8e6025113fac6c2a1fca129fc9cc4457fa0ae22f6a65ed441b8a12e69c36c7f",
+    "illustrations.html": "fcab607397c29db4c12f3768b29125d3420a446c49f93c93d60f837373172091",
     "learner/M03-U03-L01.md": "7533308cc0a692997cf1fb76b60b0f5ecc2990a2429c1d01fc5a097f1085add7",
     "learner/M03-U03-L02.md": "d1efd39caec2d0fe4a3dc2ec120ff1e07e12c82f01bde6a2d4dc5cc8f9cf6603",
     "learner/M03-U03-L03.md": "007b4080e5ec4f1c5f88434ee9003d2f21d74a034e815cab905343aeb96a0c6a",
     "learner/README.md": "af58f8f5b9e5367b744f4c89337e9c034df8070f6a5d9d8aeefde36a21aaea02",
     "learner/glossary.md": "2c5ce191592dcf79343b000e41536282a64ed2bebf36e32ee223732f12ff2ca5",
     "learner/practice.md": "b63f66db5cf45a90b2c73bbaa1dfac5207c21bfedfadbfbb3f4c9bf8a1dad498",
-    "learner/unit-review.html": "565885799cebd8e08958a20386d900af2323bbe2dd10a28183b2453660698e96",
-    "review.md": "6124ebe215eb43782566b57ee5741a360d57e2f5a1accee872d19e508b0de805"
+    "learner/unit-review.html": "f6a0396dfa7fc5a2e0d3a9b74fd8bba9fd442cb3b803537e011e122a643fd93b",
+    "review.md": "f60bd0fe31a80d53401eabb075655cd8f6b04695502f36d1c333a1256cc3efcf"
   },
   "not_checked": [
     "Figma editor",
@@ -64,5 +64,22 @@
     "A02": "שלושה דפוסים ומפרט focus/פתיחה/סגירה",
     "A03": "מפת מצבים ופרוטוטייפ עריך תקין/כשל/התאוששות"
   },
-  "author_static_pass": 16
+  "author_static_pass": 16,
+  "qa_r17_delta": {
+    "findings": [
+      "QA-0048"
+    ],
+    "author_static_pass": 7,
+    "checks": [
+      "practice source bytes unchanged (06)",
+      "all unaffected projected sections unchanged",
+      "unaffected illustration source unchanged",
+      "changed illustration 3 projection parity",
+      "separate Empty causes and actions",
+      "RTL failure retry loading order",
+      "deterministic projection"
+    ],
+    "status": "author_corrected_pending_15_verification",
+    "runtime": "not_checked"
+  }
 }
