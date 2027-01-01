@@ -3,7 +3,7 @@
   "version": "0.1",
   "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
   "branch": "content/m03-u01",
-  "status": "ready_for_review_pending_author_qa",
+  "status": "ready_for_professional_review_static_scope",
   "lesson_ids": [
     "M03-U01-L01",
     "M03-U01-L02",
@@ -21,21 +21,44 @@
   "generated_projection": "learner/unit-review.html",
   "sha256": {
     "README.md": "3c89195815bf6e7c6cd96c13b057f821b380582c9a7cdce2ccee236a6ad4ab10",
-    "build-review.py": "10b8c1e951161ccb57bb575e454250074bd76036471f4e1af638f82f4d4f9043",
-    "illustrations.html": "6bec330de58e143a8d6c789d84ec33df4dd201a3ee13f17cabb02555554df4b3",
+    "build-review.py": "b4b3f303be42bc437a8e4d2aee6def41d9424be4a771da3eaa48c7125de92cdc",
+    "illustrations.html": "e430c2f27b01b3fec525b792608c4c209e36b4e547256d030be7f145647e4b5f",
     "learner/M03-U01-L01.md": "b26d68f5960bd31cc9b9caa2e616ea9c8eeeda21ff9d1d6d15c27bb52e70cfa1",
     "learner/M03-U01-L02.md": "1cfaa9c898ba14c0c373b269160be70b8ec537f7088c5e52c026faa52e481fdb",
-    "learner/M03-U01-L03.md": "4f659b44d06ba1b2729d3789e95cc9f68ee0053d59acf5925fe1b799c42a133d",
-    "learner/README.md": "6f28dae1c35a5540de65d9056dfd0c9385f8dea90e1b4371df279b6e6956771d",
+    "learner/M03-U01-L03.md": "146cde9274903945ffa8e82b76fd773444cf49f5e2b2535344d24753eecb91d2",
+    "learner/README.md": "8505a61305bd6534a9cbcfcae39d41147ca076088f65d8ca57f4313d4fcb06cb",
     "learner/glossary.md": "10ae8690b2ae94121c8518092885c3aa1971cf9a3d7f12469b8c85021db073a2",
-    "learner/practice.md": "a2dc7e3c88dcc77eb350f2dd6953992d789bcc3cf0553463e6da641d34830ddb",
-    "learner/unit-review.html": "2a430e24ebf1a086e253dbdda5d5bd0e878f1da5e49c8dc72f34b80f9439a761",
-    "review.md": "4fc3376c115da2b1bf1f5c7ddc21df7f66cb795f3cab08f1b15d6a89e670c62c"
+    "learner/practice.md": "3a999b8b7c88724a0f1fdb3c1259a4244b0cabb0dca96e323c3a3d5f1a2e420c",
+    "learner/unit-review.html": "a2bf94985a063561e63daae42d799652c637a54671839547429eef3ec87794aa",
+    "review.md": "61d0474344348c0ffc9efa3d932e22644eb79dbf39d13de269a9c31daf258aff"
   },
   "not_checked": [
     "Figma editor",
     "native AT",
     "target environment",
-    "learner outcomes"
-  ]
+    "learner outcomes",
+    "actual browser rendering/keyboard (executable missing)",
+    "external source availability/replay"
+  ],
+  "sources_by_lesson": {
+    "M03-U01-L01": [
+      "R180"
+    ],
+    "M03-U01-L02": [
+      "G1a",
+      "G1b",
+      "G1c",
+      "R181"
+    ],
+    "M03-U01-L03": [
+      "R211",
+      "R213"
+    ]
+  },
+  "evidence_by_activity": {
+    "A01": "מסך פעולות + נימוק button/link ועדיפות",
+    "A02": "ארבעה סוגי קלט + מצב בחירה",
+    "A03": "רכיב עריך, שני מופעים, שינוי מקור, override ומצבים"
+  },
+  "author_static_pass": 16
 }

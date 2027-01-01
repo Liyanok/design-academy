@@ -22,8 +22,14 @@ seen=set()
 for fn,sid in sections.items():
  part=subprocess.check_output(['pandoc','--from=markdown+raw_html','--to=html5','--shift-heading-level-by=1',str(learner/fn)],text=True)
  sec=html.fragment_fromstring(part,create_parent='section');sec.set('id',sid)
+ idmap={}
  for el in sec.xpath('.//*[@id]'):
-  if el.get('id') not in {'a01','a02','a03','reflect'}:el.set('id',sid+'-'+el.get('id'))
+  old=el.get('id')
+  if old not in {'a01','a02','a03','reflect'}:
+   idmap[old]=sid+'-'+old;el.set('id',idmap[old])
+ for el in sec.xpath('.//*[@for or @aria-labelledby or @aria-describedby]'):
+  for attr in ('for','aria-labelledby','aria-describedby'):
+   if el.get(attr):el.set(attr,' '.join(idmap.get(x,x) for x in el.get(attr).split()))
  for a in sec.xpath('.//a[@href]'):
   href=a.get('href')
   if href.startswith('../illustrations.html#'):

@@ -7,9 +7,11 @@
 משוב.</p>
 <h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
 <ol type="1">
-<li><a href="#l01">כפתורים והיררכיית פעולות</a> — <a href="#a01">תרגול 1</a></li>
-<li><a href="#l02">בחירה וקלט</a> — <a href="#a02">תרגול 2</a></li>
-<li><a href="#l03">Components/Instances ומצבי רכיב</a> — <a href="#a03">תרגול 3</a></li>
+<li><a href="#l01">כפתורים והיררכיית פעולות</a> — הבחנה בין
+יעד לפעולה; <a href="#a01">תרגול 1</a></li>
+<li><a href="#l02">בחירה וקלט</a> — בחירה לפי סוג הנתון; <a href="#a02">תרגול 2</a></li>
+<li><a href="#l03">Components/Instances ומצבי רכיב</a> — שינוי
+מקור וניסוי במופעים; <a href="#a03">תרגול 3</a></li>
 </ol>
 <p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
 </section><section id="l01"><h2 id="l01-כפתורים-והיררכיית-פעולות">כפתורים והיררכיית פעולות</h2>
@@ -20,7 +22,7 @@
 סדר פעולות ולנסח תווית שמסבירה אותה.</p>
 <p><a href="#example-1">התבונן בהמחשה
 המקורית</a>.</p>
-<figure id="example-1"><div class="compare"><div class="sample bad"><h4>לקוי — שלושה מוקדים</h4><div class="screen"><h3>סדנת צילום</h3><p>יום ג׳ · 18:00 · 3 מקומות</p><div class="bar"><span class="act">חזרה</span><span class="act">אישור</span><span class="act">מועד</span></div></div></div><div class="sample good"><h4>מוצלח — פעולה ויעדים מובחנים</h4><div class="screen"><h3>סדנת צילום</h3><p>יום ג׳ · 18:00 · 3 מקומות</p><div class="bar"><span class="act">הרשמה לסדנה</span><span style="text-decoration:underline;color:#174d8b">כל הפעילויות</span><span style="text-decoration:underline;color:#174d8b">פרטי המועד</span></div></div></div></div><figcaption>אותה משימה ואותם פרטי פעילות. בימין המוצלח תווית הפעולה מגדירה תוצאה, והקישורים נבדלים. המחשה חזותית בלבד, לא רכיבים פעילים.</figcaption></figure><h3 id="l01-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<figure id="example-1"><div class="compare"><div class="sample bad"><h4>לקוי — שלושה מוקדים</h4><div class="screen"><h3>סדנת צילום</h3><p>יום ג׳ · 18:00 · 3 מקומות</p><div class="bar"><span class="act">חזרה</span><span class="act">אישור</span><span class="act">מועד</span></div></div></div><div class="sample good"><h4>מוצלח — פעולה ויעדים מובחנים</h4><div class="screen"><h3>סדנת צילום</h3><p>יום ג׳ · 18:00 · 3 מקומות</p><div class="bar"><span class="act">הרשמה לסדנה</span><span style="text-decoration:underline;color:#174d8b">כל הפעילויות</span><span style="text-decoration:underline;color:#174d8b">פרטי המועד</span></div></div></div></div><figcaption>אותה משימה ואותם פרטי פעילות. בגרסה המוצלחת תווית הפעולה מגדירה תוצאה, והקישורים נבדלים. המחשה חזותית בלבד, לא רכיבים פעילים.</figcaption></figure><h3 id="l01-ללמוד-מהמקור">ללמוד מהמקור</h3>
 <p>פתח את <a href="https://design-system.service.gov.uk/components/button/">GOV.UK
 Button (R180)</a>. קרא Button text, דוגמה ראשונה לכפתור ראשי/משני ואת
 Warning buttons; עצור לפני הקוד. שאל: מה המשתמש מצפה שיקרה אחרי לחיצה,
@@ -172,7 +174,9 @@ and use variants (R213)</a>, Create new variants ו-Use variants בלבד.
 <p>Variant הוא גרסה בתוך Component set. לדוגמה State=Default, Focus,
 Disabled. בחירת מצב ב-Figma אינה מפעילה מעצמה לוגיקה, מקלדת או תנאי
 עסקי.</p>
-<h3 id="l03-הכנה-מעשית-ב-figma">הכנה מעשית ב-Figma</h3>
+<h3 id="l03-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<h4 id="l03-הכנה-מעשית-ב-figma">הכנה מעשית ב-Figma</h4>
 <p>נדרש קובץ Design עם הרשאת עריכה במושב הקיים. אם אין גישה, צייר על
 נייר את המקור, שני מופעים ושלושת המצבים; חזור לביצוע העריך כשמתאפשר.
 הוראות מבוססות המקטעים שנבחרו; לא נבדקו בעורך בפועל.</p>
@@ -195,8 +199,7 @@ Focus נראית סביב הכפתור, ו-Disabled מובחן.</li>
 מופיעה, בדוק הרשאה וסוג שכבה; היעזר במקטע הרשמי, לא ב-Detach
 כפתרון.</li>
 </ol>
-<h3 id="l03-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
-הנתיבים</h3>
+<h4 id="l03-גבולות-הראיה">גבולות הראיה</h4>
 <p>Focus חזותי לא מוכיח ניווט במקלדת, Disabled חזותי לא מוכיח חסימה.
 תכנן אותם לפי התנהגות נדרשת. אין צורך בפרסום Library, ב-Variables או
 ב-Component properties מתקדמים. הניסוי הקטן מראה קשר עיצובי, לא יישום
@@ -233,6 +236,24 @@ Focus נראית סביב הכפתור, ו-Disabled מובחן.</li>
 נותן תוצאה צפויה, ו״חזרה לקטלוג״ הוא קישור. אם שני הפריטים נראים ראשיים,
 החלף את סגנון החזרה לסגנון משני. בדוק מחדש אם ניתן לזהות מיד מה יקרה בכל
 לחיצה. אם התוויות כבר ברורות, השווה חלופה במקום להמציא פגם.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+השאלת ספר · לפני
+</h4>
+<div class="screen">
+המשך · הבא
+</div>
+</div>
+<div class="sample good">
+<h4>
+השאלת ספר · אחרי
+</h4>
+<div class="screen">
+הזמנת הספר / חזרה לקטלוג
+</div>
+</div>
+</div>
 </details>
 <p><a id="a02"></a></p>
 <h3 id="practice-תרגול-2-חלקי">תרגול 2 — חלקי</h3>
@@ -258,6 +279,24 @@ Focus נראית סביב הכפתור, ו-Disabled מובחן.</li>
 אפשרות אחת מסומנת; אם המשתמש יכול לבחור כמה ספרים, השאר Checkbox ליד כל
 ספר. בחן גם מצב שלא נבחר דבר ומצב Focus נפרד. השווה שוב את התוצאה
 למגבלה, לא לסגנון האייקון.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+איסוף ספר · לפני
+</h4>
+<div class="screen">
+☑ א׳ ☑ ב׳ (מועד אחד)
+</div>
+</div>
+<div class="sample good">
+<h4>
+איסוף ספר · אחרי
+</h4>
+<div class="screen">
+◉ א׳ ○ ב׳ (מועד אחד)
+</div>
+</div>
+</div>
 </details>
 <p><a id="a03"></a></p>
 <h3 id="practice-תרגול-3-עצמאי">תרגול 3 — עצמאי</h3>
@@ -286,6 +325,24 @@ Focus נראית סביב הכפתור, ו-Disabled מובחן.</li>
 תוויתו ושנה מאפיין שלא הוחלף. בדוק שינוי בשניהם ושימור טקסט. אם Focus לא
 ניכר על הרקע, שפר את הטבעת ובדוק בנפרד מול צבעי הרקע. אין בכך הוכחה
 למקלדת אמיתית.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+חדר לימוד · לפני
+</h4>
+<div class="screen">
+▢ העתק עצמאי → ללא עדכון
+</div>
+</div>
+<div class="sample good">
+<h4>
+חדר לימוד · אחרי
+</h4>
+<div class="screen">
+◆ מקור → ◇ מופע, ◇ מופע
+</div>
+</div>
+</div>
 </details>
 <p><a id="reflect"></a></p>
 <h3 id="practice-רפלקציה">רפלקציה</h3>
