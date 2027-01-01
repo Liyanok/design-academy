@@ -7,5 +7,6 @@
 ## מסלול הלמידה
 
 1. [Labels, helper text, פורמטים ושפה עקבית לפי הקשר](M03-U02-L01.md) — [תרגול 1](practice.md#a01)
+2. [Validation ותלות בשדות](M03-U02-L02.md) — [תרגול 2](practice.md#a02)
 
 [תרגולים ורפלקציה](practice.md) · [מילון](glossary.md)
