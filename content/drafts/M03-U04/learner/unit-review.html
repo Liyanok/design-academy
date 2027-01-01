@@ -1,4 +1,4 @@
-<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M03-U04 — סקירה</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182c40;font:17px/1.7 Arial,sans-serif}main{max-width:1050px;margin:auto;padding:28px 20px}section{margin:32px 0}h1,h2,h3{line-height:1.35}a{color:#174d8b;overflow-wrap:anywhere}nav ul{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}nav a{background:#fff;padding:6px 12px;border-radius:8px}figure{margin:20px 0;padding:18px;background:white;border:1px solid #d9e2ec;border-radius:14px}figcaption{font-size:15px;color:#34475b;margin-top:10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sample{border:1px solid #b8c8da;border-radius:12px;padding:14px;background:#f7f9fc;min-width:0;overflow-wrap:anywhere}.sample h4{margin:0 0 8px;font-size:15px}.bad{border-top:4px solid #a33336}.good{border-top:4px solid #237454}.screen{background:#fff;border:1px solid #d2dce7;border-radius:9px;padding:12px;min-width:0}.screen h3{font-size:18px;margin:0 0 10px}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.act{display:inline-block;padding:8px 12px;background:#174d8b;color:white;border-radius:6px;font-weight:bold}.secondary{background:#eef2f7;color:#26445d;border:1px solid #bccad7}.danger{background:#99343a}.field{display:block;background:#fff;border:1px solid #9aaec2;border-radius:6px;padding:6px 9px;margin:4px 0 10px;min-height:36px}.hint{font-size:14px;color:#456078}.err{color:#943239;font-size:14px}.tag{display:inline-block;background:#e7eef7;padding:2px 8px;border-radius:6px}.focus{outline:3px solid #145dc4;outline-offset:2px}.disabled{background:#e0e5eb;color:#45576a}.divider{border-top:1px solid #ccd7e4;margin:12px 0}.dim{background:#d8e1ec;padding:12px;border-radius:8px}.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.steps span{padding:8px;border:1px solid #a5b9ce;border-radius:8px;background:#fff}details{background:#eef3f8;border:1px solid #b9ccdf;padding:12px;border-radius:9px;margin:12px 0}summary{cursor:pointer;font-weight:bold}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #165bb4;outline-offset:3px}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere}th,td{border:1px solid #cdd8e2;padding:8px;text-align:start}code{overflow-wrap:anywhere} @media(max-width:650px){main{padding:14px}figure{padding:10px}.compare{grid-template-columns:1fr}}</style></head><body><main><h1>M03-U04 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות טקסט וגבולות בדיקה</a></li><li><a href="#l02">מקלדת, focus, מטרות לחיצה וסמנטיקה</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-נגישות-וrtl-בפועל">נגישות ו־RTL בפועל</h2>
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M03-U04 — סקירה</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182c40;font:17px/1.7 Arial,sans-serif}main{max-width:1050px;margin:auto;padding:28px 20px}section{margin:32px 0}h1,h2,h3{line-height:1.35}a{color:#174d8b;overflow-wrap:anywhere}nav ul{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}nav a{background:#fff;padding:6px 12px;border-radius:8px}figure{margin:20px 0;padding:18px;background:white;border:1px solid #d9e2ec;border-radius:14px}figcaption{font-size:15px;color:#34475b;margin-top:10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sample{border:1px solid #b8c8da;border-radius:12px;padding:14px;background:#f7f9fc;min-width:0;overflow-wrap:anywhere}.sample h4{margin:0 0 8px;font-size:15px}.bad{border-top:4px solid #a33336}.good{border-top:4px solid #237454}.screen{background:#fff;border:1px solid #d2dce7;border-radius:9px;padding:12px;min-width:0}.screen h3{font-size:18px;margin:0 0 10px}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.act{display:inline-block;padding:8px 12px;background:#174d8b;color:white;border-radius:6px;font-weight:bold}.secondary{background:#eef2f7;color:#26445d;border:1px solid #bccad7}.danger{background:#99343a}.field{display:block;background:#fff;border:1px solid #9aaec2;border-radius:6px;padding:6px 9px;margin:4px 0 10px;min-height:36px}.hint{font-size:14px;color:#456078}.err{color:#943239;font-size:14px}.tag{display:inline-block;background:#e7eef7;padding:2px 8px;border-radius:6px}.focus{outline:3px solid #145dc4;outline-offset:2px}.disabled{background:#e0e5eb;color:#45576a}.divider{border-top:1px solid #ccd7e4;margin:12px 0}.dim{background:#d8e1ec;padding:12px;border-radius:8px}.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.steps span{padding:8px;border:1px solid #a5b9ce;border-radius:8px;background:#fff}details{background:#eef3f8;border:1px solid #b9ccdf;padding:12px;border-radius:9px;margin:12px 0}summary{cursor:pointer;font-weight:bold}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #165bb4;outline-offset:3px}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere}th,td{border:1px solid #cdd8e2;padding:8px;text-align:start}code{overflow-wrap:anywhere} @media(max-width:650px){main{padding:14px}figure{padding:10px}.compare{grid-template-columns:1fr}}</style></head><body><main><h1>M03-U04 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות טקסט וגבולות בדיקה</a></li><li><a href="#l02">מקלדת, focus, מטרות לחיצה וסמנטיקה</a></li><li><a href="#l03">RTL/LTR, טקסט מעורב ו-reflow</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-נגישות-וrtl-בפועל">נגישות ו־RTL בפועל</h2>
 <p>בסיום היחידה: מתקן טופס בשני כיוונים ומפריד ראיה חזותית ממפרט ובדיקת
 מימוש.</p>
 <p>קדם מומלץ: M03-U02/U03; אין נעילת ניווט. נשתמש בשירות פעילויות קהילתי
@@ -10,6 +10,7 @@
 <li><a href="#l01">WCAG ו-POUR ברמת מעצב, כולל כותרות, חלופות
 טקסט וגבולות בדיקה</a> — <a href="#a01">תרגול 1</a></li>
 <li><a href="#l02">מקלדת, focus, מטרות לחיצה וסמנטיקה</a> — <a href="#a02">תרגול 2</a></li>
+<li><a href="#l03">RTL/LTR, טקסט מעורב ו-reflow</a> — <a href="#a03">תרגול 3</a></li>
 </ol>
 <p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
 </section><section id="l01"><h2 id="l01-wcag-ו-pour-ברמת-מעצב-כולל-כותרות-חלופות-טקסט-וגבולות-בדיקה">WCAG
@@ -166,6 +167,69 @@ Space ב-checkbox ו-Enter בקישור; אל תכניס מידע אמיתי. ש
 ומצב דינמי עדיין דורשים בדיקה.</p>
 <p>עבור ל<a href="#a02">תרגול 2</a> לפני ההמשך.</p>
 <p>בשיעור הבא: RTL/LTR, טקסט מעורב ו-reflow.</p>
+</section><section id="l03"><h2 id="l03-rtlltr-טקסט-מעורב-ו-reflow">RTL/LTR, טקסט מעורב ו-reflow</h2>
+<p>טופס עברי מוצג מימין לשמאל, אך קוד הפעילות DA-123 והשעה 15:30 התהפכו.
+במסך צר נעלם כפתור שמירה. התאמה לשפה אינה רק שיקוף.</p>
+<p><strong>בסיום:</strong> תוכל לתקן שתי גרסאות RTL/LTR, להגדיר טקסט
+דו-כיווני ובדיקות reflow, ולהפריד בין צפוי לנבדק.</p>
+<p><a href="#example-3">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-3"><div class="compare"><div class="sample bad"><h4>לקוי — RTL מהופך</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div class="field">321-AD · 03:51</div><div style="white-space:nowrap;overflow:hidden">פרטים נוספים לצורך התאמת המקום למשתתפים</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — RTL</h4><div class="screen" dir="rtl"><h3>הזמנת פעילות</h3><div>פעילות <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>פרטים נוספים לצורך התאמת המקום למשתתפים</b><div class="field">—</div><span class="act secondary">חזרה →</span></div></div><div class="sample good"><h4>מתוקן — LTR</h4><div class="screen" dir="ltr" lang="en"><h3>Activity booking</h3><div>Activity <bdi dir="ltr">DA-123</bdi> — <bdi dir="ltr">15:30</bdi></div><div><bdi dir="ltr">demo@example.org</bdi></div><b>Additional details to adapt the venue for participants</b><div class="field">—</div><span class="act secondary">← Back</span></div></div></div><figcaption>השוואה באותה מסגרת פריסה: התווים בגרסה הלקויה הפוכים בכוונה, ובמתוקנת נשמרים הקוד והשעה. התווית יכולה להישבר לשורות. גרסת LTR שומרת משמעות; החץ משתנה לפי ניווט. דמו זה אינו אישור reflow של מוצר אמיתי.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>ב-<a href="https://www.w3.org/International/questions/qa-html-dir">W3C
+Structural markup RTL (R025)</a> קרא Quick answer ופתיחת Setting
+direction at document level / Base direction. ב-<a href="https://www.w3.org/International/articles/inline-bidi-markup/">Inline
+bidi markup (R026)</a> קרא Quick answer עד דוגמת תוכן בכיוון לא ידוע.
+ב-<a href="https://www.w3.org/WAI/WCAG22/Understanding/reflow.html">Understanding
+Reflow (R290)</a> קרא SC ו-Intent/exception. עצור לפני קוד מורכב; תפקידך
+להגדיר דרישות כיווניות והסתגלות, לא לפתח HTML. שאל: מה נשאר באותו סדר גם
+כשכיוון הממשק משתנה?</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l03-חלופה-בעברית">חלופה בעברית</h3>
+<p>RTL/LTR הם כיוון בסיס של מסמך ומבנה. Start ו-End הם התחלה וסוף
+לוגיים; בעברית Start לרוב מימין ובאנגלית משמאל. טקסט דו-כיווני (Bidi)
+מכיל חלקים בכיוונים שונים. ״פעילות DA-123 — 15:30״ צריך להציג את הקוד
+והשעה ברצף המקורי. כתובת דמה demo@example.org, מספר 052-0000000 ותאריך
+21.01.2027 אינם נהפכים. בדוק גם מקפים, סוגריים ונקודות. במפרט דרוש כיוון
+מוצהר של מסמך ובידוד מקטעים בעלי כיוון עצמאי (למשל bdi במימוש); אל תפתור
+על ידי היפוך ידני של תווים.</p>
+<p>חץ ״חזרה״ עשוי להשתנות לפי כיוון ניווט; סמל מידע, לוגו או ניגון אינם
+בהכרח משוקפים. ההחלטה מבוססת משמעות, לא שיקוף גורף.</p>
+<h3 id="l03-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>WCAG 2.2 reflow (1.4.10): לתוכן אנכי רוחב שקול 320 CSS px, ולתוכן
+אופקי גובה שקול 256 CSS px, ללא אובדן מידע/תפקוד וללא גלילה בשני ממדים,
+למעט חלקים שמחייבים פריסה דו-ממדית למשמעות או שימוש. לא פטור גורף
+לטפסים. Figma ב-320 יחידות הוא ניסוי פריסה, לא הוכחה ל-CSS או Zoom.
+היזכר ב-resize מ-M02; אין צורך ללמוד Auto Layout מחדש. בדוק מחרוזת
+ארוכה, ערך מעורב, שדה שגיאה, מיקוד וניגודיות.</p>
+<table>
+<thead>
+<tr class="header">
+<th>ראיה</th>
+<th>דוגמה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Actual</td>
+<td>מדדתי פריים 320; התווית הארוכה לא נחתכה</td>
+</tr>
+<tr class="even">
+<td>Expected</td>
+<td>סדר הקריאה והמיקוד נשמר, מקטע קוד מבודד</td>
+</tr>
+<tr class="odd">
+<td>Not checked</td>
+<td>קורא מסך, zoom, keyboard במימוש אם לא בוצעו</td>
+</tr>
+</tbody>
+</table>
+<p>זכור: אותה משמעות בשני הכיוונים, בלי להפוך נתונים ובלי להסתיר
+פעולות.</p>
+<p>עבור ל<a href="#a03">תרגול 3</a> לפני ההמשך.</p>
+<p>בהמשך המסלול נשתמש בראיות העיצוב ובשאלות הפתוחות במחקר ובהגדרת
+בעיות.</p>
 </section><section id="practice"><h2 id="practice-תרגול-ומשוב-עצמי">תרגול ומשוב עצמי</h2>
 <p>בצע תרגולים בקובץ דמה אישי, ללא הגשה או ציון. השתמש בנתוני הדמה
 בלבד.</p>
@@ -219,6 +283,40 @@ name/role/state לכל יעד, והצע אזור מטרה 32×32 לאייקון 
 היא ש-Tab הבא מתחיל בראש ולא ליד הכפתור שהפעיל אותו. במפרט הגדר חזרה
 לטריגר או יעד הגיוני אם נמחק. נסה מחדש עם Tab ו-Shift+Tab במימוש. אם יש
 רק Figma, סמן זאת כ-expected וציין מה עוד לא נבדק.</p>
+</details>
+<p><a id="a03"></a></p>
+<h3 id="practice-תרגול-3-עצמאי">תרגול 3 — עצמאי</h3>
+<p>אפשר להיעזר בחומר, בתיעוד כלי ובסיוע טכני או נגישות שאינם פותרים את
+המשימה. לפני משוב מותאם או פתרון מ-AI/חונכת, שמור גרסה ראשונה עצמאית. אם
+נתקעת שמור מה הצלחת ומה חסר; לאחר מכן בקש עזרה, וסמן בנפרד גרסה שנעשתה
+בסיוע. אין צורך להמציא פגם אם לא מצאת; בדוק חלופה ונמק.</p>
+<p>תרחיש עצמאי: טופס הזמנת סדנה בספרייה. Fixture לקוי: כותרת ללא דרגה,
+שדה ״כאן״, טקסט #BFC7D1 על לבן, כפתור Focus לא ניכר, סמל חזרה זהה בשני
+כיוונים, שדה קוד ״321-AD״ במקום DA-123, הערה ״מועד מפגש 15:30 (אולם 2)״,
+תאריך 21.01.2027, כתובת demo@example.org, תווית ארוכה ״פרטים נוספים
+לצורך התאמת המקום למשתתפים״ שנחתכת ברוחב 320. בנה מקור וגרסאות מתוקנות
+RTL/LTR (מקבילה באנגלית, אותם פרטים ומשמעות). הצג שגיאת שעה עם תיקון
+והמשך אפשרי; השתמש בסימון מיקוד ובזוג צבעים מדוד. נסה רוחב רחב ו-320
+בפריים. כתוב מפרט: dir ובידוד, name/role/state, קריאה/Focus, מיקוד נראה
+ולא מוסתר, target size, מקלדת Modal, קורא מסך/סטטוס, reflow/zoom, דפדפן
+ומכשיר אמיתי. עבור כל בדיקה רשום actual/expected/not_checked. בצע
+תיקונים מוגדרים ללא רמז מותאם לפני ניסיון; ניתן להיעזר בהסבר הכללי.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>שתי גרסאות, אותה משמעות, מספרים/קוד/שעה לא הפוכים.</li>
+<li>תווית, שגיאה, Focus וניגודיות בבדיקה חזותית.</li>
+<li>רוחב צר עם טקסט ארוך ופעולה גלויה; אין שיקוף גורף.</li>
+<li>מפרט נפרד ומצב אימות אמיתי, ללא טענת תאימות.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>במסך השאלת כלי עבודה, השדה ״מספר הזמנה (AB-420)״ נראה LTR ו-RTL אבל
+המקף זז לצד הלא נכון ברצף. השאר את AB-420 כמקטע LTR מבודד בתוך הכיוון
+המתאים. בדוק גם שעה, תאריך וכתובת דמה עם סוגריים. אם תווית ארוכה נחתכת
+ברוחב צר, אפשר לה לארוז לשורה נוספת בלי להסתיר את הפעולה. מדוד שוב באותו
+רוחב. קורא מסך, Zoom ומקלדת במימוש נותרים not_checked עד בדיקה.</p>
 </details>
 <p><a id="reflect"></a></p>
 <h3 id="practice-רפלקציה">רפלקציה</h3>

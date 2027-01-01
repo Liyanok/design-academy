@@ -3,10 +3,11 @@
   "version": "0.1",
   "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
   "branch": "content/m03-u04",
-  "status": "in_progress",
+  "status": "ready_for_review_pending_author_qa",
   "lesson_ids": [
     "M03-U04-L01",
-    "M03-U04-L02"
+    "M03-U04-L02",
+    "M03-U04-L03"
   ],
   "hours_internal": {
     "learn": 2,
@@ -19,19 +20,16 @@
   "visual_source": "illustrations.html",
   "generated_projection": "learner/unit-review.html",
   "sha256": {
-    "README.md": "c08f278a6bf001211f5e31a9aa7c8e2cfb4ecce227d133db9d91dc858a8c7e32",
-    "build-review.py": "8d492e25e47f1ca8f0f61f1a91aef77d860121f2e1220321bdeb684c16af5cf8",
-    "illustrations.html": "f3ddd1884cf3ac37668872c97dbeec3fd89f4878170cefc1d46e5a73861d084d",
+    "README.md": "0cebf913d47222e050107cd062c860282d6a5660dc5b1694905206a680d503cd",
+    "build-review.py": "51566caf19c23ead2194bfb5a31e7de9bb51ae42a17a594a217c466502d2b8e6",
+    "illustrations.html": "351d235b5192c58b7890ff5bac889f12e700cd97451ca65ecbf7f9736abc8e35",
     "learner/M03-U04-L01.md": "0b843dd2ebebb954ec73a1b85827f84b5103a57ea6d839c2f19102559007063a",
     "learner/M03-U04-L02.md": "dcc4c138a6c56bdaebe0865782e9c5923ceb9da8afb0c8a17081ed73d29507ff",
-    "learner/README.md": "e826a5f8bd3a4f16df9599629104605c799e764e58827f1d1e0d991156be42da",
+    "learner/M03-U04-L03.md": "3a6ac4a21f44e414284addd6a063873b63e8f8c149eb3b1b9b7e48cd17427a42",
+    "learner/README.md": "4e357178160b4a26e5aa82f40f08fbbdfc66715a87a6f431954f893f61b82c98",
     "learner/glossary.md": "a1d3d8ab3291fbf1a12a18ad6d82c23aeba3048a5999a936dbe95b8234b953b3",
-    "learner/practice.md": "552609798db9f26293a782ccda296e566744082ef242a10b30a689d0eab9968b",
-    "learner/unit-review.html": "dcb98f5cd3f1dcc5be5134ceef0ee9effbf183af18403f2436c9440d51d131e8",
-    "practice-parts/a01.md": "718be7df1d0b62f5b88e020cbc896ea34dbf07641752c3a64c174b69ffb8d5e7",
-    "practice-parts/a02.md": "a1ce6c1488c15e8fa0fe11d9e0ef18ded77ca3033a7b3126461535029287b94d",
-    "practice-parts/f01.html": "d513133b8e861bb07385a467f088aa84d808fd7171579f01b5e065f4c7fc45b4",
-    "practice-parts/f02.html": "225ac31f0f942cdbdb3bcb309004130b97d7be77eff9abd5fc11d81f54faa208",
+    "learner/practice.md": "ac04c6961011287fe40cc4fad90124aadd5050d1cc5ea4e491a7f239233fa3d8",
+    "learner/unit-review.html": "d87140abd54085653021d5420e354d84eed6ca1d81a61d8f62ede227f26bf8c5",
     "review.md": "72e4dfe9aefb13a8533abd7f36a3aac6980d020ccace52030b4ccb867192830f"
   },
   "not_checked": [
