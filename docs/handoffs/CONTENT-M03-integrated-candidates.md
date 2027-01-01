@@ -54,3 +54,18 @@ Not_checked: דפדפן אמיתי (Playwright קיים, Chromium executable ח�
 ראיות: ב-[U01 review](https://github.com/Liyanok/design-academy/blob/be6b237f86be0f09e185443fc4e9cb2bf32393fb/content/drafts/M03-U01/review.md) וב-[U04 review](https://github.com/Liyanok/design-academy/blob/e562c81838565e7a1210a935009bde8976172d6b/content/drafts/M03-U04/review.md), צ'קליסט ומפרט ב-practice.md וב-unit-review.html, manifest SHA-256 עדכני. בדיקות דלתא עברו ב-2/2: נוכחות ההנחיות והקריטריונים ב-HTML; השוואה מדויקת של A01/A02, רפלקציה ושאר sections מול הגרסה הקודמת; 3 details סגורים בכל יחידה; rebuild דטרמיניסטי; hashes ו-diff --check. רק ארבעה קבצים בכל יחידה השתנו (practice, projection, review, manifest). עדכון ref עם lease, tree זהה למקומי ו-PR metadata מאומתים. 66 בדיקות קודמות תקפות בהיקף שלא שונה ולא הורצו שוב. Figma, runtime/AT, יעד ולומד not_checked. שני ה-PRs נשארו draft. אין שינוי אתר, מיזוג או פרסום.
 
 הבא: 06 מאמת רק F1/F2 ב-heads החדשים; 15 ביקורת בהירות נפרדת, 10 אימות טכני לפי הראיות, 00/09 בהתאם לאישור. אין לפתוח מחקר או כיול מחדש.
+
+## 2027-01-01 — QA-R17 תיקוני בהירות והמחשות (05)
+
+[QA-R17](../qa/review-reports/QA-R17-M03-pedagogical.md) · חמשת הממצאים QA-0046–0050 תוקנו בלבד. גרסאות עדכניות מדויקות לשילוב מבודד לאחר אימות דלתא 15:
+
+| יחידה | PR | HEAD | QA דלתא סטטי | שינוי |
+|---|---|---|---|---|
+| U01 | [#17](https://github.com/Liyanok/design-academy/pull/17) | [115516a4](https://github.com/Liyanok/design-academy/commit/115516a485ea6e76d89cdd07848d12078942fe3a) | 7 PASS | QA-0046: הבחנת Button/Link ו-Switch/Checkbox בגשר משותף |
+| U02 | [#15](https://github.com/Liyanok/design-academy/pull/15) | [1b108c97](https://github.com/Liyanok/design-academy/commit/1b108c97f53da295ec0f8fab0c4f60dafb60e4e6) | 9 PASS | QA-0046/0047: כלל שימור/שליחת ערך מוסתר משותף; תאריך זהה להנחיה בשתי ההמחשות; בדיקת זמינות לפני הצלחה |
+| U03 | [#16](https://github.com/Liyanok/design-academy/pull/16) | [8f3b996c](https://github.com/Liyanok/design-academy/commit/8f3b996cd920b1fc2de83efa771e28e6dad8e9cb) | 7 PASS | QA-0048: הפרדת Empty אמיתי וריק מסונן, פעולה לכל מצב, כשל ← Retry ← טעינה בסדר RTL |
+| U04 | [#14](https://github.com/Liyanok/design-academy/pull/14) | [278ce7b6](https://github.com/Liyanok/design-academy/commit/278ce7b69d81236cd9b9a80944f4d47df9be76ee) | 14 PASS | QA-0046/0049/0050: יעד WCAG 2.2 AA והכוונת אייקונים בגשר; הפרדת 2.4.7/2.4.11; שלוש חלוניות צרות באותו רוחב 220 CSS px, אותם ערכים ופעולות, שמירה נחתכת רק בגרסה הלקויה, תיקון RTL/LTR ללא היפוך ידני |
+
+37 בדיקות דלתא סטטיות (7/9/7/14) עברו; קריטריוני הממצאים במקור וב-HTML, מיקום בגשר המשותף, פורמט תאריך, מועד בדיקת זמינות, הפרדת מצבי Empty וסדר רכיבי חץ RTL, הבחנה בין SC 2.4.7 ו-2.4.11, רוחב חלוניות שווה ונתונים/פעולות תואמים, כיווניות ובידוד במרקאפ, התאמת figure source/projection, rebuild דטרמיניסטי. התרגולים המקוריים וה-projection של practice בכל ארבע היחידות זהים בדיוק לקודמים, כולל M03-F1/F2 שאומתו על ידי 06; שאר sections והמחשות שלא הושפעו הושוו. Manifest hashes עודכנו ו-review.md בכל יחידה כולל רשימת בדיקות. כל tree תואם מקומי, עדכוני ref לא כפויים ו-PR metadata אומתו. 66 בדיקות מקוריות והדלתא של 06 נשמרו ללא הרצה חוזרת; שעות 35 (10/17/8), 12 יעדים/שיעורים/תרגולים, CF, מקורות וסילבוס נשמרו. אין שינוי אתר, merge או פרסום. לא נבדק בפועל בדפדפן: גאומטריית החלוניות והחצים, keyboard, AT/native zoom, Figma, יעד ולומד. חלונית 220 היא המחשה מבוקרת בלבד, לא הוכחת WCAG.
+
+העברה: 15 מאמת QA-0046–0050 בלבד מול heads העליונים; 06 כבר אימת F1/F2 ואין לחזור על ביקורתו. 09 משתמש רק בארבעת ה-heads החדשים לשילוב מבודד לאחר אימות דלתא, שומר על Calm & Playful ועל M01/M02 והתקדמות, לא מפרסם. 10 בודק את הדלתאות המושפעות בדפדפן/RTL, keyboard ו-Figma ככל שניתן ובהתאם לראיות. 00 מאשר פרסום בנפרד. אין מחקר, כיול או בדיקות חוזרות.
