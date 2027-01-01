@@ -23,14 +23,14 @@
     "README.md": "3c89195815bf6e7c6cd96c13b057f821b380582c9a7cdce2ccee236a6ad4ab10",
     "build-review.py": "b4b3f303be42bc437a8e4d2aee6def41d9424be4a771da3eaa48c7125de92cdc",
     "illustrations.html": "e430c2f27b01b3fec525b792608c4c209e36b4e547256d030be7f145647e4b5f",
-    "learner/M03-U01-L01.md": "b26d68f5960bd31cc9b9caa2e616ea9c8eeeda21ff9d1d6d15c27bb52e70cfa1",
-    "learner/M03-U01-L02.md": "1cfaa9c898ba14c0c373b269160be70b8ec537f7088c5e52c026faa52e481fdb",
+    "learner/M03-U01-L01.md": "b66e4b608bc7491b56c33f9ddd4cc280ef2fa26e230cce1d6f370ef843269f44",
+    "learner/M03-U01-L02.md": "8f4477c4aa7245a7b40fde7dcbdeafa7ad05e69ca191901ada10184743cf2851",
     "learner/M03-U01-L03.md": "146cde9274903945ffa8e82b76fd773444cf49f5e2b2535344d24753eecb91d2",
     "learner/README.md": "8505a61305bd6534a9cbcfcae39d41147ca076088f65d8ca57f4313d4fcb06cb",
     "learner/glossary.md": "10ae8690b2ae94121c8518092885c3aa1971cf9a3d7f12469b8c85021db073a2",
     "learner/practice.md": "4bbf89fa09bb82b41a55cb6e47bc57b9cd65d4455050cc8d26699f41bd1c0c2a",
-    "learner/unit-review.html": "7f2e5d7f9006af8c5ad988e8c36199baec197bc032023ce2bb066505a855088a",
-    "review.md": "77658684778c84926c66f6eb53246ed661c4f6dbd08715117e8e0012a92be5c2"
+    "learner/unit-review.html": "c9328d5db1d24460b8631ee551a9522ee540509550f962620b3ef1929828d9ae",
+    "review.md": "b1c555cf4af363a70fdf99510c4953152787c8e09430657113d569306819e4e4"
   },
   "not_checked": [
     "Figma editor",
@@ -66,5 +66,22 @@
     "scope": "A03 source/projection, evidence",
     "status": "author_corrected_pending_06_verification",
     "checks": "required criteria in projection, unchanged A01/A02/reflection and non-practice sections, closed feedback, deterministic rebuild"
+  },
+  "qa_r17_delta": {
+    "findings": [
+      "QA-0046"
+    ],
+    "author_static_pass": 7,
+    "checks": [
+      "practice source bytes unchanged (06)",
+      "all unaffected projected sections unchanged",
+      "unaffected illustration source unchanged",
+      "L01 shared כפתור (Button) מפעיל פעולה",
+      "L01 shared קישור (Link) מוביל ליעד",
+      "L02 shared Switch יכול לשמש הפעלה/כיבוי",
+      "deterministic projection"
+    ],
+    "status": "author_corrected_pending_15_verification",
+    "runtime": "not_checked"
   }
 }
