@@ -39,3 +39,18 @@ Not_checked: דפדפן אמיתי (Playwright קיים, Chromium executable ח�
 - 00: ריכוז ביקורת והחלטה; 09 רק לאחר אישור שילוב ובידוד חומרי לומד. מודולים M01/M02 והאתר החי לא שונו.
 
 המלצת מודל: GPT-6.2 Sol medium ל-06/15; low/כלים דטרמיניסטיים ל-10, medium/high רק כשמתגלה כשל בפועל המחייב ניתוח. אין אישור מיזוג או פרסום.
+
+## 2027-01-01 — תיקון ממוקד בעקבות ASSESS-M03 (06)
+
+[ASSESS-M03](ASSESS-M03-integrated-practice-review.md) ב-64a228ed: שני פערי P1, ללא ממצאים ביחידות U02/U03. 05 יישם שני תיקוני ראיות בלבד ב-A03, בלי שינוי שיעורים, המחשות, מקורות, שעות או CF. הראיות והטבלה לעיל נשמרות עבור המועמד המקורי; להלן הגרסאות העדכניות לביקורת:
+
+| יחידה | PR | HEAD עדכני | דלתא |
+|---|---|---|---|
+| U01 | [#17](https://github.com/Liyanok/design-academy/pull/17) | [be6b237f](https://github.com/Liyanok/design-academy/commit/be6b237f86be0f09e185443fc4e9cb2bf32393fb) | M03-F1: Component set עם State, שני Instances מאותו Variant לניסוי מקור, מעבר Variant באותו Instance ללא Detach, צ'קליסט ומשוב; expected/not_checked בהיעדר עורך |
+| U02 | [#15](https://github.com/Liyanok/design-academy/pull/15) | 8392ebe04994f5cfe099ccdfbdf5329a17184813 | ללא שינוי |
+| U03 | [#16](https://github.com/Liyanok/design-academy/pull/16) | bfbd07d7c78d3f39979f8b2358607bd8ad7f49ae | ללא שינוי |
+| U04 | [#14](https://github.com/Liyanok/design-academy/pull/14) | [e562c818](https://github.com/Liyanok/design-academy/commit/e562c81838565e7a1210a935009bde8976172d6b) | M03-F2: כלל שעה 24h, שגיאה 25:70 ותיקון 15:30, סדר קריאה/Tab/Shift+Tab מסומן בשני כיוונים עם name/role/state; Modal לפי רלוונטיות, יעדי מיקוד וחזרה; actual רק אם נבדק |
+
+ראיות: ב-[U01 review](https://github.com/Liyanok/design-academy/blob/be6b237f86be0f09e185443fc4e9cb2bf32393fb/content/drafts/M03-U01/review.md) וב-[U04 review](https://github.com/Liyanok/design-academy/blob/e562c81838565e7a1210a935009bde8976172d6b/content/drafts/M03-U04/review.md), צ'קליסט ומפרט ב-practice.md וב-unit-review.html, manifest SHA-256 עדכני. בדיקות דלתא עברו ב-2/2: נוכחות ההנחיות והקריטריונים ב-HTML; השוואה מדויקת של A01/A02, רפלקציה ושאר sections מול הגרסה הקודמת; 3 details סגורים בכל יחידה; rebuild דטרמיניסטי; hashes ו-diff --check. רק ארבעה קבצים בכל יחידה השתנו (practice, projection, review, manifest). עדכון ref עם lease, tree זהה למקומי ו-PR metadata מאומתים. 66 בדיקות קודמות תקפות בהיקף שלא שונה ולא הורצו שוב. Figma, runtime/AT, יעד ולומד not_checked. שני ה-PRs נשארו draft. אין שינוי אתר, מיזוג או פרסום.
+
+הבא: 06 מאמת רק F1/F2 ב-heads החדשים; 15 ביקורת בהירות נפרדת, 10 אימות טכני לפי הראיות, 00/09 בהתאם לאישור. אין לפתוח מחקר או כיול מחדש.
