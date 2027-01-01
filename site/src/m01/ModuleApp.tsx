@@ -9,9 +9,10 @@ import '../pilot/pilot.css'
 import './module.css'
 import './experience.css'
 import {Home,Journey,ProgressView,Completion,Count,CanvasArt} from './Experience'
-import {loadLearner, setMark, savePrefs, PROGRESS_KEY, PREFS_KEY, M02_PROGRESS_KEY, M02_PREFS_KEY} from './experience-model'
+import {loadLearner, setMark, savePrefs, PROGRESS_KEY, PREFS_KEY, M02_PROGRESS_KEY, M02_PREFS_KEY, M03_PROGRESS_KEY, M03_PREFS_KEY} from './experience-model'
 import type {LearnerState} from './experience-model'
 import {M02Reading} from './M02Reading'
+import {M03Reading} from './M03Reading'
 
 type Page={unit:string;version:string;unitTitle:string;slot:string;title:string;body:string;headingAnchor:string|null}
 type Parsed=Page&{nodes:Element[];route:string}
@@ -125,7 +126,7 @@ export function ModuleApp({projection}:{projection:ModuleProjection}){
  useEffect(()=>{document.title=(selected?.title??(home?'דף הבית':progress?'ההתקדמות שלי':'מסלול הלמידה'))+' | Design Academy';const el=anchor&&document.getElementById(anchor);if(el){let parent=el.parentElement;while(parent){if(parent instanceof HTMLDetailsElement)parent.open=true;parent=parent.parentElement}el.focus();el.scrollIntoView({block:'start'})}else if(!first.current){document.getElementById('main-heading')?.focus();window.scrollTo({top:0,behavior:'instant'})}first.current=false},[hash,selected,anchor,home,progress])
  // Resume is independent of marks; never write the legacy array on navigation.
  useEffect(()=>{if(selected&&core(selected)&&done&&!done.includes(selected.route)&&state.started!==selected.route){if(savePrefs(valid,{started:selected.route}))setState(loadLearner(valid))}},[selected?.route])
- useEffect(()=>{const refresh=(e:StorageEvent)=>{if(e.key===null||e.key===PROGRESS_KEY||e.key===PREFS_KEY||e.key===M02_PROGRESS_KEY||e.key===M02_PREFS_KEY){setState(loadLearner(valid));setCompletion(null)}};window.addEventListener('storage',refresh);return()=>window.removeEventListener('storage',refresh)},[valid])
+ useEffect(()=>{const refresh=(e:StorageEvent)=>{if(e.key===null||e.key===PROGRESS_KEY||e.key===PREFS_KEY||e.key===M02_PROGRESS_KEY||e.key===M02_PREFS_KEY||e.key===M03_PROGRESS_KEY||e.key===M03_PREFS_KEY){setState(loadLearner(valid));setCompletion(null)}};window.addEventListener('storage',refresh);return()=>window.removeEventListener('storage',refresh)},[valid])
  const nav=[{path:'/',label:'בית',icon:IconHome2},{path:'/path',label:'מסלול הלמידה',icon:IconRoute},{path:'/progress',label:'ההתקדמות שלי',icon:IconChartBar}]
  return <DirectionProvider direction="rtl"><div className="pex-app">
  <a className="skip-link" href="#main-heading" onClick={e=>{e.preventDefault();document.getElementById('main-heading')?.focus()}}>דילוג לתוכן</a>
@@ -138,7 +139,7 @@ export function ModuleApp({projection}:{projection:ModuleProjection}){
  <main className="academy-main pilot-main pex-reading" data-reading="true"><nav className="academy-breadcrumb" aria-label="מיקום במסלול"><a href="#/path">מודול {current?.unit.slice(0,3)??'M01'}</a>{current&&<> / <a href={url(current)}>{current.unitTitle}</a></>}</nav>
  <h1 id="main-heading" tabIndex={-1}>{selected?.title??'עמוד לא נמצא'}</h1>
  {selected?<><div className="pex-reading-meta"><span>{selected.unit} · גרסת תוכן {selected.version}</span>{core(selected)&&<Count done={done?.filter(p=>stations.some(s=>s.route===p&&s.unit===selected.unit)).length??null} total={stations.filter(p=>p.unit===selected.unit).length} label="התקדמות ביחידה"/>}</div>
- <section className="pilot-reading" aria-label="תוכן הפעילות"><ReadingBoundary key={selected.route}>{selected.unit.startsWith('M02-')?<M02Reading unit={selected.unit} slot={selected.slot} body={selected.body}/>:<article className="learning-prose pilot-prose m01-prose" data-unit={selected.unit} data-pilot-page={selected.slot}>{selected.nodes.map((n,i)=>renderNode(n,String(i),selected,pages))}</article>}</ReadingBoundary></section>
+ <section className="pilot-reading" aria-label="תוכן הפעילות"><ReadingBoundary key={selected.route}>{selected.unit.startsWith('M03-')?<M03Reading unit={selected.unit} slot={selected.slot} body={selected.body}/>:selected.unit.startsWith('M02-')?<M02Reading unit={selected.unit} slot={selected.slot} body={selected.body}/>:<article className="learning-prose pilot-prose m01-prose" data-unit={selected.unit} data-pilot-page={selected.slot}>{selected.nodes.map((n,i)=>renderNode(n,String(i),selected,pages))}</article>}</ReadingBoundary></section>
  {selected.unit==='M01-U03'&&selected.slot==='l03'&&<aside className="pex-lesson-play" aria-labelledby="pex-play-heading"><div><h2 id="pex-play-heading">הדגמה קצרה: יישור אלמנטים</h2><p>נסו לשנות את הקומפוזיציה ולהשוות בין המצבים. המחשה אינטראקטיבית קצרה, ללא סימון השלמה.</p></div><CanvasArt/></aside>}
  {core(selected)&&<section className="pex-mark-panel"><span className="pex-small-icon pex-goal-icon"><IconCheck size={24} aria-hidden/></span><div><h2>סימון אישי</h2><p className="muted">סימון השלמה אינו הגשה, ציון או אישור כשירות. סימוני הצ׳קליסט בגוף התרגול אינם נשמרים במעבר או ברענון.</p>{done?<Button id="pex-mark" variant={done.includes(selected.route)?'outline':'default'} aria-pressed={done.includes(selected.route)} onClick={()=>toggle(selected)}>{done.includes(selected.route)?'סומן כהושלם — בטל סימון':'סמן כהושלם'}</Button>:<p role="status">לא ניתן לשמור סימון במצב זה.</p>}</div></section>}
  <nav className="lesson-next" aria-label="המשך במסלול"><a href={url(current!)}>מפת היחידה</a>{selected.slot==='comparison'&&<a href={'#'+route(selected.unit,'l02')}>חזרה לשיעור השני</a>}{previous&&<a href={url(previous)}>הקודם: {previous.title}</a>}{next&&<a className={buttonVariants({variant:'default',className:'pilot-next'})} href={url(next)}>הבא: {next.title}<IconArrowLeft size={18} aria-hidden/></a>}{!next&&<a href="#/path">חזרה למסלול המודול</a>}</nav></>:<a href="#/path">חזרה למסלול המודול</a>}

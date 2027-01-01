@@ -1,0 +1,83 @@
+{
+  "unit": "M03-U02",
+  "version": "0.1",
+  "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
+  "branch": "content/m03-u02",
+  "status": "ready_for_professional_review_static_scope",
+  "lesson_ids": [
+    "M03-U02-L01",
+    "M03-U02-L02",
+    "M03-U02-L03"
+  ],
+  "hours_internal": {
+    "learn": 3,
+    "practice": 5,
+    "feedback": 2
+  },
+  "cf": "CF4",
+  "source_locator_and_criteria": "review.md + learner lesson/practice",
+  "learner_source": "learner/",
+  "visual_source": "illustrations.html",
+  "generated_projection": "learner/unit-review.html",
+  "sha256": {
+    "README.md": "8faf7e40ebcfe819ab492db68ab83d51b9073b4c18632414cc3cbcb1ccfb832c",
+    "build-review.py": "8021a6be72be739af8aa081877aefdb105edfaa0a251df1f059c131e806cb336",
+    "illustrations.html": "b1f7cd217f5b6f81647b9bf66dd6c036bcf6d9af12910b025ed885ab327d3a35",
+    "learner/M03-U02-L01.md": "f181ef4e62ed80f1e5bfe2ce891fc50339d07245f22d76be34afc4273cb45de3",
+    "learner/M03-U02-L02.md": "e1edea54d5ed976ddcdd71f4d688c1bb9cd7517707e1a4c6ce3220ac17c319f6",
+    "learner/M03-U02-L03.md": "fa5c180e3140402c69121c75c491a97e2c7b2a1eade955d2f7348f4af81da6ab",
+    "learner/README.md": "ca542e69b6dff2d80a5e235fd727af78878f70612f5bda30cf21dc0bc13fc592",
+    "learner/glossary.md": "0516dac299289e476db2c9105898a6c4a6ac0a1433ce8b8c38ec4c180a45d35e",
+    "learner/practice.md": "23dda23e3f355d6fd38571933b447619d9ea3ba1993c02f7bb4249033eaab83d",
+    "learner/unit-review.html": "055520e5e41fba6b8c7688eb58e93afb3a82ff4f77d2b7ec45f329a0f9a4b1d2",
+    "review.md": "6231160de190058546f720186bd810a2ba410f6060b98919e70d8e2d341608e3"
+  },
+  "not_checked": [
+    "Figma editor",
+    "native AT",
+    "target environment",
+    "learner outcomes",
+    "actual browser rendering/keyboard (executable missing)",
+    "external source availability/replay"
+  ],
+  "sources_by_lesson": {
+    "M03-U02-L01": [
+      "R181",
+      "R175"
+    ],
+    "M03-U02-L02": [
+      "R296",
+      "G1a"
+    ],
+    "M03-U02-L03": [
+      "R030",
+      "R126"
+    ]
+  },
+  "evidence_by_activity": {
+    "A01": "טופס ושדה ריק/מלא עם תווית ופורמט",
+    "A02": "טבלת תנאים, ארבעה מצבים וכשל שמירה",
+    "A03": "יצירה/עריכה, שגיאה/תיקון/כשל/הצלחה/ביטול"
+  },
+  "author_static_pass": 16,
+  "qa_r17_delta": {
+    "findings": [
+      "QA-0046",
+      "QA-0047"
+    ],
+    "author_static_pass": 9,
+    "checks": [
+      "practice source bytes unchanged (06)",
+      "all unaffected projected sections unchanged",
+      "unaffected illustration source unchanged",
+      "L02 shared לא לשלוח ערך מוסתר בטעות",
+      "L02 shared זו החלטת מוצר, לא הבטחה לשמירה תמידית",
+      "changed illustration 1 projection parity",
+      "same accepted dates both panels",
+      "availability checked before success",
+      "deterministic projection"
+    ],
+    "status": "author_corrected_pending_15_verification",
+    "runtime": "not_checked"
+  }
+}

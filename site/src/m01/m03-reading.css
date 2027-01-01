@@ -1,0 +1,26 @@
+/* Keep the reviewed example palette independent of the Academy shell/theme.
+   Preserve intentionally poor examples; these are teaching fixtures. */
+.m03-prose{container-type:inline-size;min-width:0}
+.m03-prose[data-unit] figure{color-scheme:light;color:#182c40;background:#fff!important;border:1px solid #d9e2ec!important;max-width:100%;overflow-wrap:anywhere;font:16px/1.65 Arial,sans-serif}
+.m03-prose[data-unit] figure :is(h2,h3,h4){line-height:1.35;color:inherit}
+.m03-prose[data-unit] figure figcaption{color:#34475b}
+.m03-prose[data-unit] figure .screen{color:#182c40}
+.m03-prose[data-unit] figure :is(input,button){color:#182c40;min-height:44px}
+.m03-prose[data-unit] figure button{border:1px solid #174d8b;border-radius:6px;padding:6px 12px;background:#eef2f7;cursor:pointer}
+.m03-prose[data-unit] figure input[type=checkbox]{min-height:0}
+.m03-prose[data-unit] figure input[type=text]{max-width:100%;color:#182c40;background:#fff}
+.m03-prose[data-unit] figure a{color:#174d8b;text-decoration:underline}
+.m03-prose[data-unit] figure :focus-visible{outline:3px solid #165bb4;outline-offset:3px}
+.m03-prose .pilot-table-region{overflow-x:auto;max-width:100%;min-width:0;margin-block:1rem}
+.m03-prose .pilot-table-region table{min-width:22rem}
+.m03-prose details{border:1px solid var(--border);border-radius:var(--radius);padding:12px;margin-block:12px}
+.m03-prose summary{min-height:44px;align-content:center;cursor:pointer;color:var(--primary);font-weight:600}
+.m03-prose .pilot-checklist input{min-height:0}
+/* At narrow reading widths the fixed 220px fixture is retained. Let the
+   outer illustration scroll if a screen cannot fit, not the whole page. */
+.m03-prose[data-unit="M03-U04"] #example-3{overflow-x:auto}
+.m03-prose #l02-keyboard-demo{border:1px solid var(--border);padding:14px;border-radius:var(--radius);margin-block:1rem}
+.m03-prose #l02-keyboard-demo .field{display:block;width:100%;max-width:24rem;min-height:44px;border:1px solid var(--border);border-radius:6px;padding:8px;margin-block:4px 12px;background:var(--background);color:var(--foreground)}
+.m03-prose #l02-keyboard-demo .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-block:12px}
+.m03-prose #l02-keyboard-demo button{min-height:44px;padding:8px 12px;border:1px solid var(--border);border-radius:6px;background:var(--secondary);color:var(--secondary-foreground);cursor:pointer}
+.m03-prose #l02-keyboard-demo :focus-visible{outline:3px solid var(--primary);outline-offset:3px}
