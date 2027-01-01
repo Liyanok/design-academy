@@ -8,5 +8,6 @@
 
 1. [כפתורים והיררכיית פעולות](M03-U01-L01.md) — [תרגול 1](practice.md#a01)
 2. [בחירה וקלט](M03-U01-L02.md) — [תרגול 2](practice.md#a02)
+3. [Components/Instances ומצבי רכיב](M03-U01-L03.md) — [תרגול 3](practice.md#a03)
 
 [תרגולים ורפלקציה](practice.md) · [מילון](glossary.md)
