@@ -3,7 +3,7 @@
   "version": "0.1",
   "base": "b0dd3674b3450e6c73295c77302d1f6c52d2091a",
   "branch": "content/m03-u02",
-  "status": "ready_for_review_pending_author_qa",
+  "status": "ready_for_professional_review_static_scope",
   "lesson_ids": [
     "M03-U02-L01",
     "M03-U02-L02",
@@ -21,21 +21,43 @@
   "generated_projection": "learner/unit-review.html",
   "sha256": {
     "README.md": "8faf7e40ebcfe819ab492db68ab83d51b9073b4c18632414cc3cbcb1ccfb832c",
-    "build-review.py": "27b95fe4ad2eb612aaaf4be9e56f28d36f6aa87db9b9da618d5eb20f9c34133b",
+    "build-review.py": "8021a6be72be739af8aa081877aefdb105edfaa0a251df1f059c131e806cb336",
     "illustrations.html": "8d7571d38fd9a85f905791a3a0e96670e232927f473fc2bda0df2aefae17ff99",
     "learner/M03-U02-L01.md": "f181ef4e62ed80f1e5bfe2ce891fc50339d07245f22d76be34afc4273cb45de3",
     "learner/M03-U02-L02.md": "aad927f6b6be2afa4bc01177cf138f3d138478128995df5ee36ce5ec172183b3",
     "learner/M03-U02-L03.md": "fa5c180e3140402c69121c75c491a97e2c7b2a1eade955d2f7348f4af81da6ab",
-    "learner/README.md": "11658eb86f16db9005e13b8fbdd849d149157f2af32d3488748596ac8436fcee",
+    "learner/README.md": "ca542e69b6dff2d80a5e235fd727af78878f70612f5bda30cf21dc0bc13fc592",
     "learner/glossary.md": "0516dac299289e476db2c9105898a6c4a6ac0a1433ce8b8c38ec4c180a45d35e",
-    "learner/practice.md": "09b937507467afa91289f77c6d41eacac7e7d02e360eda50674e86a7228c1554",
-    "learner/unit-review.html": "5dcf9cabb5bf632a5c44e502ff59c31fd1d3dc9bef833b6df207ca9179d07a7c",
-    "review.md": "55d0664096cd31a2f636d9616919ead5a22e00e98db501e7fed8e9cca9784124"
+    "learner/practice.md": "23dda23e3f355d6fd38571933b447619d9ea3ba1993c02f7bb4249033eaab83d",
+    "learner/unit-review.html": "b19acfdf49a725fa753038ba70d943064ddd90f7ec34835c07595f95c38470da",
+    "review.md": "054c3086eea2a9554bcdebefc1b2faebf27e8f2f181858f8f2a46162f1191264"
   },
   "not_checked": [
     "Figma editor",
     "native AT",
     "target environment",
-    "learner outcomes"
-  ]
+    "learner outcomes",
+    "actual browser rendering/keyboard (executable missing)",
+    "external source availability/replay"
+  ],
+  "sources_by_lesson": {
+    "M03-U02-L01": [
+      "R181",
+      "R175"
+    ],
+    "M03-U02-L02": [
+      "R296",
+      "G1a"
+    ],
+    "M03-U02-L03": [
+      "R030",
+      "R126"
+    ]
+  },
+  "evidence_by_activity": {
+    "A01": "טופס ושדה ריק/מלא עם תווית ופורמט",
+    "A02": "טבלת תנאים, ארבעה מצבים וכשל שמירה",
+    "A03": "יצירה/עריכה, שגיאה/תיקון/כשל/הצלחה/ביטול"
+  },
+  "author_static_pass": 16
 }
