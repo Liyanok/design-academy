@@ -2,7 +2,7 @@ name: Site foundation checks
 on:
   push:
     branches: [dev/site-foundation]
-    paths: ['site/**', 'release/pilot-v04/**', 'release/m01/**', 'release/m02/**', '.github/workflows/site-foundation.yml']
+    paths: ['site/**', 'release/pilot-v04/**', 'release/m01/**', 'release/m02/**', 'release/m03/**', '.github/workflows/site-foundation.yml']
 concurrency:
   group: design-academy-development-pages
   cancel-in-progress: true
@@ -63,6 +63,14 @@ jobs:
               esac
             done
             echo 'd28=true' >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event.before }}" == "a5450cb5c20d10cb93961ec1971d7f02334e31ce" ]]; then
+            git diff --name-only "${{ github.event.before }}" HEAD | while read -r path; do
+              case "$path" in
+                release/m03/*|.github/workflows/site-foundation.yml) ;;
+                *) echo "Unexpected M03 release path: $path"; exit 1 ;;
+              esac
+            done
+            echo 'd28=true' >> "$GITHUB_OUTPUT"
           else
             echo 'd28=false' >> "$GITHUB_OUTPUT"
           fi
@@ -109,6 +117,7 @@ jobs:
           fi
           python3 ../release/m01/stage.py
           python3 ../release/m02/stage.py
+          python3 ../release/m03/stage.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/dist
