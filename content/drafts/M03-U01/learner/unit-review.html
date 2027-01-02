@@ -1,0 +1,378 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M03-U01 — סקירה</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#182c40;font:17px/1.7 Arial,sans-serif}main{max-width:1050px;margin:auto;padding:28px 20px}section{margin:32px 0}h1,h2,h3{line-height:1.35}a{color:#174d8b;overflow-wrap:anywhere}nav ul{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0}nav a{background:#fff;padding:6px 12px;border-radius:8px}figure{margin:20px 0;padding:18px;background:white;border:1px solid #d9e2ec;border-radius:14px}figcaption{font-size:15px;color:#34475b;margin-top:10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sample{border:1px solid #b8c8da;border-radius:12px;padding:14px;background:#f7f9fc;min-width:0;overflow-wrap:anywhere}.sample h4{margin:0 0 8px;font-size:15px}.bad{border-top:4px solid #a33336}.good{border-top:4px solid #237454}.screen{background:#fff;border:1px solid #d2dce7;border-radius:9px;padding:12px;min-width:0}.screen h3{font-size:18px;margin:0 0 10px}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.act{display:inline-block;padding:8px 12px;background:#174d8b;color:white;border-radius:6px;font-weight:bold}.secondary{background:#eef2f7;color:#26445d;border:1px solid #bccad7}.danger{background:#99343a}.field{display:block;background:#fff;border:1px solid #9aaec2;border-radius:6px;padding:6px 9px;margin:4px 0 10px;min-height:36px}.hint{font-size:14px;color:#456078}.err{color:#943239;font-size:14px}.tag{display:inline-block;background:#e7eef7;padding:2px 8px;border-radius:6px}.focus{outline:3px solid #145dc4;outline-offset:2px}.disabled{background:#e0e5eb;color:#45576a}.divider{border-top:1px solid #ccd7e4;margin:12px 0}.dim{background:#d8e1ec;padding:12px;border-radius:8px}.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.steps span{padding:8px;border:1px solid #a5b9ce;border-radius:8px;background:#fff}details{background:#eef3f8;border:1px solid #b9ccdf;padding:12px;border-radius:9px;margin:12px 0}summary{cursor:pointer;font-weight:bold}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #165bb4;outline-offset:3px}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere}th,td{border:1px solid #cdd8e2;padding:8px;text-align:start}code{overflow-wrap:anywhere} @media(max-width:650px){main{padding:14px}figure{padding:10px}.compare{grid-template-columns:1fr}}</style></head><body><main><h1>M03-U01 · מועמד לסקירה</h1><p>טיוטת סקירת צוות בלבד — לא מועמד לפרסום.</p><nav aria-label="תוכן היחידה"><ul><li><a href="#start">פתיחה</a></li><li><a href="#l01">כפתורים והיררכיית פעולות</a></li><li><a href="#l02">בחירה וקלט</a></li><li><a href="#l03">Components/Instances ומצבי רכיב</a></li><li><a href="#practice">תרגולים</a></li><li><a href="#glossary">מילון</a></li></ul></nav><section id="start"><h2 id="start-רכיבים-ופעולות">רכיבים ופעולות</h2>
+<p>בסיום היחידה: בוחר רכיב לפי משימה ובונה רכיב רב-פעמי עריך עם מצבים
+ונימוק.</p>
+<p>קדם מומלץ: M02-U03; אין נעילת ניווט. נשתמש בשירות פעילויות קהילתי
+דמיוני, ובתרגול החדש נעביר את העיקרון להקשר אזרחי אחר. בכל שיעור בחר
+מקור או חלופה מקומית, קרא את הגשר המשותף, נסה את התרגול ורק אז פתח
+משוב.</p>
+<h3 id="start-מסלול-הלמידה">מסלול הלמידה</h3>
+<ol type="1">
+<li><a href="#l01">כפתורים והיררכיית פעולות</a> — הבחנה בין
+יעד לפעולה; <a href="#a01">תרגול 1</a></li>
+<li><a href="#l02">בחירה וקלט</a> — בחירה לפי סוג הנתון; <a href="#a02">תרגול 2</a></li>
+<li><a href="#l03">Components/Instances ומצבי רכיב</a> — שינוי
+מקור וניסוי במופעים; <a href="#a03">תרגול 3</a></li>
+</ol>
+<p><a href="#practice">תרגולים ורפלקציה</a> · <a href="#glossary">מילון</a></p>
+</section><section id="l01"><h2 id="l01-כפתורים-והיררכיית-פעולות">כפתורים והיררכיית פעולות</h2>
+<p>תושב פותח פרטי סדנת צילום כדי להירשם. שלושה פריטים נראים ככפתורים
+צבעוניים: פרטי המועד, חזרה לרשימה והרשמה. באיזה מהם מתבצעת פעולה? הבחירה
+ברכיב היא חוזה עם המשתמש, לא קישוט.</p>
+<p><strong>בסיום:</strong> תוכל לבחור כפתור או קישור לפי התוצאה, לקבוע
+סדר פעולות ולנסח תווית שמסבירה אותה.</p>
+<p><a href="#example-1">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-1"><div class="compare"><div class="sample bad"><h4>לקוי — שלושה מוקדים</h4><div class="screen"><h3>סדנת צילום</h3><p>יום ג׳ · 18:00 · 3 מקומות</p><div class="bar"><span class="act">חזרה</span><span class="act">אישור</span><span class="act">מועד</span></div></div></div><div class="sample good"><h4>מוצלח — פעולה ויעדים מובחנים</h4><div class="screen"><h3>סדנת צילום</h3><p>יום ג׳ · 18:00 · 3 מקומות</p><div class="bar"><span class="act">הרשמה לסדנה</span><span style="text-decoration:underline;color:#174d8b">כל הפעילויות</span><span style="text-decoration:underline;color:#174d8b">פרטי המועד</span></div></div></div></div><figcaption>אותה משימה ואותם פרטי פעילות. בגרסה המוצלחת תווית הפעולה מגדירה תוצאה, והקישורים נבדלים. המחשה חזותית בלבד, לא רכיבים פעילים.</figcaption></figure><h3 id="l01-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>פתח את <a href="https://design-system.service.gov.uk/components/button/">GOV.UK
+Button (R180)</a>. קרא Button text, דוגמה ראשונה לכפתור ראשי/משני ואת
+Warning buttons; עצור לפני הקוד. שאל: מה המשתמש מצפה שיקרה אחרי לחיצה,
+ובאיזו פעולה נדרשת הבחנה מפעולה רגילה? חזור עם שני פעלים מתאימים. סגנון
+GOV.UK אינו כלל צבע או מיקום לכל מוצר.</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l01-חלופה-בעברית">חלופה בעברית</h3>
+<ul>
+<li>אם המטרה היא הרשמה, הפעולה העיקרית בולטת פעם אחת; מעבר לרשימה
+משני.</li>
+<li>אם הפעולה גורמת לאובדן הרשמה, תווית מפורשת ועדיפות מתאימה לסיכון
+עדיפות על ״אישור״ כללי. אזהרה או אישור נוסף נקבעים לפי ההשלכה, לא לפי
+צבע בלבד.</li>
+</ul>
+<table>
+<thead>
+<tr class="header">
+<th>תווית</th>
+<th>תוצאה</th>
+<th>רכיב</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>כל הפעילויות</td>
+<td>מסך רשימה</td>
+<td>קישור</td>
+</tr>
+<tr class="even">
+<td>הרשמה לסדנה</td>
+<td>שליחת בקשה</td>
+<td>כפתור</td>
+</tr>
+<tr class="odd">
+<td>ביטול הרשמה</td>
+<td>שינוי מצב קיים</td>
+<td>כפתור</td>
+</tr>
+</tbody>
+</table>
+<h3 id="l01-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>כפתור (Button) מפעיל פעולה: ״הרשמה לסדנה״ שולח בקשת הרשמה; ״ביטול
+הרשמה״ משנה מצב. קישור (Link) מוביל ליעד: ״כל הפעילויות״ פותח רשימה,
+״פרטי המקום״ פותח מידע. מראה יכול להיות דומה, אך תפקידם והתנהגות המקלדת
+שונים. אין להפוך קישור לכפתור רק כי הוא כחול.</p>
+<p>מיישמים את ההיררכיה מ-M02 לפי יעד המשתמש, לא לפי רצון שכל פעולה
+תבלוט. כשכפתור מושבת (Disabled), המשתמש צריך להבין לפי ההקשר למה ומה
+אפשר לעשות (למשל ״ההרשמה סגורה — אפשר לראות מועדים אחרים״). צבע לבדו
+אינו מוסר תפקיד. מראה disabled אינו הוכחה שחסימה אכן מומשה.</p>
+<p><strong>עצור ובדוק:</strong> ״לפרטי הספרייה״ פותח מידע; ״הזמנת ספר״
+מבצע פעולה. מה יקרה אחרי כל אחד? אם אינך יכול לענות מהתווית, חדד אותה.
+זכור: סוג לפי תוצאה, עדיפות לפי משימה.</p>
+<p>עבור ל<a href="#a01">תרגול 1</a> לפני ההמשך.</p>
+<p>בשיעור הבא: בחירה וקלט.</p>
+</section><section id="l02"><h2 id="l02-בחירה-וקלט">בחירה וקלט</h2>
+<p>בטופס הרשמה, שדה טקסט אחד בשם ״בחירות״ מאפשר לכתוב כל דבר. המערכת
+מתקשה לזהות אם התושב בחר מועד אחד או כמה תחומי עניין.</p>
+<p><strong>בסיום:</strong> תוכל לבחור רכיב לפי סוג וכמות ערכים, ולהבדיל
+מצב נבחר ממיקוד.</p>
+<p><a href="#example-2">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-2"><div class="compare"><div class="sample bad"><h4>לקוי — קלט לא מוגבל</h4><div class="screen"><b>מועד אחד</b><div class="field">א׳ וב׳</div><b>תחומי עניין</b><div class="field">צילום</div><b>מקום</b><div class="field">אולם?</div><b>הערה</b><div class="field">—</div></div></div><div class="sample good"><h4>מוצלח — רכיב לפי ערך</h4><div class="screen"><b>מועד אחד</b><div>◉ א׳  ○ ב׳  ○ ג׳</div><div class="divider"></div><b>תחומי עניין</b><div>☑ צילום ☑ יצירה ☐ מוזיקה</div><div class="divider"></div><b>מקום</b><div class="field">אולם 2 ▾</div><b>הערה</b><div class="field">—</div></div></div></div><figcaption>אותם סוגי נתונים; הבחירה היחידה והמרובה מובחנות גם בצורת הסימון. הפעולות כאן הן תרשים ולא טופס עובד.</figcaption></figure><h3 id="l02-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>פתח את <a href="https://design-system.service.gov.uk/components/radios/">Radios
+(G1a)</a>, <a href="https://design-system.service.gov.uk/components/checkboxes/">Checkboxes
+(G1b)</a> ו-<a href="https://design-system.service.gov.uk/components/select/">Select
+(G1c)</a>. קרא בכל אחד When to use / When not to use; ב-Radios
+וב-Checkboxes רק פתיחת How it works. ב-<a href="https://design-system.service.gov.uk/components/text-input/">Text
+input (R181)</a> קרא רק How it works לגבי קלט חופשי. עצור לפני הקוד
+וכללי השגיאות. חזור עם תשובה: מה מייצר בחירה בלעדית ומה מרובה? מיעוט
+שימוש ב-Select ב-GOV.UK אינו איסור גורף.</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l02-חלופה-בעברית">חלופה בעברית</h3>
+<table>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>צורך</th>
+<th>רכיב</th>
+<th>למה</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>מועד אחד מתוך שלושה</td>
+<td>Radio</td>
+<td>בחירה אחת, האפשרויות גלויות</td>
+</tr>
+<tr class="even">
+<td>תחומי עניין רבים</td>
+<td>Checkbox</td>
+<td>כל אפשרות מסומנת בפני עצמה</td>
+</tr>
+<tr class="odd">
+<td>מקום מתוך רשימה ארוכה ומוכרת</td>
+<td>Select</td>
+<td>חסכון במקום; האפשרויות נפתחות לפי צורך</td>
+</tr>
+<tr class="even">
+<td>הערה על נגישות המקום</td>
+<td>Text input</td>
+<td>טקסט פתוח, לא רשימת ערכים סגורה</td>
+</tr>
+</tbody>
+</table>
+<p>Radio מרובים לא מתאימים ל״סמן את כל הפעילויות שמעניינות אותך״;
+Checkbox מרובים לא מבטיחים מועד יחיד. Select עלול להקשות על השוואה בין
+מעט חלופות חשובות. אין מספר קסם של אפשרויות.</p>
+<h3 id="l02-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<p>Switch יכול לשמש הפעלה/כיבוי כאשר הפעולה אכן משנה הגדרה, לא תחליף לכל
+checkbox.</p>
+<p>Label הוא שם השדה, ערך הוא הבחירה; Placeholder אינו השם. מצב נבחר
+מציין ערך, Focus מציין יעד אינטראקציה נוכחי, Disabled מציין חוסר זמינות.
+הוסף סימן בחירה וצורה ולא צבע בלבד. ברירת מחדל אפשרית אם היא סבירה ונוחה
+לשינוי, אבל לא הסכמה רגישה מראש. ב-U02 נלמד הודעות ותלות.</p>
+<p><strong>בדוק:</strong> אם יש מקום אחד בלבד ואין בחירה, האם בכלל צריך
+Select? לרוב הצג את המקום כמידע והסבר אם אי אפשר לשנותו.</p>
+<p>עבור ל<a href="#a02">תרגול 2</a> לפני ההמשך.</p>
+<p>בשיעור הבא: Components/Instances ומצבי רכיב.</p>
+</section><section id="l03"><h2 id="l03-componentsinstances-ומצבי-רכיב">Components/Instances ומצבי
+רכיב</h2>
+<p>אם שינוי עיצוב כפתור מחייב לגעת בכל 20 ההעתקים בנפרד, קל לפספס אחד.
+רכיב חוזר מאפשר לנהל מקור עיצובי ולשמור שונות מכוונת.</p>
+<p><strong>בסיום:</strong> תוכל ליצור Main component, מופעים מקושרים
+ו-Variants למצבים, ולהדגים עדכון מקור בלי לאבד תווית מקומית.</p>
+<p><a href="#example-3">התבונן בהמחשה
+המקורית</a>.</p>
+<figure id="example-3"><div class="sample"><h4>קשר מקור–מופעים (תרשים שכבות מקורי)</h4><div class="screen"><b>◆ Main · State</b><div class="bar"><span class="act">Default · הרשמה</span><span class="act focus">Focus · הרשמה</span><span class="act disabled">Disabled · הרשמה</span></div><div class="divider"></div><div class="steps"><span>שינוי רדיוס מקור</span> ← <span>◇ Instance A</span><span>◇ Instance B · Override</span></div><div class="compare"><div><p>לפני</p><span class="act" style="border-radius:2px">הרשמה</span> <span class="act" style="border-radius:2px">שמירת מקום</span></div><div><p>אחרי · רדיוס 14</p><span class="act" style="border-radius:14px">הרשמה</span> <span class="act" style="border-radius:14px">שמירת מקום</span></div></div></div></div><figcaption>שני מופעי Default משתנים באותה תכונה; טקסט שונה נשמר. זו המחשת המטרה, לא צילום Figma או ראיה לקשר עריך.</figcaption></figure><h3 id="l03-ללמוד-מהמקור">ללמוד מהמקור</h3>
+<p>פתח <a href="https://help.figma.com/hc/en-us/articles/39635555294743-Components-collection-Components-fundamentals">Figma
+Components fundamentals (R211)</a>: Main component/Instance, About
+creating components, instances/overrides עד אזהרת detach. דלג על quiz
+וקובץ Community. פתח <a href="https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants">Create
+and use variants (R213)</a>, Create new variants ו-Use variants בלבד.
+חפש איך נוצר מופע ואיך בוחרים Variant. עצור לפני פרסום ספרייה. חזור עם
+ההבדל בין מקור למופע. הטקסט מספיק, אין צורך בסרטון.</p>
+<p>אם מקור אינו זמין או שהאנגלית מקשה, השתמש בחלופה הבאה במקום מקטע
+הקריאה בלבד.</p>
+<h3 id="l03-חלופה-בעברית">חלופה בעברית</h3>
+<p>Main component הוא מקור; Instance הוא מופע המחובר אליו. שינוי מאפיין
+מקור שלא הוחלף מקומית מתעדכן במופעים, כגון רדיוס; Override ייחודי (למשל
+תווית) נשמר כל עוד הוא תואם למבנה הרכיב. Detach הופך מופע לעותק שאינו
+מקושר.</p>
+<p>Variant הוא גרסה בתוך Component set. לדוגמה State=Default, Focus,
+Disabled. בחירת מצב ב-Figma אינה מפעילה מעצמה לוגיקה, מקלדת או תנאי
+עסקי.</p>
+<h3 id="l03-גשר-משותף-ליישום-לשני-הנתיבים">גשר משותף ליישום — לשני
+הנתיבים</h3>
+<h4 id="l03-הכנה-מעשית-ב-figma">הכנה מעשית ב-Figma</h4>
+<p>נדרש קובץ Design עם הרשאת עריכה במושב הקיים. אם אין גישה, צייר על
+נייר את המקור, שני מופעים ושלושת המצבים; חזור לביצוע העריך כשמתאפשר.
+הוראות מבוססות המקטעים שנבחרו; לא נבדקו בעורך בפועל.</p>
+<ol type="1">
+<li>השתמש בפריים כפתור עם Auto Layout מ-M02 והתאמה לתווית. בחר את הפריים
+עצמו, לא שכבת הטקסט. בתפריט הבחירה או סרגל הכלים חפש Create component.
+ודא שסמל ה-main component מופיע ב-Layers.</li>
+<li>עם המקור מסומן, חפש Add variant בחלונית Design או בפעולות הרכיב. ודא
+שנוצר Component set עם שני רכיבים. לחלופין צור שני components ובחר
+Combine as variants. הגדר שם property אחד State וערכים Default/Focus;
+הוסף Variant שלישי Disabled. בכל גרסה שמור אותה תווית ומידות; שים טבעת
+Focus נראית סביב הכפתור, ו-Disabled מובחן.</li>
+<li>מתוך Assets המקומיים גרור את הרכיב למסך פעמיים. בחר כל Instance,
+ובחלונית Design בחר State. בדוק שהמופע עדיין מקושר ולא עותק מנותק.</li>
+<li>שנה תוכן שכבת טקסט במופע השני (Override) מ״הרשמה״ ל״שמירת מקום״. בחר
+שני מופעי Default. שנה את רדיוס ה-Default במקור; ודא שבשני המופעים
+הרדיוס משתנה והתווית השנייה נשמרת. Variant אחר אינו בהכרח מוריש את אותה
+עריכה; עדכן את יתר המצבים לפי צורך.</li>
+<li>עבור במופע נוסף בין Focus ל-Disabled ובדוק מה נראה. אם הפקודה לא
+מופיעה, בדוק הרשאה וסוג שכבה; היעזר במקטע הרשמי, לא ב-Detach
+כפתרון.</li>
+</ol>
+<h4 id="l03-גבולות-הראיה">גבולות הראיה</h4>
+<p>Focus חזותי לא מוכיח ניווט במקלדת, Disabled חזותי לא מוכיח חסימה.
+תכנן אותם לפי התנהגות נדרשת. אין צורך בפרסום Library, ב-Variables או
+ב-Component properties מתקדמים. הניסוי הקטן מראה קשר עיצובי, לא יישום
+בקוד. זכור: מקור אחד, שונות מכוונת, מצב גלוי.</p>
+<p>עבור ל<a href="#a03">תרגול 3</a> לפני ההמשך.</p>
+<p>ביחידה הבאה: טפסים, כתיבה ומניעת שגיאות.</p>
+</section><section id="practice"><h2 id="practice-תרגול-ומשוב-עצמי">תרגול ומשוב עצמי</h2>
+<p>בצע תרגולים בקובץ דמה אישי, ללא הגשה או ציון. השתמש בנתוני הדמה
+בלבד.</p>
+<p><a id="a01"></a></p>
+<h3 id="practice-תרגול-1-מודרך">תרגול 1 — מודרך</h3>
+<p>נסה את הפעולה לפי ההנחיה; אפשר להיעזר ברמזים שבשיעור. שמור את הניסיון
+לפני פתיחת הדוגמה.</p>
+<p>בנה ב-Figma מסך פרטי פעילות: בישול משפחתי, יום רביעי 17:00, נותרו 3
+מקומות. המשתמש רוצה להירשם או לחזור לרשימה. הצג גם ״שינוי מועד״ כאשר
+קיימת הרשמה.</p>
+<ol type="1">
+<li>כתוב מה יקרה אחרי כל פעולה לפני שאתה מצייר.</li>
+<li>בחר button/link, סגנון ראשי/משני ותווית. גרסת הרשום נפרדת מגרסת הלא
+רשום.</li>
+<li>סמן היכן פעולה עלולה לבטל נתון קיים ואיך מנעת בלבול.</li>
+</ol>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>תוצאה צפויה לפני לחיצה; קישור ליעד וכפתור לפעולה.</li>
+<li>פעולה ראשית אחת כאשר מתאימה למשימה; התוויות מפורשות.</li>
+<li>מצבי זמינות והשלכה מוסברים, לא רק צבע.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>בדף השאלת ספר, ״המשך״ ו״הבא״ אינם מגלים אם הזמנה תישלח. ״הזמנת הספר״
+נותן תוצאה צפויה, ו״חזרה לקטלוג״ הוא קישור. אם שני הפריטים נראים ראשיים,
+החלף את סגנון החזרה לסגנון משני. בדוק מחדש אם ניתן לזהות מיד מה יקרה בכל
+לחיצה. אם התוויות כבר ברורות, השווה חלופה במקום להמציא פגם.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+השאלת ספר · לפני
+</h4>
+<div class="screen">
+המשך · הבא
+</div>
+</div>
+<div class="sample good">
+<h4>
+השאלת ספר · אחרי
+</h4>
+<div class="screen">
+הזמנת הספר / חזרה לקטלוג
+</div>
+</div>
+</div>
+</details>
+<p><a id="a02"></a></p>
+<h3 id="practice-תרגול-2-חלקי">תרגול 2 — חלקי</h3>
+<p>נסה את הפעולה לפי ההנחיה; אפשר להיעזר ברמזים שבשיעור. שמור את הניסיון
+לפני פתיחת הדוגמה.</p>
+<p>קיבלת טופס הרשמה עם ארבעה שדות טקסט חופשיים. החלף אותם: מועד אחד (א׳
+09:00/ב׳ 12:00/ג׳ 16:30), תחומי עניין (מוזיקה/צילום/יצירה, אפשר כמה),
+מקום מתוך רשימה של 12 אולמות דמה, הערה פתוחה. צור את הטופס ב-Figma והראה
+מצב שבו נבחרו שני תחומי עניין ומועד יחיד. הסבר את ארבע ההחלטות, ואת
+ברירת המחדל או היעדרה.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>מספר וסוג ערכים מתאימים לרכיב.</li>
+<li>ניתן להבדיל בחירה, מיקוד וחוסר זמינות גם ללא צבע.</li>
+<li>שום תשובה רגישה לא נבחרה מראש; תוויות ברורות.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>בטופס ספרייה, שתי תיבות סימון ל״איסוף ביום א׳״ ו״איסוף ביום ב׳״
+מאפשרות לבחור שניהם אף שיש משבצת אחת להזמנה. החלף ל-Radio, בדוק שרק
+אפשרות אחת מסומנת; אם המשתמש יכול לבחור כמה ספרים, השאר Checkbox ליד כל
+ספר. בחן גם מצב שלא נבחר דבר ומצב Focus נפרד. השווה שוב את התוצאה
+למגבלה, לא לסגנון האייקון.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+איסוף ספר · לפני
+</h4>
+<div class="screen">
+☑ א׳ ☑ ב׳ (מועד אחד)
+</div>
+</div>
+<div class="sample good">
+<h4>
+איסוף ספר · אחרי
+</h4>
+<div class="screen">
+◉ א׳ ○ ב׳ (מועד אחד)
+</div>
+</div>
+</div>
+</details>
+<p><a id="a03"></a></p>
+<h3 id="practice-תרגול-3-עצמאי">תרגול 3 — עצמאי</h3>
+<p>אפשר להיעזר בחומר, בתיעוד כלי ובסיוע טכני או נגישות שאינם פותרים את
+המשימה. לפני משוב מותאם או פתרון מ-AI/חונכת, שמור גרסה ראשונה עצמאית. אם
+נתקעת שמור מה הצלחת ומה חסר; לאחר מכן בקש עזרה, וסמן בנפרד גרסה שנעשתה
+בסיוע. אין צורך להמציא פגם אם לא מצאת; בדוק חלופה ונמק.</p>
+<p>תרחיש עצמאי: מערכת השאלת ציוד. המשתמש רואה ״מקרן נייד״ זמין ו״מסך
+מתקפל״ לא זמין. צור מסך פעולות, בחר סוגי פעולה, צייר כפתור לשינוי מצב
+ודרך חזרה לקטלוג, וצור Component set מקומי עם מאפיין State ומצבי
+Default/Focus/Disabled לפי הצורך. רשום מה אומר כל מצב. לניסוי שינוי
+המקור השתמש בשני Instances מקושרים של אותו Variant (Default), הראה אותם
+לפני/אחרי שינוי במקור עם תווית Override שמורה. בנפרד, באותו Instance,
+החלף את State בחלונית Design בין המצבים הרלוונטיים ובדוק שהמופע נשאר
+מקושר ל-Component set, בלי Detach. תעד את המעבר (למשל צילומי מצב
+לפני/אחרי). אם אין גישה לעורך, תעד מה צפוי לקרות (expected) ומה לא נבדק
+(not_checked); ציור סטטי אינו ראיה למעבר Variant בפועל. בלי להעתיק את
+מסך הפעילות.</p>
+<p><strong>לפני הניסיון — צ׳קליסט</strong></p>
+<ul>
+<li>מסך עריך, התאמת כפתור/קישור ותווית מוסברת.</li>
+<li>Main component ושני Instances מקושרים, לא עותקים.</li>
+<li>שינוי מקור נראה בשניהם ותווית מקומית נשמרת.</li>
+<li>Component set מקומי עם State; עברתי בפועל בין ה-Variants הרלוונטיים
+באותו Instance דרך State בלי Detach, והמופע נשאר מקושר. אם אין גישה
+לעורך, סימנתי expected/not_checked.</li>
+<li>Focus/Disabled מובחנים חזותית; מפרט התנהגות נפרד.</li>
+</ul>
+<details>
+<summary>
+דוגמה ומשוב אחרי ניסיון
+</summary>
+<p>במערכת חדרי לימוד נוצרו שני כפתורים זהים כפריימים נפרדים. שינוי רדיוס
+במקור לא משפיע על השני — ראיה שאין קשר. גרור מופע מתוך Assets, החלף את
+תוויתו ושנה מאפיין שלא הוחלף. בדוק שינוי בשניהם ושימור טקסט. אם שלושת
+המצבים מצוירים כפריימים נפרדים, זו ראיה חזותית בלבד: בדוק שאפשר לבחור
+State באותו Instance ולעבור בין המצבים בלי לנתק אותו. אם Focus לא ניכר
+על הרקע, שפר את הטבעת ובדוק בנפרד מול צבעי הרקע. אין בכך הוכחה למקלדת
+אמיתית.</p>
+<div class="compare">
+<div class="sample bad">
+<h4>
+חדר לימוד · לפני
+</h4>
+<div class="screen">
+▢ העתק עצמאי → ללא עדכון
+</div>
+</div>
+<div class="sample good">
+<h4>
+חדר לימוד · אחרי
+</h4>
+<div class="screen">
+◆ מקור → ◇ מופע, ◇ מופע
+</div>
+</div>
+</div>
+</details>
+<p><a id="reflect"></a></p>
+<h3 id="practice-רפלקציה">רפלקציה</h3>
+<p>מה הייתה הראיה שהובילה לשינוי? מה עוד לא נבדק? תעד מה עצמאי ומה
+בסיוע, ומה תבדוק מחדש. אפשר לבקש ביקורת אחרי ניסיון, בלי לשתף מידע אישי
+או ארגוני.</p>
+</section><section id="glossary"><h2 id="glossary-מילון-בהקשר">מילון בהקשר</h2>
+<ul>
+<li><strong>Button</strong> — פעולה שמשנה מצב או מבצעת פקודה.</li>
+<li><strong>Link</strong> — מעבר ליעד.</li>
+<li><strong>Radio / Checkbox</strong> — בחירה יחידה מקבוצה / אפשרות
+עצמאית או בחירה מרובה.</li>
+<li><strong>Select / Input</strong> — בחירה מרשימה / קלט חופשי.</li>
+<li><strong>Main component / Instance</strong> — מקור חוזר ומופע
+מקושר.</li>
+<li><strong>Variant / Override</strong> — גרסה מוגדרת ותכונה ששונתה
+במופע.</li>
+<li><strong>Focus / Disabled</strong> — מיקוד נוכחי / פעולה שאינה
+זמינה.</li>
+</ul>
+</section></main></body></html>
