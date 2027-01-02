@@ -1,0 +1,2 @@
+# Owner-authorized M01–M03 learner publication — 2027-01-02
+Exact PR #18 681e2ec8; TECH-M03, ASSESS-M03, QA-R18. 143 author and 23 independent assertions retained. Original nonpublic manifest unchanged; separate authorization. Root overlay of index, JS and CSS only; 23 identical assets reused. Legacy M01/pilot unchanged. No source/private evaluation materials, no migration or telemetry. Generic release blocker retained. Scoped revert and checked deployment for rollback; actual learner device, Figma, native AT/zoom not_checked.

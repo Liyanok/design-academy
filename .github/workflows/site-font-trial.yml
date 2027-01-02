@@ -1,0 +1,66 @@
+name: Site font integration trial
+on:
+  push:
+    branches: [dev/site-foundation]
+    paths: ['.github/workflows/site-font-trial.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - name: Pin candidate font and preserve license
+        run: |
+          npm install --save-exact --ignore-scripts --no-audit --no-fund @fontsource-variable/noto-sans-hebrew@5.3.0
+          node -e "const p=require('./node_modules/@fontsource-variable/noto-sans-hebrew/package.json'); if(p.version!=='5.3.0'||p.license!=='OFL-1.1') process.exit(1)"
+          mkdir -p public/licenses
+          cp node_modules/@fontsource-variable/noto-sans-hebrew/LICENSE public/licenses/noto-sans-hebrew.txt
+          grep -i 'SIL OPEN FONT LICENSE' public/licenses/noto-sans-hebrew.txt
+          printf '\nimport "@fontsource-variable/noto-sans-hebrew"\n' >> src/main.tsx
+          printf '\nbody{font-family:"Noto Sans Hebrew Variable",Arial,sans-serif}\n' >> src/styles.css
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Confirm bundled font and license
+        run: |
+          find dist -name '*.woff2' | grep -i hebrew
+          test -s dist/licenses/noto-sans-hebrew.txt
+      - run: npx playwright install --with-deps chromium
+      - name: Verify actual loaded font
+        run: |
+          cat > tests/font-trial.spec.ts <<'EOF'
+          import {test,expect} from '@playwright/test'
+          test('Hebrew font loads locally',async({page})=>{
+            const failed:string[]=[]
+            page.on('requestfailed',r=>{if(r.resourceType()==='font')failed.push(r.url())})
+            await page.goto('/#/')
+            const result=await page.evaluate(async()=>{
+              const faces=await document.fonts.load('400 16px "Noto Sans Hebrew Variable"','למידה')
+              return {loaded:faces.length>0&&faces.every(f=>f.status==='loaded'),family:getComputedStyle(document.body).fontFamily}
+            })
+            expect(result.loaded).toBe(true)
+            expect(result.family).toContain('Noto Sans Hebrew Variable')
+            expect(failed).toEqual([])
+          })
+          EOF
+          npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: font-trial-review
+          path: |
+            site/package.json
+            site/package-lock.json
+            site/public/licenses/
+            site/dist/
+            site/test-results/
+          retention-days: 7

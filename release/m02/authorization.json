@@ -1,0 +1,12 @@
+{
+  "status": "LIMITED_LEARNER_M01_M02_RELEASE",
+  "publicationAuthorized": true,
+  "authorizedDate": "2026-12-31",
+  "reviewCommit": "6c7d2d8539f7e4ef33c08f152c92bcf661385213",
+  "reviewArtifactId": 18328900306,
+  "reviewArchiveSHA256": "5b3ab097d7fcb897b8667b6c6d43889a9c7943b8f4b95c30c4bfc7dc34a5f4ee",
+  "reviewManifestSHA256": "835c09531c07a888eec446fed03e5c1a11f9f9124a4995c5a68c1bfea39d21c5",
+  "priorRootManifestSHA256": "04392af43b3475c16ee89cae110fa1044bb9424d533377b8f7025c5553a3d74a",
+  "evidence": ["TECH-M02", "ASSESS-M02", "QA-R16"],
+  "deploymentScope": "root learner only; preserve legacy /m01/ and /pilot-0.4/"
+}

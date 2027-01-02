@@ -1,0 +1,8 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.env*
+
+/public/licenses/noto-sans-hebrew.txt
+/public/licenses/rubik.txt
