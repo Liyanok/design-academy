@@ -1,0 +1,73 @@
+name: M03 independent QA delta (nonpublic)
+on:
+  push:
+    branches: [qa/m03-independent-delta-20270102]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  delta:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: M01-M02-M03-NONPUBLIC-RC
+          run-id: 53151844389
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/m03rc
+      - name: Confirm exact artifact
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, os
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'m03rc'
+          m=(root/'manifest.json').read_bytes()
+          assert hashlib.sha256(m).hexdigest()=='3f5172a8681149f416b567ccb18637a612b360559b3bade1cd0daab7099a67d0'
+          j=json.loads(m)
+          assert j['publicationAuthorized'] is False
+          assert len(j['files'])==26
+          for f in j['files']:
+              p=root/'site'/f['path']
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==f['sha256']
+          print('EXACT_ARTIFACT_26_PASS')
+          PY
+      - name: Targeted independent checks only
+        working-directory: site
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          cat > qa-independent-m03.mjs <<'JS'
+          import {chromium} from 'playwright';
+          import {createServer} from 'node:http';
+          import {readFile} from 'node:fs/promises';
+          import {join,resolve,extname} from 'node:path';
+          const root=resolve(process.env.RUNNER_TEMP,'m03rc/site');
+          const mime={'.html':'text/html','.css':'text/css','.js':'application/javascript','.woff2':'font/woff2','.png':'image/png','.webp':'image/webp'};
+          const server=createServer(async(req,res)=>{try{const f=join(root,decodeURIComponent(new URL(req.url,'http://localhost').pathname).replace(/^\/design-academy\//,'')||'index.html');if(!f.startsWith(root+'/'))throw Error('path');res.setHeader('Content-Type',mime[extname(f)]||'application/octet-stream');res.end(await readFile(f))}catch{res.statusCode=404;res.end()}});
+          await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port+'/design-academy/';
+          const browser=await chromium.launch({headless:true,args:['--no-sandbox']});const ctx=await browser.newContext({viewport:{width:1440,height:900}});await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+          const page=await ctx.newPage();let pass=0,fail=0;const check=(ok,label,detail='')=>{console.log((ok?'PASS ':'FAIL ')+label+' '+JSON.stringify(detail));ok?pass++:fail++};
+          const u=(id,slot='')=>'/path/entry/'+id+(slot?'/'+slot:'');
+          const go=async(path,p=page)=>{await p.goto(base+'#'+path);await p.locator('#main-heading').waitFor();if(path.includes('/entry/')){const [id,slot='start']=path.split('/').slice(3);await p.locator('article[data-unit="'+id.toUpperCase()+'"][data-pilot-page="'+slot+'"]').waitFor()}};
+          const group=async(label,fn)=>{try{await fn()}catch(e){check(false,label,String(e).slice(0,800))}};
+          const keys={m1:'design-academy:m01-learner:65a8449-a216c5f6',m2:'design-academy:m02-learner:v1',m3:'design-academy:m03-learner:v1',goal:'design-academy:m01-learner:pex-v2:prefs',r2:'design-academy:learner:m01-m02:resume:v1',r3:'design-academy:learner:m01-m02-m03:resume:v1'};
+          try{
+           for(const width of [1440,375]){
+            await page.setViewportSize({width,height:900});
+            await group('QA-0047 date '+width,async()=>{await go(u('m03-u02','l01'));const data=await page.locator('#example-1').evaluate(e=>{const good=e.querySelector('.good'),bad=e.querySelector('.bad'),f=good.querySelector('.field[dir=ltr]'),r=f.getBoundingClientRect();return {date:f.textContent.trim(),hint:good.querySelector('.hint').textContent,old:[...bad.querySelectorAll('.field')].map(x=>x.textContent.trim()),good:[...good.querySelectorAll('.field')].map(x=>x.textContent.trim()),direction:getComputedStyle(f).direction,visible:r.width>0&&r.height>0&&f.scrollWidth<=f.clientWidth+1}});check(data.old.join('|')===data.good.join('|')&&data.hint.includes(data.date)&&data.direction==='ltr'&&data.visible,'QA-0047 identical field data and visible matching date '+width,data)});
+            await group('QA-0050 label wrap '+width,async()=>{await go(u('m03-u04','l03'));const v=await page.locator('#example-3 .screen').evaluateAll(es=>es.map(e=>{const l=e.querySelector('b'),s=getComputedStyle(l);return {dir:getComputedStyle(e).direction,white:s.whiteSpace,over:l.scrollWidth-l.clientWidth,h:l.clientHeight,bdi:[...e.querySelectorAll('bdi')].map(x=>({text:x.textContent,dir:getComputedStyle(x).direction})),bdo:e.querySelectorAll('bdo').length}}));check(v[0].white==='nowrap'&&v[0].over>0&&v.slice(1).every(x=>x.white==='normal'&&x.over<=1&&x.h>v[0].h),'QA-0050 intended label truncation versus full wrapping '+width,v);check(v[1].dir==='rtl'&&v[2].dir==='ltr'&&v.slice(1).every(x=>x.bdo===0&&x.bdi.length===3&&x.bdi.every(y=>y.dir==='ltr')),'mixed-direction isolation '+width,v.map(x=>({dir:x.dir,bdi:x.bdi,bdo:x.bdo})))});
+           }
+           await page.setViewportSize({width:1440,height:900});
+           await group('QA-0048 actual arrow placement',async()=>{await go(u('m03-u03','l03'));const v=await page.locator('#example-3 .steps').evaluate(e=>{const spans=[...e.querySelectorAll('span')].map(x=>({t:x.textContent.trim(),left:x.getBoundingClientRect().left,right:x.getBoundingClientRect().right}));const arrows=[...e.childNodes].filter(n=>n.nodeType===3&&n.textContent.includes('←')).map(n=>{const r=document.createRange(),i=n.textContent.indexOf('←');r.setStart(n,i);r.setEnd(n,i+1);const b=r.getBoundingClientRect();return {left:b.left,right:b.right}});return {spans,arrows}});check(v.arrows.length===2&&v.arrows.every((a,i)=>a.right<=v.spans[i].left+1&&a.left>=v.spans[i+1].right-1),'RTL arrows between failure retry and loading',v)});
+           await group('keyboard demo reverse focus and isolation',async()=>{await go(u('m03-u04','l02'));const save=page.locator('#l02-demo-save');await save.focus();await page.keyboard.press('Shift+Tab');check(await page.evaluate(()=>document.activeElement.type)==='checkbox','reverse Tab from demo action');await page.keyboard.press('Shift+Tab');check(await page.evaluate(()=>document.activeElement.id)==='l02-demo-name','reverse Tab to labelled field');await page.keyboard.press('Tab');await page.keyboard.press('Tab');const focus=await save.evaluate(e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect(),hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return {visible:(s.outlineStyle!=='none'&&parseFloat(s.outlineWidth)>0)||s.boxShadow!=='none',onScreen:r.top>=0&&r.bottom<=innerHeight,hit:hit===e||e.contains(hit)}});check(focus.visible&&focus.onScreen&&focus.hit,'actual keyboard focus indicator and demo action not obscured',focus);const before=await page.evaluate(()=>JSON.stringify({...localStorage}));await page.keyboard.press('Space');check((await page.locator('#l02-keyboard-demo [role=status]').innerText()).includes('בוצעה לחיצה'),'Space activates native demo button');check(before===await page.evaluate(()=>JSON.stringify({...localStorage})),'demo activation creates no storage changes');await go(u('m03-u04','l01'));await go(u('m03-u04','l02'));check((await page.locator('#l02-keyboard-demo [role=status]').innerText()).includes('אינו שומר'),'demo remount restored initial message')});
+           await group('completion and feedback keyboard',async()=>{await go(u('m03-u01','practice'));const box=page.locator('.pilot-checklist input').last();await box.focus();await page.keyboard.press('Space');check(await box.isChecked(),'last practice checkbox via keyboard');await page.reload();await box.waitFor();check(!(await box.isChecked()),'practice checklist reset on refresh');const mark=page.locator('#pex-mark');await mark.focus();await page.keyboard.press('Enter');await page.locator('dialog[open]').waitFor();check(await page.evaluate(()=>document.querySelector('dialog').contains(document.activeElement)),'completion moves focus into dialog');await page.keyboard.press('Escape');await page.waitForFunction(()=>document.activeElement.id==='pex-mark');check(await page.locator('dialog[open]').count()===0,'Escape closes and restores completion focus')});
+           await group('reverse module navigation and history',async()=>{await go(u('m03-u01'));const prev=page.locator('.lesson-next a').filter({hasText:'הקודם:'});await prev.focus();await page.keyboard.press('Enter');await page.locator('article[data-unit="M02-U04"][data-pilot-page="practice"]').waitFor();check(await page.evaluate(()=>document.activeElement.id)==='main-heading','M03→M02 keyboard previous focus');await page.goBack();await page.locator('article[data-unit="M03-U01"][data-pilot-page="start"]').waitFor();check(await page.evaluate(()=>document.activeElement.id)==='main-heading','browser back returns to M03 and heading')});
+           await group('new module storage event and goal edit',async()=>{const tab2=await ctx.newPage();await go(u('m03-u03','l02'));await go('/',tab2);const before=await page.evaluate(k=>({a:localStorage.getItem(k.m1),b:localStorage.getItem(k.m2),r:localStorage.getItem(k.r3)}),keys);await tab2.locator('.pex-goal button').first().click();await tab2.locator('#pex-goal').fill('יעד QA סינתטי');await tab2.locator('.pex-goal button[type=submit]').click();await tab2.getByText('יעד QA סינתטי',{exact:true}).waitFor();const after=await page.evaluate(k=>({a:localStorage.getItem(k.m1),b:localStorage.getItem(k.m2),r:localStorage.getItem(k.r3),g:JSON.parse(localStorage.getItem(k.goal)).goal}),keys);check(after.a===before.a&&after.b===before.b&&after.r===before.r&&after.g==='יעד QA סינתטי','goal edit preserves both old mark keys and M03 resume');await go(u('m03-u03','l02'),tab2);await page.locator('#pex-mark').click();await page.locator('dialog[open]').waitFor();await tab2.waitForFunction(()=>document.getElementById('pex-mark')?.getAttribute('aria-pressed')==='true');check(true,'M03 storage event updates second tab');await page.keyboard.press('Escape');await tab2.locator('#pex-mark').click();await page.waitForFunction(()=>document.getElementById('pex-mark')?.getAttribute('aria-pressed')==='false');check(true,'cross-tab undo propagates without refresh');await tab2.close()});
+           await group('mobile path navigation new module',async()=>{await page.setViewportSize({width:375,height:850});await go(u('m03-u02','l01'));const menu=page.getByRole('button',{name:'מסלול היחידה'});await menu.focus();await page.keyboard.press('Enter');const last=page.locator('#module-nav a[href="#/path/entry/m03-u04"]').first();await last.focus();await page.keyboard.press('Enter');await page.locator('article[data-unit="M03-U04"][data-pilot-page="start"]').waitFor();check(await menu.getAttribute('aria-expanded')==='false'&&await page.evaluate(()=>document.activeElement.id)==='main-heading','mobile keyboard navigation to last M03 unit closes menu and focuses heading')});
+          }finally{await browser.close();await new Promise(r=>server.close(r));console.log('M03_INDEPENDENT_DELTA_RESULT '+pass+' pass '+fail+' fail');if(fail)process.exitCode=1}
+          JS
+          node qa-independent-m03.mjs
